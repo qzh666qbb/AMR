@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-264",
+  "ordinal": 0,
+  "request_sha256": "085a5000db117b646f3c8cedd5b9895447c7927c825f1b0372f61f4e72dca2f7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nJere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.\n\nCANDIDATE 0:\nJere Melo is remembered at Fort Bragg. In 2007, a ceremony took place to honor him. People came together to show their respect for him.\n\nCANDIDATE 1:\nJere Melo is remembered at Fort Bragg. A ceremony took place to pay tribute to him. His memory goes back to 2007. Individuals came together to honor him.\n\nCANDIDATE 2:\nAgg, Jere Melo is remembered at Fort Bragg. In 2007, a service was held there to honor him, and people came together to pay tribute to his memory.\n\nCANDIDATE 3:\nJere Melo is remembered at Fort Bragg, where a memorial ceremony took place in his honor. His legacy has been observed since 2007, when people came together to show their respect for him."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:04:02.389420+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "3abd7fe6-2781-422c-867b-cb48867c1343",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 293,
+      "completion_tokens": 322,
+      "total_tokens": 615,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 293
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core meaning that Jere Melo is remembered in Fort Bragg and that a ceremony occurred in 2007 to honor him. Minor wording changes only; no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the relation involving 2007: source says Jere Melo is remembered in 2007, but candidate says 'His memory goes back to 2007,' altering the temporal relation. Other elements are largely preserved.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, event, location, and 2007 date. Adds 'Agg' and specifies the service was held 'there,' but these do not materially change the core meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the temporal relation by saying 'His legacy has been observed since 2007,' which implies ongoing observation from 2007 rather than the source statement that Jere Melo is remembered in 2007.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9228568750000363
+}

@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1638",
+  "source_sha256": "9c577e358608b1e5fe451bb22e0998c138d2c05183bfbed7dacb439775217c2c",
+  "passage_sha256": "0d4bc7b3ebc914d974eb1a14840eb06ac89f7c4a3bc4cfc4f8188cc9b8814d20",
+  "runtime_sha256": "dbb79768107fb9c45d5e66ec5d0d3c0366d41e2e64f4e6a367ea9dc70bddb7e5",
+  "style_request_sha256": "73d6f1a5a236f95dcd63d0004d6e566bc39dbf278e65f036694c03a5525fdc7d",
+  "grounding_request_sha256": "5ff72c0349a2203d891867f3aab128ffc52e666b9a4d71d4c2a13579eb8ea6ad",
+  "style_response": {
+    "id": "cf442ad8-9113-4fdb-b0d8-72011a9bf93e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 257,
+      "completion_tokens": 120,
+      "total_tokens": 377,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 257
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 2, \"severe_problem\": true, \"reason\": \"The passage is largely incoherent, with many incomplete and ungrammatical sentences (e.g., 'Microsoft quietly decided to alter the way Win 2000 Kerberos.', 'Other Kerberos implementations put user identification data.'). It reads as a sequence of disconnected, fragmentary claims rather than connected prose. Some repetition of Microsoft/Kerberos/NDA themes and filler-like sentences further reduce quality.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "7fb76e1d-b51b-4ab7-8cae-05dd2cea60cf",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 210,
+      "total_tokens": 1216,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 366
+    },
+    "content": "{\"faithfulness\": 3, \"atomicity\": 4, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Some facts are vague or incomplete (e.g., 'the company could be taking approach has', 'Microsoft has gone better than getting camel's nose')\", \"Referents not resolved in several facts (e.g., 'the company', 'ID', 'this file')\", \"Some facts omit key qualifiers from source (e.g., 'Microsoft Corp had left out some information' omits 'important')\", \"Fact 'Microsoft has gone better than getting camel's nose' is a garbled version of source metaphor\"], \"reason\": \"Most candidate facts are supported by the source, but several are incomplete, vague, or have unresolved referents, reducing self-containment and faithfulness. No direct contradictions or duplicates were found, but some claims are not fully explicit in the source as stated.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 2,
+    "severe_problem": true,
+    "reason": "The passage is largely incoherent, with many incomplete and ungrammatical sentences (e.g., 'Microsoft quietly decided to alter the way Win 2000 Kerberos.', 'Other Kerberos implementations put user identification data.'). It reads as a sequence of disconnected, fragmentary claims rather than connected prose. Some repetition of Microsoft/Kerberos/NDA themes and filler-like sentences further reduce quality."
+  },
+  "grounding": {
+    "faithfulness": 3,
+    "atomicity": 4,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Some facts are vague or incomplete (e.g., 'the company could be taking approach has', 'Microsoft has gone better than getting camel's nose')",
+      "Referents not resolved in several facts (e.g., 'the company', 'ID', 'this file')",
+      "Some facts omit key qualifiers from source (e.g., 'Microsoft Corp had left out some information' omits 'important')",
+      "Fact 'Microsoft has gone better than getting camel's nose' is a garbled version of source metaphor"
+    ],
+    "reason": "Most candidate facts are supported by the source, but several are incomplete, vague, or have unresolved referents, reducing self-containment and faithfulness. No direct contradictions or duplicates were found, but some claims are not fully explicit in the source as stated."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

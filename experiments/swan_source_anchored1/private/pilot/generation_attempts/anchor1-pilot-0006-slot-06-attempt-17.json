@@ -1,0 +1,117 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 6,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "79e7d3d2a5dd8b82742f10853374348f97c7c74b8cceae208e5ecded3f1b9524",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    0,
+    23,
+    19,
+    33,
+    29,
+    13,
+    42,
+    47,
+    12,
+    43
+  ],
+  "attempt": 17,
+  "call_id": "anchor1-pilot-0006-slot-06-attempt-17",
+  "template_index": 13,
+  "template_sha256": "9dcb804fb841dceb30d86f67b58f0988e9644b4787271e23f56ecbce4aa26208",
+  "user_prompt_sha256": "b261c421b8fce19040405bb08b4ca15c4a6c8d115ae71b9a74942a2ba006b7ef",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Numerous states are considering bills, so the list is expected to grow by next year.",
+  "candidate_sha256": "09c44a340c978f92a193e243541d933e41dfee727eff24e954d780c66242fe2b",
+  "call_sha256": "c7ca3cd70ca897ab1932720e7b12f2c9889ec8d5263ec47c1b5a3f83afac5637",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 18,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 146
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "90384a75-039b-498f-b0c2-61d41226950a",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "bill",
+      "consider",
+      "expect",
+      "grow",
+      "list",
+      "state",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.03571428571428571,
+      0.07142857142857142,
+      0.13043478260869565,
+      0.08333333333333333,
+      0.034482758620689655,
+      0.037037037037037035
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "bill",
+        "consider",
+        "expect",
+        "grow",
+        "list",
+        "state",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "bill",
+        "consider",
+        "expect",
+        "grow",
+        "list",
+        "state",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(c / consider-02\n      :ARG0 (s / state\n            :quant (n / numerous))\n      :ARG1 (b / bill)\n      :ARG0-of (c2 / cause-01\n            :ARG1 (e / expect-01\n                  :ARG1 (g / grow-01\n                        :ARG1 (l / list)\n                        :time (b2 / by\n                              :op1 (y / year\n                                    :mod (n2 / next)))))))",
+  "raw_amr_sha256": "837b09d1a68ba1b9ab70b1c1e64929e46bb25075bd5f15c160a58e65830a4b3b",
+  "normalized_amr": "(x0 / consider-02\n    :ARG0 (x1 / state\n              :quant (x3 / numerous))\n    :ARG1 (x2 / bill)\n    :ARG0-of (c2 / cause-01\n                 :ARG1 (e / expect-01\n                          :ARG1 (g / grow-01\n                                   :ARG1 (l / list)\n                                   :time (b2 / by\n                                             :op1 (y / year\n                                                     :mod (n2 / next)))))))",
+  "normalized_amr_sha256": "02966e167c7c86c3ef97a00b46d4942d5fe82fee40a6b90ca19582ccac60d82c",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / LOC\n              :quant (x3 / ADJ))\n    :ARG1 (x2 / N)\n    :ARG0-of (c2 / V\n                 :ARG1 (e / V\n                          :ARG1 (g / V\n                                   :ARG1 (l / N)\n                                   :time (b2 / N\n                                             :op1 (y / N\n                                                     :mod (n2 / ADJ)))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / LOC\n              :quant (x3 / ADJ))\n    :ARG1 (x2 / N)\n    :ARG0-of (c2 / V\n                 :ARG1 (e / V\n                          :ARG1 (g / V\n                                   :ARG1 (l / N)\n                                   :time (b2 / N\n                                             :op1 (y / N\n                                                     :mod (n2 / ADJ)))))))",
+  "candidate_template_amr_sha256": "e03b67185f6e9d13556d20375a921cf1cbe0363c41b4f439a21c778c0ae202d1",
+  "score_seed": 63576737,
+  "threshold": 0.75,
+  "score": 0.2879588188539212,
+  "accepted": false
+}

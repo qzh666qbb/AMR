@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1513",
+  "ordinal": 0,
+  "request_sha256": "577fa54ad7bf2560d262558b6546dc0b45e0117d707f8d9f53573293ea50c908",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nHe's arriving by boat, then spreading jolly cheer, at Nick's Cove. Santa arrives by boat at Nick's Cove Restaurant, Oyster Bar & Cottages on Sunday, Dec. 6. The food drive and festive occasion treats, cheer, and one-on-ones with Mr. Claus. CAROLING WITH THE CLAMS: We're fairly certain that if we saw Santa Claus pulling into Tomales Bay on a sleek skiff or kitted-out boat we'd only have one question on our mind: Was the Jolly Ol' Elf just paying a visit to the denizens of the wider ocean? Had he joined the clams for some festive singing of songs? Was he just participating in a gift exchange with the sharks? And do seahorses hang stockings and, if so, where? Upon jagged-edged coral? Santa, of course, must keep his sweet secrets, so when he pulls into the beautiful bay on Sunday, Dec. 6 we will forgo quizzing him as to whether whales leave out cookies on Christmas Eve or if shrimps decorate trees. We will, however, welcome him to the annual to-do at Nick's Cove Restaurant, Oyster Bar & Cottages, one that serves as both a food drive for the Marin Food Bank and as a kick-off to the season alongside the shimmery water. Make that very much alongside; Nick's Cove isn't just steps from the bay, it is on the bay, so much so that Santa'll pull his sleigh, er, boat, up to the property's picturesque Boat Shack. WHAT FOLLOWS... is some visit time with the man in red, and cocoa and treats, and professional snapshots that are gratis (as is the cocoa and as are the treats). There are some for-sale bites and sips, too, like winter cocktails and menu specials, so you can nosh away while awaiting Santa's grand Tomales arrival. Definitely bring a canned good donation (which also nets you a discount on the non-gratis goodies of the day) and definitely plan to spend a few hours enjoying the Marshall landmark. As for Santa's hours? He'll be on the water, and then in the house, from 3 to 5 o'clock, but the Nick's Cove restaurant'll keep serving hours going from 11 in the morning through 9 at night.\n\nCANDIDATE:\nSanta arrives by boat at Nick’s Cove Restaurant, Oyster Bar & Cottages on Sunday, Dec. 6, pulling his boat up to the property’s picturesque Boat Shack. The annual event serves as both a food drive for the Marin Food Bank and a kick-off to the season alongside the water. Following his arrival, visitors can enjoy visit time with Santa, gratis cocoa, treats, and professional snapshots, plus for-sale winter cocktails and menu specials. Attendees are encouraged to bring a canned good donation, which also nets a discount on the non-gratis goodies of the day. Santa will be on the water and then in the house from 3 to 5 o’clock, while the restaurant keeps serving from 11 in the morning through 9 at night."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:25.277313+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4bc08bb0-67e5-427c-a864-406cbe82b805",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 797,
+      "completion_tokens": 32,
+      "total_tokens": 829,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 797
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.011030667
+}

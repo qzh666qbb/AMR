@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-271-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "e5b7df786e8977256d13aa4ded12317685213215df566de8bdeea2c33464cdfe",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:20:30.881160+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "62311ab8-6ad3-4bb4-9520-d29e9420f902",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 47,
+      "total_tokens": 187,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 140
+    },
+    "content": "The United Kingdom is an idea about one European Union, and the United Kingdom leaving the European Union means something; the United Kingdom proposes an idea, and the United Kingdom leaving the European Union means something: an idea about the European Union.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9657659170002262
+}

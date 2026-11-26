@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-279",
+  "ordinal": 0,
+  "request_sha256": "abb0ad7325a9f4e3bf1e1e36a67c7d816073797798bad0a41ffbd10ce6609f31",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe event defined the Fleming Lady Wildcats. The event defined the Fleming Lady Wildcats. Define the meaning of the event for the Fleming Lady Wildcats. Define the event's topic Fleming Lady Wildcats for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.\n\nCANDIDATE 0:\nThe Fleming Lady Wildcats were defined by this event. This event gave the Fleming Lady Wildcats their identity. Explain what this event means for the Fleming Lady Wildcats. Identify the subject of this event, the Fleming Lady Wildcats, for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.\n\nCANDIDATE 1:\nThe Fleming Lady Wildcats were defined by this event, which gave them their identity. It explains what this event means for the Fleming Lady Wildcats, identifying the Fleming Lady Wildcats as the subject of the event for the Fleming Lady Wildcats. This is the Fleming Lady Wildcats event.\n\nCANDIDATE 2:\nThe event served as a defining moment for the Fleming Lady Wildcats, giving them their character. It provided the Fleming Lady Wildcats with a sense of who they are. Describe the meaning of this event for the Fleming Lady Wildcats. Make clear that the Fleming Lady Wildcats are the focus of this event, for the Fleming Lady Wildcats. The event involving the Fleming Lady Wildcats.\n\nCANDIDATE 3:\nThe Fleming Lady Wildcats were defined by this event. This event gave the Fleming Lady Wildcats their identity. Explain what this event means for the Fleming Lady Wildcats. Name the subject of this event, the Fleming Lady Wildcats, for the Fleming Lady Wildcats. The Fleming Lady Wildcats event."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:11:30.255989+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "96057e04-3ab4-44e9-b308-8e575b0e1689",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 378,
+      "completion_tokens": 216,
+      "total_tokens": 594,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 378
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, and relations; rewrites are semantically equivalent to the source.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Combines clauses and changes some phrasing, but retains the same entities, events, and relations without altering meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves meaning, but 'defining moment' and 'sense of who they are' add interpretive nuance not explicitly in the source.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Only minor lexical change ('Name' vs. 'Identify'); all entities, events, and relations remain intact.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5101748749999615
+}

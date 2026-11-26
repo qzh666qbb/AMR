@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "call_id": "dsconf-pilot-002-slot-00-attempt-84",
+  "phase": "pilot",
+  "request_sha256": "77122a253e9144cfdb5a4080d5cb9b918c764b04d89d12c418c1f742c11113c8",
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :extent (x2 / X))\n\n        Context: EAST LANSING \u2014 Michigan State University said it's creating a new fund to help victims of former sports doctor Larry Nassar, months after a similar program was suspended over fraud allegations.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "cost": {
+    "completed_before_call_usd": 0.0796638,
+    "reserve": {
+      "request_body_bytes": 2131,
+      "input_token_bound": 3155,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0010065
+    },
+    "actual": {
+      "prompt_tokens": 458,
+      "cached_prompt_tokens": 256,
+      "uncached_prompt_tokens": 202,
+      "completion_tokens": 17,
+      "conservative_peak_cost_usd": 0.0001578
+    }
+  },
+  "started_at": "2026-09-17T18:50:33.953502+00:00",
+  "completed_at": "2026-09-17T18:50:34.782838+00:00",
+  "response": {
+    "id": "16306bfe-a615-4151-b7c4-38de79ab03d1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 458,
+      "completion_tokens": 17,
+      "total_tokens": 475,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 202
+    },
+    "text": "Michigan State University's new fund to help victims of Larry Nassar is extensive.",
+    "text_sha256": "c5a67542f286b9eb2543cc99e6c690a2e1d977c2c4e79a1e548faf6b65d80344",
+    "stop_reason": "stop",
+    "response_metadata": {
+      "provider": "deepseek",
+      "response_id": "16306bfe-a615-4151-b7c4-38de79ab03d1",
+      "model": "deepseek-flash"
+    }
+  }
+}

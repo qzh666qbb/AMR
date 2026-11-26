@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1643",
+  "source_sha256": "6eb6c9f5620bcf0b7dd0adcfc8b7d2c26fc0dd96664e20f593ddceee0d4a0e91",
+  "passage_sha256": "f6821d129df5b4dac5eda403ef2cec877a942724c98b356fa3b72912a985129c",
+  "runtime_sha256": "dbb79768107fb9c45d5e66ec5d0d3c0366d41e2e64f4e6a367ea9dc70bddb7e5",
+  "style_request_sha256": "e21ce82b617c9f87581dd528b77cd74faf8eecd2f175ae52188cfdf04cb66b10",
+  "grounding_request_sha256": "f9d3eeb0739fa1817fd7b324f1ca187b1ba5ad7ebaba3545324cbd65c9c11314",
+  "style_response": {
+    "id": "f7ff32a7-b219-4748-a33a-d128fbcc6418",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 200,
+      "completion_tokens": 105,
+      "total_tokens": 305,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 200
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 2, \"severe_problem\": true, \"reason\": \"The passage is largely nonsensical: sentences are grammatically broken and incomplete (e.g., 'Qualcomm will look will pursue', 'not to Apple contends competition is crucial to'), with no interpretable connected meaning. It also repeats the same vague Qualcomm/Apple contention pattern with empty filler, making it severely problematic as standalone prose.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "da115432-6864-4794-ab3e-823924ddf2c2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1281,
+      "completion_tokens": 134,
+      "total_tokens": 1415,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      },
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 257
+    },
+    "content": "{\"faithfulness\": 1, \"atomicity\": 2, \"self_containment\": 1, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Facts are garbled and incomplete\", \"Referents unresolved (e.g., 'they', 'its')\", \"Claims not explicitly supported by SOURCE\", \"Multiple propositions or fragments per fact\"], \"reason\": \"The candidate facts are malformed, truncated, and contain unresolved pronouns; they do not faithfully or atomically restate explicit propositions from the SOURCE, and several claims are unsupported as written.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 2,
+    "severe_problem": true,
+    "reason": "The passage is largely nonsensical: sentences are grammatically broken and incomplete (e.g., 'Qualcomm will look will pursue', 'not to Apple contends competition is crucial to'), with no interpretable connected meaning. It also repeats the same vague Qualcomm/Apple contention pattern with empty filler, making it severely problematic as standalone prose."
+  },
+  "grounding": {
+    "faithfulness": 1,
+    "atomicity": 2,
+    "self_containment": 1,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Facts are garbled and incomplete",
+      "Referents unresolved (e.g., 'they', 'its')",
+      "Claims not explicitly supported by SOURCE",
+      "Multiple propositions or fragments per fact"
+    ],
+    "reason": "The candidate facts are malformed, truncated, and contain unresolved pronouns; they do not faithfully or atomically restate explicit propositions from the SOURCE, and several claims are unsupported as written."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-253-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "6429feb78e1e1ece96f998bb7828e04cf04435be1ff1a1a81e12599eaf88736f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 0:\nSomething specified transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City signify? Quezon City is defined as something. Something lately defined transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 1:\nSomething specified as transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What is meant by the term Quezon City? Quezon City is defined as something. Something recently defined as transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 2:\nSomething specified as moving from Don Bosco Academy to Quezon City. Provide the definition of the phrase for moving from Don Bosco Academy to Quezon City. What is meant by the term Quezon City? Quezon City is described as something. Something lately defined as moving from Don Bosco Academy to Quezon City.\n\nCANDIDATE 3:\nSomething described as transferring from Don Bosco Academy to Quezon City. Define the term for moving from Don Bosco Academy to Quezon City. What is meant by the term Quezon City? Quezon City is defined as something. Something lately defined as transferring from Don Bosco Academy to Quezon City."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:16:50.052370+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d485c4c2-b08b-4813-849f-68cfa2bed9bb",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 303,
+      "total_tokens": 705,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 402
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves meaning; 'specified' for 'defined' and 'signify' for 'mean' are acceptable paraphrases, and 'lately' for 'recently' is minor. No entity, number, polarity, modality, attribution, event, or relation changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds 'as' in 'specified as transferring' and 'defined as transferring,' slightly changing the construction but not the core relation. Other paraphrases preserve meaning; no major semantic changes.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Changes 'transferring' to 'moving' and 'defined' to 'described,' which are broader and less precise, but the main entities and relations remain. No clear major error, though semantic preservation is weaker.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Uses 'described' for 'defined' and 'moving' for 'transferring' in one instance, slightly altering precision. Core entities and relations are preserved; no major error.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.164693166999996
+}

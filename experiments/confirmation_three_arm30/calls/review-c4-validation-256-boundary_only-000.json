@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-256-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "da2bc4bdd1c52bd4ec942aaadc5b1aee94fb52ff38edbc72354e3e800cd65fbd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nEnjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.\n\nCANDIDATE 0:\nEnjoy the deep lot, and enjoy the deep lot; enjoy the view, and Alice Johnson enjoyed the sunset from the deep lot, and Alice Johnson explained the sunset.\n\nCANDIDATE 1:\nEnjoy the deep lot, and enjoy the deep lot; enjoy the view, and Alice Johnson enjoyed the sunset from the deep lot, and Alice Johnson explained the sunset.\n\nCANDIDATE 2:\nEnjoy the deep lot, and enjoy the deep lot; enjoy the view, and Alice Johnson enjoyed the sunset from the deep lot, and Alice Johnson explained the sunset.\n\nCANDIDATE 3:\nEnjoy the deep lot, and enjoy the deep lot; enjoy the view. Alice Johnson enjoyed the sunset from the deep lot, and Alice Johnson explained the sunset."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:32:44.073013+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "24364197-2a83-4f8b-ab59-13893f3e9f2f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 206,
+      "total_tokens": 462,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 256
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; punctuation changes do not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to Candidate 0 and fully preserves the source meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to Candidate 0 and fully preserves the source meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; punctuation changes do not alter meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5051617499999566
+}

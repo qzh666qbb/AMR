@@ -1,0 +1,120 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 6,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "79e7d3d2a5dd8b82742f10853374348f97c7c74b8cceae208e5ecded3f1b9524",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    0,
+    23,
+    19,
+    33,
+    29,
+    13,
+    42,
+    47,
+    12,
+    43
+  ],
+  "attempt": 28,
+  "call_id": "anchor1-pilot-0006-slot-06-attempt-28",
+  "template_index": 43,
+  "template_sha256": "cfccd6280a5ea1f32a2547b5349dc12816659485ba4b8352338281699ae4ec72",
+  "user_prompt_sha256": "a40dde6143428a48ff973f577295fe2c015dac0fa94be800a6f03e7bb7e6f0e2",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Numerous states are considering bills, so the list of states accepting sports wagers is expected to grow by next year.",
+  "candidate_sha256": "582d82dbf99e3bc28ac1b555cd4fc1a6ae58801c4f2c4797ce50947ccef2199a",
+  "call_sha256": "b82b60750b4831a171a239fe4cd9e14741ad1a8f3b4f8afa3280ab589db523e4",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 854,
+    "completion_tokens": 24,
+    "total_tokens": 878,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 214
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "96422784-1a43-4748-a101-2c3b41ad8c91",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 20,
+    "anchor_content_lemma_overlap": [
+      "bill",
+      "consider",
+      "expect",
+      "grow",
+      "list",
+      "state",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.06451612903225806,
+      0.0625,
+      0.1111111111111111,
+      0.07142857142857142,
+      0.0625,
+      0.10344827586206896
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "bill",
+        "consider",
+        "expect",
+        "grow",
+        "list",
+        "state",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "accept",
+        "bill",
+        "consider",
+        "expect",
+        "grow",
+        "list",
+        "sport",
+        "state",
+        "wager",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(c / consider-02\n      :ARG0 (s / state\n            :quant (n / numerous))\n      :ARG1 (b / bill)\n      :ARG0-of (c2 / cause-01\n            :ARG1 (e / expect-01\n                  :ARG1 (g / grow-01\n                        :ARG1 (l / list\n                              :consist-of (s2 / state\n                                    :ARG0-of (a / accept-01\n                                          :ARG1 (w / wager-01\n                                                :ARG2 (s3 / sport)))))\n                        :time (b2 / by\n                              :op1 (y / year\n                                    :mod (n2 / next)))))))",
+  "raw_amr_sha256": "31d0c96a47c709f299486044e718db6452e695fd72d04d62f23088bca4561e0c",
+  "normalized_amr": "(x0 / consider-02\n    :ARG0 (x1 / state\n              :quant (x3 / numerous))\n    :ARG1 (x2 / bill)\n    :ARG0-of (c2 / cause-01\n                 :ARG1 (e / expect-01\n                          :ARG1 (g / grow-01\n                                   :ARG1 (l / list\n                                            :consist-of (s2 / state\n                                                            :ARG0-of (a / accept-01\n                                                                        :ARG1 (w / wager-01\n                                                                                 :ARG2 (s3 / sport)))))\n                                   :time (b2 / by\n                                             :op1 (y / year\n                                                     :mod (n2 / next)))))))",
+  "normalized_amr_sha256": "9842c2d47dc425753c3a44b9a34f2f1dbac4c7d159fe271208da086cbf6fd061",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / LOC\n              :quant (x3 / ADJ))\n    :ARG1 (x2 / N)\n    :ARG0-of (c2 / V\n                 :ARG1 (e / V\n                          :ARG1 (g / V\n                                   :ARG1 (l / N\n                                            :consist-of (s2 / LOC\n                                                            :ARG0-of (a / V\n                                                                        :ARG1 (w / N\n                                                                                 :ARG2 (s3 / N)))))\n                                   :time (b2 / N\n                                             :op1 (y / N\n                                                     :mod (n2 / ADJ)))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / LOC\n              :quant (x3 / ADJ))\n    :ARG1 (x2 / N)\n    :ARG0-of (c2 / V\n                 :ARG1 (e / V\n                          :ARG1 (g / V\n                                   :ARG1 (l / N\n                                            :consist-of (s2 / LOC\n                                                            :ARG0-of (a / V\n                                                                        :ARG1 (w / N\n                                                                                 :ARG2 (s3 / N)))))\n                                   :time (b2 / N\n                                             :op1 (y / N\n                                                     :mod (n2 / ADJ)))))))",
+  "candidate_template_amr_sha256": "ba4aa625b0072240403efd76f48b1941aaa8a869dddfdb1dcd0aac0de9691696",
+  "score_seed": 2392397053,
+  "threshold": 0.75,
+  "score": 0.3773584905660377,
+  "accepted": false
+}

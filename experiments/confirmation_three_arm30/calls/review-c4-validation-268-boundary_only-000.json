@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-268-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "a9384b90b4a9518b6f64a9146c9adf67471132ffe2d343af98b804f297747fa1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.\n\nCANDIDATE 0:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.\n\nCANDIDATE 1:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.\n\nCANDIDATE 2:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.\n\nCANDIDATE 3:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:56:16.585154+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6b7c6d47-309b-468d-9320-7d563a82d769",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 291,
+      "completion_tokens": 187,
+      "total_tokens": 478,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 291
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, and relations; only combines repeated clauses with pronouns and coordination without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Exact semantic preservation of all source clauses and repetitions.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, and relations; punctuation changes do not alter meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Exact semantic preservation of all source clauses and repetitions.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.849742999999762
+}

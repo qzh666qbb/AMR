@@ -1,0 +1,51 @@
+{
+  "prompt_id": "c4-validation-294",
+  "source_sha256": "961285f90f74454cfc0b73c4ae680f973dede53b0566c0d20d870ec5f93d7b3e",
+  "facts_sha256": "b90f536bf5169ef7d0b4693a8ab1f4be7f36dbe3f8e7d5cedb954be207bf010b",
+  "runtime_sha256": "cd0e5619b43bca9c9d6ab29b99c44113072e8cfcf79975f4684a75e8510eb2c2",
+  "style_request_sha256": "7c888540e819ab125b599d72d0aaa0dd0cce830e11aaed089988bc16fd8c4483",
+  "grounding_request_sha256": "e1215b0909ba696aefb20a32a9c06e929a603418dc91f7bab1861370c2b01c37",
+  "style_response": {
+    "id": "4e1d7225-80b8-4b71-a588-b168687602ef",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 99,
+      "total_tokens": 413,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The passage is mostly fluent and readable, but coherence is weakened by abrupt shifts between product details, company statements, and a named executive. Nonredundancy is poor because it repeatedly restates that Alex is powered by Nuance/Nina and that it uses AI/machine learning to learn from human agents.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "0fa5d68c-3c4d-4717-8037-6c9615dd60e2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 350,
+      "total_tokens": 1123,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 773
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": false,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": [\n    {\n      \"index\": 1,\n      \"candidate_claim\": \"IP Australia becomes first Asia Pacific organisation adding automated machine learning capabilities.\",\n      \"source_evidence\": \"IP Australia will become the first organisation across the Asia Pacific region to add next generation automated machine learning and human-assisted artificial intelligence (AI) capabilities\",\n      \"reason\": \"The sentence combines two factual propositions: IP Australia being first in the Asia Pacific region and adding automated machine learning capabilities. It is not atomic.\"\n    },\n    {\n      \"index\": 5,\n      \"candidate_claim\": \"Alex launched in August 2016 and achieves 80 per cent first contact resolution.\",\n      \"source_evidence\": \"Launched in August 2016, Alex is achieving 80 per cent first contact resolution\",\n      \"reason\": \"The sentence combines two factual propositions: Alex's launch date and its first contact resolution rate. It is not atomic.\"\n    },\n    {\n      \"index\": 7,\n      \"candidate_claim\": \"Alex learns from human agent's responses to handle complex enquiries.\",\n      \"source_evidence\": \"The latest in machine learning enables the virtual assistant to learn from ingested organisational content and human agent’s responses, enabling Alex to independently handle increasingly complex enquiries over time.\",\n      \"reason\": \"The sentence combines two factual propositions: learning from human agent responses and handling complex enquiries. It is not atomic.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 3,
+    "nonredundancy": 2,
+    "severe_problem": false,
+    "reason": "The passage is mostly fluent and readable, but coherence is weakened by abrupt shifts between product details, company statements, and a named executive. Nonredundancy is poor because it repeatedly restates that Alex is powered by Nuance/Nina and that it uses AI/machine learning to learn from human agents."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  }
+}

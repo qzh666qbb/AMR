@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-278-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "f4a537922bf7aa1fd561c92eed344b6b4e764d1b9738611772f4894db2fb5a78",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nA daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 0:\nOne of Mick Foley's daughters is Noelle Foley. Noelle Foley matters to Mick Foley. Noelle Foley speaks today. Mick Foley talks about something. A daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 1:\nOne of Mick Foley's daughters is Noelle Foley. Noelle Foley matters to Mick Foley. Noelle Foley speaks today. Mick Foley talks about something. A daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 2:\nNoelle Foley is one of Mick Foley's daughters. Noelle Foley matters to Mick Foley. Noelle Foley is speaking today. Mick Foley is talking about something. One of Mick Foley's daughters is Noelle Foley.\n\nCANDIDATE 3:\nOne of Mick Foley's daughters is Noelle Foley. Noelle Foley matters to Mick Foley. Noelle Foley speaks today. Mick Foley talks about something. A daughter of Mick Foley is Noelle Foley."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T16:05:52.394420+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9b92f98f-2388-479b-80a3-be0dbb41e7ca",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 302,
+      "completion_tokens": 189,
+      "total_tokens": 491,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 302
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and events are preserved with only synonymous phrasing changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is preserved; changes are only stylistic or aspectual and do not alter entities, relations, or events.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1929771670002083
+}

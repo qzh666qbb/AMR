@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1523",
+  "ordinal": 0,
+  "request_sha256": "618576acac6d0c27a9574e109e36f94cd1c17e3cffc63273992705908c259434",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nOracle said at OpenWorld that it integrated its software into the Sun ZFS Storage Appliance line, doubling capacity and tripling processing power. The appliances use a hybrid architecture with hard disk drives and SSDs to ensure fast data access. They are also integrated with Oracle's database, applications, Fusion Middleware, Oracle Linux, Solaris and Oracle VM for high performance. Three data protection offerings include Oracle RMAN for backup, Database Cloning using Data Guard, and Fusion Middleware for disaster recovery. Four new models range from 12T bytes to over 1P byte, with most shipping within 30 days, but no pricing was provided."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:40.474461+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5a2e6f7c-5431-4627-8f45-af2c3a46b15e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 252,
+      "completion_tokens": 83,
+      "total_tokens": 335,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 252
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 4, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and coherent, presenting a series of related claims about Oracle's storage products. It is mostly nonredundant, though there is some repetition of 'Oracle' and integration themes. No severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2581440000000015
+}

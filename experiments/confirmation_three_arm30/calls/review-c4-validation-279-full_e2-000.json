@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-279-full_e2",
+  "ordinal": 0,
+  "request_sha256": "bf3f78f0591fd4b47384af923ffd394075305ff021c7d99dbfbd898f678aa5ad",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe event defined the Fleming Lady Wildcats. The event defined the Fleming Lady Wildcats. Define the meaning of the event for the Fleming Lady Wildcats. Define the event's topic Fleming Lady Wildcats for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.\n\nCANDIDATE 0:\nFor the Fleming Lady Wildcats, what the event meant was definitional; the meaning of the event for them is to be defined, and the event's topic, Fleming Lady Wildcats, is to be defined for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.\n\nCANDIDATE 1:\nFor the Fleming Lady Wildcats, the meaning of the event—its topic being the Fleming Lady Wildcats—was defined by the event; the Fleming Lady Wildcats were defined by the event; what the event meant for the Fleming Lady Wildcats was defined; the Fleming Lady Wildcats event.\n\nCANDIDATE 2:\nFor the Fleming Lady Wildcats, what the event meant was defining; the meaning of the event for the Fleming Lady Wildcats is to be defined; the event's topic, Fleming Lady Wildcats, for the Fleming Lady Wildcats is to be defined; the Fleming Lady Wildcats event.\n\nCANDIDATE 3:\nFor the Fleming Lady Wildcats, the meaning of the event was defined by it; the event's topic, Fleming Lady Wildcats, was defined for the Fleming Lady Wildcats, and the Fleming Lady Wildcats event defined them."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T16:13:04.367510+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "7e1c16f0-2348-4993-9eed-a4b117068a48",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 344,
+      "completion_tokens": 272,
+      "total_tokens": 616,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 344
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Preserves the Fleming Lady Wildcats entity and the event/meaning/topic relations, but shifts some statements into future or obligation-like 'is to be defined' modality and adds a definitional framing not clearly in the source.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the source's definitional relation into passive attribution: the event is said to define the Fleming Lady Wildcats and their meaning, reversing or altering who defines what.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Keeps the main entities and topic relation, but changes 'defined' to 'defining' and uses 'is to be defined' modality, altering the event/meaning relation somewhat.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Introduces a new relation that the event defined the Fleming Lady Wildcats and that the Fleming Lady Wildcats event defined them, changing the source's meaning/topic-definition structure.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.498323167000308
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:20.905613+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Could you tell Priya Fairbrook whether the wicker baskets should wait by the van before Felix comes?\"}, {\"slot\": 1, \"text\": \"Should Felix FairbrookO load the baskets into the van before Priya Fairbrook arrives at the stall?\"}, {\"slot\": 2, \"text\": \"Please ask Hazel FairbrookO to bring the wicker baskets to the van.\"}, {\"slot\": 3, \"text\": \"Where exactly should Owen FairbrookO Linden load the wicker baskets before Iris FairbrookO Linden arrives?\"}, {\"slot\": 4, \"text\": \"What exactly does Iris consider the second component of the wicker basket arrangement?\"}, {\"slot\": 5, \"text\": \"Please ask Nolan to bring the second component of the wicker basket arrangement to the van.\"}, {\"slot\": 6, \"text\": \"Might I ask Priya FairbrookO Linden what exactly should be loaded into the van as the second batch of wicker baskets?\"}, {\"slot\": 7, \"text\": \"Does Felix FairbrookO prefer the wicker baskets stacked by the van door before the stall opens?\"}]\nPARAPHRASE\nCould you let Priya Fairbrook know if the wicker baskets ought to be waiting by the van before Felix arrives? Before Priya Fairbrook gets to the stall, should Felix FairbrookO put the baskets into the van? Would you please ask Hazel FairbrookO to take the wicker baskets to the van? Just where should Owen FairbrookO Linden load the wicker baskets before Iris FairbrookO Linden gets there? What does Iris regard as the second component of the wicker basket arrangement, exactly? Please ask Nolan to bring the second component of the wicker basket arrangement over to the van. May I ask Priya FairbrookO Linden what exactly should be loaded into the van as the second batch of wicker baskets? Does Felix FairbrookO like the wicker baskets to be stacked by the van door before the stall opens?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "9052e919089f7e1837e59c8971782ed09f3fea11d197379d83b99b718f21da99"
+}

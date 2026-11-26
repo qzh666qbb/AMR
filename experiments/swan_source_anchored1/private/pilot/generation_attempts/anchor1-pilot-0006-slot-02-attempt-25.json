@@ -1,0 +1,103 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 2,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "2805dc7368ead24ecdc196f5a66e68b4e10408164a5878d0e5d9c91b4963dfda",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    31,
+    49,
+    34,
+    21,
+    46,
+    23,
+    11,
+    32,
+    32
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0006-slot-02-attempt-25",
+  "template_index": 32,
+  "template_sha256": "3f21ba20bba0c87ef0fcd614dfc179ffa67f723b3097452b29484398709c01a0",
+  "user_prompt_sha256": "c5a5af7c5dc10ce2918e5bff538fdf2a9c9a70b3b0906419e59de9658f1e9731",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "O'Donnell said so many people are linked to the cars.",
+  "candidate_sha256": "3b539e698294052868e1e256721381e11ef469db6f9cb0ffea685cd5c62239a8",
+  "call_sha256": "7538ec990f6b516565a27c042fabdc4d322bd83d248d3c61ca2171767cb62d39",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 758,
+    "completion_tokens": 13,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 246
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "81eac57b-f516-48ee-a798-ad006b3864e8",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 10,
+    "anchor_content_lemma_overlap": [
+      "car",
+      "link",
+      "people"
+    ],
+    "prior_token_jaccard": [
+      0.043478260869565216,
+      0.13636363636363635
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "car",
+        "link",
+        "people"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "car",
+        "link",
+        "o'donnell",
+        "people",
+        "say"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"O'Donnell\"))\n      :ARG1 (l / link-01\n            :ARG1 (p2 / person\n                  :ARG1-of (h / have-quant-91\n                        :ARG2 (m / many)\n                        :ARG3 (s2 / so)))\n            :ARG2 (c / car)))",
+  "raw_amr_sha256": "2dfb086696ef68be1669b26022ed08c61c8e5fbab18f2cd73f04eb2520d8bc3b",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"O'Donnell\"))\n    :ARG1 (x2 / link-01\n              :ARG1 (x4 / person\n                        :ARG1-of (h / have-quant-91\n                                    :ARG2 (m / many)\n                                    :ARG3 (s2 / so)))\n              :ARG2 (x5 / car)))",
+  "normalized_amr_sha256": "13e5801cc6da98731f0d5b57c3742292ff76260ec25d30a28194e666d3016e12",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG1-of (h / N\n                                    :ARG2 (m / ADJ)\n                                    :ARG3 (s2 / N)))\n              :ARG2 (x5 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG1-of (h / N\n                                    :ARG2 (m / ADJ)\n                                    :ARG3 (s2 / N)))\n              :ARG2 (x5 / N)))",
+  "candidate_template_amr_sha256": "82faae416b8a929b5357182681e8ab202bc53532ebbc9089fe8a52e5f253f279",
+  "score_seed": 4260044395,
+  "threshold": 0.75,
+  "score": 0.20858728813301913,
+  "accepted": false
+}

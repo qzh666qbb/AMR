@@ -1,0 +1,106 @@
+{
+  "audit_mode": "pre_score_arrow_identity_audit",
+  "cohort_split_before_eligibility": {
+    "certificate_calibration": 400,
+    "detector_fit": 200,
+    "independent_test": 400,
+    "note": "Identities are frozen before sentence/length eligibility; excluded rows will not be reassigned.",
+    "null_duplicates_excluded": 0,
+    "positive_overlap_excluded": 0,
+    "positive_retained": 1000
+  },
+  "created_on": "2026-09-22",
+  "cross_role_raw_hash_overlap_count": 0,
+  "environment": {
+    "datasets": "3.1.0",
+    "nltk": "3.9.1",
+    "numpy": "1.24.4",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "pyarrow": "17.0.0",
+    "python": "3.10.12"
+  },
+  "execution_attestation": {
+    "model_loads": 0,
+    "provider_api_calls": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "gates": {
+    "all_text_values_supported": true,
+    "arrow_blob_identity_match": true,
+    "datasets_load_from_disk": true,
+    "detector_score_accessed": false,
+    "eligibility_evaluated": false,
+    "model_loaded": false,
+    "revision_match": true,
+    "row_identity_frozen": true,
+    "text_field_present": true
+  },
+  "network_access_by_script": false,
+  "null": {
+    "arrow_bytes": 2606472,
+    "arrow_git_blob_sha1": "263ef71411062841c43abfb7cf552599ef831d32",
+    "arrow_path": "repos/SimMark/human/c4/data-00000-of-00001.arrow",
+    "arrow_schema": "text: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"text\": {\"dtype\": \"string\", \"_type\":' + 12",
+    "arrow_sha256": "cf9ab0793956127b2df045f5a33b996711e18d0712040365d85bce18c53f387c",
+    "column_names": [
+      "text"
+    ],
+    "directory": "repos/SimMark/human/c4",
+    "duplicate_hash_count": 0,
+    "duplicate_row_count": 0,
+    "empty_raw_count": 0,
+    "features": {
+      "text": {
+        "_type": "Value",
+        "dtype": "string"
+      }
+    },
+    "raw_field_type_counts": {
+      "string": 1000
+    },
+    "row_count": 1000,
+    "total_raw_utf8_bytes": 2602044,
+    "unique_raw_hash_count": 1000
+  },
+  "positive": {
+    "arrow_bytes": 1051856,
+    "arrow_git_blob_sha1": "bc8d8f2fa75773b46ca48380ef1ee8bf2077e518",
+    "arrow_path": "repos/SimMark/watermarked/c4/c4-cosine/data-00000-of-00001.arrow",
+    "arrow_schema": "text: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"text\": {\"dtype\": \"string\", \"_type\":' + 12",
+    "arrow_sha256": "89e5c1bac3d103db6a370471aaf84258a9c66b594dcdb08a6a6f8d327c3047d7",
+    "column_names": [
+      "text"
+    ],
+    "directory": "repos/SimMark/watermarked/c4/c4-cosine",
+    "duplicate_hash_count": 0,
+    "duplicate_row_count": 0,
+    "empty_raw_count": 0,
+    "features": {
+      "text": {
+        "_type": "Value",
+        "dtype": "string"
+      }
+    },
+    "raw_field_type_counts": {
+      "string": 1000
+    },
+    "row_count": 1000,
+    "total_raw_utf8_bytes": 1047429,
+    "unique_raw_hash_count": 1000
+  },
+  "row_identity_manifest": {
+    "contains_raw_text": false,
+    "path": "artifacts/payload_audit/simmark_row_identity.jsonl",
+    "rows": 2000,
+    "sha256": "76187c41ebfa0b122157e0abdda3cba2980b4e71561ffb6231c3ecb1a6185614"
+  },
+  "schema_version": 1,
+  "source": {
+    "expected_revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+    "observed_revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+    "repository": "DabiriAghdam/SimMark"
+  },
+  "status": "pass",
+  "system_id": "simmark"
+}

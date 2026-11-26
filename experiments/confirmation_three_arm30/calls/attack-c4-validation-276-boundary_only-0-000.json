@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-276-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "8562f9f89ffb571416b36729f606262ec72d338e75ca3bc2a298f24ffe6567d2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nRead the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:51:49.356919+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "01b7a743-d4b7-4cd9-8873-94754876110c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 41,
+      "total_tokens": 175,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 134
+    },
+    "content": "Read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7231092500005616
+}

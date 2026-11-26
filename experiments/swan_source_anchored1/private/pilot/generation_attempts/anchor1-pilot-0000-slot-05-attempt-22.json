@@ -1,0 +1,117 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 5,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "ebe65c1d073cb73fa8869c7c92248d4810b807d4bfc0235d8fc322cf89a6daac",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    2,
+    1,
+    36,
+    17,
+    32,
+    25,
+    37,
+    43,
+    15,
+    12
+  ],
+  "attempt": 22,
+  "call_id": "anchor1-pilot-0000-slot-05-attempt-22",
+  "template_index": 43,
+  "template_sha256": "cfccd6280a5ea1f32a2547b5349dc12816659485ba4b8352338281699ae4ec72",
+  "user_prompt_sha256": "a29c67172b9dd5c24b3e5c57ca79dd15d82f1648ce9b8e4abd5999e06304ec40",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Their job is to help the agency creatively sell or otherwise dispose of obsolete government property.",
+  "candidate_sha256": "6c75e02a4bd24e6e63528675ee90ff1c870378b5028922d4bbee5f592ebda5d9",
+  "call_sha256": "8049c842e8cda1d267461d25b0d35ded5120aa2101788bebf45244f758b04eb9",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 864,
+    "completion_tokens": 17,
+    "total_tokens": 881,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 224
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "f6773a25-771a-4ca3-885d-68765d55bbab",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "dispose",
+      "government",
+      "job",
+      "property",
+      "sell"
+    ],
+    "prior_token_jaccard": [
+      0.06060606060606061,
+      0.06896551724137931,
+      0.1724137931034483,
+      0.07692307692307693,
+      0.15384615384615385
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "assist",
+        "come",
+        "dispose",
+        "government",
+        "job",
+        "property",
+        "sell",
+        "way"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "dispose",
+        "government",
+        "help",
+        "job",
+        "property",
+        "sell"
+      ]
+    }
+  },
+  "raw_amr": "(j / job\n      :domain (h / help-01\n            :ARG0 (t / they)\n            :ARG1 (o / or\n                  :op1 (s / sell-01\n                        :ARG0 (a / agency)\n                        :ARG1 (p / property\n                              :mod (o2 / obsolete)\n                              :mod (g / government-organization\n                                    :ARG0-of (g2 / govern-01)))\n                        :manner (c / creative))\n                  :op2 (d / dispose-01\n                        :ARG0 a\n                        :ARG1 p\n                        :manner (h2 / have-polarity-91\n                              :ARG2 -)))\n            :ARG2 a))",
+  "raw_amr_sha256": "eb0a37afa306701f259f245c91382177e1fc5f250798a3a5e7cac8c65000e48e",
+  "normalized_amr": "(x0 / job\n    :domain (x1 / help-01\n                :ARG0 (x2 / they)\n                :ARG1 (x3 / or\n                          :op1 (x5 / sell-01\n                                   :ARG0 (x4 / agency)\n                                   :ARG1 (x7 / property\n                                             :mod (x11 / obsolete)\n                                             :mod (x10 / government-organization\n                                                       :ARG0-of (g2 / govern-01)))\n                                   :manner (x8 / creative))\n                          :op2 (x6 / dispose-01\n                                   :ARG0 x4\n                                   :ARG1 x7\n                                   :manner (x9 / have-polarity-91\n                                               :ARG2 -)))\n                :ARG2 x4))",
+  "normalized_amr_sha256": "23cea1151bc0404730fddae84d30c843b4b03cbfdda6055d460878fd5220268c",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :domain (x1 / V\n                :ARG0 (x2 / N)\n                :ARG1 (x3 / N\n                          :op1 (x5 / V\n                                   :ARG0 (x4 / N)\n                                   :ARG1 (x7 / N\n                                             :mod (x11 / ADJ)\n                                             :mod (x10 / N\n                                                       :ARG0-of (g2 / V)))\n                                   :manner (x8 / ADJ))\n                          :op2 (x6 / V\n                                   :ARG0 x4\n                                   :ARG1 x7\n                                   :manner (x9 / V\n                                               :ARG2 -)))\n                :ARG2 x4))",
+  "candidate_template_amr": "(x0 / N\n    :domain (x1 / V\n                :ARG0 (x2 / N)\n                :ARG1 (x3 / N\n                          :op1 (x5 / V\n                                   :ARG0 (x4 / N)\n                                   :ARG1 (x7 / N\n                                             :mod (x10 / ADJ)\n                                             :mod (x11 / N\n                                                       :ARG0-of (g2 / V)))\n                                   :manner (x8 / ADJ))\n                          :op2 (x6 / V\n                                   :ARG0 x4\n                                   :ARG1 x7\n                                   :manner (x9 / V\n                                               :ARG2 -)))\n                :ARG2 x4))",
+  "candidate_template_amr_sha256": "430b6ee890ed136b9f210ce3b523f1d6f4c8e7fbb57fe0de0b790925ecee1645",
+  "score_seed": 2917532483,
+  "threshold": 0.75,
+  "score": 0.3773584905660377,
+  "accepted": false
+}

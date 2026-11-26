@@ -1,0 +1,66 @@
+{
+  "prompt_id": "c4-validation-1514",
+  "source_sha256": "820b3074731363069ef489af2e4d22a7cab06c9884e3ba05455ddac5223c8303",
+  "text_sha256": "86c1908990e7be901d10c52b19bace38cdd7a65efd5b78d7a837e1a5977e9e2f",
+  "runtime_sha256": "10704eec875e7b8092403fb92a4a09138a690fc01d4414dda15b27ed724371bb",
+  "style_request_sha256": "d307eed3377261b297d18250bfd99eb20f47842ae232094fdcb005327a69075a",
+  "fact_request_sha256": "7f4702d148ae20a17f64921d6fb5096589ddd647e05cdf21694c91dd3c863b75",
+  "style_response": {
+    "id": "17789b4e-5643-4a84-a195-2d8b8bfc1db4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 273,
+      "completion_tokens": 107,
+      "total_tokens": 380,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 273
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 4, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and coherent, with a clear sequence of events and statements. However, there is some redundancy: 'layoffs weren’t mentioned' and 'specific cuts didn’t come up at all' convey essentially the same idea, and the mention of 'systemic and cyclical problems' is somewhat vague filler. No severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "fact_response": {
+    "id": "1a7b377f-33a4-4b21-a50b-3245bf753077",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1055,
+      "completion_tokens": 210,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1055
+    },
+    "content": "{\n  \"faithfulness\": 4,\n  \"unsupported_claim\": true,\n  \"contradiction\": false,\n  \"issues\": [\n    {\n      \"claim\": \"Union leadership will meet with employees next week to decide whether to continue participating in the joint problem-solving process or proceed directly to formal bargaining.\",\n      \"evidence\": \"Next week, union leadership will meet with Strib employees to assess whether they should participate in this pre-bargaining or go right to the mattresses. ... In the next few days the unions will meet as a council or among their memberships to determine whether they will continue to participate in a joint problem-solving process to address issues raised in the sessions.\",\n      \"reason\": \"The source says the choice is between participating in pre-bargaining or 'going right to the mattresses,' not 'proceed directly to formal bargaining.' The source also says formal bargaining will commence at some point, but does not frame it as the immediate alternative to the joint problem-solving process.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 4,
+    "nonredundancy": 3,
+    "severe_problem": false,
+    "reason": "The passage is generally fluent and coherent, with a clear sequence of events and statements. However, there is some redundancy: 'layoffs weren’t mentioned' and 'specific cuts didn’t come up at all' convey essentially the same idea, and the mention of 'systemic and cyclical problems' is somewhat vague filler. No severe problems."
+  },
+  "facts": {
+    "faithfulness": 4,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "issues": [
+      {
+        "claim": "Union leadership will meet with employees next week to decide whether to continue participating in the joint problem-solving process or proceed directly to formal bargaining.",
+        "evidence": "Next week, union leadership will meet with Strib employees to assess whether they should participate in this pre-bargaining or go right to the mattresses. ... In the next few days the unions will meet as a council or among their memberships to determine whether they will continue to participate in a joint problem-solving process to address issues raised in the sessions.",
+        "reason": "The source says the choice is between participating in pre-bargaining or 'going right to the mattresses,' not 'proceed directly to formal bargaining.' The source also says formal bargaining will commence at some point, but does not frame it as the immediate alternative to the joint problem-solving process."
+      }
+    ]
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": true,
+    "style": false,
+    "facts": false
+  },
+  "quality_pass": false
+}

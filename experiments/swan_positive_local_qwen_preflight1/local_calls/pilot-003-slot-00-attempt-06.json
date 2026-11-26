@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "call_id": "pilot-003-slot-00-attempt-06",
+  "request_sha256": "5b16a97bee506d01f4409b0102024a7d58752a1fe195077415b5825616a4386b",
+  "request": {
+    "backend": "local_qwen2.5-0.5b-instruct",
+    "user_text": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :ARG1 (x1 / N\n              :value \"NE\")\n    :ARG2 (x2 / X))\n\n        Context: Business confidence and expectations for revenue and exports are down in several major economies that have China as a major trading partner.\n\n        Please output only that one sentence.",
+    "system_text": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning.",
+    "max_tokens": 50,
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "seed": 1252270717,
+  "status": "complete",
+  "started_at": "2026-09-16T16:39:32.972456+00:00",
+  "response": {
+    "text": "definition of business confidence and expectations for revenue and exports in various economies facing challenges.",
+    "text_sha256": "c677544b8110d2f5c4b15060ae6de549e1ceea22b5e4650f4a9f3ff9af6ab250",
+    "stop_reason": "eos",
+    "usage": {
+      "input_tokens": 432,
+      "output_tokens": 17
+    },
+    "response_metadata": {
+      "backend": "local_qwen2.5-0.5b-instruct",
+      "device": "mps",
+      "seed": 1252270717,
+      "elapsed_seconds": 0.9884796249999681
+    },
+    "rendered_prompt_sha256": "ef6535a7863414ad231262c570d8766d8894bcf7244021440ffbdd0d43389352"
+  }
+}

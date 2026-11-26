@@ -1,0 +1,122 @@
+{
+  "group_sha256": "8bc699b8ad13ab05726c1139d976494131920a937f9fb60e9f4fda1b1bedf7c1",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Regarding the University of Delaware’s coastal campus, an observation of something is made by a device.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding the University of Delaware’s coastal campus, an observation of something is made by a device.",
+          "raw_amr": "# ::snt Regarding the University of Delaware’s coastal campus, an observation of something is made by a device.\n(m / make-01\n      :ARG0 (d / device)\n      :ARG1 (o / observe-01\n            :ARG1 (s / something))\n      :topic (c / campus\n            :part-of (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))\n            :location (s2 / seashore)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N))\n    :topic (x3 / N\n               :part-of (u / NE\n                           :name (n / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"\n                                    :op3 \"NE\"))\n               :location (x5 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the coastal campus, University of Delaware relation, device observation, and observed something. Omits the repeated 'Look at the coastal campus' imperatives, but no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Regarding the coastal campus—approximately that of the University of Delaware—an observation of something is made by a device; the coastal campus is to be looked at.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding the coastal campus—approximately that of the University of Delaware—an observation of something is made by a device; the coastal campus is to be looked at.",
+          "raw_amr": "# ::snt Regarding the coastal campus—approximately that of the University of Delaware—an observation of something is made by a device; the coastal campus is to be looked at.\n(m / multi-sentence\n      :snt1 (m2 / make-01\n            :ARG0 (d / device)\n            :ARG1 (o / observe-01\n                  :ARG1 (s / something)))\n      :snt2 (r / recommend-01\n            :ARG1 (l / look-01\n                  :ARG1 (c / campus\n                        :location (s2 / seashore))))\n      :topic (c2 / campus\n            :location s2\n            :ARG1-of (a / approximate-01\n                  :ARG2 (c3 / campus\n                        :poss (u / university\n                              :name (n / name\n                                    :op1 \"University\"\n                                    :op2 \"of\"\n                                    :op3 \"Delaware\"))))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / V\n                        :ARG1 (x8 / N)))\n    :snt2 (x2 / V\n              :ARG1 (x6 / V\n                        :ARG1 (x9 / N\n                                  :location (x7 / N))))\n    :topic (x3 / N\n               :location x7\n               :ARG1-of (a / ADJ\n                           :ARG2 (c3 / N\n                                     :poss (u / NE\n                                              :name (n / N\n                                                       :op1 \"NE\"\n                                                       :op2 \"NE\"\n                                                       :op3 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes the relation between the coastal campus and the University of Delaware by saying 'approximately that of,' which weakens or alters the attribution."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Regarding the coastal campus, which concerns the University of Delaware, a device makes an observation; the coastal campus is to be looked at.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding the coastal campus, which concerns the University of Delaware, a device makes an observation; the coastal campus is to be looked at.",
+          "raw_amr": "# ::snt Regarding the coastal campus, which concerns the University of Delaware, a device makes an observation; the coastal campus is to be looked at.\n(a / and\n      :op1 (o / observe-01\n            :ARG0 (d / device)\n            :topic (c / campus\n                  :location (s / seashore)\n                  :ARG0-of (c2 / concern-02\n                        :ARG1 (u / university\n                              :name (n / name\n                                    :op1 \"University\"\n                                    :op2 \"of\"\n                                    :op3 \"Delaware\")))))\n      :op2 (l / look-01\n            :ARG1 (c3 / campus\n                  :location s)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :topic (x4 / N\n                        :location (x6 / N)\n                        :ARG0-of (c2 / V\n                                     :ARG1 (u / NE\n                                              :name (n / N\n                                                       :op1 \"NE\"\n                                                       :op2 \"NE\"\n                                                       :op3 \"NE\")))))\n    :op2 (x2 / V\n             :ARG1 (x5 / N\n                       :location x6)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves the coastal campus, its concern with the University of Delaware, the device making an observation, and the instruction to look at the coastal campus."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Regarding the coastal campus, which concerns the University of Delaware, observation of something is carried out by a device; the coastal campus is to be looked at.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding the coastal campus, which concerns the University of Delaware, observation of something is carried out by a device; the coastal campus is to be looked at.",
+          "raw_amr": "# ::snt Regarding the coastal campus, which concerns the University of Delaware, observation of something is carried out by a device; the coastal campus is to be looked at.\n(a / and\n      :op1 (c / carry-out-03\n            :ARG0 (d / device)\n            :ARG1 (o / observe-01\n                  :ARG1 (s / something)))\n      :op2 (l / look-01\n            :ARG1 (c2 / campus\n                  :location (s2 / seashore)\n                  :ARG0-of (c3 / concern-02\n                        :ARG1 (u / university\n                              :name (n / name\n                                    :op1 \"University\"\n                                    :op2 \"of\"\n                                    :op3 \"Delaware\"))))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / V\n                       :ARG1 (x6 / N)))\n    :op2 (x2 / V\n             :ARG1 (x5 / N\n                       :location (x7 / N)\n                       :ARG0-of (c3 / V\n                                    :ARG1 (u / NE\n                                             :name (n / N\n                                                      :op1 \"NE\"\n                                                      :op2 \"NE\"\n                                                      :op3 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves the coastal campus, its concern with the University of Delaware, the device carrying out an observation, and the instruction to look at the coastal campus."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 2
+}

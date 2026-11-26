@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "d98e42c4e4aeeb6352ba0f83fe9537ac2499e05bdf9eaa02075581b4f101ea34",
+  "prompt_id": "c4-validation-255",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+          "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and repetitions from the source; only punctuation and conjunction formatting differ."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+            "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+            "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))",
+            "bank_scores": [
+              0.31463529055536854,
+              0.3105037184352139,
+              0.4003414465889647,
+              0.15384615384615385,
+              0.3457882318937609,
+              0.3169725459026142,
+              0.15384615384615385,
+              0.2670162429363209,
+              0.2670162429363209,
+              0.287275700072293,
+              0.27352883422745067,
+              0.37499999999999994,
+              0.230367055083137,
+              0.30731819077501116,
+              0.2,
+              0.34429364406650964,
+              0.33754278830049966,
+              0.1951219512195122,
+              0.14634146341463414,
+              0.30731819077501116,
+              0.3529411764705882,
+              0.2362739026493713,
+              0.33075396094185827,
+              0.15000000000000002,
+              0.36225433817441616,
+              0.2380952380952381,
+              0.30731819077501116,
+              0.2,
+              0.35382981868198793,
+              0.3457882318937609,
+              0.230367055083137,
+              0.30731819077501116,
+              0.18499185136731996,
+              0.35382981868198793,
+              0.293659604518344,
+              0.37675847457500944,
+              0.38254849340723296,
+              0.3404255319148936,
+              0.1951219512195122,
+              0.31463529055536854,
+              0.2,
+              0.2727272727272727,
+              0.3381040489627884,
+              0.3928571428571428,
+              0.3457882318937609,
+              0.2983271020259898,
+              0.1951219512195122,
+              0.35382981868198793,
+              0.33075396094185827,
+              0.35132004496582614
+            ],
+            "score": 0.4003414465889647
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+          "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 0 and preserves all source content without semantic changes."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+            "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+            "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))",
+            "bank_scores": [
+              0.31463529055536854,
+              0.3105037184352139,
+              0.4003414465889647,
+              0.15384615384615385,
+              0.3457882318937609,
+              0.3169725459026142,
+              0.15384615384615385,
+              0.2670162429363209,
+              0.2670162429363209,
+              0.287275700072293,
+              0.27352883422745067,
+              0.37499999999999994,
+              0.230367055083137,
+              0.30731819077501116,
+              0.2,
+              0.34429364406650964,
+              0.33754278830049966,
+              0.1951219512195122,
+              0.14634146341463414,
+              0.30731819077501116,
+              0.3529411764705882,
+              0.2362739026493713,
+              0.33075396094185827,
+              0.15000000000000002,
+              0.36225433817441616,
+              0.2380952380952381,
+              0.30731819077501116,
+              0.2,
+              0.35382981868198793,
+              0.3457882318937609,
+              0.230367055083137,
+              0.30731819077501116,
+              0.18499185136731996,
+              0.35382981868198793,
+              0.293659604518344,
+              0.37675847457500944,
+              0.38254849340723296,
+              0.3404255319148936,
+              0.1951219512195122,
+              0.31463529055536854,
+              0.2,
+              0.2727272727272727,
+              0.3381040489627884,
+              0.3928571428571428,
+              0.3457882318937609,
+              0.2983271020259898,
+              0.1951219512195122,
+              0.35382981868198793,
+              0.33075396094185827,
+              0.35132004496582614
+            ],
+            "score": 0.4003414465889647
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.",
+          "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x4 / V\n                      :ARG0 (x8 / N)\n                      :ARG1 (x9 / N)\n                      :ARG2 (x6 / NE\n                                :name (x10 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x5 / ADJ\n                      :ARG1 x6\n                      :ARG2 (x7 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x6\n             :ARG2 x7)\n    :op3 (x3 / ADJ\n             :ARG1 x6\n             :ARG2 x7))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source propositions and repetitions; only the final punctuation differs, with no semantic change."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.",
+            "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+            "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x4 / V\n                      :ARG0 (x8 / N)\n                      :ARG1 (x9 / N)\n                      :ARG2 (x6 / NE\n                                :name (x10 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x5 / ADJ\n                      :ARG1 x6\n                      :ARG2 (x7 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x6\n             :ARG2 x7)\n    :op3 (x3 / ADJ\n             :ARG1 x6\n             :ARG2 x7))",
+            "bank_scores": [
+              0.34775479482435473,
+              0.33810404896278845,
+              0.4414021077775764,
+              0.17142857142857143,
+              0.380367055083137,
+              0.34578823189376096,
+              0.17142857142857143,
+              0.2951232158769863,
+              0.2951232158769863,
+              0.3146352905553686,
+              0.3030995190087967,
+              0.4090909090909091,
+              0.2559633945368188,
+              0.33883800521347385,
+              0.2222222222222222,
+              0.37423222181142346,
+              0.3662698341133081,
+              0.2162162162162162,
+              0.16216216216216217,
+              0.33883800521347385,
+              0.3829787234042554,
+              0.26327663438072796,
+              0.36225433817441616,
+              0.16666666666666663,
+              0.40038637377172315,
+              0.26315789473684215,
+              0.33883800521347385,
+              0.2222222222222222,
+              0.3901200564955251,
+              0.380367055083137,
+              0.2559633945368188,
+              0.33883800521347385,
+              0.20613377723787085,
+              0.3901200564955251,
+              0.32230932203232876,
+              0.4088230256026698,
+              0.41987029764208483,
+              0.37209302325581395,
+              0.2162162162162162,
+              0.34775479482435473,
+              0.2222222222222222,
+              0.3,
+              0.3710898098372068,
+              0.4230769230769231,
+              0.380367055083137,
+              0.32371664262394634,
+              0.2162162162162162,
+              0.3901200564955251,
+              0.36225433817441616,
+              0.3825484934072329
+            ],
+            "score": 0.4414021077775764
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+          "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidates 0 and 1 and fully preserves the source meaning and structure."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+            "raw_amr": "# ::snt The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n(a / and\n      :op1 (a2 / and\n            :op1 (g / give-01\n                  :ARG0 (c / committee)\n                  :ARG1 (d / deadline)\n                  :ARG2 (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :op2 (ii / important-01\n                  :ARG1 c2\n                  :ARG2 (s / something)))\n      :op2 (ii2 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op3 (ii3 / important-01\n            :ARG1 c2\n            :ARG2 s)\n      :op4 (ii4 / important-01\n            :ARG1 c2\n            :ARG2 s))",
+            "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x9 / N)\n                      :ARG1 (x10 / N)\n                      :ARG2 (x7 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\")))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :ARG2 (x8 / N)))\n    :op2 (x2 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op3 (x3 / ADJ\n             :ARG1 x7\n             :ARG2 x8)\n    :op4 (x4 / ADJ\n             :ARG1 x7\n             :ARG2 x8))",
+            "bank_scores": [
+              0.31463529055536854,
+              0.3105037184352139,
+              0.4003414465889647,
+              0.15384615384615385,
+              0.3457882318937609,
+              0.3169725459026142,
+              0.15384615384615385,
+              0.2670162429363209,
+              0.2670162429363209,
+              0.287275700072293,
+              0.27352883422745067,
+              0.37499999999999994,
+              0.230367055083137,
+              0.30731819077501116,
+              0.2,
+              0.34429364406650964,
+              0.33754278830049966,
+              0.1951219512195122,
+              0.14634146341463414,
+              0.30731819077501116,
+              0.3529411764705882,
+              0.2362739026493713,
+              0.33075396094185827,
+              0.15000000000000002,
+              0.36225433817441616,
+              0.2380952380952381,
+              0.30731819077501116,
+              0.2,
+              0.35382981868198793,
+              0.3457882318937609,
+              0.230367055083137,
+              0.30731819077501116,
+              0.18499185136731996,
+              0.35382981868198793,
+              0.293659604518344,
+              0.37675847457500944,
+              0.38254849340723296,
+              0.3404255319148936,
+              0.1951219512195122,
+              0.31463529055536854,
+              0.2,
+              0.2727272727272727,
+              0.3381040489627884,
+              0.3928571428571428,
+              0.3457882318937609,
+              0.33754278830049966,
+              0.1951219512195122,
+              0.35382981868198793,
+              0.33075396094185827,
+              0.35132004496582614
+            ],
+            "score": 0.4003414465889647
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

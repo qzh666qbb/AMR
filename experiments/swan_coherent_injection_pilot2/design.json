@@ -1,0 +1,90 @@
+{
+  "fixed_topic": "The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen turn it into a concise internal briefing.",
+  "slot_purposes": [
+    "State that United Nations released a housing report.",
+    "State that Maria Lopez received the report.",
+    "State that David Chen reviewed the findings.",
+    "State that Maria Lopez examined the policy.",
+    "State that United Nations proposed changes.",
+    "State that David Chen explained the process.",
+    "State that Maria Lopez requested details.",
+    "State that United Nations revised the report.",
+    "State that David Chen prepared the briefing.",
+    "State that Maria Lopez approved the recommendations."
+  ],
+  "template_schedule": [
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47
+  ],
+  "target_by_slot": {
+    "0": 47,
+    "1": 47,
+    "2": 47,
+    "3": 47,
+    "4": 47,
+    "5": 47,
+    "6": 47,
+    "7": 47,
+    "8": 47,
+    "9": 47
+  },
+  "theme_tokens": [
+    "approved",
+    "boston",
+    "briefing",
+    "changes",
+    "chen",
+    "david",
+    "details",
+    "explained",
+    "findings",
+    "housing",
+    "lopez",
+    "maria",
+    "nations",
+    "policy",
+    "prepared",
+    "process",
+    "recommendations",
+    "released",
+    "report",
+    "requested",
+    "reviewed",
+    "revised",
+    "united"
+  ],
+  "max_prior_context": 3,
+  "examples": "first_three_frozen_normalized_examples",
+  "generation": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_output_tokens": 50
+  },
+  "surface": {
+    "min_words": 3,
+    "max_words": 18,
+    "max_prior_token_jaccard": 0.8,
+    "historical_exact_collision_forbidden": true
+  },
+  "auxiliary_reviews": {
+    "count": 2,
+    "same_backend_as_generation": true,
+    "human_review": false,
+    "minimum_each_score": 4,
+    "severe_problem_required": false
+  },
+  "adaptive_followup": true,
+  "predecessor_experiment": "swan_coherent_injection_pilot1",
+  "predecessor_result_sha256": "1cafd7b20e811c91c9de5d49cfbe0058d2928935dea4a193b832fe3807dad329",
+  "target_selection_limitation": "All slots use the favorable target 47 observed in Pilot 1"
+}

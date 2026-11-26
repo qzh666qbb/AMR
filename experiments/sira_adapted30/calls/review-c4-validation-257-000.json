@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-257",
+  "ordinal": 0,
+  "request_sha256": "75b6224c18484cf95cc9454a22a5e71b604578939f0eecb082bb61c5410835ee",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\n\nCANDIDATE 0:\nto an urban area, Johnson traveled. She discovered something. Johnson was very happy about something.\n\nCANDIDATE 1:\nTo go to a city, Johnson traveled. Something was found by Johnson. Johnson was very happy about something.\n\nCANDIDATE 2:\nTo the city, Johnson traveled. She discovered something. Johnson was very happy about something.\n\nCANDIDATE 3:\nTo Johnson, a journey to the city brought overwhelming delight. There, she stumbled upon an object that sparked tremendous joy within her. That encounter left her feeling extraordinarily happy."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:01:10.488117+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "113761b6-e07e-43b5-9e9f-c333aa241a52",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 222,
+      "completion_tokens": 300,
+      "total_tokens": 522,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 222
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core events and sentiment: Johnson traveled to an urban area, discovered something, and was very happy about something. Minor wording changes and omission of repeated happiness statements do not alter entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Maintains the same events and relations: Johnson traveled to a city, something was found by Johnson, and Johnson was very happy about something. Passive voice and purpose phrasing do not change meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantically equivalent to the source: Johnson traveled to the city, discovered something, and was very happy about something. No entity, event, or relation changes.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes key entities and events: the journey itself is said to bring delight to Johnson, and she is described as stumbling upon an object that sparked joy, rather than simply discovering something and being happy about it. This alters the event structure and attribution of happiness.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9003106669999852
+}

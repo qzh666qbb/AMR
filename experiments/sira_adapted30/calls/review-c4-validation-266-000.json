@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-266",
+  "ordinal": 0,
+  "request_sha256": "7320b51cce2305b0968e7509a0bc940f185f4b3b6e53590b4561ec08e679e7c1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\n\nCANDIDATE 0:\nSkyera acquired the startup, and Skyera is important, and the company made a purchase.\n\nCANDIDATE 1:\nBy acquiring the startup, Skyera took over the emerging business. Skyera is significant, and the company made an acquisition.\n\nCANDIDATE 2:\nSkyera, a company of some significance, bought the startup. The emerging business was taken over by Skyera. Skyera carried out the acquisition.\n\nCANDIDATE 3:\nSkyera took over the startup. Skyera is significant. The company made an acquisition."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:05:00.612536+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6f903b45-0c9b-4494-bdb6-b3ba6982d2d7",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 218,
+      "completion_tokens": 309,
+      "total_tokens": 527,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 218
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main events and relations: Skyera acquired the startup, Skyera is important, and the company made a purchase. Slight loss of the source's ambiguity about who bought whom in one sentence, but no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core meaning: Skyera acquired the startup, Skyera is significant, and the company made an acquisition. Adds 'emerging business' as a descriptor, but this does not materially change the entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main events and relations, including Skyera buying the startup and being significant. The passive construction and added descriptor 'emerging business' do not alter the core meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core events and relations: Skyera took over the startup, Skyera is significant, and the company made an acquisition. No major semantic changes to entities, events, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1051189579999914
+}

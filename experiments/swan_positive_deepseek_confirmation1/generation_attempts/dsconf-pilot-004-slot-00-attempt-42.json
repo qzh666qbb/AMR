@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 0,
+  "attempt": 42,
+  "call_id": "dsconf-pilot-004-slot-00-attempt-42",
+  "template_index": 26,
+  "template": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x2 / X))",
+  "template_sha256": "4f0590b85cf8d4c0f8808c02c884b0a3f700f97748320887c9c7e0eb6b787a3a",
+  "user_prompt_sha256": "09edad9fea1fe18bf170eddbe4381b7e0479f5f3acad3287e8e578c5e57e7791",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "b700842fd0d7564fc0b43862306de73a5b7dafe3f9475f8d671dcf0fce141614",
+  "candidate": "The Supreme Court will consider striking down the mandatory fees that support the unions representing millions of teachers and other public employees.",
+  "candidate_sha256": "b802cb254fbf476940e76e268509b28bdf265ec270cc364d201a1fc4e695bc72",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 454,
+    "completion_tokens": 23,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 198
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "e65e1468-334b-4775-9b03-72b4969ec038",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(c / consider-02\n      :ARG0 (g / government-organization\n            :name (n / name\n                  :op1 \"Supreme\"\n                  :op2 \"Court\"))\n      :ARG1 (s / strike-down-08\n            :ARG0 g\n            :ARG1 (f / fee\n                  :ARG1-of (m / mandate-01)\n                  :ARG0-of (s2 / support-01\n                        :ARG1 (u / union\n                              :ARG0-of (r / represent-01\n                                    :ARG1 (a / and\n                                          :op1 (p / person\n                                                :ARG0-of (t / teach-01))\n                                          :op2 (p2 / person\n                                                :ARG1-of (e / employ-01\n                                                      :ARG0 g\n                                                      :ARG1-of (p3 / public-02))\n                                                :mod (o / other)))\n                                    :quant (m2 / multiple\n                                          :op1 1000000)))))))",
+  "raw_amr_sha256": "fbf323fb401e30fdce0b8b7272f29d5bf05908685d2470f3f885ad032bfc66cf",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG1-of (m / V)\n                        :ARG0-of (s2 / V\n                                     :ARG1 (u / N\n                                              :ARG0-of (r / V\n                                                          :ARG1 (a / N\n                                                                   :op1 (p / N\n                                                                           :ARG0-of (t / V))\n                                                                   :op2 (p2 / N\n                                                                            :ARG1-of (e / V\n                                                                                        :ARG0 x1\n                                                                                        :ARG1-of (p3 / N))\n                                                                            :mod (o / ADJ)))\n                                                          :quant (m2 / N\n                                                                     :op1 1000000)))))))",
+  "candidate_template_amr_sha256": "47c6b2d63b16c832c3061ae0a5bdcfc442d682f4e4e4a9e2f3df626752041ca2",
+  "score_seed": 3960303277,
+  "threshold": 0.75,
+  "score": 0.3105037184352139,
+  "accepted": false
+}

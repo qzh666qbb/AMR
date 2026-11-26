@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-251-full_e2",
+  "ordinal": 0,
+  "request_sha256": "ab594cfd566b4c3c9a9178b22446789f0f2ed0901a07d3f887dc914d0ea14ab2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nStart a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 0:\nOn the basis of an idea belonging to Alice Johnson, a small farm ought to be started by you! In a small area, farming is what Alice Johnson does. The idea is a small farm. Your small farm should be started on Alice Johnson's idea. What was not started was Alice Johnson.\n\nCANDIDATE 1:\nA small farm should be started by you! In a small area, farming is done by Alice Johnson. An idea of a small farm. Let the idea of Alice Johnson be the basis on which your small farm is started. Alice Johnson was not started.\n\nCANDIDATE 2:\nLaunching a small farm is possible! In a small area, farming is done by Alice Johnson. An idea of a small farm. Let the idea of Alice Johnson be the basis for starting your small farm. No start was made by Alice Johnson.\n\nCANDIDATE 3:\nSmall farms can be launched by anyone, and one such small area is where Alice Johnson does her farming. An idea that is a small farm. Let the idea of Alice Johnson serve as the basis for launching your small farm. What was not started was Alice Johnson."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:12:13.764888+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e38ae2cb-f23a-4ddd-82a4-057e150a56eb",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 337,
+      "total_tokens": 683,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 346
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, events, and relations, including that Alice Johnson farms in a small area, the small farm idea, starting your small farm on her idea, and that Alice Johnson was not started. Minor stylistic shifts and added modality ('ought to') do not change core meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves all key semantic content: starting a small farm, Alice Johnson farming in a small area, the small farm idea, using Alice Johnson's idea as the basis, and Alice Johnson not being started.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes modality from an imperative/obligation to possibility ('is possible'), and changes 'Alice Johnson was not started' to 'No start was made by Alice Johnson,' altering the event/relation and attribution.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Adds a new claim that small farms can be launched by anyone and changes the relation by saying one such small area is where Alice Johnson farms, rather than simply that she farms in a small area. It also shifts the final statement to 'What was not started was Alice Johnson,' which is closer but the added generalization is a major semantic change.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.4649922920000336
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-261-full_e2",
+  "ordinal": 0,
+  "request_sha256": "9e1e899440366c66ad255d5531af15ac0f08fb4370a5dc82b91a7f432efc2450",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nTell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 0:\nThe name of the Marlborough bicycle crash is to be told to the men. At the Marlborough location, a crash occurred involving the two men. The crash was named by the men. At the time, something was the name given to the bicycle crash in Marlborough. The naming of the crash was done by the men.\n\nCANDIDATE 1:\nThe name of the Marlborough bicycle crash is to be told to the men. At the Marlborough location, a crash occurred involving the two men. The naming of the crash was done by the men. At the time, something was the name given to the bicycle crash in Marlborough. The crash was named by the men.\n\nCANDIDATE 2:\nThe name of the Marlborough bicycle crash is to be told to the men. At the Marlborough location, a crash occurred involving the two men. The crash was named by the men. At the time, something was the name given to the bicycle crash in Marlborough. The naming of the crash was done by the men.\n\nCANDIDATE 3:\nThe name given to the Marlborough bicycle crash was to be told to the men. At the Marlborough location, a crash involving the two men occurred. The crash was named by the men. At the time, the bicycle crash in Marlborough was given a name. The crash was named by the men."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T04:45:22.533328+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "82cedd43-b221-4edf-923a-7c34415509b6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 402,
+      "completion_tokens": 215,
+      "total_tokens": 617,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 402
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; only voice and phrasing are changed.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is fully preserved; reordering and passive constructions do not alter meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All key propositions remain intact; no entities, events, or relations are changed.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, but the final sentence repeats 'The crash was named by the men' instead of the source's 'The men named the crash,' slightly altering emphasis without changing core semantics.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.614205124999998
+}

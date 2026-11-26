@@ -1,0 +1,114 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 5,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "ed051eafcb74047ca005a12992acb35acb3cfc8f294106c7ef469ffdaadb6043",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    49,
+    44,
+    9,
+    48,
+    18,
+    10,
+    11,
+    35,
+    32,
+    34
+  ],
+  "attempt": 16,
+  "call_id": "anchor1-pilot-0001-slot-05-attempt-16",
+  "template_index": 10,
+  "template_sha256": "352baea44d2a03f2f2512db625f37c11ca3f8c9abed2c1d0307f1eebfcccdb3e",
+  "user_prompt_sha256": "0c0100cbd13741e93181650db89e8326a09829a7f82a32894b950bb5d603a7d7",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "For now, the takeaway seems to be that people need to stop eating processed meat.",
+  "candidate_sha256": "eb25c8abec174295b125b7b0d4470ca957639206024718378171ec8c92d9ad39",
+  "call_sha256": "1a7d9873a9e0b4b6ac571b1521d9825818105130f6de444b6a1ee6e95febfb6c",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 18,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 185
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "1f3b3bd7-5675-4acc-9067-fe71c4d7cd13",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "eat",
+      "meat",
+      "need",
+      "process",
+      "stop",
+      "takeaway"
+    ],
+    "prior_token_jaccard": [
+      0.11538461538461539,
+      0.10344827586206896,
+      0.13636363636363635,
+      0.08333333333333333,
+      0.10714285714285714
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "eat",
+        "meat",
+        "need",
+        "process",
+        "stop",
+        "takeaway"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "eat",
+        "meat",
+        "need",
+        "people",
+        "process",
+        "stop",
+        "takeaway"
+      ]
+    }
+  },
+  "raw_amr": "(s / seem-01\n      :ARG1 (t / take-away-05\n            :ARG1 (n / need-01\n                  :ARG0 (p / person)\n                  :ARG1 (s2 / stop-01\n                        :ARG0 p\n                        :ARG1 (e / eat-01\n                              :ARG0 p\n                              :ARG1 (m / meat\n                                    :ARG1-of (p2 / process-01))))))\n      :time (n2 / now))",
+  "raw_amr_sha256": "f4cceb5367e98472399089fa18fe4d46e573acab0d367392545298de803c2cb0",
+  "normalized_amr": "(x0 / seem-01\n    :ARG1 (x1 / take-away-05\n              :ARG1 (x3 / need-01\n                        :ARG0 (x4 / person)\n                        :ARG1 (x5 / stop-01\n                                  :ARG0 x4\n                                  :ARG1 (x6 / eat-01\n                                            :ARG0 x4\n                                            :ARG1 (x7 / meat\n                                                      :ARG1-of (p2 / process-01))))))\n    :time (x2 / now))",
+  "normalized_amr_sha256": "719d0a467aeedb5112de54a7662b05c34e5de862bba520ff95623cd777d41a85",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x3 / V\n                        :ARG0 (x4 / N)\n                        :ARG1 (x5 / V\n                                  :ARG0 x4\n                                  :ARG1 (x6 / V\n                                            :ARG0 x4\n                                            :ARG1 (x7 / N\n                                                      :ARG1-of (p2 / V))))))\n    :time (x2 / N))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x3 / V\n                        :ARG0 (x4 / N)\n                        :ARG1 (x5 / V\n                                  :ARG0 x4\n                                  :ARG1 (x6 / V\n                                            :ARG0 x4\n                                            :ARG1 (x7 / N\n                                                      :ARG1-of (p2 / V))))))\n    :time (x2 / N))",
+  "candidate_template_amr_sha256": "8f9a9bd205e3ccd4db5c51498ca4d18212994be61d622473ce42aa9ebaae588c",
+  "score_seed": 892521962,
+  "threshold": 0.75,
+  "score": 0.11481007869019567,
+  "accepted": false
+}

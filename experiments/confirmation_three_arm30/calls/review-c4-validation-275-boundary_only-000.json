@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-275-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "096bd251a79a7735f16deb214bd8f21761661e5be2c7c6e069736a21b29d6c7e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nPeter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.\n\nCANDIDATE 0:\nPeter Higgs is a scientific legend; explain the topic of Higgs to Peter, and Peter Higgs is a scientific legend, as Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.\n\nCANDIDATE 1:\nPeter Higgs is a scientific legend; explain the topic of Higgs to Peter, since Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent—Peter Higgs is a scientific legend.\n\nCANDIDATE 2:\nPeter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent; Peter Higgs is a scientific legend.\n\nCANDIDATE 3:\nPeter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:41:50.689436+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "74480e04-19cf-4368-a238-c1e99d1f8205",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 300,
+      "completion_tokens": 193,
+      "total_tokens": 493,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 300
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source content and relations; only punctuation/conjunction changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves entities and claims, but changes the relation between clauses by adding 'since', implying causality not present in the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source content and relations; only punctuation/conjunction changes.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source content and relations; only punctuation/conjunction changes.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2232046250001076
+}

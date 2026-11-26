@@ -1,0 +1,110 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 7,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "eff25f74288686370acec7402d6f825fe4b574cb1c6c42ba0268b1bc2f4ce055",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    48,
+    23,
+    3,
+    42,
+    18,
+    46,
+    10,
+    35,
+    28,
+    20
+  ],
+  "attempt": 2,
+  "call_id": "anchor1-pilot-0002-slot-07-attempt-02",
+  "template_index": 48,
+  "template_sha256": "672a44f08e95cee630ae61f0b3efdbe3779f9ded0ea7817283046b370bfd36f4",
+  "user_prompt_sha256": "c67304cf359195c8daafd17f5fa212c5d5951fb5ac3f99c68d6b5fd127f8e820",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "On my first day, I had a briefing on departmental events and needed actions.",
+  "candidate_sha256": "f81644af1e50c8e0be99486439e5a13969ab9df6a5a00fb433c9236cb2a056f6",
+  "call_sha256": "4c64bccd79f0ab7f44ce82d70985380aadae86fd0d29837b56145850bdcbda18",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 16,
+    "total_tokens": 777,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 249
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bce1c578-6052-4c8d-a1a4-a9e80e689c55",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "briefing",
+      "day",
+      "need"
+    ],
+    "prior_token_jaccard": [
+      0.043478260869565216,
+      0.09523809523809523,
+      0.19047619047619047,
+      0.045454545454545456,
+      0.03571428571428571,
+      0.038461538461538464,
+      0.0
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "briefing",
+        "day",
+        "department",
+        "happen",
+        "need"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "action",
+        "briefing",
+        "day",
+        "event",
+        "need"
+      ]
+    }
+  },
+  "raw_amr": "(b / brief-01\n      :ARG1 (ii / i)\n      :ARG2 (a / and\n            :op1 (e / event\n                  :mod (d / department))\n            :op2 (a2 / act-02\n                  :ARG1-of (n / need-01\n                        :ARG0 ii)))\n      :time (d2 / day\n            :ord (o / ordinal-entity\n                  :value 1)\n            :poss ii))",
+  "raw_amr_sha256": "da3efeaf56445077821159d30fd02bca46be72e9d97f170d5212d779c43f7bc8",
+  "normalized_amr": "(x0 / brief-01\n    :ARG1 (x1 / i)\n    :ARG2 (x2 / and\n              :op1 (x4 / event\n                       :mod (x7 / department))\n              :op2 (x5 / act-02\n                       :ARG1-of (n / need-01\n                                   :ARG0 x1)))\n    :time (x3 / day\n              :ord (x6 / ordinal-entity\n                       :value 1)\n              :poss x1))",
+  "normalized_amr_sha256": "7575cc769e53f2b8941b22d18cb544a5842c89f97ff5c426518761334fc7de54",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :op1 (x4 / N\n                       :mod (x7 / NE))\n              :op2 (x5 / V\n                       :ARG1-of (n / V\n                                   :ARG0 x1)))\n    :time (x3 / N\n              :ord (x6 / ADJ\n                       :value 1)\n              :poss x1))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :op1 (x4 / N\n                       :mod (x7 / NE))\n              :op2 (x5 / V\n                       :ARG1-of (n / V\n                                   :ARG0 x1)))\n    :time (x3 / N\n              :ord (x6 / ADJ\n                       :value 1)\n              :poss x1))",
+  "candidate_template_amr_sha256": "df0a9c4f76475df2d283a583b02337db11a8f0465b7a1ba62379554e6969ba61",
+  "score_seed": 3030129504,
+  "threshold": 0.75,
+  "score": 0.41176470588235287,
+  "accepted": false
+}

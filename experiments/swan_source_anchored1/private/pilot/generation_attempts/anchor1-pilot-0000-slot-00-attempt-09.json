@@ -1,0 +1,131 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 0,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "5b185640781f623e363921892d20c32fca66b510908c8efb7a8ac5d5fb6f9673",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    10,
+    37,
+    5,
+    49,
+    22,
+    46,
+    20,
+    6,
+    18,
+    5
+  ],
+  "attempt": 9,
+  "call_id": "anchor1-pilot-0000-slot-00-attempt-09",
+  "template_index": 49,
+  "template_sha256": "371848daa621191bd91678f4ec1f96008b8d4df02a730d5ccbf92f6145680589",
+  "user_prompt_sha256": "fa34dd6d84ca8f91f391c1010ed4634a6361a7d764e8e7a58978722be83de2f8",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agencies at local, state, and federal levels employ marketing professionals in public relations, property disposal, bond sales, and purchasing.",
+  "candidate_sha256": "5d30a6c6b0006639ec1fe8135745771ba155d36fb7ae5b8ee0e6c96fd5ba9656",
+  "call_sha256": "14a03c1c4eb7840b2ff891ac40c90bc9bced9703c9b3cfb0d3408e5dc6dfa0bd",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 808,
+    "completion_tokens": 26,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 552
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "2015ad3b-82ee-4bb1-b809-d1c4fe3f8e49",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 20,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "bond",
+      "disposal",
+      "employ",
+      "government",
+      "level",
+      "marketing",
+      "professional",
+      "property",
+      "purchasing",
+      "relation",
+      "sale",
+      "state"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "area",
+        "bond",
+        "disposal",
+        "employ",
+        "government",
+        "include",
+        "level",
+        "limit",
+        "marketing",
+        "professional",
+        "property",
+        "purchasing",
+        "relation",
+        "sale",
+        "state"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "bond",
+        "disposal",
+        "employ",
+        "government",
+        "level",
+        "marketing",
+        "professional",
+        "property",
+        "purchasing",
+        "relation",
+        "sale",
+        "state"
+      ]
+    }
+  },
+  "raw_amr": "(e / employ-01\n      :ARG0 (a / agency\n            :mod (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :location (l / level\n                  :mod (l2 / local)\n                  :mod (s / state)\n                  :mod (f / federal)))\n      :ARG1 (p / professional\n            :ARG0-of (m / market-01))\n      :ARG2 (a2 / and\n            :op1 (r / relate-01\n                  :ARG2 (p2 / public))\n            :op2 (d / dispose-01\n                  :ARG1 (p3 / property))\n            :op3 (s2 / sell-01\n                  :ARG1 (b / bond))\n            :op4 (p4 / purchase-01\n                  :ARG1 b)))",
+  "raw_amr_sha256": "bdbbd233b9ec5c023a24bfe0348146550b52cdc482e4d8ec17782c0f7c8f6c46",
+  "normalized_amr": "(x0 / employ-01\n    :ARG0 (x1 / agency\n              :mod (x5 / government-organization\n                       :ARG0-of (g2 / govern-01))\n              :location (x4 / level\n                            :mod (x11 / local)\n                            :mod (x12 / state)\n                            :mod (x10 / federal)))\n    :ARG1 (x2 / professional\n              :ARG0-of (m / market-01))\n    :ARG2 (x3 / and\n              :op1 (x6 / relate-01\n                       :ARG2 (x13 / public))\n              :op2 (x7 / dispose-01\n                       :ARG1 (x14 / property))\n              :op3 (x8 / sell-01\n                       :ARG1 (x15 / bond))\n              :op4 (x9 / purchase-01\n                       :ARG1 x15)))",
+  "normalized_amr_sha256": "f748d3384b12b994d7af7a6b18b360cb0ab6ab8167362b405ba50a81c99a1d51",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V))\n              :location (x4 / N\n                            :mod (x11 / ADJ)\n                            :mod (x12 / LOC)\n                            :mod (x10 / ADJ)))\n    :ARG1 (x2 / ADJ\n              :ARG0-of (m / V))\n    :ARG2 (x3 / N\n              :op1 (x6 / V\n                       :ARG2 (x13 / N))\n              :op2 (x7 / V\n                       :ARG1 (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 (x15 / N))\n              :op4 (x9 / V\n                       :ARG1 x15)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V))\n              :location (x4 / N\n                            :mod (x11 / ADJ)\n                            :mod (x12 / LOC)\n                            :mod (x10 / ADJ)))\n    :ARG1 (x2 / ADJ\n              :ARG0-of (m / V))\n    :ARG2 (x3 / N\n              :op1 (x6 / V\n                       :ARG2 (x13 / N))\n              :op2 (x7 / V\n                       :ARG1 (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 (x15 / N))\n              :op4 (x9 / V\n                       :ARG1 x15)))",
+  "candidate_template_amr_sha256": "4fea967a34487d7b326905fd78147c04343c7a4e770b5fdeebb3e75e7f463dca",
+  "score_seed": 3138845623,
+  "threshold": 0.75,
+  "score": 0.1361260793080279,
+  "accepted": false
+}

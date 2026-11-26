@@ -1,0 +1,109 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 0,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "6df1e7a41f09259c12a23ce54e75ec417eb971cdb9933b7ee57fb06d404cd44d",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    15,
+    40,
+    3,
+    14,
+    44,
+    39,
+    42,
+    13,
+    49,
+    42
+  ],
+  "attempt": 6,
+  "call_id": "anchor1-pilot-0004-slot-00-attempt-06",
+  "template_index": 3,
+  "template_sha256": "94fb132b54bcdc55e5cb9aadea7118bd4569eb700857106b021992ed75c6945e",
+  "user_prompt_sha256": "945dcdc96380c2b9973b5087f0daca606b47c275b1906754a9fa687d8dd30f88",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "This year QVC really expects to join the fray with the other retailers.",
+  "candidate_sha256": "92a0588a8f7222303e7c2b013b01b4989cc41eb679335eecfb8736a5151ed983",
+  "call_sha256": "f02f6146e64ab8f997be6c8f33cc3b15c5acf79b8244195f8b952abd281a5450",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 15,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 525
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "29292698-f788-4ca5-977e-0dbc0c2fa6db",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "expect",
+      "fray",
+      "join",
+      "retailer",
+      "year"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "expect",
+        "fray",
+        "join",
+        "month",
+        "plan",
+        "retailer",
+        "rose",
+        "say",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "expect",
+        "fray",
+        "join",
+        "qvc",
+        "retailer",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(e / expect-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (j / join-01\n            :ARG0 c\n            :ARG1 (c2 / company\n                  :ARG0-of (r / retail-01)\n                  :mod (o / other))\n            :ARG4 (f / fray))\n      :ARG1-of (r2 / real-04)\n      :time (y / year\n            :mod (t / this)))",
+  "raw_amr_sha256": "3b3de4cb56543b3b8fde90c315685ef285dbb04e6714089a759ab01151997bb5",
+  "normalized_amr": "(x0 / expect-01\n    :ARG0 (x1 / company\n              :name (x4 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / join-01\n              :ARG0 x1\n              :ARG1 (x5 / company\n                        :ARG0-of (r / retail-01)\n                        :mod (x8 / other))\n              :ARG4 (x6 / fray))\n    :ARG1-of (r2 / real-04)\n    :time (x3 / year\n              :mod (x7 / this)))",
+  "normalized_amr_sha256": "26bdceeba8f790983ac2bfe37524e9102d56ff0c0a8bb4286b3f4e7b7350b172",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x5 / N\n                        :ARG0-of (r / V)\n                        :mod (x8 / ADJ))\n              :ARG4 (x6 / N))\n    :ARG1-of (r2 / ADJ)\n    :time (x3 / N\n              :mod (x7 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x5 / N\n                        :ARG0-of (r / V)\n                        :mod (x8 / ADJ))\n              :ARG4 (x6 / N))\n    :ARG1-of (r2 / ADJ)\n    :time (x3 / N\n              :mod (x7 / N)))",
+  "candidate_template_amr_sha256": "52471c3e132a52777bac61eddaecf5146c7c1b8028e6e2fdbf4c9ef28ac8629d",
+  "score_seed": 2046550670,
+  "threshold": 0.75,
+  "score": 0.24048940677751596,
+  "accepted": false
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:22.060357+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Felix FairbrookP asked Hazel how the reusable ribbon workshop should organize its leftover fabric scraps?\"}, {\"slot\": 1, \"text\": \"Would Hazel FairbrookP prefer sorting the scraps by color before the workshop begins?\"}, {\"slot\": 2, \"text\": \"Should Felix FairbrookP assign each volunteer a specific station before the ribbon cutting begins?\"}, {\"slot\": 3, \"text\": \"Would Iris FairbrookP know which colored fabric scraps should go into the first ribbon-sorting bin?\"}, {\"slot\": 4, \"text\": \"Should Felix FairbrookP place the sorted fabric scraps into a specific labeled bin for each color group?\"}, {\"slot\": 5, \"text\": \"When exactly should Priya bring the sorted scraps over to the labeling table?\"}, {\"slot\": 6, \"text\": \"Felix, please bring the sorted fabric scraps over to Hazel's labeling table.\"}, {\"slot\": 7, \"text\": \"Felix FairbrookP, please bring the sorted fabric scraps over to Hazel FairbrookP's labeling table now.\"}]\nPARAPHRASE\nFelix FairbrookP asked Hazel how the reusable ribbon workshop should organize its leftover fabric scraps. Would Hazel FairbrookP prefer sorting the scraps by color before the workshop begins? Should Felix FairbrookP assign each volunteer a specific station before the ribbon cutting begins? Would Iris FairbrookP know which colored fabric scraps should go into the first ribbon-sorting bin? Should Felix FairbrookP place the sorted fabric scraps into a specific labeled bin for each color group? When exactly should Priya bring the sorted scraps over to the labeling table? Felix, please bring the sorted fabric scraps over to Hazel's labeling table. Felix FairbrookP, please bring the sorted fabric scraps over to Hazel FairbrookP's labeling table now.",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "65703c6204b24dff301f08bd092bf0e7aae4ef1c6ddeb01a2e5c39fbf2ac95ea"
+}

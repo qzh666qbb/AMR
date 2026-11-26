@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-294",
+  "ordinal": 0,
+  "request_sha256": "7c888540e819ab125b599d72d0aaa0dd0cce830e11aaed089988bc16fd8c4483",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nNuance Communications announced IP Australia will add next generation AI capabilities. IP Australia becomes first Asia Pacific organisation adding automated machine learning capabilities. Alex is based upon Nuance's Nina Virtual Assistant platform. Alex provides AI-powered customer service on the IP Australia web site. Alex engages with citizens in human-like virtual chats. Alex launched in August 2016 and achieves 80 per cent first contact resolution. Machine learning enables the virtual assistant to learn from organisational content. Alex learns from human agent's responses to handle complex enquiries. Nuance calls this the human assisted virtual agent. IP Australia's online virtual assistant is powered by Nuance's Nina technology. Customers easily understand trademark, patent, designs and plant breeder's rights processes. Human elements of dialogue connect customers to right information and tools. Alex answers IP rights questions in layman's terms. Robert Schwarz is managing director of Nuance Australia and New Zealand. Supervised AI enables Nina to learn from best customer service experts."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T05:41:47.594331+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4e1d7225-80b8-4b71-a588-b168687602ef",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 99,
+      "total_tokens": 413,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The passage is mostly fluent and readable, but coherence is weakened by abrupt shifts between product details, company statements, and a named executive. Nonredundancy is poor because it repeatedly restates that Alex is powered by Nuance/Nina and that it uses AI/machine learning to learn from human agents.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4005080419999985
+}

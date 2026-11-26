@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1561",
+  "ordinal": 0,
+  "request_sha256": "cbb8f1992488d38fa131474c5544981fb05f7ba071740d52e838dfb62b8889ea",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"Buying advertising can be expensive and creating the ads can also be time-consuming.\",\"A recent study by the Direct Marketing Association notes that every dollar spent on e-mail marketing has a return of $45 to $51.\",\"The study shows that open rates for e-mail marketing pieces are 10 times higher than conventional direct mail.\",\"Anyone with basic computer skills can build an e-mail list and compose an e-mail to send out to customers.\",\"Business owners should take care to not send out poorly developed, poorly designed or irrelevant messages.\",\"Poorly developed, poorly designed or irrelevant messages can cause your customers to turn away from your business.\",\"Providers, such as Easy Contact, offer services that will help you create an e-mail newsletter.\",\"Easy Contact services simplify the process of sending marketing e-mails and help you track customer responses.\",\"With the help of easy-to-use, affordable tools, e-mail marketing is more cost effective than almost any other marketing or advertising alternative.\",\"There are few ways to get your message out faster than through e-mail marketing.\",\"If you send out an e-mail coupon in the morning, you could see customers using it at your business by the afternoon.\",\"By offering exclusive information or personalized specials to your customers, you'll build a relationship with them and gain their loyalty.\",\"E-mail messaging also offers an easy platform for your customers to share your message with their friends.\",\"If you have the right software, you can track how many people opened your e-mail.\",\"E-mail marketing provides a platform to reach your customers without expending a ton of time and energy or spending all of your available marketing budget.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:05.714790+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e7f5e290-f1cd-40ec-8abc-01efb08f57a3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 459,
+      "completion_tokens": 80,
+      "total_tokens": 539,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 459
+    },
+    "content": "{\"fluency\":4,\"coherence\":4,\"nonredundancy\":3,\"severe_problem\":false,\"reason\":\"The passage is generally fluent and coherent, presenting a connected argument for email marketing. However, it is somewhat redundant, with several sentences restating the same ideas about cost-effectiveness, ease of use, and tracking, and the final sentence largely repeats earlier points.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8995494580000098
+}

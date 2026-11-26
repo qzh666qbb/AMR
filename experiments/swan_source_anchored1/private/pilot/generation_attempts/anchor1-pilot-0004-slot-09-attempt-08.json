@@ -1,0 +1,126 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 9,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "354cf99d500cae18cd4e3dedb3cf5927029b610a2baf8ca6181d1756e7f9b178",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    18,
+    28,
+    41,
+    42,
+    1,
+    49,
+    6,
+    9,
+    7,
+    20
+  ],
+  "attempt": 8,
+  "call_id": "anchor1-pilot-0004-slot-09-attempt-08",
+  "template_index": 41,
+  "template_sha256": "187184aa3997d638313798fce7c90e3baee9394997ed85ac981e40ad72b3bf62",
+  "user_prompt_sha256": "f0df42f6a9a3094cd51a10cf7d097b50cf5165410554deb1f62582dd5d8156a0",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "HSN offered a \"Get Ready for the Holidays\" programming theme during the first week of November for advice seekers.",
+  "candidate_sha256": "f76096c290b6ac26a379f32b65a07978de57dc5124b70a51efd835a43eba84c6",
+  "call_sha256": "139aa172a9aef6f41c03faca4c0da0927dfc745b21086a29ebbbc59aecbfac58",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 23,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 205
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d44c0f7a-0cc2-4d3d-bae3-8456af4a4829",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 19,
+    "anchor_content_lemma_overlap": [
+      "advice",
+      "holidays",
+      "hsn",
+      "november",
+      "programming",
+      "theme",
+      "week"
+    ],
+    "prior_token_jaccard": [
+      0.03333333333333333,
+      0.06896551724137931,
+      0.03333333333333333,
+      0.0625,
+      0.03571428571428571,
+      0.02857142857142857,
+      0.06451612903225806,
+      0.14814814814814814,
+      0.09375
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "advice",
+        "cooking",
+        "decorate",
+        "holidays",
+        "hsn",
+        "november",
+        "people",
+        "programming",
+        "theme",
+        "want",
+        "week"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "advice",
+        "holidays",
+        "hsn",
+        "november",
+        "offer",
+        "programming",
+        "seeker",
+        "theme",
+        "week"
+      ]
+    }
+  },
+  "raw_amr": "(o / offer-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"HSN\"))\n      :ARG1 (t / theme\n            :ARG1-of (p / program-01)\n            :topic (g / get-03\n                  :ARG2 (r / ready-02\n                        :ARG2 (h / holiday))))\n      :ARG3 (p2 / person\n            :ARG0-of (s / seek-01\n                  :ARG1 (a / advice)))\n      :time (w / week\n            :ord (o2 / ordinal-entity\n                  :value 1)\n            :part-of (d / date-entity\n                  :month 11)))",
+  "raw_amr_sha256": "c71fa603c534eda3a346b71cdf5ef3a83f3e4c085a6370ae429aa5526d794470",
+  "normalized_amr": "(x0 / offer-01\n    :ARG0 (x1 / company\n              :name (x5 / name\n                        :op1 \"HSN\"))\n    :ARG1 (x2 / theme\n              :ARG1-of (p / program-01)\n              :topic (x6 / get-03\n                         :ARG2 (x8 / ready-02\n                                   :ARG2 (x9 / holiday))))\n    :ARG3 (x3 / person\n              :ARG0-of (s / seek-01\n                          :ARG1 (a / advice)))\n    :time (x4 / week\n              :ord (x7 / ordinal-entity\n                       :value 1)\n              :part-of (d / date-entity\n                          :month 11)))",
+  "normalized_amr_sha256": "23e31d79f18dd8c17fdbfd2ef9fd12dda57354f041c68b9599ac43d8dc627136",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V)\n              :topic (x6 / V\n                         :ARG2 (x8 / ADJ\n                                   :ARG2 (x9 / N))))\n    :ARG3 (x3 / N\n              :ARG0-of (s / V\n                          :ARG1 (a / N)))\n    :time (x4 / N\n              :ord (x7 / ADJ\n                       :value 1)\n              :part-of (d / NUM\n                          :month 11)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V)\n              :topic (x6 / V\n                         :ARG2 (x8 / ADJ\n                                   :ARG2 (x9 / N))))\n    :ARG3 (x3 / N\n              :ARG0-of (s / V\n                          :ARG1 (a / N)))\n    :time (x4 / N\n              :ord (x7 / ADJ\n                       :value 1)\n              :part-of (d / NUM\n                          :month 11)))",
+  "candidate_template_amr_sha256": "489ca80e68820ee9cc867c0d9ddbb2d8a639707f15fe2070a9cfaf19d0ebb9ad",
+  "score_seed": 894337935,
+  "threshold": 0.75,
+  "score": 0.2857142857142857,
+  "accepted": false
+}

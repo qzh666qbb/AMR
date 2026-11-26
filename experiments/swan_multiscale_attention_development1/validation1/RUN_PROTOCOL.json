@@ -1,0 +1,52 @@
+{
+  "protocol_version": "msa-development-validation1",
+  "date": "2026-10-23",
+  "status_at_creation": "frozen_before_this_run_test_scoring",
+  "evidence_scope": "previously_inspected_real_corpus_oracle_carrier_slots",
+  "split_path": "experiments/swan_multiscale_attention_development1/DEVELOPMENT_SPLIT.example.json",
+  "split_sha256": "3c223dba9c4e15ef2bb4e48b7baad70cec6e77069ff68ae32619171e94c4f08e",
+  "source_sha256": {
+    "src/core/multiscale_fusion.py": "1cb3270b0a41217c88e04cc047573c66710e7c8b9d9c3e08d0036b148a965b67",
+    "src/core/multiscale_data.py": "f8ebae03dfad1f43b185f26fabf28b5e17ef1d2e9ed9780978faaed2cb3a1ac8",
+    "scripts/run_multiscale_fusion.py": "7a09466334412c92018f24f71d63938efa7d524963101fbde49cbec635d02121"
+  },
+  "input_audit_path": "experiments/swan_multiscale_attention_development1/cache_audit1/CACHE_AUDIT.json",
+  "input_audit_sha256": "134a12bd850b7e8be1cbb01a4eababe60bff44b9f4e61b961003dde8ed6f6702",
+  "seeds": [20261023, 20261024, 20261025, 20261026, 20261027],
+  "learned_modes": ["attention", "gate"],
+  "deterministic_modes": ["raw_s6", "s6", "s12", "ssub", "mean"],
+  "epochs": 30,
+  "batch_size": 128,
+  "optimizer": {"name": "AdamW", "lr": 0.001, "weight_decay": 0.001},
+  "selection": "minimum_validation_source_document_weighted_BCE",
+  "normalization": "training_negatives_only",
+  "thresholds": "separate_per_model_calibration_negatives_upper_tail_strict_exceedance",
+  "primary_alpha": 0.01,
+  "secondary_alpha": 0.05,
+  "run_bootstrap_repetitions": 1500,
+  "paired_bootstrap_repetitions": 5000,
+  "paired_bootstrap_seed": 20261028,
+  "primary_comparators": ["raw_s6", "mean", "gate"],
+  "analysis": {
+    "pooling": "slot_micro_rates_with_all_missing_abstentions_in_denominator",
+    "secondary_pooling": "equal_source_document_macro_rates",
+    "learned_summary": "mean_over_all_five_seeds_not_a_score_or_vote_ensemble",
+    "paired_comparison": "same_source_document_draws_for_all_models; gate_and_attention_matched_by_seed",
+    "intervals": "95_percent_exploratory_percentile_CI_conditional_on_fixed_models_and_thresholds",
+    "seed_stability": "mean_min_max_and_per_seed_paired_differences",
+    "secondary_metrics": ["tie_corrected_AUROC", "per_attack_TPR_FPR", "abstentions"],
+    "no_test_selection": true,
+    "no_test_threshold_refitting": true,
+    "no_independent_human_FPR": true,
+    "no_formal_document_endpoint": true,
+    "no_new_parser_or_S2Match_calls": true,
+    "no_new_data_or_remote_execution": true
+  },
+  "engineering_gain_rule": {
+    "scope": "primary_1_percent_calibration_target_only; exploratory_not_confirmatory",
+    "all_primary_comparators": "mean_paired_TPR_delta_CI_lower_gt_0_and_FPR_delta_CI_upper_le_0",
+    "stability": "positive_TPR_delta_in_every_matched_seed_for_all_primary_comparators",
+    "operating_point": "every_attention_seed_observed_test_FPR_le_nominal_alpha",
+    "interpretation": "failure_means_gain_not_established_under_this_rule_not_proof_of_universal_ineffectiveness"
+  }
+}

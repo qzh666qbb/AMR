@@ -1,0 +1,124 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 8,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "19d2fddadf210570684b463de3630a67db8f9db7129a3913591fded99ce23792",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    27,
+    2,
+    27,
+    0,
+    25,
+    42,
+    28,
+    5,
+    2
+  ],
+  "attempt": 20,
+  "call_id": "anchor1-pilot-0002-slot-08-attempt-20",
+  "template_index": 42,
+  "template_sha256": "f2198f783d622a6c3a5e1b5883a82a742d42e96200f18c94d63db332060ce76b",
+  "user_prompt_sha256": "a64beaa7b2acec00eb176fc9e03fc1ac9e69b8449d06e57d971bec1cd5946109",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The minister raised the issue of writing South Africa's true history through its people's voices.",
+  "candidate_sha256": "ebb6fec5fd9dbfa29bcfa51065fe0a1014c3a1a6748ab27755c00de2f2b18174",
+  "call_sha256": "f2edefa3e389726b9dfd1485993faab9b48a2cc1938186c6b25cb9f55373c232",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 18,
+    "total_tokens": 786,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 256
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "afeffe05-3147-4f3b-b649-ad83ba326b23",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "africa",
+      "history",
+      "issue",
+      "people",
+      "raise",
+      "south",
+      "voice",
+      "write"
+    ],
+    "prior_token_jaccard": [
+      0.08695652173913043,
+      0.0,
+      0.0,
+      0.0,
+      0.034482758620689655,
+      0.037037037037037035,
+      0.35,
+      0.034482758620689655
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "africa",
+        "colonialist",
+        "history",
+        "issue",
+        "people",
+        "raise",
+        "south",
+        "voice",
+        "write"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "africa",
+        "history",
+        "issue",
+        "minister",
+        "people",
+        "raise",
+        "south",
+        "voice",
+        "write"
+      ]
+    }
+  },
+  "raw_amr": "(r / raise-01\n      :ARG0 (p / person\n            :ARG0-of (h / have-org-role-91\n                  :ARG2 (m / minister)))\n      :ARG1 (ii / issue-02\n            :ARG0 (w / write-01\n                  :ARG1 (h2 / history\n                        :ARG1-of (t / true-01)\n                        :poss (c / country\n                              :name (n / name\n                                    :op1 \"South\"\n                                    :op2 \"Africa\")))\n                  :manner (v / voice-01\n                        :ARG0 (p2 / person\n                              :poss c)))))",
+  "raw_amr_sha256": "3ca3814580da9f7479e5d1e54f1527585ce9fe46ca4c4deaa57171f5112bc208",
+  "normalized_amr": "(x0 / raise-01\n    :ARG0 (x1 / person\n              :ARG0-of (h / have-org-role-91\n                          :ARG2 (m / minister)))\n    :ARG1 (x2 / issue-02\n              :ARG0 (x3 / write-01\n                        :ARG1 (x4 / history\n                                  :ARG1-of (t / true-01)\n                                  :poss (x6 / country\n                                            :name (x8 / name\n                                                      :op1 \"South\"\n                                                      :op2 \"Africa\")))\n                        :manner (x5 / voice-01\n                                    :ARG0 (x7 / person\n                                              :poss x6)))))",
+  "normalized_amr_sha256": "808a71dc148b02f29fedbdecafe4fca904d741fdf268655d3433dfc3e98d04cf",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (m / NE)))\n    :ARG1 (x2 / V\n              :ARG0 (x3 / V\n                        :ARG1 (x4 / N\n                                  :ARG1-of (t / ADJ)\n                                  :poss (x6 / NE\n                                            :name (x8 / N\n                                                      :op1 \"NE\"\n                                                      :op2 \"NE\")))\n                        :manner (x5 / V\n                                    :ARG0 (x7 / N\n                                              :poss x6)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (m / NE)))\n    :ARG1 (x2 / V\n              :ARG0 (x3 / V\n                        :ARG1 (x4 / N\n                                  :ARG1-of (t / ADJ)\n                                  :poss (x6 / NE\n                                            :name (x8 / N\n                                                      :op1 \"NE\"\n                                                      :op2 \"NE\")))\n                        :manner (x5 / V\n                                    :ARG0 (x7 / N\n                                              :poss x6)))))",
+  "candidate_template_amr_sha256": "1463f4864254db5e844a3a754d85ae6a64bbae1f28d98da7f3d3c424ad3283d5",
+  "score_seed": 213469954,
+  "threshold": 0.75,
+  "score": 0.41025641025641024,
+  "accepted": false
+}

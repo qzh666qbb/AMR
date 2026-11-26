@@ -1,0 +1,103 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 8,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "e82430a5c525aa11f476bf8e0244e753dabe7d1220d4affd09c62d7db1bbbf91",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    35,
+    1,
+    17,
+    9,
+    22,
+    30,
+    1,
+    25,
+    43,
+    21
+  ],
+  "attempt": 13,
+  "call_id": "anchor1-pilot-0001-slot-08-attempt-13",
+  "template_index": 22,
+  "template_sha256": "5fb11d1be282603d9a601057b237fd875708d37abffdc455e47a446653191e16",
+  "user_prompt_sha256": "c62c699a4a90d6538bf4743f7f83f8036fa8774e31961d2af26cc92c4558d7de",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Quantity matters, and consuming less, while not ideal, is still better than consuming more.",
+  "candidate_sha256": "f19158a5ef85c2944d2d9ada37c5a5a86fca16bbd8176637e1bc1ecdf0f36054",
+  "call_sha256": "58d7782dfd89cd204cfaef929c4763f714638c544baa15b23cc88a88f54eccc0",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 844,
+    "completion_tokens": 18,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 204
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "81eeb289-be6a-4de4-bd48-e31883872939",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "matter"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.0,
+      0.09090909090909091,
+      0.0,
+      0.07142857142857142,
+      0.043478260869565216,
+      0.03571428571428571,
+      0.043478260869565216
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "matter",
+        "quantity"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "consume",
+        "matter"
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (m / matter-01\n            :ARG1 (q / quantity))\n      :op2 (h / have-concession-91\n            :ARG1 (g / good-02\n                  :ARG1 (c / consume-01\n                        :quant (l / less))\n                  :mod (s / still)\n                  :ARG2-of (h2 / have-degree-91\n                        :ARG1 c\n                        :ARG3 (m2 / more)\n                        :ARG4 (c2 / consume-01\n                              :quant m2))))\n      :ARG2 (ii / ideal\n            :polarity -\n            :domain c))",
+  "raw_amr_sha256": "ddf970eb7031aaf0f1241b17d6d149b0c1b6a24f55d10ca9ce51f58f6f355d10",
+  "normalized_amr": "(x0 / and\n    :op1 (x2 / matter-01\n             :ARG1 (x5 / quantity))\n    :op2 (x3 / have-concession-91\n             :ARG1 (x6 / good-02\n                       :ARG1 (x4 / consume-01\n                                 :quant (x7 / less))\n                       :mod (x8 / still)\n                       :ARG2-of (h2 / have-degree-91\n                                    :ARG1 x4\n                                    :ARG3 (m2 / more)\n                                    :ARG4 (c2 / consume-01\n                                              :quant m2))))\n    :ARG2 (x1 / ideal\n              :polarity -\n              :domain x4))",
+  "normalized_amr_sha256": "13493f462beeda35b339c4b00949e7d7cea7e84d7071809a62a3b41af0e59117",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x2 / V\n             :ARG1 (x5 / N))\n    :op2 (x3 / N\n             :ARG1 (x6 / ADJ\n                       :ARG1 (x4 / V\n                                 :quant (x7 / N))\n                       :mod (x8 / N)\n                       :ARG2-of (h2 / N\n                                    :ARG1 x4\n                                    :ARG3 (m2 / N)\n                                    :ARG4 (c2 / V\n                                              :quant m2))))\n    :ARG2 (x1 / ADJ\n              :polarity -\n              :domain x4))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x2 / V\n             :ARG1 (x5 / N))\n    :op2 (x3 / N\n             :ARG1 (x6 / ADJ\n                       :ARG1 (x4 / V\n                                 :quant (x7 / N))\n                       :mod (x8 / N)\n                       :ARG2-of (h2 / N\n                                    :ARG1 x4\n                                    :ARG3 (m2 / N)\n                                    :ARG4 (c2 / V\n                                              :quant m2))))\n    :ARG2 (x1 / ADJ\n              :polarity -\n              :domain x4))",
+  "candidate_template_amr_sha256": "8a75d8232e1a6f84aaca4541f62bf0408027eebff4bc73a097382583dd6dce7c",
+  "score_seed": 3594548982,
+  "threshold": 0.75,
+  "score": 0.22474834642257263,
+  "accepted": false
+}

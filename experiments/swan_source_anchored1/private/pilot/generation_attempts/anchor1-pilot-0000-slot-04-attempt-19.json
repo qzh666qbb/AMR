@@ -1,0 +1,119 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 4,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "8985b6c60af92ad1f743be91c33314d0a080a05fbe66f69345d9ce68d5e2fa8f",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    11,
+    8,
+    30,
+    28,
+    4,
+    37,
+    25,
+    3,
+    10,
+    34
+  ],
+  "attempt": 19,
+  "call_id": "anchor1-pilot-0000-slot-04-attempt-19",
+  "template_index": 25,
+  "template_sha256": "4f9c15353406fdc0bb582c43e91dc89c15ac0443c6c7838f5e7748649f95cfa3",
+  "user_prompt_sha256": "65148fd398cba880b887f32dba3880a371094c17679efd95b222fdc316dade14",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government departments disposing of property often hire individuals with marketing backgrounds.",
+  "candidate_sha256": "dbc6ea04fe1c71ff3b9a95eb56249107b665e2a8130d61243ac992c6e41cdd66",
+  "call_sha256": "003c4793414fdc93cc20e0781622c142006f4707d1692f429e3e986d38947894",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 12,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 146
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b90d14d9-0490-49f2-b208-a04886b21e70",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "background",
+      "department",
+      "dispose",
+      "government",
+      "hire",
+      "individual",
+      "marketing",
+      "property"
+    ],
+    "prior_token_jaccard": [
+      0.1111111111111111,
+      0.08333333333333333,
+      0.07407407407407407,
+      0.09523809523809523
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "background",
+        "department",
+        "dispose",
+        "government",
+        "hire",
+        "individual",
+        "marketing",
+        "property",
+        "task"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "background",
+        "department",
+        "dispose",
+        "government",
+        "hire",
+        "individual",
+        "marketing",
+        "property"
+      ]
+    }
+  },
+  "raw_amr": "(h / hire-01\n      :ARG0 (d / department\n            :part-of (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :ARG0-of (d2 / dispose-01\n                  :ARG1 (p / property)))\n      :ARG1 (ii / individual\n            :ARG0-of (h2 / have-03\n                  :ARG1 (b / background\n                        :mod (m / market-01))))\n      :frequency (o / often))",
+  "raw_amr_sha256": "ba1168d7a917cd49d56b582b3e4e6f0aa02a582383860793621dc42beef39223",
+  "normalized_amr": "(x0 / hire-01\n    :ARG0 (x1 / department\n              :part-of (g / government-organization\n                          :ARG0-of (g2 / govern-01))\n              :ARG0-of (d2 / dispose-01\n                           :ARG1 (p / property)))\n    :ARG1 (x2 / individual\n              :ARG0-of (h2 / have-03\n                           :ARG1 (b / background\n                                    :mod (m / market-01))))\n    :frequency (x3 / often))",
+  "normalized_amr_sha256": "8ea37c5105c75076d3c3f66da60742f12f95b88ea36f5f87d765438160775071",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :part-of (g / N\n                          :ARG0-of (g2 / V))\n              :ARG0-of (d2 / V\n                           :ARG1 (p / N)))\n    :ARG1 (x2 / N\n              :ARG0-of (h2 / V\n                           :ARG1 (b / N\n                                    :mod (m / V))))\n    :frequency (x3 / N))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :part-of (g / N\n                          :ARG0-of (g2 / V))\n              :ARG0-of (d2 / V\n                           :ARG1 (p / N)))\n    :ARG1 (x2 / N\n              :ARG0-of (h2 / V\n                           :ARG1 (b / N\n                                    :mod (m / V))))\n    :frequency (x3 / N))",
+  "candidate_template_amr_sha256": "50e36d8de05c3bfef9b54260c62b4e00456ccaf0873cfe4d4fcad002fc6bef0e",
+  "score_seed": 2314796901,
+  "threshold": 0.75,
+  "score": 0.3870967741935484,
+  "accepted": false
+}

@@ -1,0 +1,114 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 3,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "a3e7c57f5d339f4432766fa3df359546b1ae5c27c7ae1edeec7044fdf314e05e",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    25,
+    6,
+    46,
+    9,
+    17,
+    32,
+    24,
+    40,
+    36,
+    17
+  ],
+  "attempt": 17,
+  "call_id": "anchor1-pilot-0000-slot-03-attempt-17",
+  "template_index": 32,
+  "template_sha256": "3f21ba20bba0c87ef0fcd614dfc179ffa67f723b3097452b29484398709c01a0",
+  "user_prompt_sha256": "e8793e4b9d8f870c827033fa5b82543d4a1fad182da32c5757ad379a978f7dc6",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agencies constantly buy supplies, equipment and other property while selling off old equipment and property.",
+  "candidate_sha256": "46f4ba8c750e1fe9b00b9b3da07a24d1e2af48821aa5780bc4a61e76e9e026e4",
+  "call_sha256": "0833c8e5ba62dc9b75f759388b043c2e9e04d5d9e1f4ceca9ab98e77405d7ca4",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 773,
+    "completion_tokens": 18,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+      "cached_tokens": 639
+    },
+    "prompt_cache_hit_tokens": 639,
+    "prompt_cache_miss_tokens": 134
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "4e797831-c51a-4b87-8275-152726d2cff9",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "buy",
+      "equipment",
+      "government",
+      "property",
+      "sell",
+      "supply"
+    ],
+    "prior_token_jaccard": [
+      0.14285714285714285,
+      0.07692307692307693,
+      0.03333333333333333
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "buy",
+        "equipment",
+        "government",
+        "property",
+        "sell",
+        "supply"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "buy",
+        "equipment",
+        "government",
+        "property",
+        "sell",
+        "supply"
+      ]
+    }
+  },
+  "raw_amr": "(b / buy-01\n      :ARG0 (a / agency\n            :mod (g / government-organization\n                  :ARG0-of (g2 / govern-01)))\n      :ARG1 (a2 / and\n            :op1 (s / supply)\n            :op2 (e / equipment)\n            :op3 (p / property\n                  :mod (o / other)))\n      :frequency (c / constant)\n      :time (s2 / sell-off-04\n            :ARG0 a\n            :ARG1 (a3 / and\n                  :op1 (e2 / equipment)\n                  :op2 (p2 / property)\n                  :mod (o2 / old))))",
+  "raw_amr_sha256": "ed23a5e6251115b38dab2c375a4bfc6d444c1bbbffc23760fe404998095763c8",
+  "normalized_amr": "(x0 / buy-01\n    :ARG0 (x1 / agency\n              :mod (x5 / government-organization\n                       :ARG0-of (g2 / govern-01)))\n    :ARG1 (x2 / and\n              :op1 (x6 / supply)\n              :op2 (x7 / equipment)\n              :op3 (x8 / property\n                       :mod (x10 / other)))\n    :frequency (x3 / constant)\n    :time (x4 / sell-off-04\n              :ARG0 x1\n              :ARG1 (x9 / and\n                        :op1 (x12 / equipment)\n                        :op2 (x13 / property)\n                        :mod (x11 / old))))",
+  "normalized_amr_sha256": "dc4f072e1ca605fb72d2de55aae854802823c23ef1d5374cfd235bd8485b2584",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V)))\n    :ARG1 (x2 / N\n              :op1 (x6 / N)\n              :op2 (x7 / N)\n              :op3 (x8 / N\n                       :mod (x10 / ADJ)))\n    :frequency (x3 / ADJ)\n    :time (x4 / N\n              :ARG0 x1\n              :ARG1 (x9 / N\n                        :op1 (x12 / N)\n                        :op2 (x13 / N)\n                        :mod (x11 / ADJ))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V)))\n    :ARG1 (x2 / N\n              :op1 (x6 / N)\n              :op2 (x7 / N)\n              :op3 (x8 / N\n                       :mod (x10 / ADJ)))\n    :frequency (x3 / ADJ)\n    :time (x4 / N\n              :ARG0 x1\n              :ARG1 (x9 / N\n                        :op1 (x12 / N)\n                        :op2 (x13 / N)\n                        :mod (x11 / ADJ))))",
+  "candidate_template_amr_sha256": "33952b19f90060221e18d655d55f019da19d64256455f768ae600206c9605b40",
+  "score_seed": 2181009991,
+  "threshold": 0.75,
+  "score": 0.16216216216216214,
+  "accepted": false
+}

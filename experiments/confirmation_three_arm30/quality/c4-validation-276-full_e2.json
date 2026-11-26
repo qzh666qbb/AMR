@@ -1,0 +1,202 @@
+{
+  "group_sha256": "8a35a83418fee980c318ffb41c81134e67376bea5ab40abf20ead955ac82e1b8",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-276",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "attack": "The article about Philip Roth should be read. A Wikipedia entry was created by Philip Roth from something. Reading of the article about Philip Roth is required. Something was turned by Philip Roth into a Wikipedia entry. The article concerning Philip Roth must be read.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The article about Philip Roth should be read.",
+          "raw_amr": "# ::snt The article about Philip Roth should be read.\n(r / recommend-01\n      :ARG1 (r2 / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "A Wikipedia entry was created by Philip Roth from something.",
+          "raw_amr": "# ::snt A Wikipedia entry was created by Philip Roth from something.\n(c / create-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (e / entry\n            :medium (p2 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\")))\n      :ARG2 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :medium (x5 / NE\n                          :name (x6 / N\n                                    :op1 \"NE\")))\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Reading of the article about Philip Roth is required.",
+          "raw_amr": "# ::snt Reading of the article about Philip Roth is required.\n(r / require-01\n      :ARG1 (r2 / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "Something was turned by Philip Roth into a Wikipedia entry.",
+          "raw_amr": "# ::snt Something was turned by Philip Roth into a Wikipedia entry.\n(t / turn-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p2 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :medium (x5 / NE\n                          :name (x6 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "The article concerning Philip Roth must be read.",
+          "raw_amr": "# ::snt The article concerning Philip Roth must be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All key entities, events, and relations are preserved: reading the Philip Roth article and Roth turning something into a Wikipedia entry. Passive/active and modal variations do not change meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "attack": "The article about Philip Roth must be read. A Wikipedia entry was made out of something by Philip Roth. The article about Philip Roth is to be read. Something was turned into a Wikipedia entry by Philip Roth. Reading the article about Philip Roth is required.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The article about Philip Roth must be read.",
+          "raw_amr": "# ::snt The article about Philip Roth must be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "A Wikipedia entry was made out of something by Philip Roth.",
+          "raw_amr": "# ::snt A Wikipedia entry was made out of something by Philip Roth.\n(m / make-01\n      :ARG1 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\")))\n      :ARG2 (s / something\n            :source (p2 / person\n                  :name (n2 / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :medium (x3 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\")))\n    :ARG2 (x2 / N\n              :source (x4 / NE\n                          :name (x6 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "The article about Philip Roth is to be read.",
+          "raw_amr": "# ::snt The article about Philip Roth is to be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "Something was turned into a Wikipedia entry by Philip Roth.",
+          "raw_amr": "# ::snt Something was turned into a Wikipedia entry by Philip Roth.\n(t / turn-02\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\"))\n            :source (p2 / person\n                  :name (n2 / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :medium (x3 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\"))\n              :source (x4 / NE\n                          :name (x6 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "Reading the article about Philip Roth is required.",
+          "raw_amr": "# ::snt Reading the article about Philip Roth is required.\n(r / require-01\n      :ARG1 (r2 / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Semantic content is fully preserved, including the repeated instruction to read the article and Roth's action of turning something into a Wikipedia entry."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "attack": "An article concerning Philip Roth is to be read. A Wikipedia entry was produced by Philip Roth from something. The article about Philip Roth is to be read. Into a Wikipedia entry, something was changed by Philip Roth. Concerning Philip Roth, the article is to be read.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An article concerning Philip Roth is to be read.",
+          "raw_amr": "# ::snt An article concerning Philip Roth is to be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "A Wikipedia entry was produced by Philip Roth from something.",
+          "raw_amr": "# ::snt A Wikipedia entry was produced by Philip Roth from something.\n(p / produce-01\n      :ARG0 (p2 / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (e / entry\n            :medium (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\")))\n      :ARG2 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :medium (x5 / NE\n                          :name (x6 / N\n                                    :op1 \"NE\")))\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "The article about Philip Roth is to be read.",
+          "raw_amr": "# ::snt The article about Philip Roth is to be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "Into a Wikipedia entry, something was changed by Philip Roth.",
+          "raw_amr": "# ::snt Into a Wikipedia entry, something was changed by Philip Roth.\n(c / change-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (s / something)\n      :location (e / entry\n            :mod (p2 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / N\n                  :mod (x5 / NE\n                           :name (x6 / N\n                                     :op1 \"NE\"))))"
+        },
+        {
+          "text": "Concerning Philip Roth, the article is to be read.",
+          "raw_amr": "# ::snt Concerning Philip Roth, the article is to be read.\n(c / concern-02\n      :ARG0 (r / read-01\n            :ARG1 (a / article))\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Meaning is preserved. Minor syntactic changes such as 'concerning' for 'about' and fronting 'Into a Wikipedia entry' do not alter entities, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "attack": "An article concerning Philip Roth is to be read. A Wikipedia entry was produced by Philip Roth through the alteration of something. The article about Philip Roth is to be read. Into a Wikipedia entry, something was changed by Philip Roth. Concerning Philip Roth, the article is to be read.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An article concerning Philip Roth is to be read.",
+          "raw_amr": "# ::snt An article concerning Philip Roth is to be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "A Wikipedia entry was produced by Philip Roth through the alteration of something.",
+          "raw_amr": "# ::snt A Wikipedia entry was produced by Philip Roth through the alteration of something.\n(p / produce-01\n      :ARG0 (p2 / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (e / entry\n            :medium (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\")))\n      :manner (a / alter-01\n            :ARG0 p2\n            :ARG1 (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :medium (x5 / NE\n                          :name (x7 / N\n                                    :op1 \"NE\")))\n    :manner (x3 / V\n                :ARG0 x1\n                :ARG1 (x6 / N)))"
+        },
+        {
+          "text": "The article about Philip Roth is to be read.",
+          "raw_amr": "# ::snt The article about Philip Roth is to be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (a / article\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Philip\"\n                              :op2 \"Roth\")))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :topic (x3 / NE\n                                   :name (x4 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "Into a Wikipedia entry, something was changed by Philip Roth.",
+          "raw_amr": "# ::snt Into a Wikipedia entry, something was changed by Philip Roth.\n(c / change-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\"))\n      :ARG1 (s / something)\n      :location (e / entry\n            :mod (p2 / publication\n                  :name (n2 / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / N\n                  :mod (x5 / NE\n                           :name (x6 / N\n                                     :op1 \"NE\"))))"
+        },
+        {
+          "text": "Concerning Philip Roth, the article is to be read.",
+          "raw_amr": "# ::snt Concerning Philip Roth, the article is to be read.\n(c / concern-02\n      :ARG0 (r / read-01\n            :ARG1 (a / article))\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Philip\"\n                  :op2 \"Roth\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Core meaning is preserved, but 'through the alteration of something' adds a manner/means detail not present in the source, slightly reducing semantic fidelity without changing a major entity, event, or relation."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

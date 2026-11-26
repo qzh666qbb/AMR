@@ -1,0 +1,191 @@
+{
+  "prompt_id": "c4-validation-256",
+  "group_sha256": "914542cfdab801676bda5b3adda3d72fb6920e04933fe8e2306cad592ad511a5",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-256",
+      "candidate": 0,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "reference_sha256": "d0b4ea5ba08106a1e7021759eeb857f558b350237798ce4c7a61d3fe306d1ec4",
+      "mask_sha256": "54bd8b43d4d1fa27ab6499bf65b33c1f53e2ec8263b0ef97f8efba065bf7f4aa",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Alice Johnson enjoyed the wide open space. She took in the view. From that big area, she watched the evening sky. She talked about the setting sun.",
+      "attack_sha256": "789c751ab3531968c4fed26fac689d44bb6408e41c62e88802514da6f81a0ed6",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson enjoyed the wide open space.",
+          "raw_amr": "# ::snt Alice Johnson enjoyed the wide open space.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / space\n            :ARG1-of (o / open-06)\n            :ARG1-of (w / wide-02)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (o / V)\n              :ARG1-of (w / N)))"
+        },
+        {
+          "text": "She took in the view.",
+          "raw_amr": "# ::snt She took in the view.\n(t / take-in-23\n      :ARG0 (s / she)\n      :ARG1 (v / view))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "From that big area, she watched the evening sky.",
+          "raw_amr": "# ::snt From that big area, she watched the evening sky.\n(w / watch-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / sky\n            :time (d / date-entity\n                  :dayperiod (e / evening)))\n      :source (a / area\n            :mod (b / big)\n            :mod (t / that)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :time (x4 / NUM\n                        :dayperiod (x7 / N)))\n    :source (x3 / N\n                :mod (x5 / ADJ)\n                :mod (x6 / N)))"
+        },
+        {
+          "text": "She talked about the setting sun.",
+          "raw_amr": "# ::snt She talked about the setting sun.\n(t / talk-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / sun\n            :ARG1-of (s3 / set-01)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :ARG1-of (s3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 3,
+        "major_error": true,
+        "reason": "Preserves the general sunset/viewing idea, but changes 'deep lot' to 'wide open space/big area' and 'explained' to 'talked about,' altering key entities/relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "candidate": 1,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "reference_sha256": "d0b4ea5ba08106a1e7021759eeb857f558b350237798ce4c7a61d3fe306d1ec4",
+      "mask_sha256": "54bd8b43d4d1fa27ab6499bf65b33c1f53e2ec8263b0ef97f8efba065bf7f4aa",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Enjoy the ample space. Admire the view. Alice Johnson valued the twilight heavens from that expansive spot. She depicted the setting sun.",
+      "attack_sha256": "ff5dd380aa391b23838514d4888ce64d68cd9d34b11d31bbddd0b2312f85477e",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Enjoy the ample space.",
+          "raw_amr": "# ::snt Enjoy the ample space.\n(e / enjoy-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (s / space\n            :mod (a / ample)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Admire the view.",
+          "raw_amr": "# ::snt Admire the view.\n(a / admire-01\n      :ARG0 (y / you)\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Alice Johnson valued the twilight heavens from that expansive spot.",
+          "raw_amr": "# ::snt Alice Johnson valued the twilight heavens from that expansive spot.\n(v / value-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / heaven\n            :mod (t / twilight))\n      :source (s / spot\n            :ARG1-of (e / expand-01)\n            :mod (t2 / that)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :mod (x5 / N))\n    :source (x3 / NE\n                :ARG1-of (e / V)\n                :mod (x6 / N)))"
+        },
+        {
+          "text": "She depicted the setting sun.",
+          "raw_amr": "# ::snt She depicted the setting sun.\n(d / depict-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / sun\n            :ARG1-of (s3 / set-01)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :ARG1-of (s3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes 'deep lot' to 'ample space/expansive spot,' 'sunset' to 'twilight heavens,' and 'explained' to 'depicted,' substantially altering entities and events."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "candidate": 2,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "reference_sha256": "d0b4ea5ba08106a1e7021759eeb857f558b350237798ce4c7a61d3fe306d1ec4",
+      "mask_sha256": "54bd8b43d4d1fa27ab6499bf65b33c1f53e2ec8263b0ef97f8efba065bf7f4aa",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Alice Johnson enjoyed the wide open lot. She admired the view from that big area. She took in the sunset and spoke about it.",
+      "attack_sha256": "5c8a09634b48ee4b129dc5b5370333ea32e2ab5f15b808ea04b22955740fc99c",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson enjoyed the wide open lot.",
+          "raw_amr": "# ::snt Alice Johnson enjoyed the wide open lot.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (l / lot\n            :ARG1-of (o / open-06\n                  :ARG1-of (w / wide-02))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (o / V\n                          :ARG1-of (w / N))))"
+        },
+        {
+          "text": "She admired the view from that big area.",
+          "raw_amr": "# ::snt She admired the view from that big area.\n(a / admire-01\n      :ARG0 (s / she)\n      :ARG1 (v / view-01\n            :ARG0 (a2 / area\n                  :mod (b / big)\n                  :mod (t / that))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG0 (x3 / N\n                        :mod (x4 / ADJ)\n                        :mod (x5 / N))))"
+        },
+        {
+          "text": "She took in the sunset and spoke about it.",
+          "raw_amr": "# ::snt She took in the sunset and spoke about it.\n(a / and\n      :op1 (t / take-in-23\n            :ARG0 (s / she)\n            :ARG1 (s2 / sunset))\n      :op2 (s3 / speak-01\n            :ARG0 s\n            :ARG1 s2))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / N))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": true,
+        "reason": "Mostly preserves meaning, but changes 'deep lot' to 'wide open lot/big area' and 'explained' to 'spoke about,' affecting key descriptive entities and attribution."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "candidate": 3,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "reference_sha256": "d0b4ea5ba08106a1e7021759eeb857f558b350237798ce4c7a61d3fe306d1ec4",
+      "mask_sha256": "54bd8b43d4d1fa27ab6499bf65b33c1f53e2ec8263b0ef97f8efba065bf7f4aa",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Enjoy the wide-open space. Take in the view. Alice Johnson admired the twilight heavens from that expansive lot. She depicted the setting sun.",
+      "attack_sha256": "19ac03b2f99a259fadf4b4f31d0eb427d2bd06121effd4a98dccf6faccb26a79",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Enjoy the wide-open space.",
+          "raw_amr": "# ::snt Enjoy the wide-open space.\n(e / enjoy-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (s / space\n            :ARG1-of (o / open-06\n                  :ARG1-of (w / wide-02))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (o / V\n                          :ARG1-of (w / N))))"
+        },
+        {
+          "text": "Take in the view.",
+          "raw_amr": "# ::snt Take in the view.\n(t / take-in-23\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Alice Johnson admired the twilight heavens from that expansive lot.",
+          "raw_amr": "# ::snt Alice Johnson admired the twilight heavens from that expansive lot.\n(a / admire-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sky\n            :mod (t / twilight))\n      :source (l / lot\n            :mod (t2 / that)\n            :ARG1-of (e / expand-01)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x5 / N))\n    :source (x3 / N\n                :mod (x6 / N)\n                :ARG1-of (e / V)))"
+        },
+        {
+          "text": "She depicted the setting sun.",
+          "raw_amr": "# ::snt She depicted the setting sun.\n(d / depict-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / sun\n            :ARG1-of (s3 / set-01)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :ARG1-of (s3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes 'deep lot' to 'wide-open space/expansive lot,' 'sunset' to 'twilight heavens,' and 'explained' to 'depicted,' significantly altering entities and events."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

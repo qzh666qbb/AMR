@@ -1,0 +1,132 @@
+{
+  "group_sha256": "083a96eeac5b19938fb895a07a1961cfcf3f446be0afaffbd9b3487f673a6969",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Look at the coastal campus; a device observes something. Look at the coastal campus, which is about the University of Delaware. Look at the coastal campus.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Look at the coastal campus; a device observes something.",
+          "raw_amr": "# ::snt Look at the coastal campus; a device observes something.\n(m / multi-sentence\n      :snt1 (l / look-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (c / campus\n                  :location (c2 / coast)))\n      :snt2 (o / observe-01\n            :ARG0 (d / device)\n            :ARG1 (s / something)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :location (x7 / NE)))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N)))"
+        },
+        {
+          "text": "Look at the coastal campus, which is about the University of Delaware.",
+          "raw_amr": "# ::snt Look at the coastal campus, which is about the University of Delaware.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / campus\n            :location (c2 / coast)\n            :topic (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :location (x3 / NE)\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"\n                                   :op3 \"NE\"))))"
+        },
+        {
+          "text": "Look at the coastal campus.",
+          "raw_amr": "# ::snt Look at the coastal campus.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / campus\n            :location (c2 / coast)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :location (x3 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and repeated instructions; only punctuation and a relative clause change."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.",
+          "raw_amr": "# ::snt Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.\n(m / multi-sentence\n      :snt1 (o / observe-01\n            :ARG0 (d / device)\n            :ARG1 (s / something)\n            :time (l / look-01\n                  :ARG1 (c / campus\n                        :location (s2 / seashore))))\n      :snt2 (c2 / concern-02\n            :ARG0 (c3 / campus\n                  :location s2)\n            :ARG1 (a / and\n                  :op1 (u / university\n                        :name (n / name\n                              :op1 \"University\"\n                              :op2 \"of\"\n                              :op3 \"Delaware\"))\n                  :op2 (l2 / look-01\n                        :ARG1 c3))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N)\n              :time (x5 / V\n                        :ARG1 (x8 / N\n                                  :location (x9 / N))))\n    :snt2 (x2 / V\n              :ARG0 (x6 / N\n                        :location x9)\n              :ARG1 (x7 / N\n                        :op1 (x10 / NE\n                                  :name (x12 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"\n                                             :op3 \"NE\"))\n                        :op2 (x11 / V\n                                  :ARG1 x6))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": false,
+        "reason": "Most content is preserved, but the final imperative 'Look at the coastal campus' is changed into a fragment coordinated with 'looking,' weakening the directive."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Look at the coastal campus, where a device observes something, and look at the coastal campus; the coastal campus is about the University of Delaware, so look at the coastal campus.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Look at the coastal campus, where a device observes something, and look at the coastal campus; the coastal campus is about the University of Delaware, so look at the coastal campus.",
+          "raw_amr": "# ::snt Look at the coastal campus, where a device observes something, and look at the coastal campus; the coastal campus is about the University of Delaware, so look at the coastal campus.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (l / look-01\n                  :mode imperative\n                  :ARG0 (y / you)\n                  :ARG1 (c / campus\n                        :location-of (o / observe-01\n                              :ARG0 (d / device)\n                              :ARG1 (s / something))\n                        :location (c2 / coast)))\n            :op2 (l2 / look-01\n                  :mode imperative\n                  :ARG0 (y2 / you)\n                  :ARG1 c))\n      :snt2 (c3 / campus\n            :location c2\n            :topic (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))\n            :ARG0-of (c4 / cause-01\n                  :ARG1 (l3 / look-01\n                        :mode imperative\n                        :ARG0 (y3 / you)\n                        :ARG1 c3))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :mode imperative\n                       :ARG0 (x7 / N)\n                       :ARG1 (x8 / N\n                                 :location-of (o / V\n                                                 :ARG0 (d / N)\n                                                 :ARG1 (s / N))\n                                 :location (x5 / NE)))\n              :op2 (x4 / V\n                       :mode imperative\n                       :ARG0 (x9 / N)\n                       :ARG1 x8))\n    :snt2 (x2 / N\n              :location x5\n              :topic (x6 / NE\n                         :name (x10 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"\n                                    :op3 \"NE\"))\n              :ARG0-of (c4 / V\n                           :ARG1 (l3 / V\n                                     :mode imperative\n                                     :ARG0 (y3 / N)\n                                     :ARG1 x2))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main entities and events, but adds a causal 'so' relation not present in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "attack": "Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.",
+          "raw_amr": "# ::snt Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.\n(m / multi-sentence\n      :snt1 (o / observe-01\n            :ARG0 (d / device)\n            :ARG1 (s / something)\n            :time (l / look-01\n                  :ARG1 (c / campus\n                        :location (s2 / seashore))))\n      :snt2 (c2 / concern-02\n            :ARG0 (c3 / campus\n                  :location s2)\n            :ARG1 (a / and\n                  :op1 (u / university\n                        :name (n / name\n                              :op1 \"University\"\n                              :op2 \"of\"\n                              :op3 \"Delaware\"))\n                  :op2 (l2 / look-01\n                        :ARG1 c3))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N)\n              :time (x5 / V\n                        :ARG1 (x8 / N\n                                  :location (x9 / N))))\n    :snt2 (x2 / V\n              :ARG0 (x6 / N\n                        :location x9)\n              :ARG1 (x7 / N\n                        :op1 (x10 / NE\n                                  :name (x12 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"\n                                             :op3 \"NE\"))\n                        :op2 (x11 / V\n                                  :ARG1 x6))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": false,
+        "reason": "Same as candidate 1: content mostly preserved, but the final imperative is changed into a fragment rather than a directive."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1516",
+  "ordinal": 0,
+  "request_sha256": "a3f92dd130bc787c13f4e09cc1b1b11156012430dc826b58c3f1a20682951fc8",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nA promotional material on how to download and use the Bola Raya app. KUALA LUMPUR: This year, Maxis is proud to bring the 2018 FIFA World Cup Russia™ to more Malaysians on both Astro GO and RTM, making it easier for customers to catch all the action across all screens – whether on television or on their mobile device. The World Cup is not just about football, but one of the world’s biggest sporting events that bring people together. Both Maxis and Hotlink customers can purchase Astro World Cup match passes from as low as RM1 per match to watch any, or all, of the 64 matches in LIVE and in full HD anytime, anywhere. Best of all, data to stream the game will be free so Maxis and Hotlink customers can enjoy it completely worry-free on the country’s No 1 4G network. Maxis is also proud to be the lead broadcast sponsor for RTM’s coverage of the 2018 FIFA World Cup Russia™. RTM will broadcast 41 matches, out of which 28 will be live and 13 delayed. Maxis’ head of Consumer Business Dushyan Vaithiyanathan noted that every four years, football fans come together to cheer on their favourite teams at the single biggest sporting event in the world. “Maxis is excited to bring the World Cup to more Malaysians than ever before with Astro World Cup match passes on Maxis as well as through our lead broadcast sponsorship of the RTM’s coverage of the matches,” he said. “Whether you’re at home or travelling back to your hometowns for Raya, Malaysians have more choices on how to keep up with all the action and latest matches, together with family and friends,” he added. To sign up for the Astro GO World Cup Match Passes, customers just need to download the MyMaxis/Hotlink RED/Hotlink Flex app from the Google Play Store or Apple App Store; purchase the match pass of their choice in the app; receive the Coupon Code via SMS and MyMaxis app; and redeem the code on the Astro GO app and start watching. In conjunction with the Raya and football season, Maxis is also introducing an innovative first-of-its-kind baju raya that also doubles as a football jersey using augmented reality (AR). Now, customers don’t need to choose between wearing their baju raya or their football jersey this Raya season – they can do both! To find out more about all of Maxis’ World Cup-related activities, please click www.maxis.com.my/bolaraya.\n\nCANDIDATE:\nMaxis is bringing the 2018 FIFA World Cup Russia to more Malaysians on Astro GO and RTM, making it easier for customers to catch all the action across all screens. Maxis and Hotlink customers can purchase Astro World Cup match passes from as low as RM1 per match to watch any or all of the 64 matches live and in full HD. Data to stream the game will be free, so customers can enjoy it worry-free on the country's No 1 4G network. Maxis is also the lead broadcast sponsor for RTM's coverage, which will broadcast 41 matches, out of which 28 will be live and 13 delayed. To sign up, customers download the MyMaxis, Hotlink RED, or Hotlink Flex app, purchase a match pass, receive a Coupon Code via SMS and MyMaxis app, and redeem it on the Astro GO app."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:34.301900+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "77eb87f3-ccbf-4372-bad3-0c949fe33295",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 878,
+      "completion_tokens": 32,
+      "total_tokens": 910,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 878
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0009512919999963
+}

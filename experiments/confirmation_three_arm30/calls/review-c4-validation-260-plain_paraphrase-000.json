@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-260-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "caaee6bf9651c03b05e3f4df6bf892d95c50e5e61f3ce85a5a11cc4b6da1b14b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\n\nCANDIDATE 0:\nProtect the blue parakeet. Jake watches over a certain place. A protector watches over a certain thing. Jake watches over a certain place. Jake watches over a certain thing.\n\nCANDIDATE 1:\nProtect the blue parakeet. Jake watches over a certain place. A protector keeps watch over something. Jake watches over a certain place. Jake watches over something.\n\nCANDIDATE 2:\nProtect the blue parakeet. Jake protects a certain place. A protector protects a certain thing. Jake protects a certain place. Jake protects a certain thing.\n\nCANDIDATE 3:\nProtect the blue parakeet. Jake watches over a certain place. A protector watches over a certain thing. Jake watches over a certain place. Jake watches over a certain thing."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T07:57:19.675890+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "27d5e264-41db-4786-a0f0-7b4e3914dc2a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 260,
+      "completion_tokens": 251,
+      "total_tokens": 511,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 260
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'guard' is consistently paraphrased as 'protect' or 'watch over' without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, but 'something' in the fourth sentence is less specific than the source's 'something' paired with 'somewhere'; no entity, number, polarity, modality, attribution, event, or relation is changed.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'guard' is consistently paraphrased as 'protect' without changing meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to Candidate 0; all entities, events, and relations are preserved with consistent paraphrasing.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6479389579999975
+}

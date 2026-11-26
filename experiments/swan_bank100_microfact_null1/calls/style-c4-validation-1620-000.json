@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1620",
+  "ordinal": 0,
+  "request_sha256": "83acb1162aec99a33618167dab0a034eb7ec803052ef1ae7cb28fe3f723005bb",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nForrester Research expects the 2011 tablet market to hit 24.1 million units. Forrester Research revised its previous conservative tablet market estimates upward for 2011. Forrester analyst Sara Rotman Epps said tablet sales will top 24.1 million. Epps estimates 10.3 million tablets were sold through 2010. Epps predicted 3.5 million tablets would sell in her June forecast. Epps said the lion's share of tablets will be iPads in 2011. Epps said many first-generation iPad buyers will buy the iPad 2. Epps said first-generation iPads will end up entertaining children in cars. Piper Jaffray analyst Gene Munster estimated iPad sales of 14.5 million for 2010. Munster expects the iPad to command a 53 percent market share through 2011. Munster expects Google's Android platform to grab 32.5 percent market share. Epps concluded 82 million U.S. consumers will use a tablet by 2015. Vizio announced an Android tablet on January 3. Asustek unveiled three Android 3.0 tablets on January 5. Lenovo is unveiling its LePad Slate running Android 2.2 and Windows 7."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:01:02.615328+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e9aa192b-980e-4c61-bbfc-4438abb8001d",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 383,
+      "completion_tokens": 107,
+      "total_tokens": 490,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 383
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The prose is grammatically fluent and mostly readable, but coherence is weakened by a list-like structure that shifts abruptly between analysts, forecasts, and product announcements without transitions. Nonredundancy is poor because the 24.1 million tablet market figure is repeated three times and Epps's estimates are restated in multiple ways, creating noticeable repetition.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.624194167000013
+}

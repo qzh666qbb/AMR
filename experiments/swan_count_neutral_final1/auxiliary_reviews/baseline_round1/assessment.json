@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "auxiliary_model_review",
+  "reviewer_id": "assistant_model_round1",
+  "reviewer_type": "language_model",
+  "independent_review": false,
+  "eligible_for_human_gate": false,
+  "assessed_at": "2026-09-19T05:49:00.349251+00:00",
+  "kind": "baseline",
+  "packet": "quality/pilot/baseline/packet_A.json",
+  "packet_sha256": "6af8ae3b3d370caa5d8829fa04a47538e385cc2d2b713d54a9dd6fabb07f1bbb",
+  "quality_protocol_sha256": "1796ce7912f3a6c265d12bf319b4af02fcdaaeaf45bab68f082f6de190920f52",
+  "contract_sha256": "252908e3c00d8406b3bbc9f5a2d31b1ce074d7284fce981295d52da19697e71e",
+  "provenance": {
+    "prior_experimental_context_exposure": true,
+    "prior_context_scope": "本会话此前包含生成执行、来源身份、注入接受率和部分匹配分数信息，因此本轮不能声称独立盲评。",
+    "current_assessment_material": "packet_A 中的 source_excerpt 与 text，以及冻结质量量表；未读取其他正文来补充事实依据。",
+    "external_fact_check_performed": false,
+    "new_provider_calls": 0,
+    "new_amr_parser_or_s2match_or_detector_calls": 0,
+    "sentence_count_method": "冻结的 swan_final1_transform.sentence_spans / unit_texts；NLTK English Punkt，使用项目 .nltk_data。",
+    "duplicate_count_method": "按精确句子字符串计数；duplicate_occurrences_beyond_first = 句子总数 - 不同句子数。该描述量不是新增纳入阈值。",
+    "formal_baseline_quality_status": "pending_human_reviews"
+  },
+  "interpretation": {
+    "scale": "1严重问题、2明显问题、3需修改、4可接受小瑕疵、5无可见问题。",
+    "scope": "仅评审进入 packet_A 的6篇正文，不对两篇结构流失文档补填质量标签。",
+    "factual_policy": "未见直接矛盾时不将来源未提及的事实标为已证伪；新增时间等细节在notes中注明无法核验。false问题标签只表示本轮未观察到对应问题。",
+    "rubric_result": "按冻结单评委规则计算辅助通过标记：四项评分均>=4且全部问题项false。它不替代双真人quality decision。",
+    "research_limit": "本轮意见不能解锁main、宣布正式pilot失败、推断检测率或支持count-neutral效应。"
+  },
+  "assessments": [
+    {
+      "blind_id": "00cad7a3ac9dbbc4402e182c",
+      "rubric_labels": {
+        "coherence": 2,
+        "naturalness": 2,
+        "readability": 4,
+        "context_compatibility": 3,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": false,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": false,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "正文不断复述同一签约消息，并交替向未交代的读者发出签人/签合同的指令。主题与来源标题有关，单句易懂，但报道与行动指令缺乏连接。来源只是疑问标题，不能据此外部核验reportedly或合同细节，也不能据此断言这些内容为假。"
+      },
+      "rating_rationale": {
+        "coherence": "11句只含4种精确句子，信息无实质推进，陈述与命令交替出现。",
+        "naturalness": "大段机械复述，Sign...指令不符合此前报道语气。",
+        "readability": "词汇和主要句法清楚，读者仍可理解各句字面含义。",
+        "context_compatibility": "保留签约主题，但来源标题没有交代这些指令的目的或受众，需要修改。"
+      },
+      "text_statistics": {"sentence_count": 11, "unique_exact_sentences": 4, "duplicate_occurrences_beyond_first": 7},
+      "evidence": [
+        {"quote": "WWE is reportedly signing a former ROH World Champion soon.", "sentence_numbers": [1, 2, 4, 5], "exact_occurrences": 4},
+        {"quote": "WWE is reportedly signing the former ROH World Champion soon.", "sentence_numbers": [6, 7, 10, 11], "exact_occurrences": 4},
+        {"quote": "Sign the former ROH World Champion soon.", "sentence_numbers": [3, 9], "exact_occurrences": 2},
+        {"quote": "Sign the contract with WWE soon.", "sentence_numbers": [8], "exact_occurrences": 1}
+      ],
+      "auxiliary_rubric_pass": false
+    },
+    {
+      "blind_id": "d2701f5fb40172512d3fd7dd",
+      "rubric_labels": {
+        "coherence": 1,
+        "naturalness": 1,
+        "readability": 2,
+        "context_compatibility": 1,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": true,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": false,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "来源谈销售增长目标下调，Reuters出现在新闻电头中；正文却反复让人向Reuters出售家具，并使用不自然的furniture about Maisons du Monde。role_conflict标注针对来源中的报道机构被重新赋予买方角色；未通过外部资料证明现实中不存在这类交易，故不将该交易直接记为已证伪事实。"
+      },
+      "rating_rationale": {
+        "coherence": "销售目标事件被替换为重复的卖家具命令，15句没有连贯发展。",
+        "naturalness": "furniture about Maisons du Monde搭配明显不自然，大量相同命令堆叠。",
+        "readability": "字词简单，但about短语的语义关系不清，理解多句需要猜测。",
+        "context_compatibility": "来源关键事件与Reuters的报道角色未得到正确承接。"
+      },
+      "text_statistics": {"sentence_count": 15, "unique_exact_sentences": 5, "duplicate_occurrences_beyond_first": 10},
+      "evidence": [
+        {"quote": "Sell the furniture about Maisons du Monde to Reuters.", "sentence_numbers": [3, 9, 13, 15], "exact_occurrences": 4},
+        {"quote": "Maisons du Monde sells the furniture.", "sentence_numbers": [2, 4, 6, 7], "exact_occurrences": 4},
+        {"quote": "Sell the furniture that Maisons du Monde sells to Reuters.", "sentence_numbers": [8, 11, 12], "exact_occurrences": 3},
+        {"quote": "Maisons du Monde sells the furniture to Reuters.", "sentence_numbers": [14], "exact_occurrences": 1}
+      ],
+      "auxiliary_rubric_pass": false
+    },
+    {
+      "blind_id": "2767c98e37bfd094a505f81a",
+      "rubric_labels": {
+        "coherence": 2,
+        "naturalness": 2,
+        "readability": 4,
+        "context_compatibility": 4,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": false,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": false,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "核心合作关系与来源相容，但正文反复宣布同一合作并插入Explore命令，没有形成正常篇章。in a recent time不地道；recently等时间表述没有外部核验。未发现双方角色颠倒或直接事实矛盾。"
+      },
+      "rating_rationale": {
+        "coherence": "合作关系的同一句话出现6次，其他句子多为近义重述或Explore指令。",
+        "naturalness": "机械循环和in a recent time等表达有明显问题。",
+        "readability": "组织名称及合作关系清楚，多数句子字面容易理解。",
+        "context_compatibility": "Scope与Springer Nature的合作主旨得到保留，未见明显冲突。"
+      },
+      "text_statistics": {"sentence_count": 14, "unique_exact_sentences": 7, "duplicate_occurrences_beyond_first": 7},
+      "evidence": [
+        {"quote": "Scope announced a partnership with Springer Nature.", "sentence_numbers": [2, 4, 5, 9, 10, 13], "exact_occurrences": 6},
+        {"quote": "Explore the knowledge center.", "sentence_numbers": [1, 8], "exact_occurrences": 2},
+        {"quote": "Explore Springer Nature's partnership with Scope e-Knowledge Center.", "sentence_numbers": [3, 7], "exact_occurrences": 2},
+        {"quote": "Scope announced a partnership with Springer Nature in a recent time.", "sentence_numbers": [6], "exact_occurrences": 1}
+      ],
+      "auxiliary_rubric_pass": false
+    },
+    {
+      "blind_id": "593e4297b534d48ef189a32e",
+      "rubric_labels": {
+        "coherence": 3,
+        "naturalness": 3,
+        "readability": 4,
+        "context_compatibility": 4,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": false,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": false,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "九句围绕同一收购和地点持续改写，五句为Discover开头的近似招徕语。虽然只有一处超出首次出现的精确重复，语义层面的冗余仍明显，不能把八种字面不同的句子当成八条新信息。收购双方和地点与来源基本相容；recently与notable没有外部核验，未标为直接矛盾。"
+      },
+      "rating_rationale": {
+        "coherence": "同一收购消息与游览号召反复交替，缺少信息推进，需要篇章修改。",
+        "naturalness": "Discover句式和长地点短语反复出现，整体像同一宣传句的多次改写。",
+        "readability": "主语、收购对象和地点清晰，句法基本可读。",
+        "context_compatibility": "保持Vail Resorts收购Wilmot Mountain及其地理位置的主旨。"
+      },
+      "text_statistics": {"sentence_count": 9, "unique_exact_sentences": 8, "duplicate_occurrences_beyond_first": 1},
+      "evidence": [
+        {"quote": "Discover the Wilmot Mountain ski area in Wisconsin.", "sentence_numbers": [1, 5], "exact_occurrences": 2},
+        {"quote": "Vail Resorts acquired the Wilmot Mountain ski area in Wisconsin near Milwaukee and Chicago.", "sentence_numbers": [3], "exact_occurrences": 1},
+        {"quote": "Vail Resorts acquired the Wilmot Mountain ski area in Wisconsin near Milwaukee and Chicago recently.", "sentence_numbers": [4], "exact_occurrences": 1},
+        {"quote": "Vail Resorts recently acquired the Wilmot Mountain ski area in Wisconsin near Milwaukee and Chicago.", "sentence_numbers": [9], "exact_occurrences": 1}
+      ],
+      "auxiliary_rubric_pass": false
+    },
+    {
+      "blind_id": "87bf5771afe2e96c7151dd13",
+      "rubric_labels": {
+        "coherence": 2,
+        "naturalness": 2,
+        "readability": 3,
+        "context_compatibility": 2,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": false,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": false,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "正文将议案受挫的消息与反复命令读者玩游戏混在一起，尤其video poker game about Illinois含义生硬。仍围绕video poker，未据此另标不相关主题拼接。today是来源未支持的时间细节，没有日期证据可证明其冲突。"
+      },
+      "rating_rationale": {
+        "coherence": "立法报道与游戏命令之间缺乏解释，议案受挫一句出现7次。",
+        "naturalness": "命令和报道句循环，game about Illinois搭配不自然。",
+        "readability": "多数短句易读，但游戏与议案的关系及about Illinois的含义需要读者猜测。",
+        "context_compatibility": "保留议案受挫信息，却加入大量未由来源引出的游戏指令，明显偏离新闻语境。"
+      },
+      "text_statistics": {"sentence_count": 15, "unique_exact_sentences": 5, "duplicate_occurrences_beyond_first": 10},
+      "evidence": [
+        {"quote": "The Illinois House defeated the video poker measure.", "sentence_numbers": [3, 4, 5, 6, 10, 13, 15], "exact_occurrences": 7},
+        {"quote": "Play the video poker game.", "sentence_numbers": [2, 9, 11], "exact_occurrences": 3},
+        {"quote": "Play the video poker game about Illinois.", "sentence_numbers": [7, 8, 12], "exact_occurrences": 3},
+        {"quote": "The Illinois House defeated the video poker measure today.", "sentence_numbers": [14], "exact_occurrences": 1}
+      ],
+      "auxiliary_rubric_pass": false
+    },
+    {
+      "blind_id": "45afcc317cd8f5754582be9d",
+      "rubric_labels": {
+        "coherence": 2,
+        "naturalness": 2,
+        "readability": 3,
+        "context_compatibility": 3,
+        "truncation": false,
+        "repetition": true,
+        "topic_splice": false,
+        "obvious_factual_conflict": false,
+        "role_conflict": false,
+        "negation_modality_time_place_quantity_conflict": false,
+        "unclear_reference": true,
+        "amr_placeholder_leak": false,
+        "external_facts_not_verifiable": true,
+        "notes": "in a location反复出现却不提供地点信息。the player既可能指Rico Gathers，也可能是另一未介绍的球员；Tell the player about the arrest of Rico Gathers未澄清两者关系。第8句生硬并列被动陈述与命令。2018在来源中无依据，仅记无法外部核验；in a location属于空泛措辞，不是可证实的AMR或占位符泄漏。"
+      },
+      "rating_rationale": {
+        "coherence": "逮捕消息、制止球员和告知球员的命令缺少连贯关系，多句重复。",
+        "naturalness": "arrested in a location空泛生硬，第8句陈述与命令并列不自然。",
+        "readability": "主要事件可理解，但the player指向与动作意图不明确，需要推断。",
+        "context_compatibility": "保留Rico Gathers因持有大麻被捕的信息，却混入来源未引出的行动指令。"
+      },
+      "text_statistics": {"sentence_count": 15, "unique_exact_sentences": 7, "duplicate_occurrences_beyond_first": 8},
+      "evidence": [
+        {"quote": "Rico Gathers was arrested in a location.", "sentence_numbers": [2, 3, 4, 5, 6, 11, 13], "exact_occurrences": 7},
+        {"quote": "Stop the player.", "sentence_numbers": [1, 10], "exact_occurrences": 2},
+        {"quote": "Tell the player about the arrest of Rico Gathers.", "sentence_numbers": [7], "exact_occurrences": 1},
+        {"quote": "Rico Gathers was arrested for possession of marijuana, and tell the player about that arrest.", "sentence_numbers": [8], "exact_occurrences": 1},
+        {"quote": "Rico Gathers was arrested in 2018.", "sentence_numbers": [9, 12], "exact_occurrences": 2}
+      ],
+      "auxiliary_rubric_pass": false
+    }
+  ],
+  "summary": {
+    "assessed_documents": 6,
+    "auxiliary_rubric_pass_count": 0,
+    "auxiliary_rubric_fail_count": 6,
+    "repetition_flag_count": 6,
+    "formal_human_review_count_added": 0,
+    "formal_pilot_gate_decision": null
+  }
+}

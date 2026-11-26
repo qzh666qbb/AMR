@@ -1,0 +1,359 @@
+{
+  "allocation": {
+    "allocation_pass": true,
+    "cohort_counts": {
+      "calibration_null": 1000,
+      "generation_primary": 1000,
+      "generation_reserve": 500,
+      "independent_test_null": 1000
+    },
+    "cohort_targets": {
+      "calibration_null": 1000,
+      "generation_primary": 1000,
+      "generation_reserve": 500,
+      "independent_test_null": 1000
+    },
+    "null_prompt_overlap": 0,
+    "order_salt": "WP2-v12-c4-source-order-v1",
+    "pairwise_cohort_overlaps": {
+      "calibration_null__generation_primary": 0,
+      "calibration_null__generation_reserve": 0,
+      "calibration_null__independent_test_null": 0,
+      "generation_primary__generation_reserve": 0,
+      "independent_test_null__generation_primary": 0,
+      "independent_test_null__generation_reserve": 0
+    },
+    "selected_historical_overlap": 0,
+    "selected_unique_raw_sha256": 3500,
+    "semstamp_max_native_tokens": {
+      "count": 3500,
+      "max": 487,
+      "median": 53.0,
+      "min": 10
+    },
+    "semstamp_unit_count": {
+      "count": 3500,
+      "max": 622,
+      "median": 15.0,
+      "min": 3
+    },
+    "simmark_max_native_tokens": {
+      "count": 3500,
+      "max": 507,
+      "median": 68.0,
+      "min": 21
+    },
+    "simmark_unit_count": {
+      "count": 3500,
+      "max": 622,
+      "median": 15.0,
+      "min": 3
+    }
+  },
+  "audit_mode": "score_blind_fresh_source_acquisition",
+  "audit_stage": "WP2-v12-A0",
+  "contains_raw_text": false,
+  "created_on": "2026-09-25",
+  "decision": {
+    "a0_source_readiness": "go",
+    "a1_semstamp_generation": "stop",
+    "a1_simmark_generation": "stop",
+    "b0_detector_health": "stop",
+    "b1_exact_certificate": "stop",
+    "next_action": "materialize and hash the pinned generator, implement the deterministic A1 runner, and obtain independent upstream evidence for SimMark pooling before any detector score",
+    "reason_codes": [
+      "generator_model_not_materialized",
+      "simmark_author_pooling_semantics_unresolved",
+      "generation_runner_and_smoke_not_yet_frozen"
+    ],
+    "status": "source_assets_ready_generation_blocked"
+  },
+  "eligibility": {
+    "capacity_pass": true,
+    "dual_historical_overlap": 1250,
+    "dual_unique": 13862,
+    "fresh_dual_unique": 12612,
+    "required": 3500,
+    "semstamp_unique": 13862,
+    "simmark_unique": 13862
+  },
+  "gates": {
+    "cohort_allocation": "pass",
+    "dual_tokenizer_execution": "pass",
+    "dual_tokenizer_identity": "pass",
+    "fresh_source_capacity": "pass",
+    "generator_materialized": "fail",
+    "historical_identity": "pass",
+    "parent_identity": "pass",
+    "simmark_author_pooling_semantics": "fail",
+    "source_artifact_identity": "pass"
+  },
+  "generator_model": {
+    "expected_weight_bytes": 5263157438,
+    "files": {
+      "pytorch_model.bin": {
+        "actual_sha256": null,
+        "bytes": null,
+        "expected_sha256": "9f90897038cfabef26c1d797864e22d00720e3255666e8f9076c54fd43fecbbf",
+        "present": false,
+        "sha256_matches": false
+      }
+    },
+    "present": false,
+    "ready": false,
+    "relative_path": "models/opt-1.3b-semstamp-32662c77794",
+    "repository": "AbeHou/opt-1.3b-semstamp",
+    "revision": "32662c77794b4f5cbe3d00bcf76fa8653b59bf73"
+  },
+  "historical_manifests": {
+    "semstamp": {
+      "actual_sha256": "fbda89650be020c396df2d4995b4c372069b612890086dc265d0edfe3e1f1218",
+      "present": true,
+      "relative_path": "experiments/certified_resegmentation_wp2_v3_readiness1/system/semstamp_v3_readiness_rows.jsonl",
+      "rows": 2000,
+      "sha256": "fbda89650be020c396df2d4995b4c372069b612890086dc265d0edfe3e1f1218",
+      "sha256_matches": true,
+      "unique_raw_sha256": 2000
+    },
+    "simmark": {
+      "actual_sha256": "cdc7140b774b5dc5f4e1c30c719f3cc65f36f6974190eaea20555f87f09aa668",
+      "present": true,
+      "relative_path": "experiments/certified_resegmentation_wp2_v3_readiness1/system/simmark_v3_readiness_rows.jsonl",
+      "rows": 2000,
+      "sha256": "cdc7140b774b5dc5f4e1c30c719f3cc65f36f6974190eaea20555f87f09aa668",
+      "sha256_matches": true,
+      "unique_raw_sha256": 2000
+    }
+  },
+  "historical_union_unique_raw_sha256": 3250,
+  "identity_manifest": {
+    "bytes": 1426865,
+    "contains_raw_text": false,
+    "relative_path": "experiments/certified_resegmentation_wp2_v12_fresh_assets1/SOURCE_IDENTITIES.jsonl",
+    "rows": 3500,
+    "sha256": "ebc1b60759008bc97e0701eef7ba35baa5df35ba8fb1d7c4d8141fcf7ff9cceb"
+  },
+  "parent_files": {
+    "protocol": {
+      "actual_sha256": "0d8815e7bdf979d42118c56a8450ad1b11a5069c78e1ae9b5bffa233bcd3627e",
+      "present": true,
+      "relative_path": "experiments/certified_resegmentation_wp2_v12_fresh_assets1/PROTOCOL.md",
+      "sha256": "0d8815e7bdf979d42118c56a8450ad1b11a5069c78e1ae9b5bffa233bcd3627e",
+      "sha256_matches": true
+    },
+    "v11_asset_audit": {
+      "actual_sha256": "d3b87d868cc47a771e4bfae80c9cdfc704d9e5087b7c4fab13b132edcdd65713",
+      "present": true,
+      "relative_path": "experiments/certified_resegmentation_wp2_v11_detector_reproduction1/R0_ASSET_AUDIT.json",
+      "sha256": "d3b87d868cc47a771e4bfae80c9cdfc704d9e5087b7c4fab13b132edcdd65713",
+      "sha256_matches": true
+    },
+    "v11_conclusion": {
+      "actual_sha256": "7b630d7cf97c1f2827ddf49285c8af083d9dfc18adae3d9e623d08fd21087edf",
+      "present": true,
+      "relative_path": "experiments/certified_resegmentation_wp2_v11_detector_reproduction1/R1_R2_CONCLUSION.md",
+      "sha256": "7b630d7cf97c1f2827ddf49285c8af083d9dfc18adae3d9e623d08fd21087edf",
+      "sha256_matches": true
+    }
+  },
+  "power_analysis": {
+    "calibration_order_statistic": 951,
+    "fpr_gate": {
+      "cp_upper_at_boundary": 0.07930468011920064,
+      "cp_upper_limit": 0.08,
+      "max_exceedances": 65,
+      "power_at_true_rate_0_05": 0.9850695937937126
+    },
+    "k1_certificate_gate": {
+      "cp_lower_at_boundary": 0.17936802936486246,
+      "cp_lower_minimum_exclusive": 0.1,
+      "min_successes": 200,
+      "power_at_true_rate_0_25": 0.9999197067126001,
+      "raw_rate_minimum": 0.2
+    },
+    "sample_size": 1000,
+    "strict_exceedance": true,
+    "tpr_gate": {
+      "cp_lower_at_boundary": 0.7780485668004141,
+      "cp_lower_minimum_exclusive": 0.75,
+      "min_successes": 800,
+      "power_at_true_rate_0_85": 0.9999915299789965,
+      "raw_rate_minimum": 0.8
+    }
+  },
+  "runner_sha256": "784b9a43a0a3d460ed244c38260d596c09399eb27828c2b03f5436783ad4071f",
+  "schema_version": 1,
+  "score_blind_attestation": {
+    "certificate_calls": 0,
+    "detector_imports": 0,
+    "detector_model_loads": 0,
+    "detector_score_reads": 0,
+    "detector_scores_computed": 0,
+    "operations": [
+      "source shard hashing and JSON parsing",
+      "historical raw identity set comparison",
+      "NLTK sentence segmentation",
+      "tokenizer-only native length validation",
+      "salted deterministic cohort allocation",
+      "binomial power calculation"
+    ],
+    "raw_text_emitted_to_public_artifacts": false,
+    "resegmentation_calls": 0,
+    "sealed_raw_text_manifest_written": true,
+    "tokenizer_loads": 2
+  },
+  "sealed_source_manifest": {
+    "bytes": 10537171,
+    "contains_raw_text": true,
+    "public_copy_allowed": false,
+    "relative_path": "experiments/certified_resegmentation_wp2_v12_fresh_assets1/sealed/source_rows.jsonl",
+    "rows": 3500,
+    "sha256": "8a65987196c14fab5eb2d0bf5ff7ec23b4748607b32e076e8fbcc2595efa18b3"
+  },
+  "simmark_contract": {
+    "author_pooling_semantics_resolved": false,
+    "permitted_pooling_setting": null,
+    "reason": "WP2-v11 S3 was an exploratory winning arm and cannot be promoted without independent upstream evidence"
+  },
+  "source": {
+    "actual_sha256": "42ac859dc1c4d48d165ec602909403e2066ce1d4854149ed70b9ec9cc96dc65f",
+    "actual_size_bytes": 15284943,
+    "config": "realnewslike",
+    "duplicate_rows": 0,
+    "identity_pass": true,
+    "invalid_rows": 0,
+    "local_path": "assets/wp2_v12/c4-validation.00000-of-00001.json.gz",
+    "parsed_rows": 13863,
+    "relative_path": "realnewslike/c4-validation.00000-of-00001.json.gz",
+    "repository": "allenai/c4",
+    "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+    "sha256": "42ac859dc1c4d48d165ec602909403e2066ce1d4854149ed70b9ec9cc96dc65f",
+    "size_bytes": 15284943,
+    "split": "validation",
+    "unique_raw_sha256": 13863,
+    "url": "https://huggingface.co/datasets/allenai/c4/resolve/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/realnewslike/c4-validation.00000-of-00001.json.gz"
+  },
+  "tokenizer_models": {
+    "semstamp": {
+      "files": {
+        "pytorch_model.bin": {
+          "actual_sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee",
+          "bytes": 438014769,
+          "expected_sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee",
+          "present": true,
+          "sha256_matches": true
+        },
+        "special_tokens_map.json": {
+          "actual_sha256": "15a9b70f6a5defe4feac823a82e6412e5d5bfd8eab09d8dbcf5ac241f14a7756",
+          "bytes": 280,
+          "expected_sha256": "15a9b70f6a5defe4feac823a82e6412e5d5bfd8eab09d8dbcf5ac241f14a7756",
+          "present": true,
+          "sha256_matches": true
+        },
+        "tokenizer.json": {
+          "actual_sha256": "8c28ddc1c09f31165c1a52805d6c5318a40545b1b734a31143121c92cb339778",
+          "bytes": 710942,
+          "expected_sha256": "8c28ddc1c09f31165c1a52805d6c5318a40545b1b734a31143121c92cb339778",
+          "present": true,
+          "sha256_matches": true
+        },
+        "tokenizer_config.json": {
+          "actual_sha256": "3ea32220c2e21af4f0be95e2a43bdc8ac693f8c35c2255127ef680689b469461",
+          "bytes": 357,
+          "expected_sha256": "3ea32220c2e21af4f0be95e2a43bdc8ac693f8c35c2255127ef680689b469461",
+          "present": true,
+          "sha256_matches": true
+        },
+        "vocab.txt": {
+          "actual_sha256": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+          "bytes": 231536,
+          "expected_sha256": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada",
+          "present": true,
+          "sha256_matches": true
+        }
+      },
+      "present": true,
+      "ready": true,
+      "relative_path": "models/semstamp-c4-sbert-a77dce8530e1",
+      "revision": "a77dce8530e100ac1101981e4be390546c1cb282"
+    },
+    "simmark": {
+      "files": {
+        "2_Dense/pytorch_model.bin": {
+          "actual_sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc",
+          "bytes": 3146603,
+          "expected_sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc",
+          "present": true,
+          "sha256_matches": true
+        },
+        "pytorch_model.bin": {
+          "actual_sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+          "bytes": 1339823867,
+          "expected_sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+          "present": true,
+          "sha256_matches": true
+        },
+        "special_tokens_map.json": {
+          "actual_sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+          "bytes": 2201,
+          "expected_sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+          "present": true,
+          "sha256_matches": true
+        },
+        "spiece.model": {
+          "actual_sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+          "bytes": 791656,
+          "expected_sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+          "present": true,
+          "sha256_matches": true
+        },
+        "tokenizer.json": {
+          "actual_sha256": "72fb264ef4324ec23bc4e8b94167134eaf031b2048fd51a2c2f5a329c7695847",
+          "bytes": 2422360,
+          "expected_sha256": "72fb264ef4324ec23bc4e8b94167134eaf031b2048fd51a2c2f5a329c7695847",
+          "present": true,
+          "sha256_matches": true
+        },
+        "tokenizer_config.json": {
+          "actual_sha256": "c31a902ec8f6335e196f500d15c9f974e5c69715b7d375642555c32113b3fdf3",
+          "bytes": 2407,
+          "expected_sha256": "c31a902ec8f6335e196f500d15c9f974e5c69715b7d375642555c32113b3fdf3",
+          "present": true,
+          "sha256_matches": true
+        }
+      },
+      "present": true,
+      "ready": true,
+      "relative_path": "models/instructor-large-54e5ffb8d484",
+      "revision": "54e5ffb8d484de506e59443b07dc819fb15c7233"
+    }
+  },
+  "tokenizer_workers": {
+    "semstamp": {
+      "detector_model_loaded": false,
+      "detector_scores_computed": 0,
+      "exclusions": {
+        "unit_above_native_limit": 1
+      },
+      "invalid_source_rows": 0,
+      "nltk_version": "3.8.1",
+      "source_rows": 13863,
+      "source_sha256": "42ac859dc1c4d48d165ec602909403e2066ce1d4854149ed70b9ec9cc96dc65f",
+      "system": "semstamp",
+      "tokenizer_class": "MPNetTokenizerFast"
+    },
+    "simmark": {
+      "detector_model_loaded": false,
+      "detector_scores_computed": 0,
+      "exclusions": {
+        "unit_above_native_limit": 1
+      },
+      "invalid_source_rows": 0,
+      "nltk_version": "3.9.1",
+      "source_rows": 13863,
+      "source_sha256": "42ac859dc1c4d48d165ec602909403e2066ce1d4854149ed70b9ec9cc96dc65f",
+      "system": "simmark",
+      "tokenizer_class": "T5TokenizerFast"
+    }
+  }
+}

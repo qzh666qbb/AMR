@@ -1,0 +1,410 @@
+{
+  "bank_order": "Original JSON row order, zero-based 0..99; all columns retained",
+  "bank_sha256": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777",
+  "cache_scope": "Fresh directory only; within-successor parse/score deduplication allowed",
+  "calibration": {
+    "carrier_alpha": [
+      0.01,
+      0.05
+    ],
+    "data": "Only first6 development negative docs, clean condition",
+    "document_alpha": [
+      0.01,
+      0.05
+    ],
+    "independent_human_test_fpr": null,
+    "refit_or_refit_normalizer": false,
+    "test_tuning": false
+  },
+  "checkpoints": [
+    {
+      "file": "private/models/raw_s6_20261023.pt",
+      "name": "raw_s6_20261023",
+      "sha256": "46a7cab14d7bf3225fb12cb2e6669c52fb63fb74001a96461d9b1d22a14c8a08"
+    },
+    {
+      "file": "private/models/s6_20261023.pt",
+      "name": "s6_20261023",
+      "sha256": "348a8483ee0e43e9e318dcd0c30ee5f256c29646a5a9f16feb78d8719c569ad5"
+    },
+    {
+      "file": "private/models/mean_20261023.pt",
+      "name": "mean_20261023",
+      "sha256": "987bde2e17b95b0c4195dba67c92788db60e488ec58d3c1dc69cf358e58f3fa5"
+    },
+    {
+      "file": "private/models/gate_20261023.pt",
+      "name": "gate_20261023",
+      "sha256": "87ae2fea196a208f8e162c45354f3d1fbccb9f768e4d199f619502186fae94c1"
+    },
+    {
+      "file": "private/models/gate_20261024.pt",
+      "name": "gate_20261024",
+      "sha256": "60bbbf7aeb598346371a05f2eae140ebb1f1af64245cdc0a5abf3f6b51e6ba7f"
+    },
+    {
+      "file": "private/models/gate_20261025.pt",
+      "name": "gate_20261025",
+      "sha256": "5fde57837fcbee0515581bbc486d50ad21b67cb47ff561b6a127b63b39c21125"
+    },
+    {
+      "file": "private/models/gate_20261026.pt",
+      "name": "gate_20261026",
+      "sha256": "b20320593e3dfae5941dcbe5df637893e4d0c3a4a409c163d6053b39212001c6"
+    },
+    {
+      "file": "private/models/gate_20261027.pt",
+      "name": "gate_20261027",
+      "sha256": "82b5e9ab1e7b01a1e947ad7f2ed10aba939f94fae288c88f565be2d367bd3bbc"
+    },
+    {
+      "file": "private/models/attention_20261023.pt",
+      "name": "attention_20261023",
+      "sha256": "2351fe231de3efd8d62995318cc67febd6ed9196706a5cf9db210ea19e5400dc"
+    },
+    {
+      "file": "private/models/attention_20261024.pt",
+      "name": "attention_20261024",
+      "sha256": "1ff17a97edd366ff762a01db67bc7152067589c2bab846be3f127e4cca1b43fe"
+    },
+    {
+      "file": "private/models/attention_20261025.pt",
+      "name": "attention_20261025",
+      "sha256": "d6dae618b660a8170a963c007a814bc205fade3c6f01143b84cce857918d85aa"
+    },
+    {
+      "file": "private/models/attention_20261026.pt",
+      "name": "attention_20261026",
+      "sha256": "d0a27a79a1d03569c9849d251e51686c4e0d5ff321253e354968f679d7118ad4"
+    },
+    {
+      "file": "private/models/attention_20261027.pt",
+      "name": "attention_20261027",
+      "sha256": "b7d63876437f004b6b2dd547534d48bf141c0cad4e4b9d5a8c7d0c52e81507d9"
+    }
+  ],
+  "clean_gate": {
+    "carrier_auroc_min": 0.7,
+    "document_aggregation": "Mean of all8 sentence bank-max values; missing=-inf",
+    "document_paired_win_min": 0.7,
+    "interpretation": "Exploratory conditional decision, not confirmatory significance",
+    "method": "Official-normalized full clean sentence bank-max",
+    "population": "Last6 development pairs only",
+    "readout_ignored": true,
+    "ties": "half win"
+  },
+  "conditions": [
+    "clean",
+    "paraphrase",
+    "split",
+    "merge",
+    "comma",
+    "space"
+  ],
+  "documents_sha256": "593dac47404de45829a961fb2dc3710d21bc61780b2d82d8f27db257aae65cd7",
+  "execution": {
+    "gpu_pressure_exit_code": 75,
+    "model_reservation_mib": 3072,
+    "parse_headroom_mib": 512,
+    "parser_processes": 1,
+    "prefill_helpers": 0,
+    "resource_budget": "Unchanged 12 cumulative conservative GPU hours / 24 hours",
+    "resource_pressure": "Checkpoint, release process, wait for admission, resume",
+    "resumable_gpu_pressure": true,
+    "unbound_parser_warning": "Unchanged permanent HALT"
+  },
+  "features": {
+    "S12": "12 whitespace words, stride6, complete tail",
+    "S6": "6 whitespace words, stride1, complete tail",
+    "Ssub": "Max project-normalized event scores from each S12 candidate",
+    "blind": "S12 anchors; S6 max over geometric overlaps; no slot or target input",
+    "document_score": "Mean anchor statistics; any all-missing anchor makes document abstain",
+    "oracle": "Per carrier/column max over overlapping candidates; diagnostic only"
+  },
+  "frozen_at": "2026-11-02T08:01:29.202627+00:00",
+  "input_provenance": [
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d00.json",
+      "sha256": "08a0b75370c810ff62667fc31ec61d6c5d1dca48dda421c2c21f76f46f69c2d5"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d03.json",
+      "sha256": "293b07b933235913f3e29f341d67a8cb574ffd4797e67409edd83727b10a6170"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d05.json",
+      "sha256": "87dff269ecf6b83e9af7c01becf5807c1e025a70c7aef376f7c9b8a05f9fa190"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d06.json",
+      "sha256": "076589f881a4e4b380682bef5c56c56917dbdc77cde255debbeef3ed720e2609"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d09.json",
+      "sha256": "49b6cc0e93437a64a739cedd56b8a49473d0e79658f7a1a1111a9053926d974e"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d11.json",
+      "sha256": "526b6d0811ec0217292ec57030c9f4c59773ff3e5e855162d986ee7321cde131"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d12.json",
+      "sha256": "860fb09c1e71c04e697febde507880b9356d87e181786e1fa24c54433abf5bd9"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d14.json",
+      "sha256": "2f5efa81fead90ecf49fdf4863fd47d803ca03c93a916d54b43de39e3cd36099"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d16.json",
+      "sha256": "44254e4ca63ab9ee4c415becea0c927e1b83915d7ff81b6d9c3a586df885f1d2"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d18.json",
+      "sha256": "c56d697eb552e8b143fdbf48f5f7b0f8258ec367a9012c729372670e4d52ad0e"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d20.json",
+      "sha256": "da411afddecd85d7eecf82e03d6ca840847d8a68cab054accaff6f9d3da7ef3a"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d23.json",
+      "sha256": "9016ff1eb09d4a27a07c337e8af13dc5fe2aa6151b12942a188fe153d7c73337"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d01.json",
+      "sha256": "f81f09f01004ac02e97d048823fca8405a3c5e150a7ecfba769d06dec145ab37"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d02.json",
+      "sha256": "7b9d6903bb0c06d809a218b13c8da0691eeed1bdd479ab893de12cfeb8a57355"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d04.json",
+      "sha256": "f28dd1ea236485e9ea2d430adcd32de781321371a8cf0938c1ef46e9662c1abe"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d07.json",
+      "sha256": "0937b2d9ae0a59546621cae6c5526a04bd41fbda0228859914d6a6f645c84fa2"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d08.json",
+      "sha256": "c41cf9bffc95f20c1f10cc9934f64f2ddd1fc6a22ba0ad776f9345f808f346e3"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d10.json",
+      "sha256": "f5e8d3061bb7c551a9790cdc1d30e8db6d6dd61043c51b2b6d7923c53da3d717"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d13.json",
+      "sha256": "23abe45df7974bc1b85482867e56e059cbee20779346f333c549ed0d1d454727"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d15.json",
+      "sha256": "9284267f47d811e407353d11cfed409a2e70c1c02df5ff9fe2d94c5380444b4c"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d17.json",
+      "sha256": "19c6f16d8ea6d783b7af34c6260a8352007b966934e1ae5d06c7c4865bc9e465"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d19.json",
+      "sha256": "c63431f13d2ec23d969a28f0e10eb7054a0d6bca21d80c83c243f0df9a4902e2"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d21.json",
+      "sha256": "19c0777ba3811b046237cdeb18e5d28fb296a7e50425240c297c6b46610f2fc5"
+    },
+    {
+      "file": "experiments/semantic_sequence_stage1_run2/private/documents/d22.json",
+      "sha256": "012138887f9333faea44382d3b24b684de9ad8694d6b76a64828c082ee4b009c"
+    }
+  ],
+  "no_generation": true,
+  "no_score_filtering": true,
+  "normalizer_assets": {
+    "private/spacy_model/LICENSE": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012",
+    "private/spacy_model/LICENSES_SOURCES": "20d9dfacd215112251f15341edd1a47b1f98bf393a212f10f194ffdc7ee98a90",
+    "private/spacy_model/README.md": "91b0ed1742ea0803034b4d769c4536e88d9d4da7808d833f2a804b6c54aae220",
+    "private/spacy_model/accuracy.json": "e7572d7f2f3c18e9921471f9d0b3424f8cf7f1a909ae484fa10b780a13f4c676",
+    "private/spacy_model/attribute_ruler/patterns": "f8b97f7ebef9b8536bba5f0fc1e73af6183563e96e2325bcbb021b8c6dbc6683",
+    "private/spacy_model/config.cfg": "65c545ca2da5bd4b87b22d4917318605360b37dee6ed6b18516a036f87319f79",
+    "private/spacy_model/lemmatizer/lookups/lookups.bin": "eb64f40c0f8396d1762730c0ddf4dad2a52d138f5a389f71a1a1d088173b7737",
+    "private/spacy_model/meta.json": "7456349002fa8cf31111051bd37fdbea67a1b7f7a0a60ce235466f98a6758125",
+    "private/spacy_model/ner/cfg": "a7172edadafba9f472e9ac0f2660eec04b6405e471be9e20267b79c67288d22d",
+    "private/spacy_model/ner/model": "cd93e9ca9126c69f1d10a1039ef67c3d9ec1223b44d079856705970f0f19ff4e",
+    "private/spacy_model/ner/moves": "d82b13473ebd33e0396004dd22f00c71fe3c1251742bf1f7c4554f23fd3b0af4",
+    "private/spacy_model/parser/cfg": "e2a240ef01f95e58f5dd4c9d6e90d61f597b8d998966570d3009dd81e8879780",
+    "private/spacy_model/parser/model": "e0098910535a863d430082ece57455d5fa071cd4ca3a0054e80582076c752b1e",
+    "private/spacy_model/parser/moves": "ec41318c32eb7f9e4d8f050b2e8466ee67954d2d3455c1aec73abf46c82dd67f",
+    "private/spacy_model/senter/cfg": "2a4db4a729b6469da1f87d71cc7cd3ed2a73360cc85326821e850836c4671103",
+    "private/spacy_model/senter/model": "b69e7174a0b6307739adec3c8053ac45fdbad7171c4d3d8bfcd9713ecbc01f8c",
+    "private/spacy_model/tagger/cfg": "d484c3d9391f37bf9c727aa2eb4c477a24cb103020f95e52dc37842818b50118",
+    "private/spacy_model/tagger/model": "1ec3d93f38cebe172f2b5c89d84be72856ce42c8f1a64f1699f1d98a771f36b7",
+    "private/spacy_model/tok2vec/cfg": "f8a5a26e3056eb6fb06deeb3dbccfd88ae74900200c98c70b5966bbb7ec9d4de",
+    "private/spacy_model/tok2vec/model": "e84fc06eb319c94d28e460fc334e292120b01f18baa5dc8b50c977459820a090",
+    "private/spacy_model/tokenizer": "b014e8bba4958b120af2d0c1c63eabb7c00379f2bacaf10df7c5325efd2ea467",
+    "private/spacy_model/vocab/key2row": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+    "private/spacy_model/vocab/lookups.bin": "fce9c883c56165f29573cc938c2a1c9d417ac61bd8f56b671dd5f7996de70682",
+    "private/spacy_model/vocab/strings.json": "b1966d1f07a05b68576df07f43f40203b4e11124ad82cc839e8312ad8d7fdae7",
+    "private/spacy_model/vocab/vectors": "14772b683e726436d5948ad3fff2b43d036ef2ebbe3458aafed6004e05a40706",
+    "private/spacy_model/vocab/vectors.cfg": "ff4359091952c8cd16f1f0482f5770fb82d1707368d5cca3c46aa501f552e3c5"
+  },
+  "original_generation_manifest_sha256": "60ea1fc09b832ba74f2c4816853befec5e51b5a15a087b16452e3da596cf0559",
+  "parser": {
+    "assets": [
+      {
+        "bytes": 253,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/amrlib_meta.json",
+        "sha256": "b00300d24324b34e12c07b5b2cf6c74799334d59a6feecb4e5c0d38dfb0a914b"
+      },
+      {
+        "bytes": 1751,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/config.json",
+        "sha256": "9fb73729a55302b4ca6e03c1ef2a93610c397f6d87f3ecb919881be700264508"
+      },
+      {
+        "bytes": 1679,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/model_parse_xfm_bart_large.json",
+        "sha256": "697dbf01fe82e2498443a49eb3c9956ffaaff317d8ce6c07098e66658d739334"
+      },
+      {
+        "bytes": 1625557313,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin",
+        "sha256": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b"
+      },
+      {
+        "bytes": 1628,
+        "path": "models/bart-large-tokenizer/config.json",
+        "sha256": "1ef73a85a141b1c46315c3c0f72c4dc678842c5d198f939510e6543ac847b17b"
+      },
+      {
+        "bytes": 456318,
+        "path": "models/bart-large-tokenizer/merges.txt",
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      {
+        "bytes": 1355863,
+        "path": "models/bart-large-tokenizer/tokenizer.json",
+        "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+      },
+      {
+        "bytes": 26,
+        "path": "models/bart-large-tokenizer/tokenizer_config.json",
+        "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+      },
+      {
+        "bytes": 898822,
+        "path": "models/bart-large-tokenizer/vocab.json",
+        "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+      }
+    ],
+    "batch_size": 1,
+    "dtype": "float32",
+    "input_limit": 1024,
+    "invalid_or_bound_error": "Exclude span scores, retain missing features and denominators",
+    "num_beams": 4,
+    "output_limit": 1024,
+    "tf32": false,
+    "unbound_warning": "Permanent halt; same manifest cannot resume"
+  },
+  "propbank_verbs_sha256": "ee6bba29479f2ee564361b1ee19df5a1eb518c9e82b614cb3a02b187ddf05261",
+  "resource_gate": {
+    "precheck_docs": [
+      0,
+      3
+    ],
+    "prior_gpu_seconds": 6680.23974719314,
+    "projected_gpu_hours_max": 12,
+    "projection": "Signal-only pilot then exact unique feature-text workload, factor1.5; include prior attempts",
+    "vram_fraction_max": 0.8,
+    "wall_hours_max": 24,
+    "workload_sha256": "d8572a58ce9af1604f64fc58198000092ec9f24009e783d8239560bac255f5cf"
+  },
+  "scope": "24-pair exploratory diagnostics; no original Stage1B gate rewrite",
+  "scorer": {
+    "baseline_normalization": "Official AST-isolated classifier/template functions",
+    "cosine": true,
+    "cutoff": 0.5,
+    "diffsense": 0.5,
+    "do_not_mark_quotes": false,
+    "event_extractor": "Deterministic outgoing BFS depth3/node12; no dangling edges",
+    "fusion_normalization": "Frozen project concept classes used by old models",
+    "glove_sha256": "95dde4dfd627ab26608d33e76d1195ec059734bd29089ea52cadb08d07c64544",
+    "hill_climb_iterations": 5,
+    "mwp": "split",
+    "old_cache_reuse": false,
+    "rng": "Per normalized graph/template SHA seed; no-argument reseeding is a no-op"
+  },
+  "sources": {
+    "private/code/scripts/run_multiscale_transfer.py": "99031a2b905e51b7ab17f7e79e7d4a484dee312dff2fe0e81bc3527a618a4601",
+    "private/code/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "private/code/src/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "private/code/src/core/bank_scorer.py": "80803d83ac9ace75fa8b51c9e4f8d3f0043d0ecb0eb77d7a2f2081ae9bd17988",
+    "private/code/src/core/multiscale_blind.py": "e19427ce2c84682d02fcefd25cbe274b6f7c4d0cf544ddb77265232ac7e432fd",
+    "private/code/src/core/multiscale_fusion.py": "1cb3270b0a41217c88e04cc047573c66710e7c8b9d9c3e08d0036b148a965b67",
+    "private/code/src/core/parser_recovery_audit.py": "d88bbf887a2be3a32e04805085b876408e4881d034f141abe26a82cb4b38c9cc",
+    "private/code/third_party/SWAN_official_2ca0c207_clean/utils/amr_utils.py": "69b4c11b23aad29c16d0ea1d8da589c0c8c62f3442cf121202ea6bfbcab2a6a5",
+    "private/code/third_party/swan_s2match_runtime_711a231d/__init__.py": "225e50f404dd5fcc97a95c6d3ff9d8a94844c73c4f0bfaa4fd65d0ff88747b18",
+    "private/code/third_party/swan_s2match_runtime_711a231d/amr_py3.py": "d1242041a57e4182fa07f3c1cdff75d7ecd569cf0d2c147fba492949054f0b41",
+    "private/code/third_party/swan_s2match_runtime_711a231d/helpers.py": "f26630874f9af131f28948803414b00abebc63ed990abc1d40088aca658c4474",
+    "private/code/third_party/swan_s2match_runtime_711a231d/s2match.py": "2c4248aa27da75f54c87f1d8fca74e8d9a1df396662563c2361116ab53369a11"
+  },
+  "split": {
+    "calibration": [
+      0,
+      3,
+      5,
+      6,
+      9,
+      11
+    ],
+    "development": [
+      0,
+      3,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      23
+    ],
+    "precheck": [
+      0,
+      3
+    ],
+    "readout": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      10,
+      13,
+      15,
+      17,
+      19,
+      21,
+      22
+    ],
+    "signal_decision": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      23
+    ]
+  },
+  "stage_order": [
+    "signal_all_clean_sentences",
+    "features_all_clean",
+    "frozen_model_clean_evaluation",
+    "conditional_blind_attacks"
+  ],
+  "version": "new-text-multiscale-transfer/v4-resource-recovery1"
+}

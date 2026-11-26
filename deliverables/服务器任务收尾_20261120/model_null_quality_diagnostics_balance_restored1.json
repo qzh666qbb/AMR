@@ -1,0 +1,190 @@
+{
+  "human_review": false,
+  "posthoc_model_quality_subgroup": true,
+  "original_full_denominator_retained": true,
+  "thresholds_recalibrated_on_subgroup": false,
+  "threshold_source": "Frozen full-source calibration in completed MODEL A2 evaluation",
+  "llm_quality_by_role": {
+    "calibration": {
+      "full_sources": 400,
+      "quality_status": {
+        "NOT_AVAILABLE_FOR_REVIEW": 234,
+        "PASS": 77,
+        "FAIL": 89
+      }
+    },
+    "null_test": {
+      "full_sources": 400,
+      "quality_status": {
+        "FAIL": 117,
+        "NOT_AVAILABLE_FOR_REVIEW": 198,
+        "PASS": 85
+      }
+    }
+  },
+  "quality_PASS_null_test_FPR": {
+    "clean": {
+      "A0": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A1": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A2": {
+        "count": 1,
+        "n": 85,
+        "rate": 0.011764705882352941,
+        "CP95": [
+          0.0002978122096584482,
+          0.0638128785535284
+        ],
+        "simultaneous_one_sided_upper": 0.054596015041443825
+      },
+      "single_view": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      }
+    },
+    "A": {
+      "A0": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A1": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A2": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "single_view": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      }
+    },
+    "B": {
+      "A0": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A1": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "A2": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      },
+      "single_view": {
+        "count": 0,
+        "n": 85,
+        "rate": 0.0,
+        "CP95": [
+          0.0,
+          0.04247033991124916
+        ],
+        "simultaneous_one_sided_upper": 0.034630074970687034
+      }
+    }
+  },
+  "source_availability": {
+    "calibration/human": {
+      "sources": 400,
+      "available": 400
+    },
+    "calibration/llm": {
+      "sources": 400,
+      "available": 166
+    },
+    "development/watermarked": {
+      "sources": 40,
+      "available": 0
+    },
+    "null_test/human": {
+      "sources": 400,
+      "available": 400
+    },
+    "null_test/llm": {
+      "sources": 400,
+      "available": 202
+    },
+    "positive_test/watermarked": {
+      "sources": 160,
+      "available": 0
+    }
+  },
+  "limitations": [
+    "Subgroup chosen using model quality labels, not human quality evidence",
+    "Subgroup defined by clean-source quality; A/B variant quality was not separately reviewed",
+    "Full-cohort FPR includes generation failures; subgroup denominators and CP95 must remain visible",
+    "No formal validation or FPR guarantee inferred from exploratory subgroup"
+  ],
+  "sha256": {
+    "alignment_result": "cdeae77c2ebe68b3197390f4c1c68eca4095123013f448031e4bbb92f5726997",
+    "quality_labels": "f79320ebc26345c6525a10526f0be88d1076e0609993c54593bb236ddae32d9d",
+    "endpoint_rows": "43f1407bbaefbefd1e487b3e71b072b4fefbb6039f504fb3315b296cf7101245"
+  }
+}

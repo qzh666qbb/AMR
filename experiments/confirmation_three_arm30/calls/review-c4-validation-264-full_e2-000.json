@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-264-full_e2",
+  "ordinal": 0,
+  "request_sha256": "be2af9b48b82b13e42926e9a3a6f02f2b09d0228e628f7e4e7092c0d24bfb234",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nJere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.\n\nCANDIDATE 0:\nIn Fort Bragg, Jere Melo is remembered. In Fort Bragg, Jere Melo is remembered. Think about Jere Melo’s memorial service. In 2007, Jere Melo is remembered. Keep in mind Jere Melo’s memorial service.\n\nCANDIDATE 1:\nIn Fort Bragg, Jere Melo is commemorated. The remembrance of Jere Melo takes place in Fort Bragg. Think about the memorial service held for Jere Melo. In 2007, Jere Melo is remembered. Keep in mind the memorial service for Jere Melo.\n\nCANDIDATE 2:\nIn Fort Bragg, Jere Melo is commemorated. The memorial service for Jere Melo warrants consideration. In 2007, Jere Melo is remembered. The memorial service for Jere Melo should be kept in mind.\n\nCANDIDATE 3:\nIn Fort Bragg, Jere Melo is remembered. The remembrance of Jere Melo occurs in Fort Bragg. Think about the memorial service held for Jere Melo. In 2007, Jere Melo is remembered. Keep in mind the memorial service for Jere Melo."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:33:38.209021+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2bb49b51-5bfc-4e3e-99de-f30bfb05bbaa",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 372,
+      "completion_tokens": 243,
+      "total_tokens": 615,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 372
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, locations, dates, events, and relations are preserved; wording changes are synonymous and do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All key information is preserved, including Fort Bragg, Jere Melo, 2007, and the memorial service; synonymous phrasing does not change meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"The second sentence about remembering Jere Melo in Fort Bragg is replaced by a statement about the memorial service warranting consideration, omitting the repeated remembrance-in-Fort-Bragg event.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, locations, dates, events, and relations are preserved; the rewrites are semantically equivalent to the source.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9006201249999322
+}

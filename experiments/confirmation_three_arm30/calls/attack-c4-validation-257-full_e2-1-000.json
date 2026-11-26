@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-257-full_e2-1",
+  "ordinal": 0,
+  "request_sha256": "0a77b8b667342c6b306225e08dfa657135d7ed364ee2bb4ab85cacbacc5e52d7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:38:30.248589+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1681f181-46ae-495b-aa12-586771e343af",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 40,
+      "total_tokens": 146,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 106
+    },
+    "content": "A trip to a city was made by Alice Johnson, who is very happy. Something was discovered by Alice Johnson, and she is very happy about it; indeed, she is very happy about it.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8995802499999854
+}

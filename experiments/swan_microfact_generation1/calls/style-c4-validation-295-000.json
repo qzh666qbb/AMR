@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-295",
+  "ordinal": 0,
+  "request_sha256": "e051449f3b93c9c1da406cef9f3cf302cf3bc15057ad80e365774bab7d9640e2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nHaiti's capital seemed to spring back to life Wednesday. A 7.0-magnitude earthquake flattened many parts of the city. The earthquake killed tens of thousands of people in Haiti. Electrical power was still out in most places. Traffic lights were functioning and chaotic traffic clogged many streets. Aid trucks were seen leaving the airport, some guarded by peacekeepers. Water trucks were spotted in parts of Port-au-Prince. Haitian-born J.B. Diederich returned to Haiti for a few days. More U.N. convoys were seen moving through the city. Haitian police seemed to take a more active role. There seemed to be more street vendors Wednesday. Some banks and wire-transfer companies plan to open Thursday. About 5,000 people have left in the past week. The flights are initially free for U.S. citizens. A handful of Cuban citizens stood in a line."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T05:41:50.608191+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f78f8883-30ea-42e0-b838-ccda0acf88bd",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 303,
+      "completion_tokens": 124,
+      "total_tokens": 427,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 303
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and readable, with mostly clear sentences. Coherence is moderate: it presents a series of observations about post-earthquake Haiti, but the connections between some sentences are implicit and the final sentences about flights and Cuban citizens feel abrupt and underdeveloped. Nonredundancy is good, with little repetition, though some sentences are very short and list-like. No severe problem of nonsensical or largely repetitive prose.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6971707500000015
+}

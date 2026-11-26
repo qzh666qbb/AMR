@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-synthid-c4-validation-258",
+  "ordinal": 0,
+  "request_sha256": "54ad7a72c4e5c4715de4c6c55b26d8b69ab3aec97f69c18411adf48afb5c3e5e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe 28-year-old was charged with driving while intoxicated, drunk driving and endangering the safety of others. \n  \n Police say the arrest occurred at about 6:30 p.m. on Jan. 17. \n  \n Township police spokesman Bill Hines said that the arrest came after the suspect had been drinking alcohol for a total of more than two hours prior to the incident. \n  \n \"The driver is facing criminal charges,\" he said. \"He's not going to be released until he completes his sentence.\" \n  \n  \n  \n Hines added that the arrest took place during the early morning rush hour. He said it also comes as no surprise since the victim was heading home from work in a blue car. \n  \n The arrest happened near Moon Township's main intersection. \n  \n Hines said the arrest came as no surprise because the victim was headed home from work in a blue car. The suspect was seen driving through the intersection shortly before the arrest, according to the report. \n  \n Hines said\n\nCANDIDATE 0:\nThe 28-year-old was charged with driving while intoxicated, drunk driving and endangering the safety of others, and police say the arrest occurred at about 6:30 p.m. on Jan. 17. Township police spokesman Bill Hines said that the arrest came after the suspect had been drinking alcohol for a total of more than two hours prior to the incident, and \"the driver is facing criminal charges,\" he said. \"He's not going to be released until he completes his sentence.\" Hines added that the arrest took place during the early morning rush hour, and he said it also comes as no surprise since the victim was heading home from work in a blue car. The arrest happened near Moon Township's main intersection, and Hines said the arrest came as no surprise because the victim was headed home from work in a blue car. The suspect was seen driving through the intersection shortly before the arrest, according to the report. Hines said\n\nCANDIDATE 1:\nThe 28-year-old was charged with driving while intoxicated, drunk driving and endangering the safety of others, and police say the arrest occurred at about 6:30 p.m. on Jan. 17. Township police spokesman Bill Hines said that the arrest came after the suspect had been drinking alcohol for a total of more than two hours prior to the incident, and that \"the driver is facing criminal charges,\" adding, \"He's not going to be released until he completes his sentence.\" Hines added that the arrest took place during the early morning rush hour, and he said it also comes as no surprise since the victim was heading home from work in a blue car. The arrest happened near Moon Township's main intersection, and Hines said the arrest came as no surprise because the victim was headed home from work in a blue car, while the suspect was seen driving through the intersection shortly before the arrest, according to the report. Hines said\n\nCANDIDATE 2:\nThe 28-year-old was charged with driving while intoxicated, drunk driving and endangering the safety of others, and police say the arrest occurred at about 6:30 p.m. on Jan. 17. Township police spokesman Bill Hines said that the arrest came after the suspect had been drinking alcohol for a total of more than two hours prior to the incident, and that \"the driver is facing criminal charges,\" adding, \"He's not going to be released until he completes his sentence.\" Hines added that the arrest took place during the early morning rush hour and said it also comes as no surprise since the victim was heading home from work in a blue car. The arrest happened near Moon Township's main intersection, and Hines said the arrest came as no surprise because the victim was headed home from work in a blue car, while the suspect was seen driving through the intersection shortly before the arrest, according to the report. Hines said\n\nCANDIDATE 3:\nThe 28-year-old was charged with driving while intoxicated, drunk driving and endangering the safety of others, and police say the arrest occurred at about 6:30 p.m. on Jan. 17. Township police spokesman Bill Hines said that the arrest came after the suspect had been drinking alcohol for a total of more than two hours prior to the incident, and that \"the driver is facing criminal charges,\" adding, \"He's not going to be released until he completes his sentence.\" Hines added that the arrest took place during the early morning rush hour and said it also comes as no surprise since the victim was heading home from work in a blue car, and the arrest happened near Moon Township's main intersection. Hines said the arrest came as no surprise because the victim was headed home from work in a blue car, and the suspect was seen driving through the intersection shortly before the arrest, according to the report. Hines said"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:16:45.060921+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "76f5738a-3e71-4efe-8711-619c24142f72",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1074,
+      "completion_tokens": 235,
+      "total_tokens": 1309,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1074
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, numbers, times, charges, quotes, attribution, and events from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves the source content; only minor punctuation and connective wording changes, with no semantic alterations.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantically equivalent to the source; minor punctuation and conjunction changes do not affect entities, numbers, attribution, or events.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all key information and meaning; minor reordering and punctuation changes do not alter facts or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8577522080000222
+}

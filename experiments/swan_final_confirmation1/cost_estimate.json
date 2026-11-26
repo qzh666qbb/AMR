@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "estimated_before_paid_final_requests",
+  "model_requested": "deepseek-v4-flash",
+  "historical_model_returned": "deepseek-flash",
+  "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+  "pricing_retrieved": "2026-09-16",
+  "currency": "USD",
+  "pricing_applicability": "The official pricing page states that legacy deepseek-v4-flash requests are served by DeepSeek-V4.1-Flash and billed at deepseek-flash rates. The numeric rates remain explicit inputs so peak and off-peak estimates cannot be mixed.",
+  "rates": {
+    "cache_hit_input_usd_per_million": 0.006,
+    "cache_miss_input_usd_per_million": 0.3,
+    "output_usd_per_million": 1.2
+  },
+  "historical_sample": {
+    "path_glob": "experiments/swan_generator_comparison1/calls/generate-local_adapted-*.json",
+    "calls": 42,
+    "per_call_tokens": {
+      "prompt_tokens": {
+        "mean": 837.2619047619048,
+        "p50": 859.0,
+        "p95": 916.5,
+        "maximum": 946
+      },
+      "cached_prompt_tokens": {
+        "mean": 612.5714285714286,
+        "p50": 640.0,
+        "p95": 640.0,
+        "maximum": 768
+      },
+      "uncached_prompt_tokens": {
+        "mean": 224.6904761904762,
+        "p50": 219.0,
+        "p95": 267.0,
+        "maximum": 306
+      },
+      "completion_tokens": {
+        "mean": 8.166666666666666,
+        "p50": 7.0,
+        "p95": 12.0,
+        "maximum": 17
+      }
+    }
+  },
+  "request_budget": {
+    "probe": 1,
+    "baseline_injection": 20000,
+    "ordinary_paraphrase": 416,
+    "total": 20417
+  },
+  "estimated_usd": {
+    "baseline_injection_mean_usage": 1.6176514285714285,
+    "baseline_injection_p95_per_call_usage": 1.9668,
+    "baseline_injection_observed_max_per_field": 2.33616,
+    "full_cap_mean_usage": 1.6513794608571428,
+    "full_cap_p95_per_call_usage": 2.0078077800000003,
+    "full_cap_observed_max_per_field": 2.384868936
+  },
+  "limitations": [
+    "Historical sample contains final-style eight-slot local-adapted injection calls but not final sources.",
+    "P95-per-call multiplication is a conservative scenario, not a confidence bound.",
+    "Paraphrase calls are costed using injection-call token usage because no final paraphrase has run.",
+    "No paid final request is authorized by this estimate artifact."
+  ]
+}

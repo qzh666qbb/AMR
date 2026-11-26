@@ -1,0 +1,26 @@
+{
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA fictional account of planning a removable awning for an outdoor pottery stall. Participants: Alda Ashford and Ashford Alda Marlow. Names may be used in full or shortened when the required structure calls for fewer name parts. Invent concrete details. Natural statements, direct questions and requests are all allowed; no uniform tense or narrator framing is imposed.\n\nPRECEDING TEXT\nCould Ashford Alda fit a lightweight removable awning over the pottery stall before Saturday? Does the frame need to be anchored to the stall itself? Measure the stall’s front rail, Alda, and mark where the awning brackets should sit. Would Ashford Alda want the brackets bolted through the front rail, or clamped on with removable straps? Alda Ashford still needs to know what thickness of front rail the brackets will be fastened into, so should Ashford Alda measure that too? When exactly should Alda start attaching the brackets so the whole awning is ready before Saturday? Ashford Alda, what clearance beneath the awning do you want for customers who stand at the front rail?\n\nWrite sentence 8 of eight. Continue the account naturally. Use a direct imperative/request, preserving who is asked to do what. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nRealize the following normalized AMR structure. V is a predicate, N a concept, NE a named entity, and ADJ an adjective. X specifically means amr-unknown: an unknown answer in a question, never just an unspecified ordinary object. Its role determines what is unknown. A :polarity X node asks whether the proposition is true; it is not :polarity -. Preserve role direction, embedded events, topic/domain/purpose distinctions and repeated-variable coreference. A :name node with op1/op2/op3 belongs to ONE entity with that many name parts. Keep :mode imperative and :polite + when present. Do not convert questions or requests into past-tense assertions. Do not wrap the target in 'someone asked/said' or print graph variables.\nRequired name-part counts: [2].\nTARGET\n(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :ARG2 (x3 / NE))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "7e85798dd019b56cb72903fc6775be039b60d5b5a95ce5ac6c216a87d3b60d29"
+}

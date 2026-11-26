@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-validation-3753",
+  "ordinal": 0,
+  "request_sha256": "3a45501040c9c26fdf63d8038c45e0d8efa32a9f20c791e89becaa433f078204",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nDeutsche Bank initiated coverage on Domino's Pizza, Inc. (NYSE: DPZ) with a Buy rating. The price target for Domino's is set to $210. Domino's shares closed at $185.04 on Friday. Analysts at JP Morgan initiated coverage on Tiffany & Co. (NYSE: TIF) with a Neutral rating. The price target for Tiffany is set to $103. Tiffany shares closed at $101.34 on Friday. Jefferies initiated coverage on Delphi Technologies PLC (NYSE: DLPH) with a Buy rating. The price target for Delphi Technologies is set to $60. Delphi Technologies shares closed at $55.12 on Friday. Analysts at Summit Redstone Partners initiated coverage on Twitter Inc (NYSE: TWTR) with a Buy rating. The price target for Twitter is set to $26. Twitter shares closed at $22.23 on Friday."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T09:36:52.352522+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8adcad9d-8259-4a39-91bb-c7f4210b9a02",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 329,
+      "completion_tokens": 80,
+      "total_tokens": 409,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 329
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 4, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is grammatically fluent and each sentence is clear, but it is a repetitive sequence of four nearly identical analyst-coverage summaries with no transitions or unifying narrative, which limits coherence and makes the structure highly redundant.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3464767080000009
+}

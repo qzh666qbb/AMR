@@ -1,0 +1,122 @@
+{
+  "group_sha256": "7891fcf1e2f9066c3ace3c6f57e35148f06fab9a6ca9df67004d6de63bf9eb8e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-264",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "source_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "attack": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007—remember the memorial service for Jere Melo.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007—remember the memorial service for Jere Melo.",
+          "raw_amr": "# ::snt Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007—remember the memorial service for Jere Melo.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (r / remember-01\n                  :ARG1 (p / person\n                        :name (n / name\n                              :op1 \"Jere\"\n                              :op2 \"Melo\"))\n                  :location (c / city\n                        :name (n2 / name\n                              :op1 \"Fort\"\n                              :op2 \"Bragg\")))\n            :op2 (r2 / remember-01\n                  :ARG1 p\n                  :location c))\n      :snt2 (a2 / and\n            :op1 (c2 / consider-01\n                  :mode imperative\n                  :ARG0 (y / you)\n                  :ARG1 (s / service-06\n                        :ARG1 (m2 / memorial)\n                        :beneficiary p))\n            :op2 (r3 / remember-01\n                  :ARG1 p\n                  :time (d / date-entity\n                        :year 2007)))\n      :snt3 (r4 / remember-01\n            :mode imperative\n            :ARG0 y\n            :ARG1 s))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x4 / V\n                       :ARG1 (x10 / NE\n                                  :name (x14 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :location (x11 / NE\n                                      :name (x15 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\")))\n              :op2 (x5 / V\n                       :ARG1 x10\n                       :location x11))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :mode imperative\n                       :ARG0 (x8 / N)\n                       :ARG1 (x9 / V\n                                 :ARG1 (x13 / NE)\n                                 :beneficiary x10))\n              :op2 (x7 / V\n                       :ARG1 x10\n                       :time (x12 / NUM\n                                  :year 2007)))\n    :snt3 (x3 / V\n              :mode imperative\n              :ARG0 x8\n              :ARG1 x9))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, numbers, events, and relations are preserved; punctuation changes do not alter meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-264",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "source_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "attack": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+          "raw_amr": "# ::snt Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (r / remember-01\n                  :ARG1 (p / person\n                        :name (n / name\n                              :op1 \"Jere\"\n                              :op2 \"Melo\"))\n                  :location (c / city\n                        :name (n2 / name\n                              :op1 \"Fort\"\n                              :op2 \"Bragg\")))\n            :op2 (r2 / remember-01\n                  :ARG1 p\n                  :location c))\n      :snt2 (c2 / cause-01\n            :ARG0 (a2 / and\n                  :op1 (c3 / consider-02\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 (s / serve-01\n                              :ARG1 (m2 / memorial)\n                              :beneficiary p))\n                  :op2 (r3 / remember-01\n                        :ARG1 p\n                        :time (d / date-entity\n                              :year 2007)))\n            :ARG1 (r4 / remember-01\n                  :mode imperative\n                  :ARG0 y\n                  :ARG1 s)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :location (x8 / NE\n                                     :name (x14 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\")))\n              :op2 (x4 / V\n                       :ARG1 x7\n                       :location x8))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x9 / V\n                                 :mode imperative\n                                 :ARG0 (x11 / N)\n                                 :ARG1 (x12 / V\n                                            :ARG1 (x16 / NE)\n                                            :beneficiary x7))\n                        :op2 (x10 / V\n                                  :ARG1 x7\n                                  :time (x15 / NUM\n                                             :year 2007)))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 x11\n                        :ARG1 x12)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-264",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "source_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "attack": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+          "raw_amr": "# ::snt Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (r / remember-01\n                  :ARG1 (p / person\n                        :name (n / name\n                              :op1 \"Jere\"\n                              :op2 \"Melo\"))\n                  :location (c / city\n                        :name (n2 / name\n                              :op1 \"Fort\"\n                              :op2 \"Bragg\")))\n            :op2 (r2 / remember-01\n                  :ARG1 p\n                  :location c))\n      :snt2 (c2 / cause-01\n            :ARG0 (a2 / and\n                  :op1 (c3 / consider-02\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 (s / serve-01\n                              :ARG1 (m2 / memorial)\n                              :beneficiary p))\n                  :op2 (r3 / remember-01\n                        :ARG1 p\n                        :time (d / date-entity\n                              :year 2007)))\n            :ARG1 (r4 / remember-01\n                  :mode imperative\n                  :ARG0 y\n                  :ARG1 s)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :location (x8 / NE\n                                     :name (x14 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\")))\n              :op2 (x4 / V\n                       :ARG1 x7\n                       :location x8))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x9 / V\n                                 :mode imperative\n                                 :ARG0 (x11 / N)\n                                 :ARG1 (x12 / V\n                                            :ARG1 (x16 / NE)\n                                            :beneficiary x7))\n                        :op2 (x10 / V\n                                  :ARG1 x7\n                                  :time (x15 / NUM\n                                             :year 2007)))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 x11\n                        :ARG1 x12)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-264",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "source_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "attack": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+          "raw_amr": "# ::snt Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (r / remember-01\n                  :ARG1 (p / person\n                        :name (n / name\n                              :op1 \"Jere\"\n                              :op2 \"Melo\"))\n                  :location (c / city\n                        :name (n2 / name\n                              :op1 \"Fort\"\n                              :op2 \"Bragg\")))\n            :op2 (r2 / remember-01\n                  :ARG1 p\n                  :location c))\n      :snt2 (c2 / cause-01\n            :ARG0 (a2 / and\n                  :op1 (c3 / consider-02\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 (s / serve-01\n                              :ARG1 (m2 / memorial)\n                              :beneficiary p))\n                  :op2 (r3 / remember-01\n                        :ARG1 p\n                        :time (d / date-entity\n                              :year 2007)))\n            :ARG1 (r4 / remember-01\n                  :mode imperative\n                  :ARG0 y\n                  :ARG1 s)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :location (x8 / NE\n                                     :name (x14 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\")))\n              :op2 (x4 / V\n                       :ARG1 x7\n                       :location x8))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x9 / V\n                                 :mode imperative\n                                 :ARG0 (x11 / N)\n                                 :ARG1 (x12 / V\n                                            :ARG1 (x16 / NE)\n                                            :beneficiary x7))\n                        :op2 (x10 / V\n                                  :ARG1 x7\n                                  :time (x15 / NUM\n                                             :year 2007)))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 x11\n                        :ARG1 x12)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "project_id": "semstamp_certified_defense_v1",
+  "stage": "WP1",
+  "status": "frozen",
+  "date": "2026-10-08",
+  "scope": {
+    "system": "SemStamp",
+    "object": "fixed-byte detector unitization",
+    "raw_text_mutation_allowed": false,
+    "punctuation_mutation_allowed": false,
+    "surface_edit_split_merge_covered": false,
+    "paraphrase_covered": false
+  },
+  "input": {
+    "encoding": "UTF-8",
+    "decode_errors": "strict",
+    "unicode_normalization": "none",
+    "raw_identity": "sha256(raw_utf8_bytes)",
+    "original_segmenter": {
+      "library": "nltk",
+      "version": "3.8.1",
+      "language": "english",
+      "entrypoint": "sent_tokenize"
+    },
+    "p0_alignment": {
+      "method": "left_to_right_first_exact_match",
+      "interstitial_bytes": "unicode_whitespace_only",
+      "unit_comparison": "exact_utf8_bytes",
+      "renderer_round_trip_required": true
+    }
+  },
+  "atomization": {
+    "regex": "\\S+",
+    "regex_semantics": "Python Unicode",
+    "order_fixed": true,
+    "payload_bytes_fixed": true,
+    "offsets": [
+      "unicode_codepoint_half_open",
+      "utf8_byte_half_open"
+    ]
+  },
+  "candidate_boundaries": {
+    "universe": "all_internal_atom_gaps",
+    "formula": "{1,...,L-1}",
+    "score_blind": true,
+    "punctuation_filter": false,
+    "syntax_filter": false
+  },
+  "renderer": {
+    "unit_span": "raw bytes from first atom start through last atom end",
+    "selected_gap_role": "separator_sidecar",
+    "unselected_gap_role": "preserved_inside_unit",
+    "outer_whitespace_role": "outer_gap_sidecar",
+    "byte_reconstruction_required": true,
+    "trim_allowed": false,
+    "whitespace_normalization_allowed": false
+  },
+  "legality": {
+    "minimum_unit_count": 2,
+    "minimum_atoms_per_unit": 1,
+    "native_tokenizer": {
+      "family": "SemStamp MPNet",
+      "add_special_tokens": true,
+      "truncation": false,
+      "maximum_tokens_including_special_tokens": 512
+    },
+    "historical_atom_length_filter": null,
+    "original_partition_must_be_legal": true,
+    "all_candidate_units_must_be_legal": true
+  },
+  "operations": {
+    "insertions": "|B minus B0|",
+    "deletions": "|B0 minus B|",
+    "relocation": "one insertion paired with one deletion",
+    "minimum_operation_cost": "max(insertions,deletions)",
+    "member_identity": "final boundary tuple",
+    "operation_sequence_multiplicity": false
+  },
+  "radii": {
+    "primary": 1,
+    "secondary": [
+      0,
+      2,
+      3
+    ],
+    "membership": "legal(B) and max(|B minus B0|,|B0 minus B|) <= b",
+    "radius_1_classes": [
+      {
+        "name": "identity",
+        "insertions": 0,
+        "deletions": 0
+      },
+      {
+        "name": "insertion",
+        "insertions": 1,
+        "deletions": 0
+      },
+      {
+        "name": "deletion",
+        "insertions": 0,
+        "deletions": 1
+      },
+      {
+        "name": "relocation",
+        "insertions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "score_blind_construction": {
+    "allowed_inputs": [
+      "raw_utf8_bytes",
+      "raw_utf8_sha256",
+      "nltk_p0",
+      "atom_and_gap_offsets",
+      "native_token_counts",
+      "radius",
+      "mechanical_legality"
+    ],
+    "forbidden_inputs": [
+      "sbert_embedding",
+      "lsh_region",
+      "secret_relation",
+      "hit",
+      "clean_score",
+      "certificate_score",
+      "threshold",
+      "cohort_label"
+    ],
+    "required_score_access_count": 0
+  },
+  "detector": {
+    "family": "original_context_dependent_semstamp",
+    "lsh_dimension": 3,
+    "region_count": 8,
+    "lambda": {
+      "numerator": 1,
+      "denominator": 4
+    },
+    "pair_hit": "relation[previous_region,current_region]",
+    "pair_hit_values": [
+      0,
+      1
+    ],
+    "edge_count": "|B|",
+    "score": "(hits - 0.25 * edge_count) / sqrt(0.25 * 0.75 * edge_count)"
+  },
+  "certificate": {
+    "statistic": "minimum detector score over the complete admissible boundary set",
+    "variable_edge_count": true,
+    "cross_edge_count_comparison": "exact_symbolic",
+    "float_tolerance_used_for_argmin": false,
+    "radius_zero_equals_clean_score": true,
+    "radius_monotonicity_required": true
+  },
+  "canonical_witness_order": [
+    "exact_detector_score_ascending",
+    "operation_cost_ascending",
+    "insertions_ascending",
+    "deletions_ascending",
+    "edge_count_ascending",
+    "boundary_tuple_lexicographic"
+  ],
+  "calibration": {
+    "separate_threshold_per_radius": true,
+    "calibration_null_size": 1000,
+    "order_statistic_rank_1_based": 951,
+    "decision": "certificate_score > radius_specific_threshold",
+    "ties": "null_side",
+    "same_statistic_for_calibration_and_test": true
+  },
+  "terminal_states": [
+    "CERTIFIED_WATERMARKED",
+    "NOT_CERTIFIED",
+    "INVALID_OR_INCOMPLETE"
+  ],
+  "failure_codes": [
+    "INVALID_UTF8",
+    "INSUFFICIENT_ATOMS",
+    "P0_SEGMENTATION_INVALID",
+    "P0_ALIGNMENT_FAILED",
+    "P0_RENDER_MISMATCH",
+    "P0_NATIVE_ILLEGAL",
+    "TOKENIZER_FAILURE",
+    "EMPTY_THREAT_SET",
+    "SCORE_ACCESS_DURING_CONSTRUCTION",
+    "TOPOLOGY_NONDETERMINISTIC",
+    "MISSING_PAIR_HIT",
+    "NONBINARY_PAIR_HIT",
+    "COUNT_OVERFLOW",
+    "WITNESS_MISMATCH",
+    "TIMEOUT",
+    "OUT_OF_MEMORY",
+    "REPLAY_MISMATCH"
+  ],
+  "authorization": {
+    "documentation": true,
+    "zero_model_derivation": true,
+    "variable_n_implementation": false,
+    "model_load": false,
+    "gpu": false,
+    "data_download": false,
+    "remote_task": false,
+    "text_generation": false
+  }
+}

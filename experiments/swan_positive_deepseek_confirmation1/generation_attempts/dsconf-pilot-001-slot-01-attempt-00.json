@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-001",
+  "slot": 1,
+  "attempt": 0,
+  "call_id": "dsconf-pilot-001-slot-01-attempt-00",
+  "template_index": 2,
+  "template": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / X))",
+  "template_sha256": "608061f2eef608cadc1839da2d015758c647c83a2b34b211c8ef74a1aa416788",
+  "user_prompt_sha256": "48baa48c3e3b4a7cf3701dc5005af09dc4b55ef9258125eae68363826811429b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "ab4aa6afdaf2c373a255385ca464ff04dbcd94808a9887cabf3f45deb40e3884",
+  "candidate": "CBS won a third consecutive night this week with a lineup that featured repeats, which is surprising for the network.",
+  "candidate_sha256": "115b0e3433438711c057157491ac039f55dede24ccbb6c27a2bc964e59a5334a",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 23,
+    "total_tokens": 463,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 184
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "565b21d3-733c-4925-b389-221dca5d97de",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(w / win-01\n      :ARG0 (n / network\n            :name (n2 / name\n                  :op1 \"CBS\"))\n      :time (d / date-entity\n            :dayperiod (n3 / night)\n            :ord (o / ordinal-entity\n                  :value 3\n                  :range (t / temporal-quantity\n                        :quant 1\n                        :unit (w2 / week))))\n      :manner (l / lineup\n            :ARG2-of (f / feature-01\n                  :ARG1 (t2 / thing\n                        :ARG1-of (r / repeat-01)))\n            :ARG0-of (s / surprise-01\n                  :ARG1 n))\n      :time w2)",
+  "raw_amr_sha256": "eec5b1b5970f1e31737c9656e7a5d9c10969fc42e607f12fcb939b3f9c233889",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :time (x4 / NUM\n              :dayperiod (x6 / N)\n              :ord (x7 / ADJ\n                       :value 3\n                       :range (x8 / NUM\n                                  :quant 1\n                                  :unit (x3 / N))))\n    :manner (x2 / NE\n                :ARG2-of (f / V\n                            :ARG1 (t2 / N\n                                      :ARG1-of (r / V)))\n                :ARG0-of (s / V\n                            :ARG1 x1))\n    :time x3)",
+  "candidate_template_amr_sha256": "201ad193a3316494e0cd71d40abf16ceeeebe62883000a41a5492f4246d28a1a",
+  "score_seed": 2828821141,
+  "threshold": 0.75,
+  "score": 0.27352883422745067,
+  "accepted": false
+}

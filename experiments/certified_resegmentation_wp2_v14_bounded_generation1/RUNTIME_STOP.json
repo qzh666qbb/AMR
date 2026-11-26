@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "stage": "WP2-v14-G1-runtime-stop-evidence",
+  "status": "stop",
+  "reason": "v13_committed_prefix_mismatch",
+  "captured_at_utc": "2026-09-27T17:07:13.292616+00:00",
+  "contains_raw_text": false,
+  "supervisor": {
+    "program": "wp2-v14-semstamp-bounded-generation",
+    "state": "EXITED",
+    "restart_authorized": false
+  },
+  "counts": {
+    "attempt_count": 3,
+    "eligible_count": 2,
+    "failure_count": 1,
+    "target_eligible": 1000,
+    "max_attempts": 1600
+  },
+  "prefix_replay": {
+    "expected": 372,
+    "checked": 3,
+    "strict_matches": 2,
+    "first_mismatch_attempt": 2,
+    "mismatch_expected_sha256": "7f66a93f2afc4c3820c8cf59d22914412f904adb9966d8c53e46d5b8462ae03c",
+    "mismatch_actual_sha256": "c9b06f856a27c08a031e3058874c4ef2d3ef251c55ce0fb78aa4d936f73c38f4"
+  },
+  "bounded_sampling": {
+    "patch_id": "semstamp-max-trials-control-flow-v1",
+    "total_trials": 443,
+    "fallback_acceptances": 2,
+    "mismatch_attempt": {
+      "attempt_index": 2,
+      "total_trials": 218,
+      "accepted_segments": 10,
+      "max_trials_reached_segments": 1,
+      "fallback_acceptances": 1,
+      "max_current_trials_observed": 100
+    }
+  },
+  "artifacts": {
+    "heartbeat": {
+      "relative_path": "experiments/certified_resegmentation_wp2_v14_bounded_generation1/heartbeat.json",
+      "sha256": "d3daf9939e1c07c993207f4254b16a2488f35bf8dcfb0f091164af0e7292dd69",
+      "bytes": 686
+    },
+    "g1_result": {
+      "relative_path": "experiments/certified_resegmentation_wp2_v14_bounded_generation1/G1_RESULT.json",
+      "sha256": "12f19815fd72c8b2a2b402d4e65928419f621739a7241d1b200fd55ccbd19a4c",
+      "bytes": 11273
+    },
+    "positive_identities": {
+      "relative_path": "experiments/certified_resegmentation_wp2_v14_bounded_generation1/POSITIVE_IDENTITIES.jsonl",
+      "sha256": "d482a4ebd0169a726ac91769e489c31f67cabb65855f568d1509df82c7f6f8b4",
+      "bytes": 611,
+      "rows": 2
+    },
+    "sealed_checkpoint": {
+      "relative_path": "experiments/certified_resegmentation_wp2_v14_bounded_generation1/sealed/generation_checkpoint.json",
+      "sha256": "320edbd49cd80b84c3181d5adebbb06ce2fab4c5c68ec325515f933b2b935961",
+      "bytes": 15176,
+      "mode": "0600",
+      "contains_raw_text": true,
+      "content_parsed_for_stop_evidence": false,
+      "public_copy_allowed": false
+    }
+  },
+  "execution_attestation": {
+    "detector_imports": 0,
+    "detector_model_loads": 0,
+    "detector_score_reads": 0,
+    "detector_scores_computed": 0,
+    "resegmentation_calls": 0,
+    "certificate_calls": 0,
+    "v13_sealed_checkpoint_content_parsed": false,
+    "v14_sealed_checkpoint_content_parsed_for_stop_evidence": false
+  },
+  "decision": {
+    "v14_G1": "stop_and_seal",
+    "v14_H0": "not_authorized",
+    "B0": "stop",
+    "B1": "stop",
+    "next_action": "freeze_independent_v15_causal_prefix_protocol"
+  }
+}

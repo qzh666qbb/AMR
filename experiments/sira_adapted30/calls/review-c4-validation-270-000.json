@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-270",
+  "ordinal": 0,
+  "request_sha256": "edb5bdfa5a0753b1a773293961879107d6305c9366c970222b570635b9db5442",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSeymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.\n\nCANDIDATE 0:\nThe FW Post, specifically the VFW Post, is set to host a special event. This special event is dedicated to the VFW Post. The FW Post will be the focus of this occasion.\n\nCANDIDATE 1:\nThe Seymour VFW Post holds significance. It carries importance. Organize a dedicated gathering. Arrange a unique occasion focused on the Seymour VFW Post, intended for the VFW.\n\nCANDIDATE 2:\nThe Seymour VFW Post is meaningful and deserves recognition. It is important to plan a devoted event. Set up a distinctive occasion centered on the Seymour VFW Post, meant for the VFW.\n\nCANDIDATE 3:\nThe Seymour VFW Post deserves recognition and holds a meaningful place. It matters greatly. Put together a committed assembly. Plan a distinct occasion centered on the Seymour VFW Post, meant for the VFW."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:06:54.935189+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "77e39c70-0eb9-4fa7-81d9-53d50480e7e7",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 291,
+      "completion_tokens": 293,
+      "total_tokens": 584,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 291
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the entity name from 'Seymour VFW Post' to 'FW Post' and omits 'Seymour'; also shifts from imperative 'Hold a special event' to declarative 'is set to host,' altering modality/event framing.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves the entity 'Seymour VFW Post,' the repeated meaning/significance statements, the imperative to hold/arrange a special event, and the intended beneficiary 'the VFW.'\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core entities, event, and beneficiary, but adds interpretive wording such as 'deserves recognition' and 'important to plan,' slightly expanding meaning without changing key facts.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the entity, significance, event, and beneficiary, but adds 'deserves recognition' and uses 'committed assembly,' which slightly shifts tone and wording while keeping the main relations intact.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.083861167000009
+}

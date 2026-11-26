@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Zero-cost WP1b correctness and CPU-complexity preflight for exact fixed-count adjacent-pair resegmentation certificates.",
+  "decision": {
+    "adjacent_pairwise_exact_edge_state_dp": "pass",
+    "synthetic_cpu_performance_gate": "pass",
+    "overall_certified_resegmentation_project": "conditional_go",
+    "wp2_authorized": false,
+    "real_detector_execution_authorized": false,
+    "model_or_dataset_download_authorized": false
+  },
+  "frozen_scope": {
+    "tokens": "caller-supplied immutable token sequence",
+    "unit_count": "fixed_to_original",
+    "boundary_radius": "number_of_one_for_one_relocated_internal_boundaries",
+    "legal_boundaries": "fixed_before_scores",
+    "unit_length_bounds": true,
+    "detector_class": "deterministic_first_order_adjacent_span_pair_scores",
+    "first_unit_scored": false,
+    "aggregation": "fixed_bias_plus_pair_sum_divided_by_fixed_positive_normalization",
+    "decision_rule": "strictly_greater_than_fixed_threshold"
+  },
+  "excluded_scope": [
+    "variable unit count",
+    "boundary insertion or deletion",
+    "surface punctuation rendering",
+    "tokenizer or sentence segmenter equivalence",
+    "second-order or global detector dependence",
+    "real SemStamp, k-SemStamp, SimMark, or SWAN scores",
+    "real watermark positive or human null data",
+    "clean-positive detection rate",
+    "certificate non-vacuity on real positives",
+    "document-level FPR calibration"
+  ],
+  "verification": {
+    "additive_unit_test_command": "cd scripts && python3 test_certified_resegmentation.py -q",
+    "additive_unit_tests_run": 12,
+    "additive_unit_tests_status": "pass",
+    "pairwise_unit_test_command": "cd scripts && python3 test_certified_resegmentation_pairwise.py -q",
+    "pairwise_unit_tests_run": 13,
+    "pairwise_unit_tests_status": "pass",
+    "audit_command": "cd scripts && python3 audit_certified_resegmentation_pairwise.py",
+    "audit_status": "pass",
+    "systematic_dp_oracle_comparisons": 5669,
+    "systematic_oracle_threat_members": 31038,
+    "random_dp_oracle_comparisons": 2000,
+    "random_oracle_threat_members": 8456,
+    "pairwise_to_additive_degeneracy_comparisons": 1000,
+    "synthetic_token_counts": [
+      100,
+      200,
+      300
+    ],
+    "largest_synthetic_threat_set": 14606509,
+    "largest_synthetic_configuration": {
+      "token_count": 300,
+      "unit_count": 15,
+      "max_unit_words": 35,
+      "max_boundary_moves": 3,
+      "precomputed_pair_scores": 250821,
+      "reachable_states": 39977,
+      "transitions_evaluated": 449337,
+      "peak_layer_states": 3496
+    },
+    "performance_gate": {
+      "token_count": 300,
+      "per_run_limit_seconds": 10.0,
+      "maximum_observed_seconds": 0.8054416660000001,
+      "passed": true
+    },
+    "py_compile": "pass",
+    "json_invariant_check": "pass"
+  },
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "watermark_detector_calls": 0,
+    "llm_judge_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_downloads": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0
+  },
+  "local_environment": {
+    "os": "macos",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.9.6"
+  },
+  "reference_revisions": {
+    "SemStamp": "97db73d11fd80f376a02b0a604d500627622f7e6",
+    "semstamp-data": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+    "SimMark": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+    "third_party/SwordStamp": "b7925dc76d56403ee94f80c9b7737c6d10306088"
+  },
+  "reference_artifacts": {
+    "experiments/certified_resegmentation_interface_audit1/INTERFACE_AUDIT.md": "5d6f2171494dd10b6abb10a01fafc99d7d1d082e92803aac78483effc41abc15",
+    "experiments/certified_resegmentation_interface_audit1/evidence_manifest.json": "3efb57875a41fe1d136797e99cfe60bda1bffb93124312629018f520da0b2788",
+    "experiments/certified_resegmentation_preflight1/PROTOCOL.md": "eefe9b72f1d571c092a432e156d9cbe212eda7ecd3513bd938089d5ad88124f7",
+    "experiments/certified_resegmentation_preflight1/CONCLUSION.md": "938c4136173c08f4457b715c314206567b1c16c37c0b2b98732621355faedf1d"
+  },
+  "output_artifacts": {
+    "scripts/certified_resegmentation.py": "770cbf45e6e200fe3ee6d10de39a534dfb71900955e951cd9be9c1c288c3fef0",
+    "scripts/test_certified_resegmentation.py": "fd9b9ab5ce72c1dd5626704d9d25410b7708c375925515f50b54600e2c79c7c0",
+    "scripts/test_certified_resegmentation_pairwise.py": "c9e4f1a61db6137559b60720dcf0d08bf0454dd8d31729f74659395c8a63383f",
+    "scripts/audit_certified_resegmentation_pairwise.py": "2001d07cd57e479eab57f621a4aa7b64b468e2cc2b572cf5131b48d73c3cef74",
+    "experiments/certified_resegmentation_pairwise_preflight1/PROTOCOL.md": "a25fd30871bada5b621c8572d18449afa28c9d6d3bab94c596074e3a2dccfd2b",
+    "experiments/certified_resegmentation_pairwise_preflight1/CONCLUSION.md": "35bb0181e52f184c0342c0d6532ae93c64dac8fe7b6266617f4930fac6c1997d",
+    "experiments/certified_resegmentation_pairwise_preflight1/audit_results.json": "a584f089f32b8032ef28ddd6b9a38ae0cb474ce52e1657961d0e39083d056862",
+    "\u4efb\u52a1\u6e05\u5355.md": "914b884beee77d5b608ae5f0fe49f601759e35f591d9c10afd3dbc1c6c06c9c2"
+  }
+}

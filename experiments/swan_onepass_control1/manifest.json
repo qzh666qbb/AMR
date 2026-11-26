@@ -1,0 +1,37 @@
+{
+  "kind": "two_call_unwatermarked_sanity_probe",
+  "prompt_id": "c4-validation-284",
+  "reused_development_prompt": true,
+  "api_cap": 2,
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one coherent paragraph of 100 to 160 words continuing the opening below. This is a fictional news-style writing exercise, so you may invent plausible details. Each sentence must add distinct information; do not restate the opening or previous sentences. Do not include a title, list, commentary, or the opening itself. Output only the paragraph.\n\nOPENING:\nWEST DES MOINES, Iowa -- A family-run business in West Des Moines is celebrating a big anniversary Saturday."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 320,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "review_prompt": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n",
+  "model_returned": "deepseek-flash",
+  "dependencies": {
+    "scripts/probe_swan_onepass_control.py": "a1f83cc5256ab3e2b55093d643a3bcf8269d35a57e824f77965c7825f8b03846",
+    "experiments/swan_generator_comparison1/manifest.json": "ccac30f2eb90df32468ff4d3c7b1e6b1b90c960cd64899f9629b4696e2609515",
+    "experiments/swan_generator_comparison1/runtime.json": "52b0df8cf7abea3be23e125d9d6ec47a9cc4becdc74b1df3e9f1a7292555e6dc",
+    "scripts/run_confirmation_experiment.py": "5e86478ad02f62d404e17e5b4631f580642bde79391b7028dc41c0b0741d5f33",
+    "scripts/run_swan_sentence_growth.py": "3d7713353a65425fa35266da185ac0eae815d0d2744e22226a1f2b0e96ac0a0c"
+  },
+  "limits": [
+    "No watermark generation, detection, ASR or FPR measurement",
+    "Not an independent test: same already-inspected developmental opening",
+    "One-shot output budget and explicit fictional/nonrepetition instruction differ from the sequential comparison",
+    "May invent details; output is fictional, not a factual summary of the source article",
+    "Cannot isolate generation granularity as a cause of any quality difference"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "group_sha256": "70f88eb5d5c659136cc2405ee87fc510ec088b5415f55b6a8fb5569fd0ecc29a",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "A special event concerning Seymour VFW Post is to be held for the VFW; that Seymour VFW Post carries significance is a fact, and this significance of Seymour VFW Post is a fact.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A special event concerning Seymour VFW Post is to be held for the VFW; that Seymour VFW Post carries significance is a fact, and this significance of Seymour VFW Post is a fact.",
+          "raw_amr": "# ::snt A special event concerning Seymour VFW Post is to be held for the VFW; that Seymour VFW Post carries significance is a fact, and this significance of Seymour VFW Post is a fact.\n(a / and\n      :op1 (h / hold-04\n            :ARG1 (e / event\n                  :ARG1-of (s / special-02)\n                  :topic (o / organization\n                        :name (n / name\n                              :op1 \"Seymour\"\n                              :op2 \"VFW\"\n                              :op3 \"Post\")))\n            :beneficiary o)\n      :op2 (f / fact\n            :domain (c / carry-01\n                  :ARG0 o\n                  :ARG1 (s2 / significant-02\n                        :ARG1 o)))\n      :op3 (f2 / fact\n            :domain s2))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x4 / N\n                       :ARG1-of (s / ADJ)\n                       :topic (x5 / NE\n                                  :name (x8 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"\n                                            :op3 \"NE\")))\n             :beneficiary x5)\n    :op2 (x2 / N\n             :domain (x6 / V\n                         :ARG0 x5\n                         :ARG1 (x7 / ADJ\n                                   :ARG1 x5)))\n    :op3 (x3 / N\n             :domain x7))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning that Seymour VFW Post is significant and that a special event about it is to be held for the VFW. It merges the repeated significance statements into one assertion, but no entity, number, polarity, modality, attribution, event, or relation is changed."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Regarding Seymour VFW Post, significance is possessed by it. That Seymour VFW Post carries meaning is a fact. A special event is to be held. By the VFW, a special event concerning Seymour VFW Post is to be held.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding Seymour VFW Post, significance is possessed by it.",
+          "raw_amr": "# ::snt Regarding Seymour VFW Post, significance is possessed by it.\n(p / possess-01\n      :ARG0 (n / newspaper\n            :name (n2 / name\n                  :op1 \"Seymour\"\n                  :op2 \"VFW\"\n                  :op3 \"Post\"))\n      :ARG1 (t / thing\n            :ARG1-of (s / significant-02))\n      :topic n)",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (s / ADJ))\n    :topic x1)"
+        },
+        {
+          "text": "That Seymour VFW Post carries meaning is a fact.",
+          "raw_amr": "# ::snt That Seymour VFW Post carries meaning is a fact.\n(f / fact\n      :domain (c / carry-01\n            :ARG0 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG1 (m / mean-01)))",
+          "amr": "(x0 / N\n    :domain (x1 / V\n                :ARG0 (x2 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"\n                                    :op3 \"NE\"))\n                :ARG1 (x3 / V)))"
+        },
+        {
+          "text": "A special event is to be held.",
+          "raw_amr": "# ::snt A special event is to be held.\n(h / hold-04\n      :ARG1 (e / event\n            :ARG1-of (s / special-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "By the VFW, a special event concerning Seymour VFW Post is to be held.",
+          "raw_amr": "# ::snt By the VFW, a special event concerning Seymour VFW Post is to be held.\n(h / hold-04\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"VFW\"))\n      :ARG1 (e / event\n            :ARG1-of (s / special-02)\n            :topic (p / post\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (s / ADJ)\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"\n                                   :op3 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves all source propositions: Seymour VFW Post has significance, this is stated twice, and a special event about Seymour VFW Post is to be held for the VFW. Only stylistic/voice changes occur."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "A special event concerning Seymour VFW Post is to be held for the VFW. That Seymour VFW Post carries significance is a fact. That Seymour VFW Post carries significance is a fact.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A special event concerning Seymour VFW Post is to be held for the VFW.",
+          "raw_amr": "# ::snt A special event concerning Seymour VFW Post is to be held for the VFW.\n(h / hold-04\n      :ARG1 (e / event\n            :ARG1-of (s / special-02)\n            :topic (o / organization\n                  :name (n / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\")))\n      :beneficiary o)",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / ADJ)\n              :topic (x2 / NE\n                         :name (x3 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"\n                                   :op3 \"NE\")))\n    :beneficiary x2)"
+        },
+        {
+          "text": "That Seymour VFW Post carries significance is a fact.",
+          "raw_amr": "# ::snt That Seymour VFW Post carries significance is a fact.\n(f / fact\n      :domain (c / carry-01\n            :ARG0 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG1 (s / significant-02)))",
+          "amr": "(x0 / N\n    :domain (x1 / V\n                :ARG0 (x2 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"\n                                    :op3 \"NE\"))\n                :ARG1 (x3 / ADJ)))"
+        },
+        {
+          "text": "That Seymour VFW Post carries significance is a fact.",
+          "raw_amr": "# ::snt That Seymour VFW Post carries significance is a fact.\n(f / fact\n      :domain (c / carry-01\n            :ARG0 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG1 (s / significant-02)))",
+          "amr": "(x0 / N\n    :domain (x1 / V\n                :ARG0 (x2 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"\n                                    :op3 \"NE\"))\n                :ARG1 (x3 / ADJ)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the event and the repeated significance claim, but omits one of the two source repetitions of 'Seymour VFW Post means something' by reducing three significance-related statements to two. No entity, number, polarity, modality, attribution, event, or relation is changed."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Something meaningful is represented by Seymour VFW Post. Something meaningful is represented by Seymour VFW Post. A special event is to be held. A special event about Seymour VFW Post is to be held for the VFW.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Something meaningful is represented by Seymour VFW Post.",
+          "raw_amr": "# ::snt Something meaningful is represented by Seymour VFW Post.\n(r / represent-01\n      :ARG0 (n / newspaper\n            :name (n2 / name\n                  :op1 \"Seymour\"\n                  :op2 \"VFW\"\n                  :op3 \"Post\"))\n      :ARG1 (s / something\n            :ARG0-of (m / meaningful-05)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0-of (m / ADJ)))"
+        },
+        {
+          "text": "Something meaningful is represented by Seymour VFW Post.",
+          "raw_amr": "# ::snt Something meaningful is represented by Seymour VFW Post.\n(r / represent-01\n      :ARG0 (n / newspaper\n            :name (n2 / name\n                  :op1 \"Seymour\"\n                  :op2 \"VFW\"\n                  :op3 \"Post\"))\n      :ARG1 (s / something\n            :ARG0-of (m / meaningful-05)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0-of (m / ADJ)))"
+        },
+        {
+          "text": "A special event is to be held.",
+          "raw_amr": "# ::snt A special event is to be held.\n(h / hold-04\n      :ARG1 (e / event\n            :ARG1-of (s / special-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "A special event about Seymour VFW Post is to be held for the VFW.",
+          "raw_amr": "# ::snt A special event about Seymour VFW Post is to be held for the VFW.\n(h / hold-04\n      :ARG1 (e / event\n            :ARG1-of (s / special-02)\n            :topic (o / organization\n                  :name (n / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\")))\n      :beneficiary o)",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / ADJ)\n              :topic (x2 / NE\n                         :name (x3 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"\n                                   :op3 \"NE\")))\n    :beneficiary x2)"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": false,
+        "reason": "Preserves the event and the general idea of significance, but changes 'Seymour VFW Post means something' into 'Something meaningful is represented by Seymour VFW Post,' which shifts the relation from the post itself carrying meaning to the post representing something meaningful. This is a meaning shift, though not clearly a major error under the specified categories."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

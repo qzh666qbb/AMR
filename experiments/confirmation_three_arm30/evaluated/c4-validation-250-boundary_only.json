@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "45255a9f7657eb753aca924f1a84d8126c0de7d5dc9a8bcb2eb73e2556d5b713",
+  "prompt_id": "c4-validation-250",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+          "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, events, relations, and the final warning with only punctuation and conjunction changes; no semantic content is altered."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+            "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))",
+            "bank_scores": [
+              0.16314422473241336,
+              0.27272727272727276,
+              0.14634146341463414,
+              0.07692307692307693,
+              0.18330942413645154,
+              0.24384692187730436,
+              0.07692307692307693,
+              0.17283950617283952,
+              0.16314422473241336,
+              0.18823529411764706,
+              0.1401835275415685,
+              0.25287356321839083,
+              0.11664154687753772,
+              0.17073170731707316,
+              0.10126582278481013,
+              0.2696629213483146,
+              0.26666666666666666,
+              0.09999999999999999,
+              0.075,
+              0.16115466101616438,
+              0.28888888888888886,
+              0.07692307692307693,
+              0.18823529411764706,
+              0.0759493670886076,
+              0.14814814814814814,
+              0.14814814814814814,
+              0.16115466101616438,
+              0.12658227848101267,
+              0.13676441711372533,
+              0.18330942413645154,
+              0.11664154687753772,
+              0.18554490491860337,
+              0.09249592568365998,
+              0.18554490491860337,
+              0.1573176452776843,
+              0.23571869114806088,
+              0.18112716908720808,
+              0.23255813953488372,
+              0.09999999999999999,
+              0.16314422473241336,
+              0.12658227848101267,
+              0.16867469879518074,
+              0.1904761904761905,
+              0.35789473684210527,
+              0.14457831325301204,
+              0.28888888888888886,
+              0.125,
+              0.19512195121951217,
+              0.18823529411764706,
+              0.26380320685597136
+            ],
+            "score": 0.35789473684210527
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+          "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite is identical in meaning to the source, preserving all entities, events, relations, and the warning without any semantic change."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+            "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))",
+            "bank_scores": [
+              0.16314422473241336,
+              0.27272727272727276,
+              0.14634146341463414,
+              0.07692307692307693,
+              0.18330942413645154,
+              0.24384692187730436,
+              0.07692307692307693,
+              0.17283950617283952,
+              0.16314422473241336,
+              0.18823529411764706,
+              0.1401835275415685,
+              0.25287356321839083,
+              0.11664154687753772,
+              0.17073170731707316,
+              0.10126582278481013,
+              0.2696629213483146,
+              0.26666666666666666,
+              0.09999999999999999,
+              0.075,
+              0.16115466101616438,
+              0.28888888888888886,
+              0.07692307692307693,
+              0.18823529411764706,
+              0.0759493670886076,
+              0.14814814814814814,
+              0.14814814814814814,
+              0.16115466101616438,
+              0.12658227848101267,
+              0.13676441711372533,
+              0.15921303859428287,
+              0.11664154687753772,
+              0.18554490491860337,
+              0.09249592568365998,
+              0.18554490491860337,
+              0.1573176452776843,
+              0.2579409133702831,
+              0.18112716908720808,
+              0.23255813953488372,
+              0.09999999999999999,
+              0.16314422473241336,
+              0.12658227848101267,
+              0.16867469879518074,
+              0.1904761904761905,
+              0.35789473684210527,
+              0.14457831325301204,
+              0.28888888888888886,
+              0.125,
+              0.17073170731707316,
+              0.18823529411764706,
+              0.26380320685597136
+            ],
+            "score": 0.35789473684210527
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+          "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite is identical in meaning to the source, preserving all entities, events, relations, and the warning without any semantic change."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+            "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))",
+            "bank_scores": [
+              0.16314422473241336,
+              0.27272727272727276,
+              0.14634146341463414,
+              0.07692307692307693,
+              0.18330942413645154,
+              0.24384692187730436,
+              0.09249592568365998,
+              0.17283950617283952,
+              0.16314422473241336,
+              0.18823529411764706,
+              0.1401835275415685,
+              0.22988505747126434,
+              0.11664154687753772,
+              0.17073170731707316,
+              0.10126582278481013,
+              0.2696629213483146,
+              0.26666666666666666,
+              0.09999999999999999,
+              0.075,
+              0.16115466101616438,
+              0.28888888888888886,
+              0.07692307692307693,
+              0.18823529411764706,
+              0.0759493670886076,
+              0.14814814814814814,
+              0.14814814814814814,
+              0.16115466101616438,
+              0.12658227848101267,
+              0.13676441711372533,
+              0.18330942413645154,
+              0.11664154687753772,
+              0.18554490491860337,
+              0.09249592568365998,
+              0.18554490491860337,
+              0.1573176452776843,
+              0.2579409133702831,
+              0.18112716908720808,
+              0.23255813953488372,
+              0.09999999999999999,
+              0.16314422473241336,
+              0.12658227848101267,
+              0.16867469879518074,
+              0.1904761904761905,
+              0.35789473684210527,
+              0.14457831325301204,
+              0.28888888888888886,
+              0.125,
+              0.17073170731707316,
+              0.18823529411764706,
+              0.26380320685597136
+            ],
+            "score": 0.35789473684210527
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+          "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite is identical in meaning to the source, preserving all entities, events, relations, and the warning without any semantic change."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+            "raw_amr": "# ::snt Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (h / have-part-91\n                  :ARG1 (p / publication\n                        :name (n / name\n                              :op1 \"Facebook\"))\n                  :ARG2 (p2 / person\n                        :ARG0-of (u / use-01\n                              :ARG1 p)\n                        :ARG1-of (h2 / have-degree-91\n                              :ARG2 (o / old)\n                              :ARG3 (e / enough)\n                              :ARG6 (r / remember-01\n                                    :ARG0 p2\n                                    :ARG1 (w / watch-01\n                                          :ARG0 p2\n                                          :ARG1 (d / die-01\n                                                :ARG1 (o2 / oxen\n                                                      :poss p2)\n                                                :time (f / ford-01\n                                                      :ARG0 p2\n                                                      :ARG1 (r2 / river))))))))\n            :op2 (p3 / publication\n                  :name (n2 / name\n                        :op1 \"Facebook\")\n                  :domain p))\n      :snt2 (c / cause-01\n            :ARG0 (a2 / and\n                  :op1 (v / visit-01\n                        :ARG0 (p4 / person\n                              :name (n3 / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Johnson\"))\n                        :ARG1 (m2 / museum))\n                  :op2 (v2 / visit-01\n                        :ARG0 (s / someone)\n                        :ARG1 (m3 / museum\n                              :ARG1-of (n4 / name-01\n                                    :ARG2 p4))))\n            :ARG1 (c2 / care-04\n                  :mode imperative\n                  :ARG0 (y / you))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG2 (x8 / N\n                                 :ARG0-of (u / V\n                                             :ARG1 x7)\n                                 :ARG1-of (h2 / N\n                                              :ARG2 (o / ADJ)\n                                              :ARG3 (e / N)\n                                              :ARG6 (r / V\n                                                       :ARG0 x8\n                                                       :ARG1 (w / V\n                                                                :ARG0 x8\n                                                                :ARG1 (d / V\n                                                                         :ARG1 (o2 / NE\n                                                                                   :poss x8)\n                                                                         :time (f / NE\n                                                                                  :ARG0 x8\n                                                                                  :ARG1 (r2 / N))))))))\n              :op2 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")\n                       :domain x7))\n    :snt2 (x2 / V\n              :ARG0 (x5 / N\n                        :op1 (x10 / V\n                                  :ARG0 (x14 / NE\n                                             :name (x18 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\"))\n                                  :ARG1 (x15 / NE))\n                        :op2 (x11 / V\n                                  :ARG0 (x16 / N)\n                                  :ARG1 (x17 / NE\n                                             :ARG1-of (n4 / V\n                                                          :ARG2 x14))))\n              :ARG1 (x6 / V\n                        :mode imperative\n                        :ARG0 (x12 / N))))",
+            "bank_scores": [
+              0.16314422473241336,
+              0.27272727272727276,
+              0.14634146341463414,
+              0.07692307692307693,
+              0.18330942413645154,
+              0.24384692187730436,
+              0.09249592568365998,
+              0.17283950617283952,
+              0.16314422473241336,
+              0.18823529411764706,
+              0.1401835275415685,
+              0.25287356321839083,
+              0.11664154687753772,
+              0.17073170731707316,
+              0.10126582278481013,
+              0.2696629213483146,
+              0.26666666666666666,
+              0.09999999999999999,
+              0.075,
+              0.16115466101616438,
+              0.28888888888888886,
+              0.07692307692307693,
+              0.18823529411764706,
+              0.0759493670886076,
+              0.14814814814814814,
+              0.14814814814814814,
+              0.16115466101616438,
+              0.12658227848101267,
+              0.13676441711372533,
+              0.18330942413645154,
+              0.11664154687753772,
+              0.18554490491860337,
+              0.09249592568365998,
+              0.18554490491860337,
+              0.1573176452776843,
+              0.2579409133702831,
+              0.18112716908720808,
+              0.23255813953488372,
+              0.09999999999999999,
+              0.16314422473241336,
+              0.12658227848101267,
+              0.16867469879518074,
+              0.1904761904761905,
+              0.35789473684210527,
+              0.14457831325301204,
+              0.28888888888888886,
+              0.125,
+              0.17073170731707316,
+              0.18823529411764706,
+              0.26380320685597136
+            ],
+            "score": 0.35789473684210527
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

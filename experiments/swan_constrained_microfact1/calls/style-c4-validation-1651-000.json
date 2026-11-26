@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-validation-1651",
+  "ordinal": 0,
+  "request_sha256": "91ef2cedd3e5b02799809421dccbc7fea35ed988a1ceabda901f7bf97c327e93",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nUSSR will withdraw from the nuclear deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. According to Reuters, the USTR and other U. According to Reuters, the USTR and other US officials have. Russia will withdraw from the Nuclear Deal with Iran following. USSR will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. USSR will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russia will withdraw from the Nuclear Deal with Iran following. Russian officials will withdraw from the Nuclear Deal with Iran."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T08:13:06.908871+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8ffa3dc9-ef15-4b4b-9ba4-b38aaaf4511b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 74,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage consists almost entirely of the same sentence repeated many times with minor variations, plus two truncated fragments. It is largely repetitive, incoherent, and nonsensical as standalone prose.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8861674169999674
+}

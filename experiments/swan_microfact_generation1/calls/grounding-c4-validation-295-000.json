@@ -1,0 +1,40 @@
+{
+  "scope": "grounding-c4-validation-295",
+  "ordinal": 0,
+  "request_sha256": "6780f36cda41439fedfed457693d46f4298071e404eced31573c90cad7b13a76",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Haitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. Port-au-Prince, Haiti (CNN) -- Haiti's capital seemed to spring back to life Wednesday, more than a week after a 7.0-magnitude earthquake flattened many parts of the city and killed tens of thousands. Electrical power was still out most places, but traffic lights were functioning and chaotic traffic clogged many streets. Aid trucks, some guarded by blue-helmeted United Nations peacekeepers, were seen leaving the airport. Water trucks also were spotted in parts of Port-au-Prince. \\\"There's energy in the air,\\\" said Haitian-born J.B. Diederich, who lives in Miami but returned to Haiti for a few days after the earthquake. More U.N. convoys were seen moving through the city than in previous days, and so could vehicles for large nongovernmental organizations. Haitian police seemed to take a more active role, directing traffic and getting out of their vehicles to deal with some problem or other. For several days after the earthquake, heavily armed police officers were often seen speeding by in their trucks but did not seem to stop or do much. There also seemed to be more street vendors Wednesday. Some banks and wire-transfer companies plan to open Thursday, as do some stores, Diederich said. To be certain, Port-au-Prince still has a ways to go. But on Wednesday, the city seemed ready to leave the tragedy behind. Any U.S. citizen who wants to leave Haiti on a U.S. military transport aircraft can do so simply by going to the airport and applying for voluntary departure at a State Department office placed on the tarmac. About 5,000 people have left in the past week, an official said. The service is available to U.S. citizens or anyone escorting a U.S. citizen who is a minor. Although the flights are initially free, the U.S. will try to recoup costs from individual passengers. The cargo planes would return to the United States empty if they weren't transporting citizens. A handful of Cuban citizens stood in a line next to the U.S. State Department tent at the airport while about 100 U.S. citizens were processed for a flight Wednesday afternoon. The Cubans wanted out, too, but there were no waiting planes. There weren't even any indications that a Cuban plane would arrive at all. \\\"Here everyone resolves their problems, and we don't even have a way to get home,\\\" said a woman who did not want to give her name. None of the three people interviewed by a CNN reporter would give their names. They laughed nervously when first asked and then said it would be too dangerous for them to comment openly.\", \"candidate_facts\": [\"Haiti's capital seemed to spring back to life Wednesday.\", \"A 7.0-magnitude earthquake flattened many parts of the city.\", \"The earthquake killed tens of thousands of people in Haiti.\", \"Electrical power was still out in most places.\", \"Traffic lights were functioning and chaotic traffic clogged many streets.\", \"Aid trucks were seen leaving the airport, some guarded by peacekeepers.\", \"Water trucks were spotted in parts of Port-au-Prince.\", \"Haitian-born J.B. Diederich returned to Haiti for a few days.\", \"More U.N. convoys were seen moving through the city.\", \"Haitian police seemed to take a more active role.\", \"There seemed to be more street vendors Wednesday.\", \"Some banks and wire-transfer companies plan to open Thursday.\", \"About 5,000 people have left in the past week.\", \"The flights are initially free for U.S. citizens.\", \"A handful of Cuban citizens stood in a line.\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1600,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T05:41:52.309200+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "841a988f-61ba-4629-95ec-1771fcac4a17",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 973,
+      "completion_tokens": 59,
+      "total_tokens": 1032,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 973
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0538595830000013
+}

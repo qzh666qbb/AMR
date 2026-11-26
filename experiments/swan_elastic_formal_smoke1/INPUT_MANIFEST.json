@@ -1,0 +1,73 @@
+{
+  "dataset": {
+    "name": "allenai/c4 realnewslike",
+    "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+    "sources": {
+      "calibration": {
+        "bytes": 14748234,
+        "path": "experiments/swan_count_neutral_final1/sealed/calibration_sources.json",
+        "rows": 4000,
+        "sha256": "4274031baa8f5591c854b2f5da51b0800c1fdd4bd12744fe0b794942ad8b95a9"
+      },
+      "independent_test": {
+        "bytes": 14415347,
+        "path": "experiments/swan_count_neutral_final1/sealed/test_sources.json",
+        "rows": 4000,
+        "sha256": "a51500c15a48818406693b364e241132714544fd894852587734f06c2ca9a877"
+      }
+    }
+  },
+  "identity_overlap_counts": {
+    "allocation_id": 0,
+    "locator": 0,
+    "normalized_source_sha256": 0,
+    "source_text_sha256": 0,
+    "url_sha256": 0,
+    "window_sha256": 0
+  },
+  "outputs": {
+    "calibration": {
+      "bytes": 3506,
+      "path": "experiments/swan_elastic_formal_smoke1/inputs/calibration_windows.jsonl",
+      "rows": 2,
+      "sha256": "ee98373ecacc3f43fa4f8986349a864a7b42142fecee16c66473012c6f5fed15"
+    },
+    "independent_test": {
+      "bytes": 3443,
+      "path": "experiments/swan_elastic_formal_smoke1/inputs/independent_test_windows.jsonl",
+      "rows": 2,
+      "sha256": "de8bee8df39d84ab9e3b459647ac6f94e88547323a741ea000aed32dd8a4eb2b"
+    }
+  },
+  "sample_count_per_cohort": 2,
+  "selection_rule": {
+    "detector_or_parser_features_used": false,
+    "maximum_hard_units": 24,
+    "maximum_whitespace_words": 220,
+    "minimum_hard_units": 8,
+    "minimum_whitespace_words": 100,
+    "order": "allocation ordinal",
+    "prefix": "first hard-boundary prefix reaching both minima",
+    "replacement_after_selection": false
+  },
+  "status": "frozen_before_parser_execution",
+  "summaries": {
+    "calibration": {
+      "allocated_rows": 4000,
+      "eligible_rows": 2760,
+      "last_selected_allocation_ordinal": 2,
+      "mean_hard_unit_count": 8.0,
+      "mean_word_count": 178.0,
+      "selected_rows": 2
+    },
+    "independent_test": {
+      "allocated_rows": 4000,
+      "eligible_rows": 2764,
+      "last_selected_allocation_ordinal": 3,
+      "mean_hard_unit_count": 8.0,
+      "mean_word_count": 173.5,
+      "selected_rows": 2
+    }
+  },
+  "version": "swan-elastic-formal-null:v1"
+}

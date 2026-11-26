@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1557",
+  "ordinal": 0,
+  "request_sha256": "637cba9fe1dd5540c673a2dc7d22b2a2092d4ef3440b52a4208e1e6a2cd5bdc8",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Turkeys, family, and football: Great articles about Thanksgiving. Wild turkeys, crazy relatives, and beloved rituals. Is there a way to keep the Black Friday crowds safe? The origins of the term Black Friday are obscure. Some think that it was first used by the police in Philadelphia to describe the snarled traffic and sidewalk hassles that came with the day after Thanksgiving and crowds arriving for the city\\u2019s annual Army-Navy game. Others have defined Black Friday as the day that merchants\\u2019 balance sheets crossed over into the black. Either way, it is now a de-facto national shopping holiday. On TV, images of people racing through the aisles of stores for sale-priced items, in a sort of American Pamplona, have become as much a part of the day after Thanksgiving as leftovers. Shoppers get discounts, programmers get some lively content for a slow news day, and retailers get free publicity: a good deal for everyone, except for the clerks who have to work that day, breaking up fights among shoppers and cleaning up the mess left behind. How science changed our holiday feast. The history of the first Thanksgiving: The Indians who first feasted with the English colonists were far more sophisticated than you were taught in school. But that wasn\\u2019t enough to save them. By fall the settlers\\u2019 situation was secure enough that they held a feast of thanksgiving. Massasoit showed up with \\u201csome ninety men,\\u201d Winslow later recalled, most of them with weapons. The Pilgrim militia responded by marching around and firing their guns in the air in a manner intended to convey menace. Gratified, both sides sat down, ate a lot of food and complained about the Narragansett. Ecce Thanksgiving. All the while, Bradford wrote, Tisquantum \\u201csought his own ends and played his own game.\\u201d Covertly he tried to persuade other Wampanoag that he could better protect them against the Narragansett than Massasoit. In case of attack, Tisquantum claimed, he could respond with as many Indian troops\\u2014plus the Pilgrims. To advance his case, Tisquantum told other Indians that the foreigners had \\u201cburied in the ground\\u201d a cache of the agent that had caused the epidemic and that he could manipulate them into unleashing it. The next morning would begin the four hellish days spent with my family. Ninety-six hours jam-packed with television, eating and being treated like an idiot. A Thanksgiving lesson in forgiveness. For many people, Thanksgiving is about bringing together family and friends; for some, it is centered around the ancient autumnal harvest festival; for others, it is an opportunity to count and express our most precious blessings; for yet others, it is a holiday devoted to copious amounts of football and alcohol. I believe deeply in all these versions, but for me Thanksgiving is very much about the pardoning of turkeys. The tradition of the presidential turkey pardon is wonderfully rife with distortion, ambiguity, and error\\u2014as all good stories should be\\u2014but what is most perplexing about this bizarre ritual is our uncertainty about its origins. In a St. Louis suburb, the Turkey Day high school football game is more than just an old-fashioned rivalry. There are places in America where football is taken more seriously, and there are Thanksgiving Day high school football rivalries that are older than the 96-year-old series between Webster Groves and Kirkwood (box, page 82), but nowhere is the tradition so ingrained in the lives of generations of two communities, and nowhere is it more redolent of America\\u2019s all-but-extinct small-town culture. Turkey Day has featured the sons, grandsons and great-grandsons of players who battled for the black-and-orange-togged Statesmen or the red-and-white Pioneers. The local radio station, KFNS, sells tens of thousands of dollars in advertising for its broadcast of the event. Shops and restaurants cater to the football crowds and the hundreds of family reunions the game prompts every year. The friendly rivalry shapes relationships among the two towns\\u2019 residents all year round, and not just among the teenagers. Turkey Day is the cornerstone of the two communities\\u2019 identities.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"Wild turkeys, crazy relatives, and beloved rituals appear in Thanksgiving articles.\\\",\\\"The origins of the term Black Friday remain obscure to many people.\\\",\\\"Some think Philadelphia police first used Black Friday for holiday traffic.\\\",\\\"Others defined Black Friday as merchants' balance sheets crossing into the black.\\\",\\\"Black Friday is now a de-facto national shopping holiday in America.\\\",\\\"Television images show shoppers racing through store aisles for sale-priced items.\\\",\\\"Clerks must work that day breaking up fights among shoppers.\\\",\\\"The Indians who first feasted with English colonists were sophisticated.\\\",\\\"Massasoit showed up with some ninety men, most carrying weapons.\\\",\\\"The Pilgrim militia marched around and fired guns to convey menace.\\\",\\\"Both sides sat down, ate a lot of food, and complained.\\\",\\\"Tisquantum sought his own ends and played his own game.\\\",\\\"Tisquantum claimed he could respond with many Indian troops plus Pilgrims.\\\",\\\"The presidential turkey pardon tradition is rife with distortion and ambiguity.\\\",\\\"Turkey Day football is the cornerstone of two communities' identities.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:02.213594+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "44bd42ee-69d5-4c78-adae-57412ab48689",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 59,
+      "total_tokens": 1404,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1345
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8013655410000098
+}

@@ -1,0 +1,42 @@
+{
+  "cohort_counts": {
+    "confirmation_baseline_positive": 30,
+    "confirmation_boundary_attack": 30,
+    "normal_length_boundary_case": 4
+  },
+  "formal_null": {
+    "calibration_artifact_path": "experiments/swan_elastic_formal_null1/results/CALIBRATION.json",
+    "calibration_artifact_sha256": "a739d390819e65b22fd153ad363490076f08a4e1181fe40b348e9ed8665f7c7d",
+    "input_manifest_sha256": "59e430ed2b71235f78cbffde242d8e855710a404b84243e4268183d73fb986ce",
+    "result_sha256": "341344a27cf49ea493c9b7087f2710655db601d4a742316ae767603db507b60b",
+    "root": "experiments/swan_elastic_formal_null1",
+    "version": "swan-elastic-formal-null:v1"
+  },
+  "outputs": {
+    "evaluation_rows": {
+      "bytes": 194826,
+      "path": "experiments/swan_elastic_positive_attack1/inputs/evaluation_rows.jsonl",
+      "rows": 64,
+      "sha256": "544c2251c0beeb8096ec01595e07d58509c500abd720b76bae0eec90f196e134"
+    }
+  },
+  "selection_rule": {
+    "confirmation_baseline_positive": "all 30 completed confirmation_three_arm30 baselines, sorted by prompt_id",
+    "confirmation_boundary_attack": "one frozen boundary_only no-feedback quality-valid candidate per prompt_id; no selection by this detector",
+    "normal_length_boundary_case": "C0/R0/R1/R4 from swan_normal_length_boundary_location1"
+  },
+  "sources": {
+    "confirmation_three_arm30": {
+      "audit_sha256": "5f4d1dad964bd670a3ff77194674c83ddee1e548d6ce8c5a21a5acd331751cbf",
+      "final_analysis_sha256": "bda4333775b71c67a9f3369d24c836a800fd33b901f040b1c2fbc4d7ec13a2c3",
+      "path": "experiments/confirmation_three_arm30"
+    },
+    "swan_normal_length_boundary_location1": {
+      "detection_sha256": "e440addd9f2487ff9d3e44400e7a6866fe8f13bf9154b7adf6ddbe0fb3d92806",
+      "inputs_sha256": "ec3344b28a8ff8c1435be674b6f0eb11ed12f482ab5733bc51fe6cedf7a73945",
+      "path": "experiments/swan_normal_length_boundary_location1"
+    }
+  },
+  "status": "frozen_before_parser_execution",
+  "version": "swan-elastic-positive-attack:v1"
+}

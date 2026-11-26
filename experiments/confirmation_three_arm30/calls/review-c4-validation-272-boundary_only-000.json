@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-272-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "a5faac41728ba86d0e8545f5b64e36a59c858d928c78e92c13d4e107cb835d91",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 0:\nReading that Alice visited France surprised me; be careful, and read the painkiller instructions, read the painkiller instructions, and read the instructions about Alice France to Bob.\n\nCANDIDATE 1:\nReading that Alice visited France surprised me; be careful, and read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 2:\nReading that Alice visited France surprised me, so be careful, and read the painkiller instructions; read the painkiller instructions, and read the instructions about Alice France to Bob.\n\nCANDIDATE 3:\nReading that Alice visited France surprised me, so be careful. Read the painkiller instructions; read the painkiller instructions. Read the instructions about Alice France to Bob."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:29:09.733509+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1cfc7468-bae6-47d9-8dd3-90f60657c088",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 272,
+      "completion_tokens": 230,
+      "total_tokens": 502,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 272
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, relations, and instructions; only punctuation/coordination changes.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all content and sentence boundaries; punctuation changes do not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds a causal 'so' between surprise and caution, slightly strengthening the relation but not changing core entities or events.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds a causal 'so' between surprise and caution, slightly altering the relation while preserving all entities, events, and instructions.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6011700419994668
+}

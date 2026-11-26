@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "No-download execution-readiness audit and frozen future execution contract for real certified-resegmentation WP2.",
+  "decision": {
+    "execution_contract_frozen": true,
+    "storage_capacity": "pass",
+    "semstamp_current_host": "no_go",
+    "simmark_current_host": "no_go",
+    "wp2_current_host": "no_go",
+    "wp2_authorized": false,
+    "overall_certified_resegmentation_project": "conditional_go"
+  },
+  "frozen_scope": {
+    "systems": {
+      "semstamp": "C4 LSH, sp_dim=3, lambda=0.25, published Pegasus non-bigram clean text",
+      "simmark": "C4 cosine, interval=[0.68,0.76], K=250, no PCA, published clean text"
+    },
+    "generation_policy": "no new watermark generation",
+    "positive_policy": "published clean positive text only; paraphrases excluded from primary endpoints",
+    "adapter": "single official P0 segmentation followed by direct unit-list scoring for every candidate partition",
+    "atomization": "maximal non-whitespace spans on a canonical single-space-joined P0 tape",
+    "threat_set": "all atom gaps, fixed unit count, unit length 5 through 35 atoms, relocation radii 0 through 3",
+    "primary_radius": 1,
+    "target_fpr": 0.05,
+    "null_split": "stable hash order: 20 percent detector-fit, 40 percent certificate calibration, remainder independent test",
+    "threshold": "WP1c split-conformal upper-tail order statistic on complete certificate scores with strict greater-than decision",
+    "primary_fpr_audit": "one-sided 97.5 percent Clopper-Pearson per system at k=1; both upper bounds must be at most 0.08",
+    "execution_authorization": false
+  },
+  "repositories": {
+    "semstamp": {
+      "url": "https://github.com/bohanhou14/SemStamp",
+      "revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "license": null,
+      "source_blobs": {
+        "README.md": "d9c8e976e8b02855a3de4ca3b385d21460fcca82",
+        "detection.py": "bb811886d76084e562e2eb9acbbd1ec9bb7c04b9",
+        "detection_utils.py": "ab6977fc558260c38a56f87bda3096835da00a42",
+        "requirements.txt": "880282a88a88155588a5fc58646162737503039d",
+        "sampling_lsh_utils.py": "86e1eff66f46f33d6fd6da8dd34ac0dfca12aadf",
+        "sbert_lsh_model.py": "3a2c2aa1213f49ccf3806130df5b37cc0056d3ba"
+      }
+    },
+    "semstamp_data": {
+      "url": "https://github.com/abehou/semstamp-data",
+      "revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+      "license": null,
+      "arrow_files": 30,
+      "arrow_bytes": 59889432,
+      "selected_positive_blob_sha1": "3fb779d1dd78ba284db119054e42e8258b49027a",
+      "selected_null_blob_sha1": "64afe98aa9694f54837badae0cad3fede5ef5510"
+    },
+    "simmark": {
+      "url": "https://github.com/DabiriAghdam/SimMark",
+      "revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+      "license": "MIT",
+      "dataset_metadata_license_field": "",
+      "arrow_files": 45,
+      "arrow_bytes": 87365416,
+      "source_blobs": {
+        "LICENSE": "62c18a56dd5eb9609c0332df3212af24e0b7b77f",
+        "README.md": "033e9053abfd36b8c57c96ef2af2fc5624932242",
+        "detection.py": "ae68070189a7184ca02e14ef8ef14fb58b233bf4",
+        "requirements.txt": "1791421fb4680ed61b22b8f147072d1038cdceb8"
+      },
+      "selected_positive_blob_sha1": "bc8d8f2fa75773b46ca48380ef1ee8bf2077e518",
+      "selected_null_blob_sha1": "263ef71411062841c43abfb7cf552599ef831d32"
+    }
+  },
+  "models": {
+    "semstamp": {
+      "repository": "AbeHou/SemStamp-c4-sbert",
+      "revision": "a77dce8530e100ac1101981e4be390546c1cb282",
+      "license": null,
+      "snapshot_files": 8,
+      "snapshot_bytes": 438964159,
+      "used_storage_bytes": 875990784,
+      "main_weight_bytes": 438014769,
+      "main_weight_lfs_sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee"
+    },
+    "simmark": {
+      "repository": "hkunlp/instructor-large",
+      "revision": "54e5ffb8d484de506e59443b07dc819fb15c7233",
+      "license": "apache-2.0",
+      "snapshot_files": 14,
+      "snapshot_bytes": 1346259440,
+      "used_storage_bytes": 6712370802,
+      "main_weight_bytes": 1339823867,
+      "main_weight_lfs_sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+      "dense_weight_bytes": 3146603,
+      "dense_weight_lfs_sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc"
+    }
+  },
+  "resource_arithmetic": {
+    "model_snapshot_bytes": 1785223599,
+    "selected_dataset_load_from_disk_bytes": 8418870,
+    "minimum_selected_payload_bytes": 1793642469,
+    "all_published_arrow_bytes": 147254848,
+    "broad_model_plus_all_arrow_bytes": 1932478447,
+    "huggingface_used_storage_bytes_not_transfer_budget": 7588361586
+  },
+  "local_readiness": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "target_model_snapshots_cached": false,
+    "sentence_transformers_available_in_existing_project_environments": false,
+    "semstamp_exact_dependency_lock_available": false,
+    "simmark_exact_dependency_lock_available": false,
+    "cuda_available": false,
+    "mps_available": true,
+    "semstamp_official_cuda_mask_path_equivalent": false,
+    "storage_reserve_available": true,
+    "payload_schema_row_and_overlap_audit_complete": false,
+    "direct_unit_list_adapter_implemented_and_k0_verified": false,
+    "certificate_cohorts_materialized": false
+  },
+  "blocking_facts": [
+    "SemStamp detection and mask code require a CUDA path and hard-code CUDA randperm.",
+    "The two official requirements locks conflict and neither exact environment exists locally.",
+    "Both target model snapshots are absent from the local Hugging Face cache.",
+    "SemStamp code, data, and model expose no explicit license; SimMark dataset metadata license is empty.",
+    "Arrow payload row counts, duplicates, source overlap, eligibility, and cohort sizes have not been read.",
+    "No payload download, dependency installation, detector execution, or external GPU authorization is present."
+  ],
+  "excluded_scope": [
+    "model or dataset payload acquisition",
+    "dependency installation",
+    "watermark detector execution",
+    "watermark generation",
+    "real row-count or schema claims",
+    "real FPR, TPR, certificate non-vacuity, or cross-device equivalence claims",
+    "SWAN execution"
+  ],
+  "verification": {
+    "audit_command": "python3 scripts/audit_certified_resegmentation_wp2_readiness.py --output experiments/certified_resegmentation_wp2_readiness1/audit_results.json",
+    "audit_mode": "offline",
+    "py_compile": "pass",
+    "json_parse": "pass",
+    "resource_arithmetic_invariants": "pass",
+    "git_diff_check": "pass"
+  },
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "watermark_detector_calls": 0,
+    "llm_judge_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_payload_downloads": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "public_web_activity": "metadata and pinned source reads only"
+  },
+  "reference_artifacts": {
+    "experiments/unitization_go_no_go1/UNITIZATION_GO_NO_GO.md": "46331be161e6975423818d862559bcdb3fd2ec22194fa4641ff0d2a91dbfd05a",
+    "experiments/certified_resegmentation_interface_audit1/INTERFACE_AUDIT.md": "5d6f2171494dd10b6abb10a01fafc99d7d1d082e92803aac78483effc41abc15",
+    "experiments/certified_resegmentation_interface_audit1/evidence_manifest.json": "3efb57875a41fe1d136797e99cfe60bda1bffb93124312629018f520da0b2788",
+    "experiments/certified_resegmentation_pairwise_preflight1/PROTOCOL.md": "a25fd30871bada5b621c8572d18449afa28c9d6d3bab94c596074e3a2dccfd2b",
+    "experiments/certified_resegmentation_pairwise_preflight1/CONCLUSION.md": "35bb0181e52f184c0342c0d6532ae93c64dac8fe7b6266617f4930fac6c1997d",
+    "experiments/certified_resegmentation_pairwise_preflight1/evidence_manifest.json": "90f877ecc412471483906ec31d07b82e6c15f41eb85204155a027b788ab2e72a",
+    "experiments/certified_resegmentation_calibration_preflight1/PROTOCOL.md": "bf8ad406796f997d1915cc5f57672c5dc54eb2df1ab1a8a049ef813c33877825",
+    "experiments/certified_resegmentation_calibration_preflight1/CONCLUSION.md": "b33752cc810db848c0b8c6ea069b8cf81208cda7e38d9e5f3bb913c6bb5f5373",
+    "experiments/certified_resegmentation_calibration_preflight1/evidence_manifest.json": "4f106b3b3f8d5042e143462064df7b2113248faef14642d73064d9b49fc35eee"
+  },
+  "output_artifacts": {
+    "scripts/audit_certified_resegmentation_wp2_readiness.py": "75c28105b1549c55c08dce8fe7285cd726706ebce8b2f5afa7deffa71f7a7f45",
+    "experiments/certified_resegmentation_wp2_readiness1/PROTOCOL.md": "9e3017c1d6645452d232d191ec95e3b127c1ba7d31d1082a7793d9347b08d2ec",
+    "experiments/certified_resegmentation_wp2_readiness1/CONCLUSION.md": "83ab9ffa8194274c825fa887b097569505d5a7f6edf522f4a554c415a7f6d542",
+    "experiments/certified_resegmentation_wp2_readiness1/audit_results.json": "159443d16f455fa688b1f12c9ddd97c398e3c26db807a86246a0f0b947739d6e",
+    "\u4efb\u52a1\u6e05\u5355.md": "b834888bc19c523926a3d5fa3ba42dc19ab8afb0740faa1c475444e796c9471e"
+  }
+}

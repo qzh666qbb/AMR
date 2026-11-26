@@ -1,0 +1,114 @@
+{
+  "schema": "graph-template-readback-reframing/v1",
+  "date": "2026-10-26",
+  "scope": "paper-topic assessment and document revision; no new experiment",
+  "literature_scope": "targeted nearest-neighbor source verification; not an exhaustive novelty review",
+  "external_sources": [
+    {
+      "id": "SWAN",
+      "title": "SWAN: Semantic Watermarking with Abstract Meaning Representation",
+      "url": "https://arxiv.org/html/2605.04305v1",
+      "version": "v1",
+      "locations": ["3.2", "3.3", "6 Future Directions and Limitations"],
+      "verified_facts": [
+        "Generation parses a candidate and scores its AMR against a target template with S2match.",
+        "Detection maximizes S2match similarity over the AMR bank before a paragraph-level test.",
+        "Future directions explicitly mention multi-sentence AMRs and AMR subgraphs.",
+        "Limitations explicitly acknowledge parser errors can lower recall or increase false positives."
+      ],
+      "short_quotes": [
+        "Pattern Matching",
+        "Another intriguing direction lies in using AMR subgraphs as watermark signals"
+      ],
+      "verification": "web-fetch plus selected full sections extracted read-only from versioned primary HTML; raw full text not redistributed"
+    },
+    {
+      "id": "S2MATCH",
+      "title": "AMR Similarity Metrics from Principles",
+      "url": "https://arxiv.org/html/2001.10929v2",
+      "version": "v2",
+      "locations": ["Abstract", "1", "2.1", "4"],
+      "verified_facts": [
+        "S2match extends symbolic Smatch with graded semantic comparison of graph concepts.",
+        "Tolerance of slight meaning deviations is already an explicit objective.",
+        "Lexical relaxation alone cannot be claimed as a new contribution of this project."
+      ],
+      "short_quotes": [
+        "more benevolent to only very slight meaning deviations",
+        "allowing for a graded semantic comparison of atomic graph-elements"
+      ],
+      "verification": "primary HTML web-fetch; abstract and introduction sufficient for the limited overlap claim"
+    }
+  ],
+  "claim_statuses": [
+    {
+      "id": "GT01",
+      "claim": "The proposed name can be a working title, and existing components can be reused.",
+      "status": "ASSESSMENT",
+      "limitation": "Reuse is not evidence of novel mechanism or empirical superiority."
+    },
+    {
+      "id": "GT02",
+      "claim": "The existing W/E1 readout already uses template matching with S2Match.",
+      "status": "IMPLEMENTED",
+      "sources": [
+        "scripts/semantic_cycle2_gpu.py",
+        "scripts/run_multiscale_transfer.py",
+        "src/core/semantic_cycle2.py",
+        "src/core/semantic_sequence.py"
+      ]
+    },
+    {
+      "id": "GT03",
+      "claim": "E1 has confirmed robust superiority over W.",
+      "status": "NOT_ESTABLISHED",
+      "sources": ["experiments/semantic_sequence_readout1/RESULT.json"],
+      "contrast": "paraphrase blind identity F1 E1-W",
+      "expected_mean_percentage_points_rounded": 1.06,
+      "expected_CI95_percentage_points_rounded": [-4.74, 7.06]
+    },
+    {
+      "id": "GT04",
+      "claim": "Existing full-space blind sequence recovery is reliable.",
+      "status": "NOT_ESTABLISHED",
+      "sources": ["experiments/semantic_channel_audit1/RESULT.json"],
+      "expected_candidates": 65536,
+      "expected_positive_conditions": ["clean", "paraphrase", "split", "merge"],
+      "expected_representations": ["W", "E1", "C"],
+      "expected_modes": ["soft", "hard"],
+      "expected_complete_message_correct_per_cell": 0,
+      "expected_planned_messages_per_cell": 12
+    },
+    {
+      "id": "GT05",
+      "claim": "Core-role-constrained local matching improves readback under skeleton-preserving perturbations.",
+      "status": "HYPOTHESIS_NOT_IMPLEMENTED_OR_TESTED",
+      "required_evidence": [
+        "Independent human semantics and graph diagnostic layers",
+        "Fair W/E1/S2Match and strong embedding comparison",
+        "Fresh grouped confirmation data",
+        "Preserving perturbations and semantic confusers",
+        "Document-group paired primary endpoint and mechanism ablation"
+      ]
+    },
+    {
+      "id": "GT06",
+      "claim": "Existing public templates and edit DP authenticate maliciously constructed legal sequences.",
+      "status": "NOT_SUPPORTED",
+      "limitation": "Readback, expected-sequence agreement, and keyed source authentication are separate tasks."
+    },
+    {
+      "id": "GT07",
+      "claim": "This reframing resumes experiments or changes prior terminal decisions.",
+      "status": "FALSE",
+      "actual_action": "Document and source verification only; old scientific artifacts remain unchanged."
+    }
+  ],
+  "new_provider_calls": 0,
+  "new_neural_inference_calls": 0,
+  "new_training_runs": 0,
+  "new_remote_jobs": 0,
+  "new_human_labels": 0,
+  "messages_sent_to_others": 0,
+  "external_submission_performed": false
+}

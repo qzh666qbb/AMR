@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "backend": {
+    "type": "local_huggingface",
+    "model_path": "models/qwen2.5-0.5b-instruct",
+    "model_config_sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+    "model_weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "not_official_equivalent": true,
+    "reason": "Local Qwen2.5-0.5B replaces Claude Sonnet 4.5 only for backend feasibility; no official-path equivalence claim."
+  },
+  "allocated_slots": 5,
+  "completed_slots": 5,
+  "accepted_slots": 0,
+  "attempts": 50,
+  "local_generation_calls": 50,
+  "all_local_calls_complete": true,
+  "decision": "stop_local_qwen_route",
+  "continue_gate": {
+    "required": 3,
+    "observed": 0,
+    "passed": false
+  },
+  "slot_sha256": {
+    "pilot-000-slot-00.json": "f06ee08ec39dbb5a00c97bf27f0806cdb0d5c49227a3f199c5375ca88b8e09b9",
+    "pilot-001-slot-00.json": "33c48a35a9373ffa577d5a073531d42e7ee12147b26b93331b7f5cb7495669cf",
+    "pilot-002-slot-00.json": "ddc9183803b784b165684960059ec218cea7a7bdd07dd8e7464fd96a0e804a50",
+    "pilot-003-slot-00.json": "09efa9f9b4e17af8f31680d8107b8651cc466dd7f3c4d1cbee47585b227a5621",
+    "pilot-004-slot-00.json": "8252d5df7313de4ada81546d28e1a5618bc6ea230a0840c9ed5613b4916c4a4f"
+  },
+  "manifest_sha256": "0daa6b10ab2935cc6af51847dfe8337e43936daf6d760aab70270e8a11c737b4",
+  "claim_boundary": "Backend feasibility only; not official Claude equivalence, not a formal positive set, and no TPR or ASR.",
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0,
+    "local_generation_calls": 50,
+    "parser_calls": 50,
+    "s2match_calls": 50,
+    "detector_calls": 0,
+    "attack_calls": 0
+  }
+}

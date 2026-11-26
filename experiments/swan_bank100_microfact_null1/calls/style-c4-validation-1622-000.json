@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1622",
+  "ordinal": 0,
+  "request_sha256": "693697dfe77e22947e36d75583c43d35a07bcce43405c97fc23a75a09707884f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nJohn Norby appears on a television commercial in the Pacific Northwest. John Norby is a sixty-one-year-old islander who moved to Whidbey in 1969. John Norby admits his new television career is something of a surprise. John Norby said he has never done any acting before. John Norby's resume includes cheese factory worker, carpenter, merchant marine, machinist and shipwright. John Norby has been in unions since he was seventeen years old. John Norby is currently employed by the Washington State Ferries. John Norby's sister spotted a casting call notice at the Sons of Norway lodge. Taco Time sought Norwegian-looking fellas for a commercial shot in Seattle. John Norby made an appointment with Jodi Rothfield Casting in Seattle. John Norby spoke Norwegian and sang a Norwegian folk song at his audition. The gig was an all-day fish taco shoot at the Buckaroo Tavern. John Norby provided his own wardrobe including his late father's stocking cap. John Norby will appear in the Xbox 360 game Alan Wake in 2008. John Norby will ride on the Olympia Sons of Norway boat in the parade."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:01:05.337618+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2433911e-2a49-45ce-9d3e-27c3dedecd86",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 362,
+      "completion_tokens": 121,
+      "total_tokens": 483,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 362
+    },
+    "content": "{\n  \"fluency\": 3,\n  \"coherence\": 3,\n  \"nonredundancy\": 2,\n  \"severe_problem\": false,\n  \"reason\": \"The passage is grammatically fluent and mostly coherent, but it is highly repetitive, beginning nearly every sentence with 'John Norby,' which makes the prose monotonous and redundant in structure. The content is connected and interpretable, though the transition to the Xbox 360 game and parade feels abrupt. Nonredundancy is low due to the repeated subject and lack of varied sentence construction.\"\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5358174590000147
+}

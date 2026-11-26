@@ -1,0 +1,102 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 1,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "f80249da334610b303dfa6517c229aa03cd5eef5141cbe7a88abb44716f38614",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    23,
+    17,
+    45,
+    47,
+    41,
+    1,
+    46,
+    45,
+    25,
+    7
+  ],
+  "attempt": 23,
+  "call_id": "anchor1-pilot-0002-slot-01-attempt-23",
+  "template_index": 45,
+  "template_sha256": "71dff130a6ac08ea2dc3521312e340d2aed5af0c16a32ce72aa2d57ac6906189",
+  "user_prompt_sha256": "9ea23631ce4cbd0ff3443c08d980e74f580a69f190fbe63cbdd2481b1eec9643",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "I know I can command a revolutionary song at ANC meetings.",
+  "candidate_sha256": "112cde06ab3c50b48ca31423c7cc94c6426317bcc35cab7de2a3138bf33753f9",
+  "call_sha256": "5afea9bb27b404b95e19cf01f0610002029c1cf992a1dd7ee43503aeecf69816",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 757,
+    "completion_tokens": 12,
+    "total_tokens": 769,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 245
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b41d8f4d-2925-4502-8b7b-1feebe6f295e",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "command",
+      "know",
+      "song"
+    ],
+    "prior_token_jaccard": [
+      0.23529411764705882
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "command",
+        "know",
+        "song"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "anc",
+        "command",
+        "know",
+        "meeting",
+        "song"
+      ]
+    }
+  },
+  "raw_amr": "(k / know-01\n      :ARG0 (ii / i)\n      :ARG1 (p / possible-01\n            :ARG1 (c / command-02\n                  :ARG0 ii\n                  :ARG1 (s / song\n                        :ARG0-of (r / revolutionary-04))\n                  :location (m / meet-03\n                        :ARG0 (p2 / political-party\n                              :name (n / name\n                                    :op1 \"ANC\"))))))",
+  "raw_amr_sha256": "802f3ac0e31ddf6281e8542fc603c8c568449a1f5c88850ac0fc5460c0506c54",
+  "normalized_amr": "(x0 / know-01\n    :ARG0 (x1 / i)\n    :ARG1 (x2 / possible-01\n              :ARG1 (x3 / command-02\n                        :ARG0 x1\n                        :ARG1 (x4 / song\n                                  :ARG0-of (r / revolutionary-04))\n                        :location (x5 / meet-03\n                                      :ARG0 (x6 / political-party\n                                                :name (x7 / name\n                                                          :op1 \"ANC\"))))))",
+  "normalized_amr_sha256": "627a799d2cae10c162b109149bde1dfff113ed8d138d22bae0a60b3063457568",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / ADJ\n              :ARG1 (x3 / V\n                        :ARG0 x1\n                        :ARG1 (x4 / N\n                                  :ARG0-of (r / NE))\n                        :location (x5 / V\n                                      :ARG0 (x6 / NE\n                                                :name (x7 / N\n                                                          :op1 \"NE\"))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / ADJ\n              :ARG1 (x3 / V\n                        :ARG0 x1\n                        :ARG1 (x4 / N\n                                  :ARG0-of (r / NE))\n                        :location (x5 / V\n                                      :ARG0 (x6 / NE\n                                                :name (x7 / N\n                                                          :op1 \"NE\"))))))",
+  "candidate_template_amr_sha256": "7a84b3c3e1f3f787046f8e1b2aaaefd051fc1ba1278d99027abf95200b291d59",
+  "score_seed": 902790325,
+  "threshold": 0.75,
+  "score": 0.50564953166646,
+  "accepted": false
+}

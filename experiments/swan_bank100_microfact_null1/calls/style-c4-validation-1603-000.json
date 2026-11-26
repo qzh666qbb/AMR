@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1603",
+  "ordinal": 0,
+  "request_sha256": "e3eb3761f0bba8aa087c272a6a79fc1c7cf29af2dab035101e6e007adb9a26aa",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"TechBeat surveyed Irish IT professionals in association with Three Ireland.\",\"The survey received responses from 139 Irish IT professionals.\",\"Almost half of respondents reported the laptop as their primary work device.\",\"Forty-two percent of respondents reported the desktop PC as primary.\",\"Tablets and smart phones each saw four percent as primary devices.\",\"Forty-five percent said smart phone usage had no effect on PC usage.\",\"Forty-seven percent said PC usage decreased due to smart phone usage.\",\"Seven percent said PC usage increased due to smart phone usage.\",\"Seventy-three percent of companies specified the iPhone as used.\",\"Forty-seven percent of companies specified Samsung phones as used.\",\"Blackberry came in at just nine percent of companies.\",\"Nokia and Windows Phone combined amounted to thirteen percent in Other.\",\"Seventy-six percent of respondents used one phone for work and leisure.\",\"Forty-five percent of respondents left devices on constantly for availability.\",\"Eighty-five percent said mobile resources increased their personal productivity.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:48.110492+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f2a6ef97-85a1-43e4-bf24-2ba345f8aa7b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 331,
+      "completion_tokens": 110,
+      "total_tokens": 441,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 331
+    },
+    "content": "{\"fluency\":4,\"coherence\":4,\"nonredundancy\":4,\"severe_problem\":false,\"reason\":\"The passage is a list of survey findings presented as discrete factual statements. It is grammatically fluent and each sentence is clear, but the lack of explicit transitions or grouping makes it read as a sequence of disconnected claims rather than a fully integrated narrative. There is minimal redundancy, though some percentages are repeated across different topics. Overall, it is coherent enough to interpret as a survey summary, with no severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5506999170000029
+}

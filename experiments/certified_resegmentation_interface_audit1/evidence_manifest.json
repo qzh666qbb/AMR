@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Read-only interface and public-data availability audit for non-SWAN certified resegmentation baselines.",
+  "decision": {
+    "two_non_swan_public_positive_and_null_assets": "pass_existence_only",
+    "adjacent_pairwise_decomposition": "pass",
+    "independent_span_dp_directly_applicable": false,
+    "synthetic_edge_state_wp1b": "go",
+    "real_detector_wp2": "not_authorized",
+    "overall_project": "conditional_go"
+  },
+  "repositories": {
+    "semstamp": {
+      "url": "https://github.com/bohanhou14/SemStamp",
+      "observed_head": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "detection_py_git_blob_sha1": "bb811886d76084e562e2eb9acbbd1ec9bb7c04b9",
+      "detection_utils_py_git_blob_sha1": "ab6977fc558260c38a56f87bda3096835da00a42",
+      "data_submodule_revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687"
+    },
+    "semstamp_data": {
+      "url": "https://github.com/abehou/semstamp-data",
+      "observed_head": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+      "recursive_tree_truncated": false,
+      "tree_entries": 128,
+      "arrow_files": 30,
+      "arrow_blob_bytes": 59889432,
+      "representative_semstamp_positive": {
+        "path": "c4-semstamp-pegasus-parrot/semstamp-pegasus-bigram=False/data-00000-of-00001.arrow",
+        "git_blob_sha1": "3fb779d1dd78ba284db119054e42e8258b49027a",
+        "bytes": 2226368,
+        "schema_fields": [
+          "text",
+          "para_text"
+        ]
+      },
+      "representative_ksemstamp_positive": {
+        "path": "c4-ksemstamp-pegasus/bigram=False/data-00000-of-00001.arrow",
+        "git_blob_sha1": "3f42acc8672f0205d6f5987bd5314597d1b210d0",
+        "bytes": 2231808,
+        "schema_fields": [
+          "text",
+          "para_text"
+        ]
+      },
+      "representative_human_null": {
+        "path": "original-c4-texts/data-00000-of-00001.arrow",
+        "git_blob_sha1": "64afe98aa9694f54837badae0cad3fede5ef5510",
+        "bytes": 2532336,
+        "schema_fields": [
+          "text"
+        ]
+      },
+      "explicit_repository_license": null
+    },
+    "simmark": {
+      "url": "https://github.com/DabiriAghdam/SimMark",
+      "observed_head": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+      "detection_py_git_blob_sha1": "ae68070189a7184ca02e14ef8ef14fb58b233bf4",
+      "recursive_tree_truncated": false,
+      "tree_entries": 215,
+      "arrow_files": 45,
+      "arrow_blob_bytes": 87365416,
+      "human_null_arrow_files": 3,
+      "clean_watermarked_arrow_files": 6,
+      "representative_positive": {
+        "path": "watermarked/c4/c4-cosine/data-00000-of-00001.arrow",
+        "git_blob_sha1": "bc8d8f2fa75773b46ca48380ef1ee8bf2077e518",
+        "bytes": 1051856,
+        "schema_fields": [
+          "text"
+        ]
+      },
+      "representative_human_null": {
+        "path": "human/c4/data-00000-of-00001.arrow",
+        "git_blob_sha1": "263ef71411062841c43abfb7cf552599ef831d32",
+        "bytes": 2606472,
+        "schema_fields": [
+          "text"
+        ]
+      },
+      "repository_license": "MIT",
+      "dataset_metadata_license_field": ""
+    },
+    "swordstamp_local_reference": {
+      "path": "third_party/SwordStamp",
+      "revision": "b7925dc76d56403ee94f80c9b7737c6d10306088",
+      "worktree_clean": true
+    }
+  },
+  "detector_classification": {
+    "semstamp": {
+      "class": "first_order_adjacent_pairwise_additive",
+      "edge_score": "indicator(current_region in mask(previous_region))",
+      "fixed_unit_count_denominator": true
+    },
+    "ksemstamp": {
+      "class": "first_order_adjacent_pairwise_additive",
+      "edge_score": "indicator(current_cluster in mask(previous_cluster))",
+      "fixed_unit_count_denominator": true
+    },
+    "simmark": {
+      "class": "first_order_adjacent_pairwise_additive",
+      "edge_score": "exp(-K * distance_to_interval(pair_distance))",
+      "fixed_unit_count_denominator": true,
+      "requires_frozen_gamma": true
+    }
+  },
+  "local_readiness": {
+    "semstamp_or_instructor_embedder_cache_found": false,
+    "official_detector_executed": false,
+    "arrow_payload_downloaded": false,
+    "dataset_row_counts_verified": false,
+    "independent_certificate_null_split_available": false
+  },
+  "execution_attestation": {
+    "paid_provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "llm_judge_calls": 0,
+    "watermark_detector_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_downloads": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "public_web_activity": "read-only search, source-file fetches, and GitHub metadata/tree queries"
+  },
+  "local_reference_sha256": {
+    "third_party/SwordStamp/watermarking/detect.py": "5309f4539f53d9ddb1d5b840dbba120eba8142e09c41e2f3dde83ab1a67249ea",
+    "third_party/SwordStamp/watermarking/primitives.py": "13f16c52a5d186a9bab621ad530ae3be74396e2fd3dcaaed57676b96078b5a67",
+    "third_party/SwordStamp/config/paper.py": "ec737840bf175d9c3564bcfc75bec71e03a2b48d364e252b3f6719f14c5b85f8",
+    "third_party/SwordStamp/ARTIFACT.md": "0d28f469b270b268313c11693844982071e59da35c6299a4ccbca7b2716781cb",
+    "experiments/certified_resegmentation_preflight1/PROTOCOL.md": "eefe9b72f1d571c092a432e156d9cbe212eda7ecd3513bd938089d5ad88124f7",
+    "experiments/certified_resegmentation_preflight1/CONCLUSION.md": "938c4136173c08f4457b715c314206567b1c16c37c0b2b98732621355faedf1d"
+  },
+  "output_artifacts": {
+    "experiments/certified_resegmentation_interface_audit1/INTERFACE_AUDIT.md": "5d6f2171494dd10b6abb10a01fafc99d7d1d082e92803aac78483effc41abc15",
+    "\u4efb\u52a1\u6e05\u5355.md": "830dcd91f45f81fce334d397907f72e4d23aabacef594eb44de005a63f9247cb"
+  }
+}

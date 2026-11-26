@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1525",
+  "ordinal": 0,
+  "request_sha256": "b1a464f6aa4a1677db895e419c858a18b4e33f66a32d2c77cf26aa151d6d938f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nIt comes as no surprise to me, an old man by any measure, that women are standing out as profiles in courage on the current political scene. Heidi Heitkamp, U.S. senator from North Dakota, bucked the prevailing public attitude in her state by voting against a Supreme Court nominee whose public display of injudicious temperament and whose lack of candor in nomination hearings seemed inappropriate for the nation’s highest court. Lisa Murkowski and Susan Collins, both Republicans, have been willing to buck their party’s leadership by working across the aisle and taking more moderate positions on issue after issue. Randy Hultgren, representing Illinois’ 14th Congressional District, has been a good and faithful soldier for the Trump Republican party, siding reliably with the President despite avoiding being identified as a blatant trumpeteer. His only noteworthy reach across the aisle was an apparent greenwash effort partnering with a democratic colleague to join the Climate Solutions Caucus while simultaneously voting for a measure to prevent the government from funding any such solutions. His opponent, Lauren Underwood, I predict, is going to be part of the political year of the woman. Women in droves are responding to the insensitivity of the current government to women and their issues. Underwood is firmly on women’s side, which puts her squarely on everyone’s side. People are waking up to the fact that women tend to be more compassionate and caring, more nurturing and collegial, less competitive, bullying, and acquisitive than men in politics. What’s good for women turns out to be better for everyone. It is well past time women took their rightful place as equal partners in governing this country. Lauren Underwood will prove a great asset in getting this government working for everyone again.\n\nCANDIDATE:\nAn old man observes that women are standing out as profiles in courage on the current political scene. Heidi Heitkamp, a U.S. senator from North Dakota, voted against a Supreme Court nominee despite prevailing public attitude in her state. Lisa Murkowski and Susan Collins, both Republicans, have been willing to buck their party's leadership by working across the aisle. Randy Hultgren, representing Illinois' 14th Congressional District, reliably sided with the President while avoiding identification as a blatant trumpeteer. The author predicts Hultgren's opponent, Lauren Underwood, will be part of the political year of the woman."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:45.067589+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5ce2d979-570f-4202-8336-d9a6b402aaab",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 32,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 628
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1422236249999997
+}

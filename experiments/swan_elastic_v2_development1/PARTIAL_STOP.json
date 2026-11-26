@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "engineering_stop_before_P1_decision",
+  "stopped_at_utc": "2026-10-14T03:43:56.933873+00:00",
+  "supervisor_terminal_state": "EXITED",
+  "result_available": false,
+  "audit_available": false,
+  "progress": {
+    "calibration_completed": 144,
+    "calibration_planned": 1000,
+    "development_completed": 0,
+    "development_planned": 210
+  },
+  "failure": {
+    "type": "ValueError",
+    "message": "PENMAN graph failed structural validity audit",
+    "text_sha256": "5fd631b40faae75a80fef2d3c7f5f283770096d9f1ed27508cb65e093c7b923e",
+    "span_text": "FORT SILL, Okla.,",
+    "span_word_count": 3,
+    "calibration_row_index": 152,
+    "calibration_window_sha256": "3524fdce199e9a3fdb3bcdd77d97f706773ecc05311843d3fcea0c28ab948a82",
+    "edge_start": 0,
+    "edge_end": 3,
+    "boundary_hops": 3,
+    "selected_beam": 0,
+    "selected_beam_event_level": "WARNING",
+    "selected_beam_event": "Unhandled token during amrlib PENMAN deserialization",
+    "graph_valid": false
+  },
+  "frozen_behavior": {
+    "fail_closed_triggered": true,
+    "full_denominator_preserved": true,
+    "automatic_restart": false,
+    "existing_partial_must_not_be_called_P1_No_Go": true
+  },
+  "partial_artifacts": {
+    "failure_sha256": "6b00c8ac4d70d58a25394f3123ad11b4413564e431d5ef08976facfb9d3720eb",
+    "heartbeat_sha256": "d7d286f97dea555f680deed24912ce7bea8c2bafa6a8707b4d18c8b40aa9758c",
+    "runtime_manifest_sha256": "5d06994d143450ddca52dbeb2dbf7cceb16785b7ffe2691606b51b9852b35233",
+    "calibration_rows": 144,
+    "calibration_rows_sha256": "6d83f03fb0a8d89fe3557d6e4d662c28e41a597b6d378160586100b0c028ef01",
+    "parser_recovery_rows": 2814,
+    "parser_recovery_rows_sha256": "79f028a11c385d980a6d78d79f50edc0c2dab586b6826acd49723a8e41b0e9f1"
+  },
+  "next_action": "Design a separately versioned parser-invalid-edge policy, rerun score-blind P0, then restart calibration from row zero. Do not resume this partial with changed code."
+}

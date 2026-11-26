@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000071",
+  "ordinal": 0,
+  "request_sha256": "e1d9e4fd2ac68559845dea6d11045d62bc9e9733109d577970585f575387df5b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nBehind the clicking will be a minicomputer attached to the TV. These new boxes will cost about $300 each and will allow the set to be used for more than TV viewing. TCI recently said it would spend $4.5 billion to buy 15 million of the units. At the same time, the phone companies, combined with some technology firms, are currently working on modems that will be 20 times as fast as today's models. All these additions could add up for your telecommunications bill. Last year, cable rates rose 8.5 percent. Standard service cost an average of $28.83. To add high-speed Internet access could add $40 per month. Digital cable could run $10 more each month. Then there's the $300 for the actual box on the set. The lure will be vastly improved connections. \"A cable modem is amazing versus what comes over the phone lines,\" says Michael Salinger, an associate professor of economics at Boston University School of Management."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:43:56.620862+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6bd27612-bf02-419d-ab5f-f8851ee4bafd",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 349,
+      "completion_tokens": 91,
+      "total_tokens": 440,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 349
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 4, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is fluent and generally coherent, moving from new set-top boxes to faster modems to cost implications. It is mostly nonredundant, though the $300 box cost is mentioned twice and the ending quote feels somewhat loosely connected to the preceding cost breakdown.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.135695708
+}

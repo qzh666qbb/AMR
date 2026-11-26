@@ -1,0 +1,83 @@
+{
+  "protocol_version": "swan-score-msa-ablation-v1",
+  "date": "2026-10-23",
+  "status_at_creation": "frozen_before_this_round_training_and_scoring",
+  "evidence_scope": "adaptive_development_previously_inspected_real_oracle_carrier_slots",
+  "split_path": "experiments/swan_multiscale_attention_development1/DEVELOPMENT_SPLIT.example.json",
+  "split_sha256": "3c223dba9c4e15ef2bb4e48b7baad70cec6e77069ff68ae32619171e94c4f08e",
+  "input_audit_path": "experiments/swan_multiscale_attention_development1/cache_audit1/CACHE_AUDIT.json",
+  "input_audit_sha256": "134a12bd850b7e8be1cbb01a4eababe60bff44b9f4e61b961003dde8ed6f6702",
+  "source_sha256": {
+    "src/core/multiscale_fusion.py": "1cb3270b0a41217c88e04cc047573c66710e7c8b9d9c3e08d0036b148a965b67",
+    "src/core/multiscale_data.py": "f8ebae03dfad1f43b185f26fabf28b5e17ef1d2e9ed9780978faaed2cb3a1ac8",
+    "src/core/multiscale_ablation.py": "f46a915f92fb930ba7a9e90dd554f985efbe364984b69b812dd9f78ce2610b11",
+    "scripts/run_multiscale_fusion.py": "7a09466334412c92018f24f71d63938efa7d524963101fbde49cbec635d02121",
+    "scripts/run_multiscale_validation.py": "20a8f6e7ed3b43e082e51a00778801af8b6827d66efc1aa96297569e43055b77",
+    "scripts/summarize_multiscale_validation.py": "09ba61c93d1f809349cba578bc1e02c361cfcdf0350eb4350182ae0ef204fd8f",
+    "scripts/check_multiscale_validation.py": "6fa25e1a35f8441b89e1acb3a8773c8c4f6365979e62382b578e13b9906a02f3",
+    "scripts/run_multiscale_ablation.py": "214259a39acff7a1769a0ad33fadc54b5da33ba1ffa97994e719efd45ad428ad",
+    "scripts/summarize_multiscale_ablation.py": "b191f70f79901d957412cb194926ede2d5987380fc90befa39deae95aa65e11e",
+    "experiments/swan_multiscale_attention_development1/ablation1/PROTOCOL.md": "2d787178f4a11df6d226c2168b128415540fd330e3194fefc617e8c0bc2e6e01",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261023/MODEL.pt": "87ae2fea196a208f8e162c45354f3d1fbccb9f768e4d199f619502186fae94c1",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261023/RESULT.json": "38c0832ff847d70e8237cfdc452682abc89002873af14c171eeb35382f66fdf2",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261024/MODEL.pt": "60bbbf7aeb598346371a05f2eae140ebb1f1af64245cdc0a5abf3f6b51e6ba7f",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261024/RESULT.json": "49290591bd4976bc5ea3fb203ebd5c5f68811c5cfc6196e567b13118e021247c",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261025/MODEL.pt": "5fde57837fcbee0515581bbc486d50ad21b67cb47ff561b6a127b63b39c21125",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261025/RESULT.json": "6a990f2cef58ea7828b72e544fcf34261bc47d9134bb3f782497ebb0f5d6d366",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261026/MODEL.pt": "b20320593e3dfae5941dcbe5df637893e4d0c3a4a409c163d6053b39212001c6",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261026/RESULT.json": "25f4e11b613574f008821049ca794ff45b28dfc7fb6942e07bed3cd4d2b889eb",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261027/MODEL.pt": "82b5e9ab1e7b01a1e947ad7f2ed10aba939f94fae288c88f565be2d367bd3bbc",
+    "experiments/swan_multiscale_attention_development1/validation1/runs/gate_20261027/RESULT.json": "48268747ae4c291ff97817544b915ea912ebc8b760dc0e22d3e22bd958454476"
+  },
+  "baseline_directory": "experiments/swan_multiscale_attention_development1/validation1/runs",
+  "stages": [
+    "A0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "seeds": [
+    20261023,
+    20261024,
+    20261025,
+    20261026,
+    20261027
+  ],
+  "epochs": 30,
+  "batch_size": 128,
+  "optimizer": {
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "hard_negative": {
+    "warmup_epochs": 5,
+    "fraction": 0.1,
+    "multiplier": 3.0,
+    "ties": "include_all_cutoff_ties",
+    "group_mass": "preserve_class_source_document_original_mass"
+  },
+  "run_bootstrap_repetitions": 1500,
+  "paired_bootstrap_repetitions": 5000,
+  "paired_bootstrap_seed": 20261029,
+  "primary_alpha": 0.01,
+  "secondary_alpha": 0.05,
+  "epoch_selection": "minimum_original_validation_document_weighted_BCE",
+  "core_document_count": 30,
+  "new_parser_calls": 0,
+  "new_s2match_calls": 0,
+  "primary_comparisons": [
+    "A1_minus_A0",
+    "A2_minus_A1",
+    "A3_minus_A2"
+  ],
+  "cumulative_comparisons": [
+    "A2_minus_A0",
+    "A3_minus_A0"
+  ],
+  "thresholds": "separate_calibration_negatives_strict_upper_tail",
+  "stable_gain_rule": "primary TPR delta CI lower>0; FPR delta CI upper<=0; all five seed TPR deltas>0; all added-stage overall test FPR<=.01",
+  "no_test_selection": true,
+  "no_additional_variants": true,
+  "independent_human_fpr": null,
+  "blind_document_endpoint": null
+}

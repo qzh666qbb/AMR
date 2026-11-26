@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-validation-1646",
+  "ordinal": 0,
+  "request_sha256": "a826bf1dd729e3ba385e5dec4fbe67f6e9d66942caca769720d958b2abff745c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nMay is the month when the nation honors older Americans. On May Day, May is the month when the nation. The month of May is when the nation honors older. Fulton County will shine the spotlight on the importance of. In May, the month of May, is when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. On May Day, May is the month when the nation. The month of May is when the nation celebrates older. On May Day, May is the month when the nation."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T08:12:59.539630+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "fae9e791-0757-4971-8452-ffb28370fc46",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 323,
+      "completion_tokens": 80,
+      "total_tokens": 403,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 323
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, with the same sentence repeated many times, and contains numerous incomplete, nonsensical fragments such as 'May is the month when the nation.' It lacks coherent development and is severely repetitive.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1278284999999642
+}

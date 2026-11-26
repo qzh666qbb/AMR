@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1597",
+  "ordinal": 0,
+  "request_sha256": "99f60ff35477d6323d9fad358a4c6ade62be8c6723f60b1bb8c727f2b39a2f3a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"The House Rules Committee endorsed House Bill 1295 on Wednesday in Little Rock.\",\"House Bill 1295 was sponsored by Rep Jeremy Gillam and Sen Johnny Key.\",\"The Academic Challenge Scholarship amounts would increase as students advance through college.\",\"Freshmen at four-year schools would receive $2,000 under the bill.\",\"Sophomores at four-year schools would receive $3,000 under the bill.\",\"Juniors at four-year schools would receive $4,000 under the bill.\",\"Seniors at four-year schools would receive $5,000 under the bill.\",\"Students attending two-year schools would receive $2,000 per year.\",\"Currently students receive $4,500 yearly to attend a four-year school.\",\"Currently students receive $2,250 yearly to attend a two-year school.\",\"Students already in the program would continue receiving those current amounts.\",\"Students entering the program in the 2013-14 school year would receive tiered amounts.\",\"The bill would increase nontraditional student scholarship funding from $12 million to $16 million.\",\"Gillam said the program would be unable to meet obligations next fiscal year.\",\"The committee endorsed the measure in a voice vote with no no votes.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:42.004209+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ae73620e-0011-46e4-b458-692f41db8189",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 377,
+      "completion_tokens": 84,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 377
+    },
+    "content": "{\"fluency\":4,\"coherence\":4,\"nonredundancy\":4,\"severe_problem\":false,\"reason\":\"The passage is a list of related facts about a bill, presented in clear, grammatical sentences. It is coherent as a connected set of details about the legislation, though the list format limits narrative flow. There is little redundancy; each fact adds new information. No severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.468517833000007
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1510",
+  "ordinal": 0,
+  "request_sha256": "183f2312cf4d9509041627e625a9ca1dd9ab99f81b9fa03c1de5ea1d7f904eb1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nThe Filas Family Home, 710 Shady Ave. A broad luminary-lit walk leads to this impressive traditional home. The family's vision came to life with an open floor plan, designed by the homeowner, that encompasses comfort and togetherness while also maintaining a high-efficiency standard. Our decorator has chosen a monochromatic theme for this stone and LP SmartSide Green Building sided home, adding emphasis with varied textures. Upon entering the foyer, your eyes are drawn to an impressive Christmas tree. Close by, a unique ottoman is ready for seated poses – perhaps a picture for the holiday greeting card. A signed Leroy Neiman print complements the intricate bookcase that holds a complete set of 1890 Charles Dickens novels; given to the homeowner by her grandfather. An arched entryway invites you to explore this five-bedroom, 4.5-bath beauty further. Gaze at the 6-foot-high reclaimed natural wood mirrors as you make your way to the master suite that opens off the grand living room. The simplicity of the bedroom calms your soul with earth-inspired hues. Espresso crown molding encircles a 10-foot tray ceiling. Five-and-a-half inch Spanish walnut floors guide you to a crisp, clean style in the master bath with a streamlined wooden maple, coffee-stained vanity and solid-white quartz countertops. The chocolate and Crema Marfil marble floor, found in the large walk-in shower, flows seamlessly with the neutral scheme of the bathroom, adding texture and interest to the space. The oval soaking tub sits back in a small alcove, where a large window allows for natural light to stream into the space. A chrome-and-linen crystal chandelier hangs from the ceiling, adding ambiance to the room. Accents of teal add an unexpected burst of color to the living room. Herringbone brick surrounds the stone fireplace that anchors the living space. An oversize love seat is the perfect spot to sink, snuggle and wait for St. Nicholas to arrive. Ceiling beams offer a striking visual element. A dusting of snow on the flagstone paved patio makes the home's colors crisper and reflects even more natural light through this extraordinary room. The spacious, open kitchen invites family and friends to gather for laughter and friendship. The dining table melds shades of dark and light. Draped with hundreds of oversize glass crystals, the chandelier bathes the whole table in a festive glow, with each teardrop and raindrop sparkling in the light it casts. Airy windows provide another view to the patio. The light gray granite makes a statement on this large island adding dimension to the white maple cabinetry. Natural travertine subway tile creates a colorful backdrop to the cooking area. As you prepare to leave, remain just a few moments more to regard extra touches done on the home. A train inspired blackboard and spacious cubbies keep the family of six on track. Can you find the special place for the seventh member? Allow time to take in the details of a charming powder room and an intricate sapele wood and custom iron railed staircase leading to four bedrooms before you head out to resume your journey.\n\nCANDIDATE:\nThe Filas Family Home at 710 Shady Ave features a broad luminary-lit walk leading to an impressive traditional home. The homeowner designed an open floor plan that encompasses comfort and togetherness while maintaining a high-efficiency standard. A monochromatic theme with varied textures defines this stone and LP SmartSide Green Building sided home. Upon entering the foyer, an impressive Christmas tree draws your eyes, with a unique ottoman nearby for seated poses. A signed Leroy Neiman print complements an intricate bookcase holding a complete set of 1890 Charles Dickens novels."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:20.802759+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "bee03e1f-9590-41c4-bd2a-c228ecec13a0",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 905,
+      "completion_tokens": 32,
+      "total_tokens": 937,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 905
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9632678329999891
+}

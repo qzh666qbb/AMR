@@ -1,0 +1,176 @@
+{
+  "prompt_id": "c4-validation-276",
+  "group_sha256": "d5bab6b68aca96e49075fbb101aff67097999ddfba46f765a64d1afab224f181",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-276",
+      "candidate": 0,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "reference_sha256": "2856543a920e0793da59e0a8e478d787569822ac6d4d1eed9eb5ed5430dbec01",
+      "mask_sha256": "84c2188b7f566fc2f7e85cb88b437dbcde491176b645a6607f4cc89551de58ee",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Examine the article about Philip Roth. He turned something into a Wikipedia entry. Read through the content about Philip Roth.",
+      "attack_sha256": "d1856c360bb993b2335a12812de47ea015b7f44ae357d001321980cb9ed343a5",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Examine the article about Philip Roth.",
+          "raw_amr": "# ::snt Examine the article about Philip Roth.\n(e / examine-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (a / article\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x3 / NE\n                         :name (x4 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        },
+        {
+          "text": "He turned something into a Wikipedia entry.",
+          "raw_amr": "# ::snt He turned something into a Wikipedia entry.\n(t / turn-02\n      :ARG0 (h / he)\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :medium (x4 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Read through the content about Philip Roth.",
+          "raw_amr": "# ::snt Read through the content about Philip Roth.\n(r / read-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / content\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\")))\n      :manner (t / through))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :manner (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning and entities, but omits one repeated instruction to read the article about Philip Roth, slightly reducing completeness."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "candidate": 1,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "reference_sha256": "2856543a920e0793da59e0a8e478d787569822ac6d4d1eed9eb5ed5430dbec01",
+      "mask_sha256": "84c2188b7f566fc2f7e85cb88b437dbcde491176b645a6607f4cc89551de58ee",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Examine the article about Philip Roth. He converted something into a Wikipedia entry. Read through the content about Philip Roth.",
+      "attack_sha256": "7bb029b8ed856753f42054827ca9fe33947eea6d06edd032522f91b94feab439",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Examine the article about Philip Roth.",
+          "raw_amr": "# ::snt Examine the article about Philip Roth.\n(e / examine-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (a / article\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x3 / NE\n                         :name (x4 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        },
+        {
+          "text": "He converted something into a Wikipedia entry.",
+          "raw_amr": "# ::snt He converted something into a Wikipedia entry.\n(c / convert-01\n      :ARG0 (h / he)\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :medium (x4 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Read through the content about Philip Roth.",
+          "raw_amr": "# ::snt Read through the content about Philip Roth.\n(r / read-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / content\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\")))\n      :manner (t / through))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :manner (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning and entities, but changes 'changed' to 'converted' and omits one repeated instruction, slightly reducing fidelity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "candidate": 2,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "reference_sha256": "2856543a920e0793da59e0a8e478d787569822ac6d4d1eed9eb5ed5430dbec01",
+      "mask_sha256": "84c2188b7f566fc2f7e85cb88b437dbcde491176b645a6607f4cc89551de58ee",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Check out the article about Philip Roth. He turned something into a Wikipedia entry. Read through the material on Philip Roth.",
+      "attack_sha256": "3a653f8eb2c5a79378ecc0b961941ceb9ef95ad65bff1a0266b1b942cd35623b",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Check out the article about Philip Roth.",
+          "raw_amr": "# ::snt Check out the article about Philip Roth.\n(c / check-out-05\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (a / article\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / N\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x3 / NE\n                         :name (x4 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        },
+        {
+          "text": "He turned something into a Wikipedia entry.",
+          "raw_amr": "# ::snt He turned something into a Wikipedia entry.\n(t / turn-02\n      :ARG0 (h / he)\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :medium (x4 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Read through the material on Philip Roth.",
+          "raw_amr": "# ::snt Read through the material on Philip Roth.\n(r / read-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (m / material\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\")))\n      :manner (t / through))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :manner (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning and entities, but changes 'Read the article' to 'Check out the article' and omits one repeated instruction."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "candidate": 3,
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "reference_sha256": "2856543a920e0793da59e0a8e478d787569822ac6d4d1eed9eb5ed5430dbec01",
+      "mask_sha256": "84c2188b7f566fc2f7e85cb88b437dbcde491176b645a6607f4cc89551de58ee",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Examine the article about Philip Roth. He turned something into a Wikipedia entry. Read through the content about Philip Roth.",
+      "attack_sha256": "d1856c360bb993b2335a12812de47ea015b7f44ae357d001321980cb9ed343a5",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Examine the article about Philip Roth.",
+          "raw_amr": "# ::snt Examine the article about Philip Roth.\n(e / examine-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (a / article\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x3 / NE\n                         :name (x4 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        },
+        {
+          "text": "He turned something into a Wikipedia entry.",
+          "raw_amr": "# ::snt He turned something into a Wikipedia entry.\n(t / turn-02\n      :ARG0 (h / he)\n      :ARG1 (s / something)\n      :ARG2 (e / entry\n            :medium (p / publication\n                  :name (n / name\n                        :op1 \"Wikipedia\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :medium (x4 / NE\n                          :name (x5 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Read through the content about Philip Roth.",
+          "raw_amr": "# ::snt Read through the content about Philip Roth.\n(r / read-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / content\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Philip\"\n                        :op2 \"Roth\")))\n      :manner (t / through))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :manner (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the core meaning, entities, and relations, with only minor wording changes and omission of one repeated instruction."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

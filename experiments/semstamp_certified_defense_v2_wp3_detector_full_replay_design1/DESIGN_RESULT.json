@@ -1,0 +1,76 @@
+{
+  "audit_sha256": "d38df9f98ef255afca45e21dd55004b06813815ee9fe4348b84e4fd7a21944b3",
+  "checks": {
+    "all_42_risk_rows_retained": true,
+    "all_59_zero_gaps_retained": true,
+    "all_57_direct_and_inherited_inputs_exact_remote": true,
+    "authorization_absent": true,
+    "authorization_precedes_detector_import": true,
+    "checkpoint_resume_requires_separate_authorization": true,
+    "cublas_and_offline_environment_precede_detector_import": true,
+    "full_3000_row_denominator_exact": true,
+    "local_tests_14_of_14": true,
+    "model_gpu_score_certificate_calls_zero": true,
+    "protocol_contract_and_code_frozen": true,
+    "remote_tests_14_of_14": true,
+    "repository_revisions_exact": true,
+    "resume_authorization_absent": true,
+    "runner_has_no_wp4_or_certificate_entrypoint": true,
+    "smoke_go_and_execution_audit_exact": true,
+    "v17_health_terminal_exact": true
+  },
+  "contains_raw_text": false,
+  "contract_sha256": "d62eeca5efdfb5b86554bf01060509b1211a0c7e52d3662a185b28b911ef0451",
+  "counts": {
+    "cohorts": {
+      "calibration_null": 1000,
+      "independent_test_null": 1000,
+      "positive": 1000
+    },
+    "direct_input_manifest_entries": 11,
+    "inherited_input_manifest_entries": 46,
+    "mandatory_risk_rows": 42,
+    "replays": 2,
+    "rows_per_replay": 3000,
+    "zero_byte_gaps": 59
+  },
+  "decision": {
+    "certificate_authorized": false,
+    "full_replay_design": "frozen",
+    "full_replay_execution_authorized": false,
+    "full_replay_started": false,
+    "next_action": "wait_for_separate_full_replay_execution_authorization",
+    "wp4_authorized": false,
+    "wp4_started": false
+  },
+  "deterministic_environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "HF_HUB_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "execution_attestation": {
+    "authorization_files_created": 0,
+    "certificate_calls": 0,
+    "detector_imports": 0,
+    "detector_model_loads": 0,
+    "detector_score_reads": 0,
+    "detector_scores_computed": 0,
+    "full_replay_executed": false,
+    "generation_calls": 0,
+    "gpu_calls": 0,
+    "resume_authorization_files_created": 0,
+    "wp4_executed": false
+  },
+  "input_manifest_sha256": "04b7a5d357d86b7a2adb7a369599336a74d0683648bd5f0096a6404147b4513a",
+  "local_test_result_sha256": "cf23919e37754652c241327adf6dc57b9f0bfff8215765279f99bc5672d70b59",
+  "protocol_sha256": "c4102127400bf1b20c7aa9a9849252bc7f737e8b628e67699bb4269213fb0d91",
+  "remote_test_result_sha256": "055e3c1f5d41d19b9ea25ada6c4cd027ec8e455760eb6d9c34f30949edcc28cc",
+  "runner_sha256": "0c5d53c033b3d2f0605da0e51b84d807eb471fdbe9306502776f601e37fea93c",
+  "schema_version": 1,
+  "stage": "semstamp_certified_defense_v2_wp3_detector_full_replay_design",
+  "status": "go",
+  "terminal": "WP3_FULL_REPLAY_DESIGN_FROZEN_PENDING_EXECUTION_AUTHORIZATION",
+  "test_sha256": "6593ef70dee3c224fb47312f78b09271fb172451992fa8486f8fec47289f4cfe"
+}

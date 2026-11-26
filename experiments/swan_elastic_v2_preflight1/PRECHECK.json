@@ -1,0 +1,96 @@
+{
+  "cardinality": {
+    "null_pressure_rows": 5000,
+    "null_sources": 1000,
+    "positive_pressure_rows": 150,
+    "positive_sources": 30,
+    "total_pressure_rows": 5150
+  },
+  "claim_limits": [
+    "All P0 inputs are observed development or diagnostic assets.",
+    "P0 does not estimate FPR, TPR, attack survival, or semantic quality.",
+    "Any v2 detection-flow use requires complete recalibration."
+  ],
+  "code_sha256": {
+    "experiments/swan_elastic_v2_preflight1/run_preflight.py": "e53bbdcdd057bf406cea50e7398837c66654697ec91475b09481a9f0779b479e",
+    "src/core/elastic_v2.py": "78add0bc0d7282e43681ae557ec51620c440304810832bd3819094a91f748c12"
+  },
+  "complete_path_checks": {
+    "rate": 1.0,
+    "successes": 5150,
+    "trials": 5150
+  },
+  "configuration": {
+    "capitalization_gap_words": 12,
+    "long_gap_stride_words": 40,
+    "max_boundary_hops": 3,
+    "max_span_words": 80,
+    "maximum_span_budget_ratio": 4.0,
+    "minimum_recovery_each_variant": 0.95
+  },
+  "decision": "Go",
+  "decision_scope": "P0 CPU boundary/complexity readiness only; no FPR or TPR claim",
+  "gates": {
+    "all_pressure_rows_have_complete_path": true,
+    "identity_and_lexical_sequence": true,
+    "input_sha256": true,
+    "null_span_budget_at_most_4x": true,
+    "positive_recovery_each_variant_at_least_0_95": true,
+    "positive_span_budget_at_most_4x": true
+  },
+  "inputs": {
+    "experiments/swan_elastic_length_boundary_audited2/inputs/independent_test_windows.jsonl": "978028bba9a9b31806556156e2d4c3ce706c9fa30102cd96f30ec41199006e2d",
+    "experiments/swan_elastic_length_boundary_audited2/inputs/stress_rows.jsonl": "6570ae7b5c91542eead1b4873143ddc1ebf2ac5bae5711416bc351e61fda1d77"
+  },
+  "lexical_sequence_checks": {
+    "rate": 1.0,
+    "successes": 5150,
+    "trials": 5150
+  },
+  "null_span_budget": {
+    "ratio": 2.958153364632238,
+    "repeated_v1_source_edges": 31950,
+    "v2_candidate_edges": 94513
+  },
+  "positive_boundary_recovery": {
+    "comma_all": {
+      "rate": 1.0,
+      "successes": 120,
+      "trials": 120
+    },
+    "newline_all": {
+      "rate": 1.0,
+      "successes": 120,
+      "trials": 120
+    },
+    "semicolon_all": {
+      "rate": 1.0,
+      "successes": 120,
+      "trials": 120
+    },
+    "semicolon_pairs": {
+      "rate": 1.0,
+      "successes": 120,
+      "trials": 120
+    },
+    "space_all": {
+      "rate": 1.0,
+      "successes": 120,
+      "trials": 120
+    }
+  },
+  "positive_recovery_misses": {},
+  "positive_span_budget": {
+    "ratio": 1.4793388429752066,
+    "repeated_v1_source_edges": 1815,
+    "v2_candidate_edges": 2685
+  },
+  "prohibited_calls": {
+    "amr_parser": 0,
+    "bank_scorer": 0,
+    "calibrator": 0,
+    "result_files_read": 0
+  },
+  "status": "complete",
+  "version": "swan-elastic-v2-preflight:v1"
+}

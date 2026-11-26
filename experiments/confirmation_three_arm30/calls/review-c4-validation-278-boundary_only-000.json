@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-278-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "1ecac7638a058a5d049d91111ce147703e41b6486aee22cdd04b5f0e1e4bfad3",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nA daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 0:\nA daughter of Mick Foley is Noelle Foley, and Noelle Foley is important to Mick Foley; Noelle Foley talks today, Mick Foley discusses something, and one daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 1:\nA daughter of Mick Foley is Noelle Foley, and Noelle Foley is important to Mick Foley; Noelle Foley talks today, while Mick Foley discusses something, and one daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 2:\nMick Foley’s daughter Noelle Foley, who is important to Mick Foley, talks today, and Mick Foley discusses something, while one daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 3:\nA daughter of Mick Foley is Noelle Foley, and Noelle Foley is important to Mick Foley; Noelle Foley talks today, while Mick Foley discusses something, and one daughter of Mick Foley is Noelle Foley."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T16:06:39.894768+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "bbef1f93-0798-4589-a68b-10498a5d5e8a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 300,
+      "completion_tokens": 247,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 300
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, relations, events, and polarity; only punctuation/conjunction changes.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, relations, events, and polarity; only punctuation/conjunction changes.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantically equivalent overall, but rephrases 'A daughter of Mick Foley is Noelle Foley' as an appositive and changes clause structure; no entity, number, polarity, modality, attribution, event, or relation change.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, relations, events, and polarity; only punctuation/conjunction changes.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4330204170000798
+}

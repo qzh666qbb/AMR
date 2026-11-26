@@ -1,0 +1,108 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 7,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "36f5e56bf75cb49a7448ef0b36d7b5e69d44349fb942fcb7530187ac5619f0d6",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    8,
+    9,
+    16,
+    5,
+    47,
+    37,
+    29,
+    18,
+    29,
+    7
+  ],
+  "attempt": 16,
+  "call_id": "anchor1-pilot-0007-slot-07-attempt-16",
+  "template_index": 37,
+  "template_sha256": "ab8d2103952edcef233865646f4ab08d81602f2abd711597eefde868f3ba6fe0",
+  "user_prompt_sha256": "81eb9830148653c2b5857d3cd6ef9ab65e5b86a4653feeb05f3c041ccc0414a9",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff said he had no idea where he would be drafted.",
+  "candidate_sha256": "8236c8a840bce57aa412c87daf8adb97a5f4b183d389cd16dd7c492fd7b3174b",
+  "call_sha256": "53dc28727b0c559dbc9abc4922ae28041cece29616f56172c0bd28e6e10063e0",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 16,
+    "total_tokens": 802,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 146
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "1dbe9e9b-a6a1-47c6-b3a3-d47f8bd558ba",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 12,
+    "anchor_content_lemma_overlap": [
+      "draft",
+      "idea",
+      "say"
+    ],
+    "prior_token_jaccard": [
+      0.09523809523809523,
+      0.038461538461538464,
+      0.14285714285714285,
+      0.09090909090909091,
+      0.08695652173913043,
+      0.08,
+      0.25
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "draft",
+        "idea",
+        "say"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deardorff",
+        "draft",
+        "idea",
+        "jeff",
+        "say"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :ARG1 (h / have-03\n            :polarity -\n            :ARG0 p\n            :ARG1 (ii / idea\n                  :topic (l / location\n                        :location-of (d / draft-02\n                              :ARG1 p)))))",
+  "raw_amr_sha256": "036152ac93964be475f990fd1245afcb288bf36ea78591c80f751fe923e49937",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :ARG1 (x2 / have-03\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / idea\n                        :topic (x5 / location\n                                   :location-of (d / draft-02\n                                                   :ARG1 x1)))))",
+  "normalized_amr_sha256": "442a56774cbb3781b2351ec9f9dd1bd67d9a6bc8168214bd463eb4d25f9fede4",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :topic (x5 / N\n                                   :location-of (d / V\n                                                   :ARG1 x1)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :topic (x5 / N\n                                   :location-of (d / V\n                                                   :ARG1 x1)))))",
+  "candidate_template_amr_sha256": "d14b6afcc3949a6695a4f150e5edd1c14d041eeeadcdc01d906f597f4fd2d4fb",
+  "score_seed": 2797873928,
+  "threshold": 0.75,
+  "score": 0.4242424242424242,
+  "accepted": false
+}

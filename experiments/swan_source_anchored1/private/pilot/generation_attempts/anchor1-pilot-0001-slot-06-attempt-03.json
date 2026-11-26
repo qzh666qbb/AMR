@@ -1,0 +1,125 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 6,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "2285bb41525a1022090ddc6a53a775fb821c59d04ce0d42b945ed7a7197c80b8",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    0,
+    15,
+    33,
+    10,
+    9,
+    30,
+    3,
+    39,
+    18,
+    7
+  ],
+  "attempt": 3,
+  "call_id": "anchor1-pilot-0001-slot-06-attempt-03",
+  "template_index": 15,
+  "template_sha256": "3f8e0fe1fb8906e01a974b2ced848e327944d164c7abf306f5492c06e3dbaa50",
+  "user_prompt_sha256": "94de86970663d8f9e1523f6f1b346b109348cba0cd0e4a91b4a3557c289f7b82",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Processed meat has a number of damaging effects, including elevating stroke risk, raising cholesterol and cancer.",
+  "candidate_sha256": "f80d1fbd5244c1e34e3847f571c4bc5bd20d8974121cebdd6fccc843c7a501af",
+  "call_sha256": "529a8a644d59a542540eeee93e37ce35ac1798455b6e7bc36078aea75005d410",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 20,
+    "total_tokens": 895,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 363
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "508c54b3-0962-4c6c-bd84-232e22b0b65a",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "cancer",
+      "cholesterol",
+      "effect",
+      "elevate",
+      "include",
+      "number",
+      "raise",
+      "risk",
+      "stroke"
+    ],
+    "prior_token_jaccard": [
+      0.03333333333333333,
+      0.0967741935483871,
+      0.038461538461538464,
+      0.037037037037037035,
+      0.13793103448275862,
+      0.08
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "cholesterol",
+        "course",
+        "effect",
+        "elevate",
+        "include",
+        "number",
+        "raise",
+        "risk",
+        "stroke"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "cholesterol",
+        "effect",
+        "elevate",
+        "include",
+        "meat",
+        "number",
+        "raise",
+        "risk",
+        "stroke"
+      ]
+    }
+  },
+  "raw_amr": "(a / affect-01\n      :ARG0 (m / meat\n            :ARG1-of (p / process-01))\n      :ARG2 (d / damage-01)\n      :quant (n / number)\n      :ARG2-of (ii / include-91\n            :ARG1 (a2 / and\n                  :op1 (e / elevate-01\n                        :ARG0 m\n                        :ARG1 (r / risk-01\n                              :ARG2 (s / stroke-02)))\n                  :op2 (r2 / raise-01\n                        :ARG0 m\n                        :ARG1 (a3 / and\n                              :op1 (c / cholesterol)\n                              :op2 (c2 / cancer))))))",
+  "raw_amr_sha256": "64878e976b6a7c267e476043825eecfdf4eb26f0b8955eeab1118ce87ed78362",
+  "normalized_amr": "(x0 / affect-01\n    :ARG0 (x1 / meat\n              :ARG1-of (p / process-01))\n    :ARG2 (x2 / damage-01)\n    :quant (x3 / number)\n    :ARG2-of (ii / include-91\n                 :ARG1 (a2 / and\n                           :op1 (e / elevate-01\n                                   :ARG0 x1\n                                   :ARG1 (r / risk-01\n                                            :ARG2 (s / stroke-02)))\n                           :op2 (r2 / raise-01\n                                    :ARG0 x1\n                                    :ARG1 (a3 / and\n                                              :op1 (c / cholesterol)\n                                              :op2 (c2 / cancer))))))",
+  "normalized_amr_sha256": "bcd6489886efcc021fc4f1bdd991d67deeeb2fa7036880b8533b1f76b42ba6a5",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG1-of (p / V))\n    :ARG2 (x2 / V)\n    :quant (x3 / N)\n    :ARG2-of (ii / V\n                 :ARG1 (a2 / N\n                           :op1 (e / V\n                                   :ARG0 x1\n                                   :ARG1 (r / V\n                                            :ARG2 (s / V)))\n                           :op2 (r2 / V\n                                    :ARG0 x1\n                                    :ARG1 (a3 / N\n                                              :op1 (c / N)\n                                              :op2 (c2 / N))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG1-of (p / V))\n    :ARG2 (x2 / V)\n    :quant (x3 / N)\n    :ARG2-of (ii / V\n                 :ARG1 (a2 / N\n                           :op1 (e / V\n                                   :ARG0 x1\n                                   :ARG1 (r / V\n                                            :ARG2 (s / V)))\n                           :op2 (r2 / V\n                                    :ARG0 x1\n                                    :ARG1 (a3 / N\n                                              :op1 (c / N)\n                                              :op2 (c2 / N))))))",
+  "candidate_template_amr_sha256": "3bb5f0dd3ec6a7b41eb0f8e5734c506ecb6164f03d01bbdc499162bea9f4282f",
+  "score_seed": 1786910104,
+  "threshold": 0.75,
+  "score": 0.3192170813719727,
+  "accepted": false
+}

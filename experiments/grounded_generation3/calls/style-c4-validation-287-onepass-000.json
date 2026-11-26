@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-287-onepass",
+  "ordinal": 0,
+  "request_sha256": "c797d9f68a80e49192b38854bb5d3d643d52391764e1b845f056699d3a902d8f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nBill Maher delivered a scathing review of President Donald Trump's Rose Garden speech Friday, branding the appearance \"crackers.\" According to the source, diGenova maintained Wednesday on \"Hannity\" that Barack Obama knew about this from day one. DiGenova also asserted that Obama authorized it, adding that Brennan and Clapper informed him. The source further reports diGenova's claim that everybody was involved in the matter. These statements appear in the source without additional context or verification."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T02:39:32.637346+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8e006d3a-e5ba-4758-b37e-d32d9c1fa7f8",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 222,
+      "completion_tokens": 110,
+      "total_tokens": 332,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 222
+    },
+    "content": "{\n  \"fluency\": 3,\n  \"coherence\": 2,\n  \"nonredundancy\": 3,\n  \"severe_problem\": false,\n  \"reason\": \"The passage shifts abruptly from Bill Maher's comment to unrelated claims by diGenova about Obama, with no transition or connection between the two topics. Fluency is moderate but the lack of cohesive links and context makes coherence poor. Nonredundancy is acceptable, though the repeated attribution to 'the source' feels formulaic.\"\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8487243749999962
+}

@@ -1,0 +1,81 @@
+{
+  "manifest_sha256": "47499dc4334332e42105ef2dcc3543cd3470ea05fa6d8a1814cb94a59001736f",
+  "slot": 1,
+  "attempt": 1,
+  "call_id": "coherent-slot-01-attempt-01",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: Alice Morgan is preparing a concise internal briefing about a United Nations policy report concerning New York.\nSLOT 2/10 PURPOSE: Establish that Alice Morgan received or organized the report.\nRECENT ACCEPTED SENTENCES:\n- The United Nations released a report.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "41da916eccb7f0d5b6546f4de27c93feb9f02a028e4294d508e903ee0722c58b",
+  "prior_selected_sha256": [
+    "35f10be8e7eed961607da981b4e0d19634d0abd0db584a3948b90b22d39b1077"
+  ],
+  "slot_purpose": "Establish that Alice Morgan received or organized the report.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "17cc3418e320d712941624f8003191d351f47e517d0a913d8db946adccacf1e3",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "fe7ebadd22900c7cfb295be0dfbdc9317c64bca2777cbc70f093f3f5d6943f98",
+  "candidate": "Alice Morgan received the report on New York.",
+  "candidate_sha256": "6e7bf949b6dcaee88aa94c5078e0f5dc08d9afbdd8a49628cab528fc6ac97edc",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 9,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 153
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d191d8d6-6cae-4350-9c27-2b0881d8aee9",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 8,
+    "theme_overlap": [
+      "alice",
+      "morgan",
+      "new",
+      "report",
+      "york"
+    ],
+    "prior_token_jaccard": [
+      0.16666666666666666
+    ]
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(r / receive-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Morgan\"))\n      :ARG1 (r2 / report-01\n            :ARG1 (c / city\n                  :name (n2 / name\n                        :op1 \"New\"\n                        :op2 \"York\"))))",
+  "raw_amr_sha256": "e721b7426cd78f78c49e1a867fce93429c19b82f22b1e44f5aa2edacb1a1d981",
+  "normalized_amr": "(x0 / receive-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Alice\"\n                        :op2 \"Morgan\"))\n    :ARG1 (x2 / report-01\n              :ARG1 (x4 / city\n                        :name (x5 / name\n                                  :op1 \"New\"\n                                  :op2 \"York\"))))",
+  "normalized_amr_sha256": "86733744bb438b5524f5fb66fd0e53c23aadb91c2e9aa676b2fd941921c2290e",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))",
+  "candidate_template_before_final_normalization_sha256": "b83e07628dab23d9459839785c363050aad56694d37a0f976eb547b34921dd46",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))",
+  "candidate_template_amr_sha256": "b83e07628dab23d9459839785c363050aad56694d37a0f976eb547b34921dd46",
+  "score_seed": 635979674,
+  "threshold": 0.75,
+  "score": 0.6923076923076923,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

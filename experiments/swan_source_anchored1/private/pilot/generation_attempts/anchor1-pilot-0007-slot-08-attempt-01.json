@@ -1,0 +1,117 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 8,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "b537bbe3bf582fa0c45b34bafc7eb0bec4aed77292209a06bb3f3a116a59c794",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    1,
+    20,
+    40,
+    45,
+    38,
+    38,
+    12,
+    18,
+    49,
+    19
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0007-slot-08-attempt-01",
+  "template_index": 1,
+  "template_sha256": "b1541c30036c4cacc5ea199eab680d428677b8c63609dd5754527f10fa69b2de",
+  "user_prompt_sha256": "e4841c191da2e33c5e894403ff994a061d5b454c07d5e89ca2884c3590476e3e",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff said people have said a lot of things but he does not want to say anything.",
+  "candidate_sha256": "c2aba6721373d3a63452b9a6370050199a8e69ffe97acbccb2d0ee037b4d02cd",
+  "call_sha256": "3b30f625b72d3f2e2b0354b81c3c92ccba5812972f4d1a3f59084134fb23d273",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 800,
+    "completion_tokens": 22,
+    "total_tokens": 822,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 160
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "3f81c78a-b7dc-4984-9565-18c6270dde73",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "lot",
+      "people",
+      "say",
+      "thing",
+      "want"
+    ],
+    "prior_token_jaccard": [
+      0.11538461538461539,
+      0.06451612903225806,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.06896551724137931,
+      0.1,
+      0.14814814814814814,
+      0.16
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "case",
+        "happen",
+        "lot",
+        "people",
+        "say",
+        "thing",
+        "want"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deardorff",
+        "jeff",
+        "lot",
+        "people",
+        "say",
+        "thing",
+        "want"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :ARG1 (s2 / say-01\n            :ARG0 (p2 / person)\n            :ARG1 (t / thing\n                  :quant (l / lot))\n            :concession-of (w / want-01\n                  :polarity -\n                  :ARG0 p\n                  :ARG1 (s3 / say-01\n                        :ARG0 p\n                        :ARG1 (a / anything)))))",
+  "raw_amr_sha256": "9cf4efe8b47e06e1fee11f1a7d85a0fd1f08e65c25d3ba6478030f990faef2bf",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :ARG1 (x2 / say-01\n              :ARG0 (x4 / person)\n              :ARG1 (x5 / thing\n                        :quant (x6 / lot))\n              :concession-of (w / want-01\n                                :polarity -\n                                :ARG0 x1\n                                :ARG1 (s3 / say-01\n                                          :ARG0 x1\n                                          :ARG1 (a / anything)))))",
+  "normalized_amr_sha256": "2b8ec86f5d217eb9cabac6ed3bcb68b501f8f9e5cd779eb7121a85af6353d430",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N\n                        :quant (x6 / N))\n              :concession-of (w / V\n                                :polarity -\n                                :ARG0 x1\n                                :ARG1 (s3 / V\n                                          :ARG0 x1\n                                          :ARG1 (a / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N\n                        :quant (x6 / N))\n              :concession-of (w / V\n                                :polarity -\n                                :ARG0 x1\n                                :ARG1 (s3 / V\n                                          :ARG0 x1\n                                          :ARG1 (a / N)))))",
+  "candidate_template_amr_sha256": "6c7b7a60872f0b61d421d252a4b5f71e12f072ce4875b6989272d13420e47a91",
+  "score_seed": 749104437,
+  "threshold": 0.75,
+  "score": 0.4686507854469629,
+  "accepted": false
+}

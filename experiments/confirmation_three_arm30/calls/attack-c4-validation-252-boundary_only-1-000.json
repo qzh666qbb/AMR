@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-252-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "2ccc9e4faadf7dd1a52b4463c7cb08287fbc0e463081e46131fcd6974d02a63e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nSomething gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:13:49.693623+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "643e12a4-f619-4e39-b7e4-d9d3e08f0247",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 34,
+      "total_tokens": 169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 135
+    },
+    "content": "The United Nations received a boost in 1945, and consider the feeling; the United Nations did not receive a boost, but something gave the United Nations a boost.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.5848312499999793
+}

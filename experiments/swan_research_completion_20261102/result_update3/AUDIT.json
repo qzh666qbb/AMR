@@ -1,0 +1,978 @@
+{
+  "at_unix": 1793672619.6636457,
+  "free_disk_bytes": 9741279232,
+  "stages": {
+    "W04": {
+      "relative_directory": "v4_confirmation1_runtime/experiments/swan_v4_independent_confirmation1",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "5053d122be019dce103cc710da4d9dacd4fc7072b914e354dfcadd0b9d7b58de",
+          "data": {
+            "at": "2026-11-02T17:46:00.635084+00:00",
+            "error_type": "IntegrityHalt",
+            "command": "generate"
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "d937a5f14beac1bb9a9af3b840e4ec4e55b3f4548960ffa0218282e371d940d3",
+          "data": {
+            "at": "2026-11-02T17:46:02.160641+00:00",
+            "error_type": "IntegrityHalt",
+            "stage": "integrity_halt"
+          }
+        },
+        "heartbeat.json": {
+          "sha256": "6ffd46cbe81c65824b010d6c9c522279c1b9b53332b6d97d9c9ab5d753bd556b",
+          "data": {
+            "at": "2026-11-02T17:45:41.332879+00:00",
+            "stage": "pilot_generating",
+            "allocation": "swan_v4_independent_confirmation1-positive_source-0030",
+            "slot": 0,
+            "attempt": 24,
+            "budget": {
+              "calls": 1623,
+              "actual_peak_nanodollars": 286228200,
+              "exposure_nanodollars": 286228200,
+              "uncertain_or_invalid_calls": 0,
+              "new_calls": 1623,
+              "inherited_complete_calls": 0
+            }
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "v4_generate",
+          "returncode": 1,
+          "updated_at_unix": 1793641562.0484827
+        },
+        {
+          "job": "v4_score",
+          "returncode": 1,
+          "updated_at_unix": 1793641562.1792722
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "v4_generate.log",
+          "errors": [
+            "urllib3.exceptions.ProtocolError: ([quoted value], RemoteDisconnected([quoted value]))",
+            "requests.exceptions.ConnectionError: ([quoted value], RemoteDisconnected([quoted value]))",
+            "swan_final1_budget.DocumentFailure: request_uncertain_no_retry",
+            "swan_supplement1_runtime.IntegrityHalt: uncertain_call_blocks_resume"
+          ]
+        },
+        {
+          "file": "v4_score.log",
+          "errors": [
+            "swan_supplement1_runtime.IntegrityHalt: permanent_halt_exists"
+          ]
+        }
+      ],
+      "documents": {
+        "completed": 30,
+        "eligible": 1,
+        "failure_counts": {
+          "slot_attempts_exhausted": 29,
+          "None": 1
+        },
+        "schema_keys": [
+          "allocation_id",
+          "automatic_qualified",
+          "contract_sha256",
+          "detector_feedback_used",
+          "failure",
+          "human_qualified",
+          "length_bin",
+          "sentences",
+          "slot_sha256",
+          "source_window_sha256",
+          "text"
+        ],
+        "record_hash_checks": {}
+      },
+      "slots": {
+        "files": 35,
+        "accepted": 6
+      },
+      "attempts": {
+        "files": 1623
+      },
+      "local_errors": {
+        "files": 50
+      }
+    },
+    "W05_short": {
+      "relative_directory": "atomic_alignment_completion2_runtime",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "6f7dc25eb3aa4a62e5222c865900097881fd0200179050d650d3bda7063fc42d",
+          "data": {
+            "at": "2026-11-02T18:06:24.966175+00:00",
+            "resume_allowed": false,
+            "scientific_result": null,
+            "type": "RuntimeError"
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "9f87e766224c443541a900c92aa819aa9725bac4f6efd0ce60d57cd2560e94e6",
+          "data": {
+            "at": "2026-11-02T18:06:23.723114+00:00",
+            "completed": 2,
+            "phase": "raw_graphs",
+            "total": 822
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "atomic_full_development",
+          "returncode": 1,
+          "updated_at_unix": 1793642785.8358924
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "atomic_full_development.log",
+          "errors": [
+            "RuntimeError: Parser output differs from accepted beam"
+          ]
+        }
+      ],
+      "raw_graphs": {
+        "files": 2
+      }
+    },
+    "W06": {
+      "relative_directory": "supervision_graph_completion1_runtime/graph_completion1",
+      "artifacts": {
+        "AUDIT.json": {
+          "sha256": "b0bc38922da602ed89d17bf344defe1f182e01639e2f734e3c2c60a5891feb13",
+          "data": {
+            "all_3960_views_retained": true,
+            "feature_or_human_closure": false,
+            "full_denominator": true,
+            "labels_accessed": false
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "4423387634e3a2683d61b3646dcc8fad920761fcf059aaf2f69f648b486de5ab",
+          "data": {
+            "at": "2026-11-02T16:47:55.866286+00:00",
+            "completed_unique_texts": 714,
+            "stage": "raw_graphs",
+            "total_unique_texts": 714
+          }
+        },
+        "RESULT.json": {
+          "sha256": "e0ba7f0ea4a6748cccd78fb8df412da7c020585477d85e943e55510a8bf41109",
+          "data": {
+            "counts": {
+              "candidates": 1320,
+              "documents": 192,
+              "unique_texts": 714,
+              "view_occurrences": 3960
+            },
+            "eligible_unique_graphs": 683,
+            "eligible_view_occurrences": 3688,
+            "exclusion_reasons_unique": {
+              "bound_parser_or_roundtrip_diagnostic": 31
+            },
+            "formal_FPR": null,
+            "formal_TPR": null,
+            "human_labels": 0,
+            "status": "RAW_GRAPH_COMPUTATION_COMPLETE_FEATURES_PENDING",
+            "training_runs": 0
+          }
+        },
+        "TERMINAL.json": {
+          "sha256": "9019a6572f67f77ae915b6a1887006c7c4dbb1dd3c53c3d653b704d835dd0db6",
+          "data": {
+            "audit_sha256": "b0bc38922da602ed89d17bf344defe1f182e01639e2f734e3c2c60a5891feb13",
+            "result_sha256": "e0ba7f0ea4a6748cccd78fb8df412da7c020585477d85e943e55510a8bf41109",
+            "status": "RAW_GRAPH_COMPUTATION_COMPLETE_FEATURES_PENDING"
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "supervision_full_window_graphs",
+          "returncode": 0,
+          "updated_at_unix": 1793638076.6780436
+        }
+      ],
+      "log_exceptions": [],
+      "terminal_reference_checks": {
+        "RESULT.json": true,
+        "AUDIT.json": true
+      },
+      "seal_checks": {
+        "RAW_GRAPH_SEAL.json": {
+          "seal_sha256": "8536380e9972e74d3068fde4b004e5e0d6f1c755fa6f17704b5c6bc300b68bef",
+          "checked": 714,
+          "bad": 0
+        }
+      },
+      "raw_graphs": {
+        "files": 714
+      }
+    },
+    "W07_prompt": {
+      "relative_directory": "symbol_prompt_completion1_runtime/prompt_completion1",
+      "artifacts": {
+        "AUDIT.json": {
+          "sha256": "b0f1b0a6b33c02db224b55c80bc8f88c78a5562687c50270dec5847cdcdc5189",
+          "data": {
+            "all_24_templates_retained": true,
+            "same_original_scenes_and_slots": true,
+            "all_432_first_responses_retained": true,
+            "prediction_seal_before_reference": true,
+            "order_candidates_equal_frequency_2520": true,
+            "no_human_semantic_claim": true,
+            "full_research_closure": false,
+            "result_sha256": "c17b0382e3ec7dbee8236ec64ae1f1baaa883695a7eaf5a7077ae28462d3d730"
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "3e077a276977e138511c95786bffcbd40e3d6f40a8b89522b867846192339c2a",
+          "data": {
+            "at": "2026-11-02T18:05:59.944351+00:00",
+            "completed": 628,
+            "stage": "scoring",
+            "total": 628
+          }
+        },
+        "HUMAN_COLLECTION_AUDIT.json": {
+          "sha256": "4d37d00adf4853baf05c054111454e24f4d981d7873b848821b810d7986c7707",
+          "data": {
+            "agreed": 0,
+            "answer_sha256": {
+              "reviewer1": "1ce3e57c065b94b3f2d1d6590d88a128b603ae63f69315010891e44f35b95e81",
+              "reviewer2": "1ce3e57c065b94b3f2d1d6590d88a128b603ae63f69315010891e44f35b95e81"
+            },
+            "full_research_closure": false,
+            "human_semantic_collection_complete": false,
+            "planned": 384,
+            "requires_adjudication": 0,
+            "valid_submissions": [
+              0,
+              0
+            ]
+          }
+        },
+        "RESULT.json": {
+          "sha256": "c17b0382e3ec7dbee8236ec64ae1f1baaa883695a7eaf5a7077ae28462d3d730",
+          "data": {
+            "status": "COMPUTATION_COMPLETE_HUMAN_SEMANTICS_PENDING",
+            "identity_known_slot_planned_target": {
+              "old": {
+                "development": {
+                  "planned": 96,
+                  "scored": 95,
+                  "erased": 1,
+                  "support_ABCD": [
+                    24.0,
+                    24.0,
+                    24.0,
+                    24.0
+                  ],
+                  "balanced_accuracy": 0.35416666666666663,
+                  "correct_credit": 34.0,
+                  "recall_ABCD": [
+                    0.08333333333333333,
+                    0.4583333333333333,
+                    0.08333333333333333,
+                    0.7916666666666666
+                  ],
+                  "confusion_ABCD_erasure": [
+                    [
+                      2.0,
+                      6.0,
+                      2.0,
+                      14.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      11.0,
+                      0.0,
+                      13.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      11.0,
+                      2.0,
+                      10.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      4.0,
+                      0.0,
+                      19.0,
+                      1.0
+                    ]
+                  ],
+                  "top2_credit": 0.6302083333333334,
+                  "nll": 1.3290855771392502,
+                  "brier": 0.7216672926481539,
+                  "high_confidence_coverage": 0.0,
+                  "high_confidence_error": null,
+                  "erasure_reasons": {
+                    "parser_ineligible": 1
+                  }
+                },
+                "readout": {
+                  "planned": 96,
+                  "scored": 95,
+                  "erased": 1,
+                  "support_ABCD": [
+                    24.0,
+                    24.0,
+                    24.0,
+                    24.0
+                  ],
+                  "balanced_accuracy": 0.33333333333333337,
+                  "correct_credit": 32.0,
+                  "recall_ABCD": [
+                    0.041666666666666664,
+                    0.4583333333333333,
+                    0.0,
+                    0.8333333333333334
+                  ],
+                  "confusion_ABCD_erasure": [
+                    [
+                      1.0,
+                      5.0,
+                      0.0,
+                      17.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      11.0,
+                      0.0,
+                      13.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      8.0,
+                      0.0,
+                      16.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      4.0,
+                      0.0,
+                      20.0,
+                      0.0
+                    ]
+                  ],
+                  "top2_credit": 0.609375,
+                  "nll": 1.360828248295484,
+                  "brier": 0.7414353324146917,
+                  "high_confidence_coverage": 0.0,
+                  "high_confidence_error": null,
+                  "erasure_reasons": {
+                    "parser_ineligible": 1
+                  }
+                }
+              },
+              "revised": {
+                "development": {
+                  "planned": 96,
+                  "scored": 93,
+                  "erased": 3,
+                  "support_ABCD": [
+                    24.0,
+                    24.0,
+                    24.0,
+                    24.0
+                  ],
+                  "balanced_accuracy": 0.38541666666666663,
+                  "correct_credit": 37.0,
+                  "recall_ABCD": [
+                    0.041666666666666664,
+                    0.5416666666666666,
+                    0.16666666666666666,
+                    0.7916666666666666
+                  ],
+                  "confusion_ABCD_erasure": [
+                    [
+                      1.0,
+                      3.0,
+                      3.0,
+                      16.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      13.0,
+                      0.0,
+                      11.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      5.0,
+                      4.0,
+                      14.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      3.0,
+                      0.0,
+                      19.0,
+                      2.0
+                    ]
+                  ],
+                  "top2_credit": 0.640625,
+                  "nll": 1.328751855302827,
+                  "brier": 0.7236493632853138,
+                  "high_confidence_coverage": 0.0,
+                  "high_confidence_error": null,
+                  "erasure_reasons": {
+                    "parser_ineligible": 3
+                  }
+                },
+                "readout": {
+                  "planned": 96,
+                  "scored": 95,
+                  "erased": 1,
+                  "support_ABCD": [
+                    24.0,
+                    24.0,
+                    24.0,
+                    24.0
+                  ],
+                  "balanced_accuracy": 0.38541666666666663,
+                  "correct_credit": 37.0,
+                  "recall_ABCD": [
+                    0.08333333333333333,
+                    0.625,
+                    0.041666666666666664,
+                    0.7916666666666666
+                  ],
+                  "confusion_ABCD_erasure": [
+                    [
+                      2.0,
+                      4.0,
+                      2.0,
+                      15.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      15.0,
+                      1.0,
+                      8.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      7.0,
+                      1.0,
+                      16.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      5.0,
+                      0.0,
+                      19.0,
+                      0.0
+                    ]
+                  ],
+                  "top2_credit": 0.6302083333333334,
+                  "nll": 1.3490509998909868,
+                  "brier": 0.7373558365548231,
+                  "high_confidence_coverage": 0.0,
+                  "high_confidence_error": null,
+                  "erasure_reasons": {
+                    "parser_ineligible": 1
+                  }
+                }
+              }
+            },
+            "paired_identity_difference": {
+              "pairs": 24,
+              "old_mean": 0.34375,
+              "revised_mean": 0.3854166666666667,
+              "mean_difference": 0.041666666666666664,
+              "bootstrap95_by_source": [
+                -0.041666666666666664,
+                0.125
+              ]
+            },
+            "paired_equal_frequency_order": {
+              "slots/hard": {
+                "pairs": 24,
+                "old_mean": 0.6246939923249967,
+                "revised_mean": 0.7239976181024216,
+                "mean_difference": 0.09930362577742491,
+                "bootstrap95_by_source": [
+                  -0.04287477669710202,
+                  0.24331828106391426
+                ]
+              },
+              "slots/soft": {
+                "pairs": 24,
+                "old_mean": 0.8021867143046183,
+                "revised_mean": 0.789938136826783,
+                "mean_difference": -0.01224857747783512,
+                "bootstrap95_by_source": [
+                  -0.16975672389837235,
+                  0.12933786555511442
+                ]
+              },
+              "slots/unordered": {
+                "pairs": 24,
+                "old_mean": 0.5,
+                "revised_mean": 0.5,
+                "mean_difference": 0.0,
+                "bootstrap95_by_source": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "clean/hard": {
+                "pairs": 24,
+                "old_mean": 0.6246939923249967,
+                "revised_mean": 0.7110295090644435,
+                "mean_difference": 0.08633551673944688,
+                "bootstrap95_by_source": [
+                  -0.060425557430197153,
+                  0.23413887786158527
+                ]
+              },
+              "clean/soft": {
+                "pairs": 24,
+                "old_mean": 0.8021867143046183,
+                "revised_mean": 0.7893426624321821,
+                "mean_difference": -0.012844051872436155,
+                "bootstrap95_by_source": [
+                  -0.16984645858144767,
+                  0.12745074930527983
+                ]
+              },
+              "clean/unordered": {
+                "pairs": 24,
+                "old_mean": 0.5,
+                "revised_mean": 0.5,
+                "mean_difference": 0.0,
+                "bootstrap95_by_source": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paraphrase/hard": {
+                "pairs": 24,
+                "old_mean": 0.5771056636231309,
+                "revised_mean": 0.5300631864496493,
+                "mean_difference": -0.047042477173481534,
+                "bootstrap95_by_source": [
+                  -0.16308162134444884,
+                  0.07043324897446072
+                ]
+              },
+              "paraphrase/soft": {
+                "pairs": 24,
+                "old_mean": 0.5629796877067619,
+                "revised_mean": 0.5057149000926293,
+                "mean_difference": -0.057264787614132596,
+                "bootstrap95_by_source": [
+                  -0.2310370351991531,
+                  0.11041253142781525
+                ]
+              },
+              "paraphrase/unordered": {
+                "pairs": 24,
+                "old_mean": 0.5,
+                "revised_mean": 0.5,
+                "mean_difference": 0.0,
+                "bootstrap95_by_source": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "surface_diagnostics": {
+              "old": {
+                "nonempty": 192,
+                "target_length_met": 146,
+                "single_sentence_heuristic": 192,
+                "placeholder_literal": 0
+              },
+              "revised": {
+                "nonempty": 192,
+                "target_length_met": 120,
+                "single_sentence_heuristic": 191,
+                "placeholder_literal": 20
+              }
+            },
+            "source_pairs": 24,
+            "positions_per_arm": 192,
+            "paraphrase_symbol_identity": null,
+            "independent_human_rows": 0,
+            "semantic_realization_rate": null,
+            "formal_FPR": null,
+            "formal_TPR": null,
+            "budget": {
+              "calls": 432,
+              "exposure_nanodollars": 79602900,
+              "uncertain_calls": 0
+            }
+          }
+        },
+        "TERMINAL.json": {
+          "sha256": "8c52c37328656f53fdedec7ccdbe30bf50ae92bb275bc4f5214ccd56a3eeb5c1",
+          "data": {
+            "status": "COMPUTATION_COMPLETE",
+            "result_sha256": "c17b0382e3ec7dbee8236ec64ae1f1baaa883695a7eaf5a7077ae28462d3d730",
+            "audit_sha256": "b0f1b0a6b33c02db224b55c80bc8f88c78a5562687c50270dec5847cdcdc5189"
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "prompt_score",
+          "returncode": 0,
+          "updated_at_unix": 1793642767.7948565
+        }
+      ],
+      "log_exceptions": [],
+      "terminal_reference_checks": {
+        "RESULT.json": true,
+        "AUDIT.json": true
+      },
+      "seal_checks": {
+        "PREDICTION_SEAL.json": {
+          "seal_sha256": "7e774f5d0b230e3e48a3ac5926453a8640338b24ad06b9bbad32106e6993d00b",
+          "checked": 1260,
+          "bad": 0
+        },
+        "GENERATION_COMPLETE.json": {
+          "seal_sha256": "952da4df01c19bed17836fcf86f9d5db8f98c8a32480847ed1ed1fbd91bc0361",
+          "checked": 432,
+          "bad": 0
+        }
+      },
+      "parses": {
+        "files": 628
+      }
+    },
+    "X01_banks": {
+      "relative_directory": "independent_banks1_runtime2",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "596cac8d38dcf25c433970cdbe7d600d4a61da0d1b23d6bb5610c37814d15a63",
+          "data": {
+            "at": "2026-11-02T18:08:22.646105+00:00",
+            "resume_allowed": false,
+            "scientific_result": null,
+            "type": "RuntimeError"
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "8b301c68bdb03a1b59037f37a0e7269b7c7bcab8e709318084ed61b8352c9ed8",
+          "data": {
+            "at": "2026-11-02T18:08:17.030391+00:00",
+            "completed": 45,
+            "phase": "bank_source_parsing",
+            "total": 2329
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "independent_banks",
+          "returncode": 1,
+          "updated_at_unix": 1793642903.4916415
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "independent_banks.log",
+          "errors": [
+            "RuntimeError: Parser output differs from accepted beam"
+          ]
+        }
+      ],
+      "raw_graphs": {
+        "files": 45
+      }
+    },
+    "X01_calibration": {
+      "relative_directory": "independent_calibration1_runtime",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "aaea6615b6e528d972c33b69d1c58e5adc6b179fb6d66f9e84ead03dbf5443c5",
+          "data": {
+            "at": "2026-11-02T18:08:24.085825+00:00",
+            "reason_type": "FileNotFoundError",
+            "resume_allowed": false,
+            "scientific_result": null
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "independent_calibration",
+          "returncode": 1,
+          "updated_at_unix": 1793642904.102368
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "independent_calibration.log",
+          "errors": [
+            "FileNotFoundError: [Errno 2] No such file or directory: [quoted value]"
+          ]
+        }
+      ]
+    },
+    "X01_X02_X04_endpoint": {
+      "relative_directory": "independent_endpoint1_runtime",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "fa7cd1d63ddddae101e77681d3aadd7fdaca7a06d3a0eaad08afda5d9bb46aea",
+          "data": {
+            "at": "2026-11-02T18:08:24.742823+00:00",
+            "budget_increase_not_automatic": false,
+            "reason_type": "FileNotFoundError",
+            "resource_resume_allowed": false,
+            "scientific_result": null
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "independent_endpoint",
+          "returncode": 1,
+          "updated_at_unix": 1793642904.7614691
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "independent_endpoint.log",
+          "errors": [
+            "FileNotFoundError: [Errno 2] No such file or directory: [quoted value]"
+          ]
+        }
+      ]
+    },
+    "X03": {
+      "relative_directory": "multiparser1_runtime",
+      "artifacts": {
+        "HALT.json": {
+          "sha256": "6dc091503e9a789c3fba375f08576164860dd269da86004f017b2c7d8a38e8fd",
+          "data": {
+            "at": "2026-11-02T18:08:25.438138+00:00",
+            "reason_type": "FileNotFoundError",
+            "resume_allowed": false,
+            "scientific_result": null
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "multiparser",
+          "returncode": 1,
+          "updated_at_unix": 1793642905.4554875
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "multiparser.log",
+          "errors": [
+            "FileNotFoundError: [Errno 2] No such file or directory: [quoted value]"
+          ]
+        }
+      ]
+    },
+    "W02_W05_normal": {
+      "relative_directory": "normal_completion1_runtime",
+      "artifacts": {
+        "ALIGNMENT_PAUSED.json": {
+          "sha256": "e8b3c389d4a8d0e19e6f43e6d1b25c2595346bb3200e5249bb0acefcb39bbacb",
+          "data": {
+            "at": "2026-11-03T00:19:26.465770+00:00",
+            "budget_pause": false,
+            "missing_dependency": true,
+            "reason_type": "FileNotFoundError",
+            "resource_pause": false,
+            "scientific_result": null
+          }
+        },
+        "DETECT_HALT.json": {
+          "sha256": "74a3813041e516b91cdb899657fecccf86f68829967c04c202d519eb753db4c3",
+          "data": {
+            "at": "2026-11-03T00:19:23.988657+00:00",
+            "budget_pause": false,
+            "missing_dependency": false,
+            "reason_type": "RuntimeError",
+            "resource_pause": false,
+            "scientific_result": null
+          }
+        },
+        "HEARTBEAT.json": {
+          "sha256": "60c561887ffe369e78746775b42a10f1e799de88c9c2762b43836649bf1aee65",
+          "data": {
+            "at": "2026-11-03T00:19:23.094768+00:00",
+            "completed": 109,
+            "phase": "bank_source_parsing",
+            "total": 35433
+          }
+        },
+        "MAIN_BUDGET.json": {
+          "sha256": "296866b6c1ae7fff7c9b6e5a737cb40d331486b53903bddad9b195f871cbfb73",
+          "data": {
+            "calls": 10938,
+            "actual_peak_nanodollars": 1866770400,
+            "exposure_nanodollars": 1866770400,
+            "uncertain_or_invalid_calls": 0,
+            "inherited_complete_calls": 0
+          }
+        },
+        "NULL-GENERATE_HALT.json": {
+          "sha256": "cee396933aae8308fe359edd5564b83965d52ed3328f090b6e0f0e302dc2b26a",
+          "data": {
+            "at": "2026-11-03T00:14:10.621524+00:00",
+            "budget_pause": false,
+            "missing_dependency": false,
+            "reason_type": "DocumentFailure",
+            "resource_pause": false,
+            "scientific_result": null
+          }
+        },
+        "heartbeat.json": {
+          "sha256": "20b7753ba43b284ed18353db8b6a11d967a92dc456d2b464a7afce89aec65138",
+          "data": {
+            "at": "2026-11-03T00:04:49.283457+00:00",
+            "stage": "pilot_generating",
+            "allocation": "supplement1-main-0199",
+            "slot": 0,
+            "attempt": 49,
+            "budget": {
+              "calls": 10938,
+              "actual_peak_nanodollars": 1866770400,
+              "exposure_nanodollars": 1866770400,
+              "uncertain_or_invalid_calls": 0,
+              "new_calls": 10938,
+              "inherited_complete_calls": 0
+            }
+          }
+        }
+      },
+      "job_exits": [
+        {
+          "job": "alignment",
+          "returncode": 76,
+          "updated_at_unix": 1793665166.563235
+        },
+        {
+          "job": "detect",
+          "returncode": 1,
+          "updated_at_unix": 1793665165.061974
+        },
+        {
+          "job": "generate",
+          "returncode": 0,
+          "updated_at_unix": 1793664292.2878683
+        },
+        {
+          "job": "null-generate",
+          "returncode": 1,
+          "updated_at_unix": 1793664850.7912247
+        }
+      ],
+      "log_exceptions": [
+        {
+          "file": "detect.log",
+          "errors": [
+            "RuntimeError: Parser output differs from accepted beam"
+          ]
+        },
+        {
+          "file": "null-generate.log",
+          "errors": [
+            "TimeoutError: _ssl.c:990: The handshake operation timed out",
+            "urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host=[quoted value], port=443): Read timed out. (read timeout=20)",
+            "swan_final1_budget.DocumentFailure: request_uncertain_no_retry"
+          ]
+        }
+      ],
+      "seal_checks": {
+        "MAIN_GENERATION_SEAL.json": {
+          "seal_sha256": "5b29a017da4335479c4d69cf845f77ccd6c0a416987778b8f2dee367d66d93fc",
+          "checked": 201,
+          "bad": 0
+        }
+      },
+      "documents": {
+        "completed": 200,
+        "eligible": 0,
+        "failure_counts": {
+          "slot_exhausted": 200
+        },
+        "schema_keys": [
+          "eligible",
+          "failure",
+          "freeze_sha256",
+          "record_sha256",
+          "sentences",
+          "source_id",
+          "text",
+          "words"
+        ],
+        "record_hash_checks": {
+          "checked": 200,
+          "bad": 0
+        }
+      },
+      "null_documents": {
+        "completed": 9,
+        "eligible": 3,
+        "failure_counts": {
+          "None": 3,
+          "slot_exhausted": 6
+        },
+        "schema_keys": [
+          "eligible",
+          "failure",
+          "freeze_sha256",
+          "record_sha256",
+          "sentences",
+          "source_id",
+          "text",
+          "words"
+        ],
+        "record_hash_checks": {
+          "checked": 9,
+          "bad": 0
+        }
+      },
+      "slots": {
+        "files": 247,
+        "accepted": 47
+      },
+      "null_slots": {
+        "files": 90,
+        "accepted": 84
+      },
+      "attempts": {
+        "files": 10938
+      },
+      "raw_graphs": {
+        "files": 109
+      },
+      "local_errors": {
+        "files": 216
+      }
+    }
+  }
+}

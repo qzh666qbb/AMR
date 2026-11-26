@@ -1,0 +1,103 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 7,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "2ef6af9a4c0c02f62b615b478a46e08ad474baba9daa6be7d8f86c72601ecba0",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    17,
+    35,
+    5,
+    2,
+    27,
+    48,
+    23,
+    37,
+    1,
+    49
+  ],
+  "attempt": 29,
+  "call_id": "anchor1-pilot-0001-slot-07-attempt-29",
+  "template_index": 49,
+  "template_sha256": "371848daa621191bd91678f4ec1f96008b8d4df02a730d5ccbf92f6145680589",
+  "user_prompt_sha256": "de52fb15a100ff5645064db0a2f0905d61e76bb8a354114088ab573533432491",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "If someone absolutely cannot give up processed meat, reducing consumption is advisable.",
+  "candidate_sha256": "e6309409509c6f0998ac6ab9e477b67071b342aa37e0872e64091eed7b6ffe85",
+  "call_sha256": "2ff7de36fd11329dda15624c372dbb7c18917ea6ceeb729b230b65cb2613aba2",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 862,
+    "completion_tokens": 14,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 222
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "31d6b639-aa16-44de-a269-73564adeda31",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 12,
+    "anchor_content_lemma_overlap": [
+      "reduce"
+    ],
+    "prior_token_jaccard": [
+      0.038461538461538464,
+      0.034482758620689655,
+      0.09523809523809523,
+      0.0,
+      0.03571428571428571,
+      0.15,
+      0.07692307692307693
+    ],
+    "anchor_syntax": {
+      "complete": false,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "reduce"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "consumption",
+        "meat",
+        "process",
+        "reduce"
+      ]
+    }
+  },
+  "raw_amr": "(h / have-condition-91\n      :ARG1 (a / advise-01\n            :ARG2 (r / reduce-01\n                  :ARG1 (c / consume-01\n                        :ARG0 (s / someone))))\n      :ARG2 (p / possible-01\n            :polarity -\n            :ARG1 (g / give-up-07\n                  :ARG0 s\n                  :ARG1 (m / meat\n                        :ARG1-of (p2 / process-01)))\n            :degree (a2 / absolute)))",
+  "raw_amr_sha256": "855e362ba37acb9ea0574fff9d4d161378468ee297e8e6e0b6e7a185e347ebf4",
+  "normalized_amr": "(x0 / have-condition-91\n    :ARG1 (x1 / advise-01\n              :ARG2 (x3 / reduce-01\n                        :ARG1 (x6 / consume-01\n                                  :ARG0 (x7 / someone))))\n    :ARG2 (x2 / possible-01\n              :polarity -\n              :ARG1 (x4 / give-up-07\n                        :ARG0 x7\n                        :ARG1 (x8 / meat\n                                  :ARG1-of (p2 / process-01)))\n              :degree (x5 / absolute)))",
+  "normalized_amr_sha256": "66943eb9939a1a7b859487a7a697257c57a0eca87e5ad543851cf65f1c39841a",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG2 (x3 / V\n                        :ARG1 (x6 / V\n                                  :ARG0 (x7 / N))))\n    :ARG2 (x2 / ADJ\n              :polarity -\n              :ARG1 (x4 / V\n                        :ARG0 x7\n                        :ARG1 (x8 / N\n                                  :ARG1-of (p2 / V)))\n              :degree (x5 / V)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG2 (x3 / V\n                        :ARG1 (x6 / V\n                                  :ARG0 (x7 / N))))\n    :ARG2 (x2 / ADJ\n              :polarity -\n              :ARG1 (x4 / V\n                        :ARG0 x7\n                        :ARG1 (x8 / N\n                                  :ARG1-of (p2 / V)))\n              :degree (x5 / V)))",
+  "candidate_template_amr_sha256": "d4f6b6695408020fdc6de5f4b9e889220bb5016620de1033176a38da615b68f7",
+  "score_seed": 2464439398,
+  "threshold": 0.75,
+  "score": 0.15789473684210525,
+  "accepted": false
+}

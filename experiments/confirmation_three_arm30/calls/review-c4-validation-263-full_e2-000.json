@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-263-full_e2",
+  "ordinal": 0,
+  "request_sha256": "082e79697af77bd7868096ee97b3ad85b1071540626c2b271ee4c47226aead96",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\n\nCANDIDATE 0:\nA refusal was made by Greg Abbott. Something was refused by Greg Abbott. It was Greg Abbott. Greg Abbott's refusal was one directed at Greg Abbott. Something was refused by Greg Abbott.\n\nCANDIDATE 1:\nGreg Abbott declined something. It was Greg Abbott who refused something. As for Greg Abbott, his refusal constituted a refusal to Greg Abbott. A refusal was made by Greg Abbott.\n\nCANDIDATE 2:\nA refusal was made by Greg Abbott. It was Greg Abbott who refused. As for Greg Abbott, a refusal on his part occurred. What Greg Abbott did was refuse. Greg Abbott was one who refused.\n\nCANDIDATE 3:\nA refusal was made by Greg Abbott. It was Greg Abbott who refused. That which Greg Abbott refused was refused by Greg Abbott. The thing refused by Greg Abbott was something. Greg Abbott’s refusal was a refusal by Greg Abbott."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:27:25.627294+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "137ddf79-5f21-4feb-8a70-7635d79dc67c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 286,
+      "completion_tokens": 281,
+      "total_tokens": 567,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 286
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the repeated refusals by Greg Abbott and the odd self-directed refusal relation, though wording is awkward and one sentence shifts to 'directed at Greg Abbott' rather than explicitly 'to Greg Abbott'.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves the source, including Greg Abbott, refusal, and the refusal-to-Greg-Abbott relation, but omits one of the repeated refusal statements and changes 'refused' to 'declined' in one instance.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Preserves Greg Abbott and refusal, but drops the source's key relation that the refusal was a refusal to Greg Abbott, changing the event structure.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Preserves Greg Abbott and refusal, but changes the self-directed refusal relation into a refusal by Greg Abbott and adds a redundant 'something' relation, altering the source's event structure.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1061286249999966
+}

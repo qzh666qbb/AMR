@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-264-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "1e341487f75ffd3a1cce3ca3d2eb9d56e6e1cd7f2889f55e8d42521f3d56203e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nJere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.\n\nCANDIDATE 0:\nJere Melo is commemorated in Fort Bragg. Jere Melo is commemorated in Fort Bragg. Reflect on the memorial service for Jere Melo. Jere Melo is commemorated in 2007. Keep in mind the memorial service for Jere Melo.\n\nCANDIDATE 1:\nJere Melo is commemorated in Fort Bragg. Jere Melo is commemorated in Fort Bragg. Reflect on the memorial service for Jere Melo. Jere Melo is commemorated in 2007. Keep in mind the memorial service for Jere Melo.\n\nCANDIDATE 2:\nJere Melo is commemorated in Fort Bragg. Jere Melo is commemorated in Fort Bragg. Reflect on the memorial service for Jere Melo. Jere Melo is commemorated in 2007. Keep in mind the memorial service for Jere Melo.\n\nCANDIDATE 3:\nJere Melo is commemorated in Fort Bragg. Jere Melo is commemorated in Fort Bragg. Reflect on the memorial service for Jere Melo. Jere Melo is commemorated in 2007. Keep in mind the memorial service for Jere Melo."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:32:24.003880+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ac8ea266-ddb0-4568-bcf7-b8c30c7602d5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 233,
+      "total_tokens": 607,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 374
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, numbers, events, and relations are preserved; 'remembered' is paraphrased as 'commemorated' and 'Consider'/'Remember' as 'Reflect on'/'Keep in mind' without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning, entities, numbers, and relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning, entities, numbers, and relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning, entities, numbers, and relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6007382499999494
+}

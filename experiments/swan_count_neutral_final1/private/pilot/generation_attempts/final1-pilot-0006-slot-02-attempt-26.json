@@ -1,0 +1,50 @@
+{
+  "allocation_id": "final1-pilot-0006",
+  "slot": 2,
+  "attempt": 26,
+  "call_id": "final1-pilot-0006-slot-02-attempt-26",
+  "template_index": 13,
+  "template": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / X))",
+  "template_sha256": "9dcb804fb841dceb30d86f67b58f0988e9644b4787271e23f56ecbce4aa26208",
+  "user_prompt_sha256": "d97228f5cc2cd23d514469259a487ca6101a8227bb1d8580414fc0b2b34d5fa2",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "5eb243499de3e38184530edb9981dd3639281964f2334cb018f7507bc7016fcf",
+  "candidate": "Alice needs to know what to preheat the oven to before she starts cooking.",
+  "candidate_sha256": "1055f60d72a6351344896a4b2ad0bf041294eda26e73e6d5f292eeb51021d349",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 438,
+    "completion_tokens": 16,
+    "total_tokens": 454,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 182
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d81523fa-e459-42e9-924c-adc3ea2bf24e",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "raw_amr": "(n / need-01\n      :ARG0 (p / person\n            :name (n2 / name\n                  :op1 \"Alice\"))\n      :ARG1 (k / know-01\n            :ARG0 p\n            :ARG1 (t / thing\n                  :ARG2-of (p2 / preheat-01\n                        :ARG0 p\n                        :ARG1 (o / oven)\n                        :time (b / before\n                              :op1 (s / start-01\n                                    :ARG0 p\n                                    :ARG1 (c / cook-01\n                                          :ARG0 p)))))))",
+  "raw_amr_sha256": "8eeea103607c1a978d705c0da1ebd142bc6c9ca799d3ad005892e81c1afa991b",
+  "normalized_amrs": [
+    "(x0 / need-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Alice\"))\n    :ARG1 (x2 / know-01\n              :ARG0 x1\n              :ARG1 (x4 / thing\n                        :ARG2-of (p2 / preheat-01\n                                     :ARG0 x1\n                                     :ARG1 (o / oven)\n                                     :time (b / before\n                                              :op1 (s / start-01\n                                                      :ARG0 x1\n                                                      :ARG1 (c / cook-01\n                                                               :ARG0 x1)))))))",
+    "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG2-of (p2 / V\n                                     :ARG0 x1\n                                     :ARG1 (o / NE)\n                                     :time (b / N\n                                              :op1 (s / V\n                                                      :ARG0 x1\n                                                      :ARG1 (c / V\n                                                               :ARG0 x1)))))))"
+  ],
+  "normalized_amr_sha256": [
+    "af689ee5b7b6ab8317cda8ac6bc00bbb12b5d99950059e70da7bb1081c163061",
+    "78f6992c2e45c6cf56b42a1f8eccf71f7734b27ddb5d73d8e8879c89e149711a"
+  ],
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG2-of (p2 / V\n                                     :ARG0 x1\n                                     :ARG1 (o / NE)\n                                     :time (b / N\n                                              :op1 (s / V\n                                                      :ARG0 x1\n                                                      :ARG1 (c / V\n                                                               :ARG0 x1)))))))",
+  "candidate_template_before_final_normalization_sha256": "78f6992c2e45c6cf56b42a1f8eccf71f7734b27ddb5d73d8e8879c89e149711a",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG2-of (p2 / V\n                                     :ARG0 x1\n                                     :ARG1 (o / NE)\n                                     :time (b / N\n                                              :op1 (s / V\n                                                      :ARG0 x1\n                                                      :ARG1 (c / V\n                                                               :ARG0 x1)))))))",
+  "candidate_template_amr_sha256": "78f6992c2e45c6cf56b42a1f8eccf71f7734b27ddb5d73d8e8879c89e149711a",
+  "score_seed": 2046934117,
+  "threshold": 0.75,
+  "score": 0.34285714285714286,
+  "accepted": false
+}

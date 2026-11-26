@@ -1,0 +1,64 @@
+{
+  "prompt_id": "c4-validation-1543",
+  "source_sha256": "f12d90bd4cba889f5ebf200e0da2caee37bf2505e45a74eca8140abc1a8e859d",
+  "passage_sha256": "94a4bcd3bb176e1830f3d1d7e4273085cf923014b72703eccb744e360f41e0f5",
+  "runtime_sha256": "50d1e49bd93e587689d07cf999634f3ff6ddb85fada010eb48cebbb728164e63",
+  "style_request_sha256": "930713ac42d4aac4971c8b2e32345faa8522f27dd852003ee7556ed8d763702f",
+  "grounding_request_sha256": "44f315bc897f8d276b7d27b23160a3b80c5bad8b4a7536105c41c7c013b87879",
+  "style_response": {
+    "id": "c3d0b223-0ffe-4512-a801-275b01a78f7f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 312,
+      "completion_tokens": 114,
+      "total_tokens": 426,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 312
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 2, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The passage is a list of disconnected horse-racing comments with no narrative thread, making coherence low. Nonredundancy is penalized by the repeated 'has hit the board' and 'loves this distance' phrases, though each horse gets distinct information. Fluency is decent at the sentence level, but the overall effect is a sequence of isolated claims rather than connected prose.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "31eae3b2-ec9d-4006-bb9f-0868e1316603",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1298,
+      "completion_tokens": 59,
+      "total_tokens": 1357,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1298
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 2,
+    "nonredundancy": 2,
+    "severe_problem": false,
+    "reason": "The passage is a list of disconnected horse-racing comments with no narrative thread, making coherence low. Nonredundancy is penalized by the repeated 'has hit the board' and 'loves this distance' phrases, though each horse gets distinct information. Fluency is decent at the sentence level, but the overall effect is a sequence of isolated claims rather than connected prose."
+  },
+  "grounding": {
+    "faithfulness": 5,
+    "unsupported_claim": false,
+    "contradiction": false,
+    "all_atomic": true,
+    "all_self_contained": true,
+    "duplicate_pairs": [],
+    "issues": []
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": true,
+    "atomicity": true
+  },
+  "quality_pass": false
+}

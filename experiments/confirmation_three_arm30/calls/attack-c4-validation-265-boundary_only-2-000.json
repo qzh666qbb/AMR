@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-265-boundary_only-2",
+  "ordinal": 0,
+  "request_sha256": "6b151c2d0683fe810e51e8fe07fad85961d06dd78ff1784a69b7759eeae73563",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nA person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:37:47.567264+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c5a70b8a-89df-47fd-88da-57b0067ba600",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 36,
+      "total_tokens": 168,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+    },
+    "content": "A person uses an object; Clarithromycin is a macrolide antibiotic, and Clarithromycin treats an infection immediately, while Clarithromycin is a macrolide antibiotic.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.345129125000085
+}

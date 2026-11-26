@@ -1,0 +1,121 @@
+{
+  "allocation_id": "anchor1-pilot-0003",
+  "slot": 1,
+  "source_sha256": "0f30501439bfd86de7c61456a7aee3344182bf562d60f26f5203256873e57b80",
+  "context_sha256": "1d83f0038ca82da19f0d5280166b77acb6415af23af905ebf7435519b465fe3e",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    26,
+    32,
+    5,
+    41,
+    6,
+    30,
+    11,
+    37,
+    13,
+    17
+  ],
+  "attempt": 22,
+  "call_id": "anchor1-pilot-0003-slot-01-attempt-22",
+  "template_index": 37,
+  "template_sha256": "ab8d2103952edcef233865646f4ab08d81602f2abd711597eefde868f3ba6fe0",
+  "user_prompt_sha256": "888c94054d82647eca20cb5688982f7603c622d835423b76604edcc92ee1fe2f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Lew spoke on four TV talk shows to set out Obama\u2019s priorities before an expected fall showdown.",
+  "candidate_sha256": "62cb85bd751e4456f4e65f2d31bb83ed84774d51076e0f2ba02a759f1c3b4dd7",
+  "call_sha256": "4fdccc57fbce0af8854f4220f26bcad4892e8cb11861eb4baabc9ff37de2e17b",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 20,
+    "total_tokens": 840,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 180
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "cbfce65b-b39d-43e0-80e5-a90ae4e4612c",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "fall",
+      "lew",
+      "obama",
+      "priority",
+      "set",
+      "show",
+      "showdown",
+      "speak",
+      "talk",
+      "tv"
+    ],
+    "prior_token_jaccard": [
+      0.06060606060606061
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "fall",
+        "lew",
+        "obama",
+        "priority",
+        "set",
+        "show",
+        "showdown",
+        "speak",
+        "talk",
+        "tv"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "fall",
+        "lew",
+        "obama",
+        "priority",
+        "set",
+        "show",
+        "showdown",
+        "speak",
+        "talk",
+        "tv"
+      ]
+    }
+  },
+  "raw_amr": "(s / speak-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Lew\"))\n      :medium (t / talk-show\n            :quant 4\n            :medium (t2 / television))\n      :purpose (s2 / set-out-06\n            :ARG0 p\n            :ARG1 (p2 / priority\n                  :poss (p3 / person\n                        :name (n2 / name\n                              :op1 \"Obama\")))\n            :time (b / before\n                  :op1 (s3 / showdown\n                        :time (d / date-entity\n                              :season (f / fall))\n                        :ARG1-of (e / expect-01)))))",
+  "raw_amr_sha256": "211eebd79cf3e62904b37f44c994e472f37432c485d14c7302fb9e94a165f722",
+  "normalized_amr": "(x0 / speak-01\n    :ARG0 (x1 / person\n              :name (x4 / name\n                        :op1 \"Lew\"))\n    :medium (x2 / talk-show\n                :quant 4\n                :medium (x5 / television))\n    :purpose (x3 / set-out-06\n                 :ARG0 x1\n                 :ARG1 (x6 / priority\n                           :poss (x8 / person\n                                     :name (x10 / name\n                                                :op1 \"Obama\")))\n                 :time (x7 / before\n                           :op1 (x9 / showdown\n                                    :time (x11 / date-entity\n                                               :season (x12 / fall))\n                                    :ARG1-of (e / expect-01)))))",
+  "normalized_amr_sha256": "4b53d7206eb29d12d402878b284fe69127b360f5f2866ea7c37dda6eeef674a2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :medium (x2 / N\n                :quant 4\n                :medium (x5 / N))\n    :purpose (x3 / V\n                 :ARG0 x1\n                 :ARG1 (x6 / N\n                           :poss (x8 / NE\n                                     :name (x10 / N\n                                                :op1 \"NE\")))\n                 :time (x7 / N\n                           :op1 (x9 / V\n                                    :time (x11 / NUM\n                                               :season (x12 / N))\n                                    :ARG1-of (e / V)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :medium (x2 / N\n                :quant 4\n                :medium (x5 / N))\n    :purpose (x3 / V\n                 :ARG0 x1\n                 :ARG1 (x6 / N\n                           :poss (x8 / NE\n                                     :name (x10 / N\n                                                :op1 \"NE\")))\n                 :time (x7 / N\n                           :op1 (x9 / V\n                                    :time (x11 / NUM\n                                               :season (x12 / N))\n                                    :ARG1-of (e / V)))))",
+  "candidate_template_amr_sha256": "d17e13e2eb0d2976889cccc79ad303683249db9e0c07db3ee90ba2df7574aa5f",
+  "score_seed": 2361894940,
+  "threshold": 0.75,
+  "score": 0.34782608695652173,
+  "accepted": false
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:23.799435+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Could Hazel FairbrookQ ask Owen FairbrookQ what thickness of card works best for the tabletop sundial base before we cut anything?\"}, {\"slot\": 1, \"text\": \"Also, Owen, what thickness of card should we use for the base so the gnomon stays upright?\"}, {\"slot\": 2, \"text\": \"Can Iris FairbrookQ tell Nolan FairbrookQ Linden what thickness of card keeps the gnomon upright throughout the demonstration?\"}, {\"slot\": 3, \"text\": \"What thickness of card should Hazel Fairbrook use for the tabletop base under the gnomon?\"}, {\"slot\": 4, \"text\": \"Would Priya FairbrookQ mind telling Felix whether the card base should be cut before the gnomon is fitted?\"}, {\"slot\": 5, \"text\": \"Please tell Felix whether the card base should be cut before the gnomon is fitted.\"}, {\"slot\": 6, \"text\": \"Should Hazel FairbrookQ Linden ask Owen FairbrookQ when we need the card base cut before fitting the gnomon?\"}, {\"slot\": 7, \"text\": \"Please tell Hazel Fairbrook the required thickness of card for the sundial base.\"}]\nPARAPHRASE\nBefore anything is cut, could Hazel Fairbrook ask Owen Fairbrook what thickness of card works best for the tabletop sundial base? Owen, what thickness of card should we use for the base so that the gnomon stays upright? Can Iris Fairbrook tell Nolan Fairbrook Linden what thickness of card keeps the gnomon upright throughout the demonstration? What thickness of card should Hazel Fairbrook use for the tabletop base under the gnomon? Would Priya Fairbrook mind telling Felix whether the card base should be cut before the gnomon is fitted? Please tell Felix whether the card base should be cut before the gnomon is fitted. Should Hazel Fairbrook Linden ask Owen Fairbrook when we need the card base cut before fitting the gnomon? Please tell Hazel Fairbrook the required thickness of card for the sundial base.",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "9381fa7e4eaf827b6b3701d383e1b126663dd0aec3f63b5bf4d6b58146dc837e"
+}

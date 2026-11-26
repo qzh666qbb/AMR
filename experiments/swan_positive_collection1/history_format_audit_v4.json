@@ -1,0 +1,39 @@
+{
+  "schema_version": 4,
+  "experiment": "swan_positive_collection1",
+  "status": "verified_after_budget_estimator",
+  "supersedes": {
+    "path": "experiments/swan_positive_collection1/history_format_audit_v3.json",
+    "sha256": "bd2673e3bf15de22a42686149f536b702f8ae0eedf31bae498a4e768b152aa07",
+    "legacy_artifact_preserved": true
+  },
+  "reason": "The scan universe gained the budget-estimation script after the v3 snapshot; identity collision and locator conclusions are unchanged.",
+  "files_scanned_delta": 1,
+  "current_evidence": {
+    "schema_version": 1,
+    "experiment": "swan_positive_collection1",
+    "scope": "Supplemental CSV collision and prior shard-locator audit; Arrow files are inventoried for metadata coverage, not value-parsed.",
+    "csv": {
+      "files": 70,
+      "identity_like_columns": 17,
+      "nonempty_values_checked": 1327,
+      "selected_text_collisions": [],
+      "selected_url_collisions": []
+    },
+    "arrow": {
+      "files": 59,
+      "missing_dataset_metadata_or_state": [],
+      "values_parsed": false
+    },
+    "prior_shard_8_locator": {
+      "files_scanned": 35959,
+      "hits_outside_new_collection": []
+    },
+    "checks": {
+      "no_csv_text_collision": true,
+      "no_csv_url_collision": true,
+      "all_arrow_datasets_have_metadata_and_state": true,
+      "no_prior_shard_8_locator": true
+    }
+  }
+}

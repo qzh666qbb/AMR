@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-290-swan_grounded",
+  "ordinal": 0,
+  "request_sha256": "4a9ddccb2f1f328975c32b55cad5e0464ac237ae17148d2db9373d7473c558d1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nAsia-Pacific equities struggled for direction Friday, following a lack of movement in most U.S. stocks overnight, as investors seek new drivers after an October to remember. Australian stocks stood out, hitting fresh 2017 highs on gains in commodity prices. The S&P/ASX 200 was recently up 0.5% at 5,964 -- hitting a 2017 high for the second day in a row -- and moving closer to 2015&apos;s peak of 5,996.90. Topping that would put the index at its best level in 10 years. BHP Billiton (BHP.AU) rose 1.3%, putting the week&apos;s gain at 4.2%, while Rio Tinto (RIO) added 1% to hit a six-year high. Higher metals prices were helping Korean steel producers, with Posco (PKX) climbing 0.6%. But Korea&apos;s Kospi was flat and most benchmarks in the region were within 0.2% of Thursday&apos;s closing levels. Japanese markets were closed Friday for a holiday. \"This is normal consolidation,\" said CMC market analyst Margaret Yang Yan. But she added that selling is pretty light \"and we don&apos;t see a systematic risk. It&apos;s just the market needs some time to digest and consolidate a bit.\" Some investors have paused ahead of today&apos;s U.S. jobs report. After the first monthly drop in seven years in September&apos;s -- skewed by hurricanes -- \"expectations are quite high for the data,\" OM Financial client adviser Stuart Ive said. Weekly jobless claims are at 44-year lows. Metals prices rebounded this week, with steel and iron ore among the leaders. Nickel has been a standout by rising 23% over the past month due to expectations that supply will tighten on demand from electric-vehicle producers. Chinese tech giant Tencent Holdings (0700.HK) rose 1.4%, hitting record highs again. That came after Alibaba Group Holding (BABA) reported positive quarterly results. That helped Hong Kong&apos;s Hang Seng Index gain 0.5%. Elsewhere, oil futures continued to rise, with the U.S. benchmark joining global standard Brent in reaching levels last seen in mid-2015. Both are up as much as 0.5% in Asian trading.\n\nCANDIDATE:\nInvestors are seeking new drivers after an October to remember, as Asia-Pacific equities struggled for direction Friday following a lack of movement in most U.S. stocks overnight. Tencent Holdings rose 1.4% to hit record highs again after Alibaba Group Holding reported positive quarterly results. Seek new drivers after an October to remember. Australian stocks stood out by hitting fresh 2017 highs on gains in commodity prices, with the S&P/ASX 200 recently up 0.5% at 5,964. Seek new drivers after an October to remember."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T03:21:31.491347+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8aee51f6-4049-4b89-ba8c-31db2e7748aa",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 32,
+      "total_tokens": 795,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 251
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9777274999999008
+}

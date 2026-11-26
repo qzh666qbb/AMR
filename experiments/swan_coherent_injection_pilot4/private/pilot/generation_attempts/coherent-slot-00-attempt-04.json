@@ -1,0 +1,78 @@
+{
+  "manifest_sha256": "bf24d4a304500594012acb25f8a8838ee25bba1e55a0956ea1966b05cc17d081",
+  "slot": 0,
+  "attempt": 4,
+  "call_id": "coherent-slot-00-attempt-04",
+  "context": "Write the next sentence of a cohesive concise project event log.\nFIXED TOPIC: The United Nations released a Seattle transport policy report. Analyst Sarah Kim and editor James Lee process it into a concise project briefing.\nPREFERRED REALIZATION 1/10: The United Nations released a Seattle transport report.\nRECENT ACCEPTED SENTENCES:\n(none)\nThe target AMR is mandatory. Use the preferred realization exactly if it is compatible with that graph; otherwise make the smallest necessary change. Keep the same actors and report workflow, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "bed590b0e2822e9f17d196bd147c6d0e80577b47bfbfa651b99eb3ccb0fd0927",
+  "prior_selected_sha256": [],
+  "slot_purpose": "Use this preferred realization: The United Nations released a Seattle transport report.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "8273adc4e6addc1f4c9baac5ffba0d23d5aab5f436e2759f7901070cdee99ddf",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "122c764724d08bfd536ab222178e4f2b28954ee949f5fa3b7a4e0af9bafb88c6",
+  "candidate": "The United Nations released a Seattle transport report.",
+  "candidate_sha256": "b1e894f73d71f483d5cec2d868669721baf3d79ddb6b9ec413ad76bddf663368",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 9,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "9332071e-a5a1-40f5-881a-28dac4d6f672",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 8,
+    "theme_overlap": [
+      "nations",
+      "released",
+      "report",
+      "seattle",
+      "transport",
+      "united"
+    ],
+    "prior_token_jaccard": []
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(r / release-01\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (r2 / report\n            :topic (t / transport-01)\n            :location (c / city\n                  :name (n2 / name\n                        :op1 \"Seattle\"))))",
+  "raw_amr_sha256": "a3b1c970118fd2076eb76456baa6d9d5b97b1a032042fb7024c2d48a07ab7b2a",
+  "normalized_amr": "(x0 / release-01\n    :ARG0 (x1 / organization\n              :name (x3 / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n    :ARG1 (x2 / report\n              :topic (x5 / transport-01)\n              :location (x4 / city\n                            :name (x6 / name\n                                      :op1 \"Seattle\"))))",
+  "normalized_amr_sha256": "526f09e8f7439b4a5cc0de4ab25aed57745f99bec1ce628fce8922459938e6f2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :topic (x5 / V)\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\"))))",
+  "candidate_template_before_final_normalization_sha256": "7988fce03768f88e1b9081153a139ce0a25142be457be0d5687db05dd8eb92a5",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :topic (x5 / V)\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\"))))",
+  "candidate_template_amr_sha256": "7988fce03768f88e1b9081153a139ce0a25142be457be0d5687db05dd8eb92a5",
+  "score_seed": 2527754885,
+  "threshold": 0.75,
+  "score": 0.6666666666666667,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

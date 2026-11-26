@@ -1,0 +1,128 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 2,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "282af780925f73f7e72182860abfa20512da7b8bcc14bf0d592cac0b0ab93bae",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    26,
+    25,
+    34,
+    29,
+    38,
+    14,
+    30,
+    48,
+    4,
+    9
+  ],
+  "attempt": 21,
+  "call_id": "anchor1-pilot-0000-slot-02-attempt-21",
+  "template_index": 48,
+  "template_sha256": "672a44f08e95cee630ae61f0b3efdbe3779f9ded0ea7817283046b370bfd36f4",
+  "user_prompt_sha256": "cba260489d1804520f99ca90c7c024a1fb936e40c842ec0af2996a93f7bd9506",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agency PR departments promote activities such as tourism or encourage new businesses to move into the area.",
+  "candidate_sha256": "a6a347b875f876e08cb948640359d3161efd882ff72f2a8d728577e36aa0697e",
+  "call_sha256": "9625f7542d68c559b5454b44dec9e6c07dea797651b4f3cb16846e62f17fece3",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 831,
+    "completion_tokens": 19,
+    "total_tokens": 850,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 575
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d196ac49-860e-4cc8-a416-3588a545f17b",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "activity",
+      "agency",
+      "area",
+      "business",
+      "department",
+      "encourage",
+      "government",
+      "pr",
+      "promote",
+      "tourism"
+    ],
+    "prior_token_jaccard": [
+      0.027777777777777776,
+      0.06451612903225806
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "area",
+        "business",
+        "conference",
+        "department",
+        "encourage",
+        "government",
+        "hold",
+        "news",
+        "pr",
+        "press",
+        "produce",
+        "promote",
+        "release",
+        "tourism"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "area",
+        "business",
+        "department",
+        "encourage",
+        "government",
+        "pr",
+        "promote",
+        "tourism"
+      ]
+    }
+  },
+  "raw_amr": "(o / or\n      :op1 (p / promote-02\n            :ARG0 (d / department\n                  :part-of (a / agency\n                        :mod (g / government-organization\n                              :ARG0-of (g2 / govern-01)))\n                  :mod (r / relation-03\n                        :ARG2 (p2 / public)))\n            :ARG1 (a2 / activity-06\n                  :example (t / tourism)))\n      :op2 (e / encourage-01\n            :ARG0 d\n            :ARG1 (b / business\n                  :ARG1-of (n / new-01))\n            :ARG2 (m / move-01\n                  :ARG1 b\n                  :ARG2 (a3 / area))))",
+  "raw_amr_sha256": "fe29b8d6cc328ed9c8f4ff0d77fce32d635be43c624f7a30f10b64c05c618679",
+  "normalized_amr": "(x0 / or\n    :op1 (x1 / promote-02\n             :ARG0 (x3 / department\n                       :part-of (a / agency\n                                   :mod (g / government-organization\n                                           :ARG0-of (g2 / govern-01)))\n                       :mod (x7 / relation-03\n                                :ARG2 (x10 / public)))\n             :ARG1 (x4 / activity-06\n                       :example (x8 / tourism)))\n    :op2 (x2 / encourage-01\n             :ARG0 x3\n             :ARG1 (x5 / business\n                       :ARG1-of (n / new-01))\n             :ARG2 (x6 / move-01\n                       :ARG1 x5\n                       :ARG2 (x9 / area))))",
+  "normalized_amr_sha256": "c62f9fa064bd271a195ae6664ccff2211d178c8ac1e44471ba1e9af6a8a23519",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :part-of (a / N\n                                   :mod (g / N\n                                           :ARG0-of (g2 / V)))\n                       :mod (x7 / N\n                                :ARG2 (x10 / N)))\n             :ARG1 (x4 / N\n                       :example (x8 / N)))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / N\n                       :ARG1-of (n / ADJ))\n             :ARG2 (x6 / V\n                       :ARG1 x5\n                       :ARG2 (x9 / N))))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :part-of (a / N\n                                   :mod (g / N\n                                           :ARG0-of (g2 / V)))\n                       :mod (x7 / N\n                                :ARG2 (x10 / N)))\n             :ARG1 (x4 / N\n                       :example (x8 / N)))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / N\n                       :ARG1-of (n / ADJ))\n             :ARG2 (x6 / V\n                       :ARG1 x5\n                       :ARG2 (x9 / N))))",
+  "candidate_template_amr_sha256": "a84391d673c339e651cf2b6bda3a6112f19f096cfb22ed330304434193dfddcb",
+  "score_seed": 785515742,
+  "threshold": 0.75,
+  "score": 0.293659604518344,
+  "accepted": false
+}

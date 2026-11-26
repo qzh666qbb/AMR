@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-269-full_e2",
+  "ordinal": 0,
+  "request_sha256": "8b98259bb6c7ea131a04271819740d0e598150def1d3a71761f92ee8fb74d5be",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.\n\nCANDIDATE 0:\nRegarding one weather issue, assistance is provided to Edinburg by the Hidalgo County call center. Edinburg, which has an age, is relevant to weather. Today, assistance is provided to Edinburg by the Hidalgo County call center regarding a weather issue. The call center is to be answered.\n\nCANDIDATE 1:\nAn age is had by Edinburg. Assistance is provided to Edinburg by the Hidalgo County call center regarding one weather issue. Relevance to weather applies to Edinburg. Regarding a weather issue today, assistance is provided to Edinburg by the Hidalgo County call center. The call center is to be answered.\n\nCANDIDATE 2:\nAn age is possessed by Edinburg. Assistance is provided to Edinburg by the Hidalgo County call center regarding one weather issue. Relevance to weather applies to Edinburg. Regarding a weather issue today, assistance is provided to Edinburg by the Hidalgo County call center. The call center is to be answered.\n\nCANDIDATE 3:\nAn age is possessed by Edinburg. Assistance is provided to Edinburg by the Hidalgo County call center regarding one weather issue. Relevance to weather applies to Edinburg. Regarding a weather issue today, assistance is provided to Edinburg by the Hidalgo County call center. The call center is to be answered."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:11:22.157160+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f23eafc0-d824-4aeb-a572-538e5fb1d852",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 421,
+      "completion_tokens": 248,
+      "total_tokens": 669,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 421
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, numbers, events, and relations are preserved; passive rewrites and 'The call center is to be answered' match the source meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All source content is preserved, including Edinburg's age, the Hidalgo County call center assistance, weather relevance, today's weather issue, and answering the call center.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantically equivalent to the source; 'possessed' preserves the meaning of 'has an age' and all other details remain unchanged.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 2 and fully preserves the source meaning without changing entities, numbers, polarity, modality, attribution, events, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6776553750000858
+}

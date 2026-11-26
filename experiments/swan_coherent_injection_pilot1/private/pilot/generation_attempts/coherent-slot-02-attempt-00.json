@@ -1,0 +1,80 @@
+{
+  "manifest_sha256": "47499dc4334332e42105ef2dcc3543cd3470ea05fa6d8a1814cb94a59001736f",
+  "slot": 2,
+  "attempt": 0,
+  "call_id": "coherent-slot-02-attempt-00",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: Alice Morgan is preparing a concise internal briefing about a United Nations policy report concerning New York.\nSLOT 3/10 PURPOSE: Tell the team to keep the briefing concise.\nRECENT ACCEPTED SENTENCES:\n- The United Nations released a report.\n- Alice Morgan received the report.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "4ec073ac6eda0a8188420c1828ad45ce77a9a3d41251ce3f8594f62116632773",
+  "prior_selected_sha256": [
+    "35f10be8e7eed961607da981b4e0d19634d0abd0db584a3948b90b22d39b1077",
+    "9d89a50e6701aa0db79b14facaa1600c131417b3faa44da9f0283fe6133b3911"
+  ],
+  "slot_purpose": "Tell the team to keep the briefing concise.",
+  "template_index": 27,
+  "template": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / ADJ))",
+  "template_sha256": "34c29f73b9ddc0d3295711cb3abccdbfb99212aa1783be2e84310a5dfa3ce506",
+  "user_prompt_sha256": "f43abda539d41cbc0129bd9c6ea8f2a051cfb341e399a4c210f27122878a8886",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "f2d79b6c35a77c73afb47cde67263437d54dd1634a60769ef0f5942881c07b66",
+  "candidate": "Keep the briefing concise.",
+  "candidate_sha256": "60ba0efd541b112ca2757b033f8742f0e73f27c5f07e456e0418ca52a7e2b291",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 526,
+    "completion_tokens": 5,
+    "total_tokens": 531,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 270
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "cba282da-0cbf-4f2b-bde3-ae838d171c51",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 4,
+    "theme_overlap": [
+      "briefing",
+      "concise"
+    ],
+    "prior_token_jaccard": [
+      0.1111111111111111,
+      0.125
+    ]
+  },
+  "score_computed": true,
+  "selected": true,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(k / keep-02\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concise\n            :domain (b / brief-01)))",
+  "raw_amr_sha256": "f3f67c6429b313fe4dd09d99971fb7c2f00e879aa88a94d895639dba7b39e58d",
+  "normalized_amr": "(x0 / keep-02\n    :mode imperative\n    :ARG0 (x1 / you)\n    :ARG1 (x2 / concise\n              :domain (x3 / brief-01)))",
+  "normalized_amr_sha256": "4642d2ceb824f5a6b9beb7d3e50109e03982cb2e6fea9606b81bc29069b98062",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :domain (x3 / V)))",
+  "candidate_template_before_final_normalization_sha256": "d85de3c5b5fb0269feae84284f97bcffd4422bfdb3b8c97142460c3444734c99",
+  "candidate_template_amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :domain (x3 / V)))",
+  "candidate_template_amr_sha256": "d85de3c5b5fb0269feae84284f97bcffd4422bfdb3b8c97142460c3444734c99",
+  "score_seed": 2426776249,
+  "threshold": 0.75,
+  "score": 0.75,
+  "official_score_accepted": true,
+  "status": "accepted"
+}

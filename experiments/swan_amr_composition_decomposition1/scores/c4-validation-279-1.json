@@ -1,0 +1,183 @@
+{
+  "prompt_id": "c4-validation-279",
+  "pair_index": 1,
+  "source_slots": [
+    2,
+    3
+  ],
+  "manifest_sha256": "9fde56f2fca625a536d404dbdffdcd600105879dc8b37ef75c5ff0167124480c",
+  "composed_raw_amr": "(m / multi-sentence\n    :snt1 (a0 / define-01\n        :mode imperative\n        :ARG0 (a6 / you)\n        :ARG1 (a4 / thing\n            :ARG2-of (a2 / mean-01\n                :ARG1 (a1 / event)\n                :beneficiary (a5 / team\n                    :name (a3 / name\n                        :op1 \"Fleming\"\n                        :op2 \"Lady\"\n                        :op3 \"Wildcats\")))))\n    :snt2 (b0 / define-01\n        :mode imperative\n        :ARG0 (b5 / you)\n        :ARG1 (b3 / topic\n            :poss (b1 / event))\n        :ARG2 (b4 / team\n            :name (b2 / name\n                :op1 \"Fleming\"\n                :op2 \"Lady\"\n                :op3 \"Wildcats\"))))",
+  "composed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (a2 / V\n                                     :ARG1 (a1 / N)\n                                     :beneficiary (a5 / NE\n                                                      :name (a3 / N\n                                                                :op1 \"NE\"\n                                                                :op2 \"NE\"\n                                                                :op3 \"NE\")))))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :poss (x8 / N))\n              :ARG2 (x7 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"\n                                  :op3 \"NE\"))))",
+  "reparsed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (m2 / V\n                                     :ARG1 (x7 / N)\n                                     :beneficiary (x6 / NE\n                                                      :name (x8 / N\n                                                                :op1 \"NE\"\n                                                                :op2 \"NE\"\n                                                                :op3 \"NE\")))))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 x3\n              :ARG1 (x5 / N\n                        :poss x7)\n              :beneficiary x6))",
+  "triple_counts": {
+    "original_sum": 32,
+    "composition": 35,
+    "reparse": 27
+  },
+  "bank": {
+    "composition_scores": [
+      0.293659604518344,
+      0.42307692307692313,
+      0.2608695652173913,
+      0.12415910007917809,
+      0.32371664262394634,
+      0.4159741608495192,
+      0.12415910007917809,
+      0.26666666666666666,
+      0.24921516007389952,
+      0.31050371843521385,
+      0.25487914098466996,
+      0.43137254901960786,
+      0.21429493496105767,
+      0.30434782608695654,
+      0.23255813953488372,
+      0.45283018867924524,
+      0.4814814814814815,
+      0.20942459553012455,
+      0.16397005007557905,
+      0.287275700072293,
+      0.4814814814814815,
+      0.1904761904761905,
+      0.3513200449658262,
+      0.16778330705408087,
+      0.20477071562945512,
+      0.3111111111111111,
+      0.287275700072293,
+      0.23255813953488372,
+      0.24379743920272778,
+      0.36626983411330816,
+      0.21429493496105767,
+      0.287275700072293,
+      0.17177814769822566,
+      0.3307539609418582,
+      0.27530587923594746,
+      0.39286448524676815,
+      0.35863921256928083,
+      0.4,
+      0.16397005007557905,
+      0.293659604518344,
+      0.23255813953488372,
+      0.29787234042553196,
+      0.35863921256928083,
+      0.6440677966101694,
+      0.2811634511345847,
+      0.40740740740740744,
+      0.1818181818181818,
+      0.30434782608695654,
+      0.3513200449658262,
+      0.4464361962177976
+    ],
+    "composition_max": 0.6440677966101694,
+    "composition_green": false,
+    "saved_original_max": [
+      0.7804878048780488,
+      0.7741935483870969
+    ],
+    "saved_original_green": [
+      true,
+      true
+    ],
+    "saved_reparse_max": 0.6274509803921569,
+    "saved_reparse_green": false
+  },
+  "targets": [
+    {
+      "slot": 2,
+      "text_sha256": "45643b1f0857e590b0fd21c5a25c4bfccdc8ef1968f9ecad752ac4a9158a15a0",
+      "raw_amr_sha256": "b42c6088492b56fb0593922a62a51f28b916da18fce0a0a2af741841cc02f0d6",
+      "amr_sha256": "58ef8edf53741756ff21686730478da1afe4e757bc9e97443c112c56ebbde3c2",
+      "chosen_template_sha256": "9b1b17478f650df6dfc7ec073f9f5078a74978e765f78133a73288a97d06951f",
+      "chosen_template_index": 20,
+      "accepted": true,
+      "saved_target_score": 0.7777777777777778,
+      "saved_bank_max": 0.7804878048780488,
+      "scores": {
+        "original": {
+          "observations": [
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778
+          ],
+          "median": 0.7777777777777778
+        },
+        "composition": {
+          "observations": [
+            0.4814814814814815,
+            0.5185185185185185,
+            0.5185185185185185,
+            0.4814814814814815,
+            0.4814814814814815
+          ],
+          "median": 0.4814814814814815
+        },
+        "reparse": {
+          "observations": [
+            0.5652173913043479,
+            0.5652173913043479,
+            0.5652173913043479,
+            0.5652173913043479,
+            0.5652173913043479
+          ],
+          "median": 0.5652173913043479
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "text_sha256": "f936ab01ae8333962fb7659d652a586f721a73af79674bdda80c4aee70ad8107",
+      "raw_amr_sha256": "adefe73f6cb64299d26aecfaed5e2737e1fdb7db8e03ae6ad25df74aef1ae02e",
+      "amr_sha256": "ebcc47426ad84b211200b4cd01ab88fff23194a28733a6aba40a0b5842c98da4",
+      "chosen_template_sha256": "f2fd251e47a7748c59404ec5589005fbbc8cad47ace3181146ecacdd36a33816",
+      "chosen_template_index": 11,
+      "accepted": true,
+      "saved_target_score": 0.7741935483870969,
+      "saved_bank_max": 0.7741935483870969,
+      "scores": {
+        "original": {
+          "observations": [
+            0.7741935483870969,
+            0.7741935483870969,
+            0.7741935483870969,
+            0.7741935483870969,
+            0.7741935483870969
+          ],
+          "median": 0.7741935483870969
+        },
+        "composition": {
+          "observations": [
+            0.43137254901960786,
+            0.43137254901960786,
+            0.43137254901960786,
+            0.43137254901960786,
+            0.43137254901960786
+          ],
+          "median": 0.43137254901960786
+        },
+        "reparse": {
+          "observations": [
+            0.5116279069767441,
+            0.5116279069767441,
+            0.5116279069767441,
+            0.5116279069767441,
+            0.5116279069767441
+          ],
+          "median": 0.5116279069767441
+        }
+      }
+    }
+  ],
+  "composition_reparse_similarity": {
+    "observations": [
+      0.78125,
+      0.78125,
+      0.78125,
+      0.78125,
+      0.78125
+    ],
+    "median": 0.78125
+  },
+  "new_s2match_observations": 85,
+  "elapsed_seconds": 0.25592049999999844
+}

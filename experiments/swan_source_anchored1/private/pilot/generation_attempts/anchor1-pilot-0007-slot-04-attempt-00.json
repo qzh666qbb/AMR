@@ -1,0 +1,101 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 4,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "d08abfd9a0213656a69cd47cc627a8b94f05757dbe27b22eabaaff5b42f39527",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    23,
+    34,
+    3,
+    8,
+    21,
+    34,
+    49,
+    37,
+    16,
+    29
+  ],
+  "attempt": 0,
+  "call_id": "anchor1-pilot-0007-slot-04-attempt-00",
+  "template_index": 23,
+  "template_sha256": "be476a2baf4c38e7f14706f690ba027094eb6ac44df6e6f0e9dcf328b6dd935b",
+  "user_prompt_sha256": "5a08c4bba3c6241461c8f7dd731865493252d705077d881e1b13456052c511cf",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff will most likely receive a call sometime during the second or third rounds.",
+  "candidate_sha256": "bc414b3df1adc6a4e43f04db582e4670549c70206c0b054f91e2f678ca69b7e1",
+  "call_sha256": "e92527003d2df7afd1a0d1d68af1a58559d20ba48b32c44baf10b5d7a6443270",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 746,
+    "completion_tokens": 19,
+    "total_tokens": 765,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 490
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "009a15b4-0f70-4441-bdc4-ad13cb9dea39",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "round"
+    ],
+    "prior_token_jaccard": [
+      0.17391304347826086,
+      0.06896551724137931,
+      0.16666666666666666,
+      0.21739130434782608
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "come",
+        "round"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deardorff",
+        "jeff",
+        "receive",
+        "round"
+      ]
+    }
+  },
+  "raw_amr": "(l / likely-01\n      :ARG1 (r / receive-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n            :ARG1 (c / call-02)\n            :time (s / sometime\n                  :op1 (r2 / round\n                        :ord (o / ordinal-entity\n                              :value 2)\n                        :ord (o2 / ordinal-entity\n                              :value 3))))\n      :ARG2-of (h / have-degree-91\n            :ARG1 r\n            :ARG3 (m / most)))",
+  "raw_amr_sha256": "63a03ed125c063f2bfaa05ba546d64e92c310e73cff73a4a491039ffc89f82ff",
+  "normalized_amr": "(x0 / likely-01\n    :ARG1 (x1 / receive-01\n              :ARG0 (x2 / person\n                        :name (x5 / name\n                                  :op1 \"Jeff\"\n                                  :op2 \"Deardorff\"))\n              :ARG1 (x3 / call-02)\n              :time (x4 / sometime\n                        :op1 (x6 / round\n                                 :ord (x7 / ordinal-entity\n                                          :value 2)\n                                 :ord (x8 / ordinal-entity\n                                          :value 3))))\n    :ARG2-of (h / have-degree-91\n                :ARG1 x1\n                :ARG3 (m / most)))",
+  "normalized_amr_sha256": "d9d8714e51776503f2fd960cf6064908d4f2e6e93a67eedc4a8a248c91aeba15",
+  "candidate_template_before_final_normalization": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / V)\n              :time (x4 / N\n                        :op1 (x6 / ADJ\n                                 :ord (x7 / ADJ\n                                          :value 2)\n                                 :ord (x8 / ADJ\n                                          :value 3))))\n    :ARG2-of (h / N\n                :ARG1 x1\n                :ARG3 (m / N)))",
+  "candidate_template_amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / V)\n              :time (x4 / N\n                        :op1 (x6 / ADJ\n                                 :ord (x7 / ADJ\n                                          :value 2)\n                                 :ord (x8 / ADJ\n                                          :value 3))))\n    :ARG2-of (h / N\n                :ARG1 x1\n                :ARG3 (m / N)))",
+  "candidate_template_amr_sha256": "bca81f96bbb7b48cd3f4e2e7380e875a1737a52f1a121eb29564e75f039a3649",
+  "score_seed": 2061364035,
+  "threshold": 0.75,
+  "score": 0.15337300598016115,
+  "accepted": false
+}

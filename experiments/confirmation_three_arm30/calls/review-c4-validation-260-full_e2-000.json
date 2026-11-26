@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-260-full_e2",
+  "ordinal": 0,
+  "request_sha256": "45f412d6d6cb6ae4c488027783f1d9c82725147f73d308eb46063d12b7a3b509",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\n\nCANDIDATE 0:\nThe blue parakeet must be guarded. Somewhere, Jake acts as a guard. Something is guarded by a guardian. Somewhere, Jake performs guarding. Something is guarded by Jake.\n\nCANDIDATE 1:\nThe blue parakeet must be guarded. Somewhere, guarding is done by Jake. Something is guarded by a guardian. Somewhere, Jake does guarding. Something is guarded by Jake.\n\nCANDIDATE 2:\nThe blue parakeet must be guarded. Guarding is done by Jake in some place. Something is guarded by a guardian. In some place, Jake performs guarding. Something is guarded by Jake.\n\nCANDIDATE 3:\nThe blue parakeet must be guarded. Guarding occurs somewhere, performed by Jake. Something is guarded by a guardian. Somewhere is guarded by Jake. Something is guarded by Jake."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T07:58:20.547444+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "fa19f64f-f38f-44b4-95eb-d91fea76df1f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 273,
+      "completion_tokens": 229,
+      "total_tokens": 502,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 273
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; passive rewrites match the source meanings without changing attribution or polarity.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is fully preserved; changes are stylistic and do not alter entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is preserved across all sentences; 'in some place' correctly corresponds to 'somewhere' and no relations are changed.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"The fourth sentence changes 'Jake guards somewhere' into 'Somewhere is guarded by Jake,' reversing the relation so that a place is guarded rather than Jake guarding somewhere.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9132125419999966
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-250",
+  "ordinal": 0,
+  "request_sha256": "873d6ab3e411301df6ef9bbce1088b3cc157d67402c286a74a18dd10c98d0d6d",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nR. James's \"The Three Musketeers\" was played on the BBC, have probably never imagined what it would be like in the 1970s, when a group of 53 kids from a small town in Scotland became famous for making their parents' dream come true by building their own house.\nSuch a group of kids, led by P. W. Scott, now 62 and founder of the \"Scottish House Trust\", has been at it since 1980. They've spent many years working with local council officials to design and build a wooden cottage in a former farm house on the outskirts of Edinburgh.\nScott, whose work has included a number of major projects, including an extension to a former schoolhouse in Glasgow's Gartnavel area, said that as well as being an inspiration to other young people, the project has also had some negative effects.\nHe said: \"It's not ideal for anyone because there are all sorts of things\n\nCANDIDATE 0:\nR. James's \"The Three Musketeers\" was played on the BBC, have probably never imagined what it would be like in the 1970s, when a group of 53 kids from a small town in Scotland became famous for making their parents' dream come true by building their own house, and such a group of kids, led by P. W. Scott, now 62 and founder of the \"Scottish House Trust\", has been at it since 1980. They've spent many years working with local council officials to design and build a wooden cottage in a former farm house on the outskirts of Edinburgh. Scott, whose work has included a number of major projects, including an extension to a former schoolhouse in Glasgow's Gartnavel area, said that as well as being an inspiration to other young people, the project has also had some negative effects, and he said: \"It's not ideal for anyone because there are all sorts of things\n\nCANDIDATE 1:\nR. James's \"The Three Musketeers\" was played on the BBC, have probably never imagined what it would be like in the 1970s, when a group of 53 kids from a small town in Scotland became famous for making their parents' dream come true by building their own house, and such a group of kids, led by P. W. Scott, now 62 and founder of the \"Scottish House Trust\", has been at it since 1980. They've spent many years working with local council officials to design and build a wooden cottage in a former farm house on the outskirts of Edinburgh, and Scott, whose work has included a number of major projects, including an extension to a former schoolhouse in Glasgow's Gartnavel area, said that as well as being an inspiration to other young people, the project has also had some negative effects. He said: \"It's not ideal for anyone because there are all sorts of things\n\nCANDIDATE 2:\nR. James's \"The Three Musketeers\" was played on the BBC, have probably never imagined what it would be like in the 1970s, when a group of 53 kids from a small town in Scotland became famous for making their parents' dream come true by building their own house, and such a group of kids, led by P. W. Scott, now 62 and founder of the \"Scottish House Trust\", has been at it since 1980. They've spent many years working with local council officials to design and build a wooden cottage in a former farm house on the outskirts of Edinburgh, and Scott, whose work has included a number of major projects, including an extension to a former schoolhouse in Glasgow's Gartnavel area, said that as well as being an inspiration to other young people, the project has also had some negative effects. He said: \"It's not ideal for anyone because there are all sorts of things\n\nCANDIDATE 3:\nR. James's \"The Three Musketeers\" was played on the BBC, have probably never imagined what it would be like in the 1970s, when a group of 53 kids from a small town in Scotland became famous for making their parents' dream come true by building their own house, and such a group of kids, led by P. W. Scott, now 62 and founder of the \"Scottish House Trust\", has been at it since 1980, and they've spent many years working with local council officials to design and build a wooden cottage in a former farm house on the outskirts of Edinburgh, and Scott, whose work has included a number of major projects, including an extension to a former schoolhouse in Glasgow's Gartnavel area, said that as well as being an inspiration to other young people, the project has also had some negative effects, and he said: \"It's not ideal for anyone because there are all sorts of things"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T12:21:04.207486+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2ac7c668-36e5-43ef-a339-585578274e16",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1079,
+      "completion_tokens": 262,
+      "total_tokens": 1341,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1079
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source. It only adds a conjunction ('and') to connect sentences, which does not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source. It only adds a conjunction ('and') and changes punctuation slightly, without altering meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is identical to candidate 1 in meaning, preserving all entities, numbers, events, and relations from the source. Minor punctuation and conjunction changes do not affect semantics.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source. It adds conjunctions ('and') to connect clauses, which does not change the meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9233709999999995
+}

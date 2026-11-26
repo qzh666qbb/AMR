@@ -1,0 +1,68 @@
+{
+  "prompt_id": "c4-validation-1646",
+  "source_sha256": "34059ab3f501d005f0796a6e07ea730025d1d1127e05e5cb469741902492fda1",
+  "passage_sha256": "d28d63d8f637e30ce275e08b799147dd5f6e9a1bcac78bf8449c366421af4698",
+  "runtime_sha256": "6c5c4629860b281e41f5cfd76d19a75bed4c21a2d9eb0547ffb365400d0e8c1d",
+  "style_request_sha256": "97eb36bdcb9eca53240c36d9b16bae7ba163756a491ea791e19ffff0b029e2fb",
+  "grounding_request_sha256": "be450481164b75d7446fdbfaa40fa842c6c62cb9974d35b2550f16894fd20a6e",
+  "style_response": {
+    "id": "8c7d8367-d284-4a8a-a2c9-ab3dc32525c2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 167,
+      "completion_tokens": 84,
+      "total_tokens": 251,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 167
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 1, \"nonredundancy\": 3, \"severe_problem\": true, \"reason\": \"The passage consists of two unrelated sentences with no connection: a sports matchup followed by a fragment about 'a generation' enriching the community. It is incoherent and lacks a unified topic, making it largely nonsensical as standalone prose.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "2c113f79-4692-4d6c-b888-788ed421b09d",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 744,
+      "completion_tokens": 110,
+      "total_tokens": 854,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 744
+    },
+    "content": "{\"faithfulness\": 5, \"atomicity\": 5, \"self_containment\": 3, \"unsupported_claim\": false, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Second fact lacks a resolved referent for 'a generation'\"], \"reason\": \"Both candidate facts are explicitly supported by the source text. Each fact expresses a single proposition, but the second fact is not fully self-contained because 'a generation' is an unresolved referent without the source context.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 2,
+    "coherence": 1,
+    "nonredundancy": 3,
+    "severe_problem": true,
+    "reason": "The passage consists of two unrelated sentences with no connection: a sports matchup followed by a fragment about 'a generation' enriching the community. It is incoherent and lacks a unified topic, making it largely nonsensical as standalone prose."
+  },
+  "grounding": {
+    "faithfulness": 5,
+    "atomicity": 5,
+    "self_containment": 3,
+    "unsupported_claim": false,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Second fact lacks a resolved referent for 'a generation'"
+    ],
+    "reason": "Both candidate facts are explicitly supported by the source text. Each fact expresses a single proposition, but the second fact is not fully self-contained because 'a generation' is an unresolved referent without the source context."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

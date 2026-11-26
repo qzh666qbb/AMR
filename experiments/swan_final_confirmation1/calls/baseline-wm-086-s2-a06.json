@@ -1,0 +1,44 @@
+{
+  "call_id": "baseline-wm-086-s2-a06",
+  "request_sha256": "b8ac062cabc390d6e538198302529fc6711100b239abcd91f9d0fac93beb32e2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"V\" for a verb or event. Realize it as the main predicate.\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n        - \"ADJ\" for an adjective or state.\n        - \"NUM\" for a number or quantity.\n        - \"LOC\" for a location.\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Preserve the AMR graph structure: realize every listed role (such as :ARG0, :ARG1, :ARG2, :name, and :op1) and do not add extra clauses.\n        - Do not introduce semantic roles that are absent from the AMR. In particular, if the root has no :ARG0, do not invent an agent; use a natural agentless passive or another construction whose parser omits :ARG0.\n        - For a verbal root, use canonical active English: realize :ARG0 as the standalone grammatical subject, :ARG1 as the direct object/theme, and :ARG2 as a secondary complement.\n        - Never turn an :ARG0 named entity into a possessive modifier. For example, use \"IBM Corporation launched a server\", not \"IBM Corporation's server launched something\".\n        - Quoted :op1, :op2, and :op3 values under :name indicate the required number of words in that entity's name.\n        - Use the context only to choose topical words and entities. Do not summarize or copy all facts from the context.\n        - Prefer the shortest natural sentence that realizes the complete AMR structure.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence.\n\n        AMR:\n        (x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"\n                                  :op3 \"NE\"))\n              :ARG3 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\")))\n    :ARG2 (x2 / X))\n\n        Context: The Western Star is the latest in the Sheriff Longmire Mystery Series by Craig Johnson. The Western Star, a novel by Craig Johnson, is gripping and intricate. In 2017, The Western Star was published.\n\n        Please output only that one sentence.\n\nAdditional frozen constraints for this experiment:\n- Realize every role and replace every placeholder with ordinary English.\n- Emit no AMR notation, labels, explanations, quotation wrapper, or list.\n- Add one new fact that is consistent with the running context.\n- Do not restate a fact already present in the running context.\n- Return exactly one complete sentence.\n\nCorrection feedback:\nThe previous sentence was: Craig Johnson wrote The Western Star, which was published in 2017.\nIts normalized template was:\n(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")\n              :ARG1-of (p2 / V\n                           :time (d / NUM\n                                    :year 2017))))\nThe normalized template matched the target at 0.737, below 0.750. Correct role, node-type, name-token-count, and extra-edge mismatches while returning only one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 120,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-16T06:22:17.329438+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9fffc26d-656c-4d9a-86b3-15c1f8b063c7",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1029,
+      "completion_tokens": 20,
+      "total_tokens": 1049,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 261
+    },
+    "content": "Craig Johnson's novel The Western Star inspired a television adaptation that premiered in 2018.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0216903750006168
+}

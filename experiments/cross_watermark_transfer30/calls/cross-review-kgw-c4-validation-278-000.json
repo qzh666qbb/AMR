@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-278",
+  "ordinal": 0,
+  "request_sha256": "a8c9595d70cdf81c6ddffed000a4210edafb2ac36419f5d55c4cba9c7f5a3447",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\n| News and Analysis of Major Events in the World of Men's Professional Wrestling\n\nMick Foley Talks Why Daughter Noelle Isn't Pursuing A WWE Career\n\n\nMick Foley is an American retired professional wrestler, author, entrepreneur and film producer who was also a former Heavyweight Champion of America (HWA) from 1980 to 1984.\n\nFoley has been involved in wrestling for over 50 years now, having wrestled in various styles including Greasy Steve and Big Showstyle. He currently works as a wrestler on the \"Wrestling World\" podcast.\n\nRecently he spoke with my daughter, Noelle, about her interest in pursuing a career in WWE or any other form of wrestling that doesn't involve the payola aspect of wrestling she grew up with. Her response was worth hearing, so I thought I would share it here:\n\nQ: How did you start wrestling?\n\nA: I started when I was 6 years old. My family had lots\n\nCANDIDATE 0:\nMick Foley is an American retired professional wrestler, author, entrepreneur and film producer who was also a former Heavyweight Champion of America (HWA) from 1980 to 1984, and he has been involved in wrestling for over 50 years now, having wrestled in various styles including Greasy Steve and Big Showstyle. He currently works as a wrestler on the \"Wrestling World\" podcast. Recently he spoke with my daughter, Noelle, about her interest in pursuing a career in WWE or any other form of wrestling that doesn't involve the payola aspect of wrestling she grew up with, and her response was worth hearing, so I thought I would share it here: Q: How did you start wrestling? A: I started when I was 6 years old. My family had lots\n\nCANDIDATE 1:\nMick Foley is an American retired professional wrestler, author, entrepreneur and film producer who was also a former Heavyweight Champion of America (HWA) from 1980 to 1984, and he has been involved in wrestling for over 50 years now, having wrestled in various styles including Greasy Steve and Big Showstyle, while he currently works as a wrestler on the \"Wrestling World\" podcast. Recently he spoke with my daughter, Noelle, about her interest in pursuing a career in WWE or any other form of wrestling that doesn't involve the payola aspect of wrestling she grew up with, and her response was worth hearing, so I thought I would share it here: Q: How did you start wrestling? A: I started when I was 6 years old. My family had lots\n\nCANDIDATE 2:\nMick Foley is an American retired professional wrestler, author, entrepreneur and film producer who was also a former Heavyweight Champion of America (HWA) from 1980 to 1984, and he has been involved in wrestling for over 50 years now, having wrestled in various styles including Greasy Steve and Big Showstyle, and he currently works as a wrestler on the \"Wrestling World\" podcast. Recently he spoke with my daughter, Noelle, about her interest in pursuing a career in WWE or any other form of wrestling that doesn't involve the payola aspect of wrestling she grew up with, and her response was worth hearing, so I thought I would share it here: Q: How did you start wrestling? A: I started when I was 6 years old. My family had lots\n\nCANDIDATE 3:\nMick Foley is an American retired professional wrestler, author, entrepreneur and film producer who was also a former Heavyweight Champion of America (HWA) from 1980 to 1984, and he has been involved in wrestling for over 50 years now, having wrestled in various styles including Greasy Steve and Big Showstyle, and he currently works as a wrestler on the \"Wrestling World\" podcast. Recently he spoke with my daughter, Noelle, about her interest in pursuing a career in WWE or any other form of wrestling that doesn't involve the payola aspect of wrestling she grew up with, and her response was worth hearing, so I thought I would share it here: Q: How did you start wrestling? A: I started when I was 6 years old. My family had lots"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:55:10.430637+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8483fc9b-40e6-4425-b780-b0971085e41c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 963,
+      "completion_tokens": 237,
+      "total_tokens": 1200,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 963
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, events, and relations from the source, only combining sentences with minor punctuation changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all key information and meaning, with only a minor stylistic change from 'He currently works' to 'while he currently works'.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, events, and relations, with only a minor conjunction change from 'He currently works' to 'and he currently works'.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate is identical in meaning to candidate 2 and preserves all source information without altering any entities, numbers, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7718309169999884
+}

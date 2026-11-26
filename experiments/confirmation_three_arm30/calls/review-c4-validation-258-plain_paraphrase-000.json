@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-258-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "4473efa535ed9283caf5fedcbaa38144a64562afa5cf2e3621debfa59d239fe3",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.\n\nCANDIDATE 0:\nThe arrest led to charges. The arrest led to charges. A man is confronted with Moon Township. The arrest led to charges. Moon Township is a concept.\n\nCANDIDATE 1:\nThe arrest led to charges. The arrest led to charges. A man is facing Moon Township. The arrest led to charges. The subject of Moon Township is a concept.\n\nCANDIDATE 2:\nThe arrest led to charges. The arrest led to charges. A man confronts Moon Township. The arrest led to charges. Moon Township is a concept.\n\nCANDIDATE 3:\nThe arrest led to charges. The arrest led to charges. A man confronts Moon Township. The arrest led to charges. Moon Township is a concept."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:42:59.015648+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "efc0b08c-c878-4e71-8d4d-a926b460ef1e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 302,
+      "total_tokens": 558,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 256
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the repeated arrest-charge relation and the final idea/concept relation. 'Faces' is rendered as 'is confronted with,' which reverses the direction of the confrontation relation, but no entity, number, polarity, modality, attribution, or event is changed.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves all repeated propositions, including the arrest-charge relation, the man-Moon Township facing relation, and the idea/concept relation.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'A man faces Moon Township' to 'A man confronts Moon Township,' reversing the direction of the relation: the man is now the agent confronting Moon Township rather than the one facing it.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Same major relation reversal as Candidate 2: 'A man faces Moon Township' becomes 'A man confronts Moon Township,' changing the direction of the confrontation relation.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.409941917000083
+}

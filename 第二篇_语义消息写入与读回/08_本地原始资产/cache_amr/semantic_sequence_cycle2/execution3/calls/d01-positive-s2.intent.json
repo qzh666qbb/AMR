@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-24T15:39:12.475058+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA natural fictional account of assembling a rain gauge for a garden. Use varied concrete details, questions and requests.\nPRECEDING TEXT\nWill Nolan FairbrookB place Priya’s rain gauge on the garden bench before the afternoon shower arrives? Later, when Priya checks the gauge after the shower, what water level will the markings show?\nWrite sentence 3 of eight. Use a direct imperative/request, preserving who is asked to do what. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nAvailable participants and full-name constraints:\nEntity x4, name node x5: exactly 1 name parts, 'Felix'. This is one person; use the full name when naming this entity.\nRealize TARGET exactly as meaning in natural English. V is a predicate, N a concept, NE a named entity, ADJ an adjective. Each X is amr-unknown, an unknown answer, not an unnamed ordinary object. Use its exact incoming role to decide what the question asks. :polarity X is a yes/no question. A question about an embedded action must remain about that action; do not replace it with a question about the main action. Preserve ARG role direction, topic/domain/purpose and nested predicates. Repeated variables refer to the same entity. A name with multiple ops belongs to one person. Use all name parts assigned above. Keep imperative and explicit politeness if specified. Do not insert 'someone asked/said' wrappers or name graph variables.\nUnknown-role contract: [].\nTARGET\n(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\")))\n    :ARG2 (x3 / NE))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "60b195f148d7fc5cc199dd5aba15b03a596077362efa37f6c4f24e215d60ff2c"
+}

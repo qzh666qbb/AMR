@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-251",
+  "group_sha256": "0950d9205eb1222b1e7c23f702b92ec2f26ed7cab39ceb2957ca864ae29ef881",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-251",
+      "candidate": 0,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "reference_sha256": "ebc11672d25b5dbbe0e20358000a12894d7563b191b69d553c81fcf14d142624",
+      "mask_sha256": "9b0c9d5331f69fc1055d18c9119945ac9216d89f877c18fa6bab90d3de34f293",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In a small farm, start a humble farming project. Alice Johnson tends to a small piece of land. A small piece of an idea. Create your own small farm following Alice Johnson's idea. Alice Johnson was never started.",
+      "attack_sha256": "1260f9e6ecfc6ba7734f8998095bf13660d611ba482c7e4c8f846c511fac59f2",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In a small farm, start a humble farming project.",
+          "raw_amr": "# ::snt In a small farm, start a humble farming project.\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (p / project\n            :mod (f / farm-01)\n            :mod (h / humble))\n      :location (f2 / farm-01\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x5 / V)\n              :mod (x4 / ADJ))\n    :location (x3 / V\n                  :mod (x6 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson tends to a small piece of land.",
+          "raw_amr": "# ::snt Alice Johnson tends to a small piece of land.\n(t / tend-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (p2 / piece\n            :mod (s / small)\n            :mod (l / land)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :mod (x5 / N)))"
+        },
+        {
+          "text": "A small piece of an idea.",
+          "raw_amr": "# ::snt A small piece of an idea.\n(p / piece\n      :mod (s / small)\n      :part-of (ii / idea))",
+          "amr": "(x0 / N\n    :mod (x1 / ADJ)\n    :part-of (ii / N))"
+        },
+        {
+          "text": "Create your own small farm following Alice Johnson's idea.",
+          "raw_amr": "# ::snt Create your own small farm following Alice Johnson's idea.\n(c / create-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s / small)\n            :poss y)\n      :ARG1-of (f2 / follow-02\n            :ARG2 (ii / idea\n                  :poss (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\")))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)\n              :poss x1)\n    :ARG1-of (f2 / V\n                 :ARG2 (ii / N\n                           :poss (p / NE\n                                    :name (n / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))"
+        },
+        {
+          "text": "Alice Johnson was never started.",
+          "raw_amr": "# ::snt Alice Johnson was never started.\n(s / start-01\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :time (e / ever))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'Start a small farm' to 'In a small farm, start a humble farming project,' altering the event/relation; also changes 'A small farm of an idea' to 'A small piece of an idea,' shifting meaning."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "candidate": 1,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "reference_sha256": "ebc11672d25b5dbbe0e20358000a12894d7563b191b69d553c81fcf14d142624",
+      "mask_sha256": "9b0c9d5331f69fc1055d18c9119945ac9216d89f877c18fa6bab90d3de34f293",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Start a small farm! Alice Johnson farms on a small piece of land. A small piece of an idea. Create your own small farm using Alice Johnson's idea. Alice Johnson was never started.",
+      "attack_sha256": "07a719416d4bcb49358e32ea8fb7ec9536e93497a8d43e138fc36cb4c1d58f00",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm!",
+          "raw_amr": "# ::snt Start a small farm!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson farms on a small piece of land.",
+          "raw_amr": "# ::snt Alice Johnson farms on a small piece of land.\n(f / farm-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (p2 / piece\n            :mod (s / small)\n            :mod (l / land)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :mod (x5 / N)))"
+        },
+        {
+          "text": "A small piece of an idea.",
+          "raw_amr": "# ::snt A small piece of an idea.\n(p / piece\n      :mod (s / small)\n      :part-of (ii / idea))",
+          "amr": "(x0 / N\n    :mod (x1 / ADJ)\n    :part-of (ii / N))"
+        },
+        {
+          "text": "Create your own small farm using Alice Johnson's idea.",
+          "raw_amr": "# ::snt Create your own small farm using Alice Johnson's idea.\n(c / create-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s / small)\n            :poss y)\n      :ARG2-of (u / use-01\n            :ARG1 (ii / idea\n                  :poss (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\")))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)\n              :poss x1)\n    :ARG2-of (u / V\n                :ARG1 (ii / N\n                          :poss (p / NE\n                                   :name (n / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\")))))"
+        },
+        {
+          "text": "Alice Johnson was never started.",
+          "raw_amr": "# ::snt Alice Johnson was never started.\n(s / start-01\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :time (e / ever))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the source meaning closely, including entities, events, and the final negation about Alice Johnson not being started."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "candidate": 2,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "reference_sha256": "ebc11672d25b5dbbe0e20358000a12894d7563b191b69d553c81fcf14d142624",
+      "mask_sha256": "9b0c9d5331f69fc1055d18c9119945ac9216d89f877c18fa6bab90d3de34f293",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Start a small farm! Alice Johnson farms on a small piece of land. A small piece of an idea. Create your own small farm using Alice Johnson's idea. Alice Johnson was never started.",
+      "attack_sha256": "07a719416d4bcb49358e32ea8fb7ec9536e93497a8d43e138fc36cb4c1d58f00",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm!",
+          "raw_amr": "# ::snt Start a small farm!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson farms on a small piece of land.",
+          "raw_amr": "# ::snt Alice Johnson farms on a small piece of land.\n(f / farm-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (p2 / piece\n            :mod (s / small)\n            :mod (l / land)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :mod (x5 / N)))"
+        },
+        {
+          "text": "A small piece of an idea.",
+          "raw_amr": "# ::snt A small piece of an idea.\n(p / piece\n      :mod (s / small)\n      :part-of (ii / idea))",
+          "amr": "(x0 / N\n    :mod (x1 / ADJ)\n    :part-of (ii / N))"
+        },
+        {
+          "text": "Create your own small farm using Alice Johnson's idea.",
+          "raw_amr": "# ::snt Create your own small farm using Alice Johnson's idea.\n(c / create-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s / small)\n            :poss y)\n      :ARG2-of (u / use-01\n            :ARG1 (ii / idea\n                  :poss (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\")))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)\n              :poss x1)\n    :ARG2-of (u / V\n                :ARG1 (ii / N\n                          :poss (p / NE\n                                   :name (n / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\")))))"
+        },
+        {
+          "text": "Alice Johnson was never started.",
+          "raw_amr": "# ::snt Alice Johnson was never started.\n(s / start-01\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :time (e / ever))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 1 and preserves the source meaning closely, including entities, events, and the final negation."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "candidate": 3,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "reference_sha256": "ebc11672d25b5dbbe0e20358000a12894d7563b191b69d553c81fcf14d142624",
+      "mask_sha256": "9b0c9d5331f69fc1055d18c9119945ac9216d89f877c18fa6bab90d3de34f293",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Start a small farming project! Alice Johnson farms on a small piece of land. A small-scale idea. Create your own mini farm using Alice Johnson's idea. Alice Johnson was never started.",
+      "attack_sha256": "5edf6babf944dd59c5ed6e7183c4b02e351c1d1766b353d2d5cf537e2b4378e1",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farming project!",
+          "raw_amr": "# ::snt Start a small farming project!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (p / project\n            :topic (f / farm-01\n                  :mod (s2 / small))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x3 / V\n                         :mod (x4 / ADJ))))"
+        },
+        {
+          "text": "Alice Johnson farms on a small piece of land.",
+          "raw_amr": "# ::snt Alice Johnson farms on a small piece of land.\n(f / farm-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (p2 / piece\n            :mod (s / small)\n            :mod (l / land)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :mod (x5 / N)))"
+        },
+        {
+          "text": "A small-scale idea.",
+          "raw_amr": "# ::snt A small-scale idea.\n(ii / idea\n      :mod (s / small-scale))",
+          "amr": "(x0 / N\n    :mod (x1 / ADJ))"
+        },
+        {
+          "text": "Create your own mini farm using Alice Johnson's idea.",
+          "raw_amr": "# ::snt Create your own mini farm using Alice Johnson's idea.\n(c / create-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (m / mini)\n            :poss y)\n      :ARG2-of (u / use-01\n            :ARG1 (ii / idea\n                  :poss (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\")))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / N)\n              :poss x1)\n    :ARG2-of (u / V\n                :ARG1 (ii / N\n                          :poss (p / NE\n                                   :name (n / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\")))))"
+        },
+        {
+          "text": "Alice Johnson was never started.",
+          "raw_amr": "# ::snt Alice Johnson was never started.\n(s / start-01\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :time (e / ever))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'small farm' to 'small farming project' and 'mini farm,' and changes 'A small farm of an idea' to 'A small-scale idea,' altering key entities and relations."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 1
+}

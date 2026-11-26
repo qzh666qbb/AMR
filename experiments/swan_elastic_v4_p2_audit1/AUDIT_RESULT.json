@@ -1,0 +1,113 @@
+{
+  "version": "swan-elastic-v4-p2-audit:v1",
+  "completed_at": "2026-10-15T17:01:05.739911+00:00",
+  "status": "complete",
+  "decision": "formal_claim_not_supported",
+  "observation": "The original 51/5000 is reproduced; it is not a counting correction.",
+  "verification": {
+    "manifest_and_result_hash_bindings": true,
+    "calibration_distribution_rebuilt_exactly": true,
+    "selected_path_arithmetic_verified": true,
+    "full_denominators_and_input_identities_verified": true,
+    "finite_statistics_only": true,
+    "p_values_and_booleans_reproduced": true
+  },
+  "decision_replays": {
+    "swan_elastic_v4_development1": {
+      "rows": 210,
+      "saved_boolean_hits": 164,
+      "saved_p_value_replay_hits": 164,
+      "independent_empirical_p_hits": 164,
+      "mismatches": []
+    },
+    "swan_elastic_v4_p2_formal": {
+      "rows": 5000,
+      "saved_boolean_hits": 51,
+      "saved_p_value_replay_hits": 51,
+      "independent_empirical_p_hits": 51,
+      "mismatches": []
+    }
+  },
+  "source_independence": {
+    "calibration_documents": 1000,
+    "stress_rows": 5000,
+    "stress_source_documents": 1000,
+    "calibration_stress_group_overlap": 1000,
+    "calibration_stress_source_hash_overlap": 1000,
+    "p1_calibration_p2_original_document_overlap": 0,
+    "distinct_stress_text_sha256": 4124,
+    "variants_per_document": 5
+  },
+  "false_positives": {
+    "row_metric": {
+      "successes": 51,
+      "trials": 5000,
+      "rate": 0.0102
+    },
+    "document_any_variant_metric": {
+      "successes": 13,
+      "trials": 1000,
+      "rate": 0.013
+    },
+    "per_variant": {
+      "semicolon_all": {
+        "successes": 11,
+        "trials": 1000,
+        "rate": 0.011
+      },
+      "semicolon_pairs": {
+        "successes": 11,
+        "trials": 1000,
+        "rate": 0.011
+      },
+      "comma_all": {
+        "successes": 10,
+        "trials": 1000,
+        "rate": 0.01
+      },
+      "newline_all": {
+        "successes": 12,
+        "trials": 1000,
+        "rate": 0.012
+      },
+      "space_all": {
+        "successes": 7,
+        "trials": 1000,
+        "rate": 0.007
+      }
+    },
+    "false_positive_groups_by_number_of_positive_variants": {
+      "1": 2,
+      "3": 2,
+      "4": 2,
+      "5": 7
+    },
+    "clean_self_calibration_positive_documents": 9,
+    "false_positive_groups_already_positive_when_clean": 9,
+    "false_positive_groups_created_by_boundary_variants": 4,
+    "false_positive_rows_with_invalid_candidates": 0,
+    "selected_invalid_edges": 0,
+    "unique_false_positive_texts": 41,
+    "non_finite_statistics": 0,
+    "all_one_hop_false_positive_rows": 22,
+    "all_one_hop_false_positive_documents": 7
+  },
+  "original_result_sha256": "14a3d2784f6cbf67d2327c4bf088eb57b06d9a18aa68e64446e2f937b288e539",
+  "original_report_failure": {
+    "message": "local variable 'decision' referenced before assignment",
+    "occurred_at": "2026-10-15T10:12:41.406474+00:00",
+    "type": "UnboundLocalError"
+  },
+  "limitations": [
+    "Only selected-path arithmetic was replayed; full candidate DP and parser were not rerun.",
+    "The 5000 variants share 1000 originals used in P2 calibration.",
+    "All alpha comparisons use observed assets and cannot establish formal FPR or TPR.",
+    "P2 contains no new positives; P1b's 30 positives are development assets.",
+    "Changing hop penalties requires rerunning DP and recalibrating.",
+    "One-hop false-positive paths provide a floor only when graph, scorer, parser, alpha and calibration identities remain fixed and p2/p3 only increase."
+  ],
+  "artifacts": {
+    "false_positives_csv_sha256": "dd5bcf6b571389f1ad9408bc8a300ce671ee501d4b6525b735e46cbb178b0796",
+    "alpha_exploration_sha256": "0fa0465656e28790fa52ecfcee8702099c901edbc9db85521aff997b6e460c37"
+  }
+}

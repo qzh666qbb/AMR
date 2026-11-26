@@ -1,0 +1,137 @@
+{
+  "group_sha256": "ee86b96aac411cc1554ab9dc1b650920ab2a3f29c1070c9cefb992ed31770cd4",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash. The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.",
+          "raw_amr": "# ::snt Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.\n(m / multi-sentence\n      :snt1 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t2 / thing\n                  :ARG2-of (n / name-01\n                        :ARG1 (c / crash-01\n                              :ARG1 (b / bicycle)\n                              :location (c2 / city\n                                    :name (n2 / name\n                                          :op1 \"Marlborough\")))))\n            :ARG2 (m2 / man))\n      :snt2 (a / and\n            :op1 (c3 / crash-01\n                  :ARG1 (m3 / man\n                        :quant 2)\n                  :location (l / location\n                        :location c2))\n            :op2 (n3 / name-01\n                  :ARG0 (m4 / man)\n                  :ARG1 c3)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (x11 / NE\n                                                            :name (x12 / N\n                                                                       :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG1 (x8 / N\n                                 :quant 2)\n                       :location (x9 / N\n                                     :location x11))\n              :op2 (x7 / V\n                       :ARG0 (x10 / N)\n                       :ARG1 x6)))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time, and the men named the crash.\n(a / and\n      :op1 (n / name-01\n            :ARG1 (c / crash-01\n                  :ARG1 (b / bicycle)\n                  :location (c2 / city\n                        :name (n2 / name\n                              :op1 \"Marlborough\")))\n            :ARG2 (s / something)\n            :time (t / time))\n      :op2 (n3 / name-01\n            :ARG0 (m / man)\n            :ARG1 c))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG1 (x7 / N)\n                       :location (x8 / NE\n                                     :name (x9 / N\n                                               :op1 \"NE\")))\n             :ARG2 (x4 / N)\n             :time (x5 / N))\n    :op2 (x2 / V\n             :ARG0 (x6 / N)\n             :ARG1 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, events, and relations from the source, with only minor punctuation changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash. The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.",
+          "raw_amr": "# ::snt Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.\n(m / multi-sentence\n      :snt1 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t2 / thing\n                  :ARG2-of (n / name-01\n                        :ARG1 (c / crash-01\n                              :ARG1 (b / bicycle)\n                              :location (c2 / city\n                                    :name (n2 / name\n                                          :op1 \"Marlborough\")))))\n            :ARG2 (m2 / man))\n      :snt2 (a / and\n            :op1 (c3 / crash-01\n                  :ARG1 (m3 / man\n                        :quant 2)\n                  :location (l / location\n                        :location c2))\n            :op2 (n3 / name-01\n                  :ARG0 (m4 / man)\n                  :ARG1 c3)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (x11 / NE\n                                                            :name (x12 / N\n                                                                       :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG1 (x8 / N\n                                 :quant 2)\n                       :location (x9 / N\n                                     :location x11))\n              :op2 (x7 / V\n                       :ARG0 (x10 / N)\n                       :ARG1 x6)))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time, and the men named the crash.\n(a / and\n      :op1 (n / name-01\n            :ARG1 (c / crash-01\n                  :ARG1 (b / bicycle)\n                  :location (c2 / city\n                        :name (n2 / name\n                              :op1 \"Marlborough\")))\n            :ARG2 (s / something)\n            :time (t / time))\n      :op2 (n3 / name-01\n            :ARG0 (m / man)\n            :ARG1 c))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG1 (x7 / N)\n                       :location (x8 / NE\n                                     :name (x9 / N\n                                               :op1 \"NE\")))\n             :ARG2 (x4 / N)\n             :time (x5 / N))\n    :op2 (x2 / V\n             :ARG0 (x6 / N)\n             :ARG1 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite is identical in meaning to the source, with no changes to entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash, while the bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash, while the bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+          "raw_amr": "# ::snt Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash, while the bicycle crash in Marlborough was named something at the time, and the men named the crash.\n(m / multi-sentence\n      :snt1 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t2 / thing\n                  :ARG2-of (n / name-01\n                        :ARG1 (c / crash-01\n                              :ARG1 (b / bicycle)\n                              :location (c2 / city\n                                    :name (n2 / name\n                                          :op1 \"Marlborough\")))))\n            :ARG2 (m2 / man))\n      :snt2 (c3 / contrast-01\n            :ARG1 (a / and\n                  :op1 (c4 / crash-01\n                        :ARG0 (m3 / man\n                              :quant 2)\n                        :location c2)\n                  :op2 (n3 / name-01\n                        :ARG0 m3\n                        :ARG1 c4))\n            :ARG2 (n4 / name-01\n                  :ARG1 (c5 / crash-01\n                        :ARG1 (b2 / bicycle)\n                        :location c2)\n                  :ARG2 (s / something)\n                  :time (t3 / time))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (x14 / NE\n                                                            :name (x16 / N\n                                                                       :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / V\n              :ARG1 (x6 / N\n                        :op1 (x8 / V\n                                 :ARG0 (x13 / N\n                                            :quant 2)\n                                 :location x14)\n                        :op2 (x9 / V\n                                 :ARG0 x13\n                                 :ARG1 x8))\n              :ARG2 (x7 / V\n                        :ARG1 (x10 / V\n                                   :ARG1 (x15 / N)\n                                   :location x14)\n                        :ARG2 (x11 / N)\n                        :time (x12 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all semantic content; the added 'while' does not change the meaning or introduce a major error."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash. The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.",
+          "raw_amr": "# ::snt Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash.\n(m / multi-sentence\n      :snt1 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t2 / thing\n                  :ARG2-of (n / name-01\n                        :ARG1 (c / crash-01\n                              :ARG1 (b / bicycle)\n                              :location (c2 / city\n                                    :name (n2 / name\n                                          :op1 \"Marlborough\")))))\n            :ARG2 (m2 / man))\n      :snt2 (a / and\n            :op1 (c3 / crash-01\n                  :ARG1 (m3 / man\n                        :quant 2)\n                  :location (l / location\n                        :location c2))\n            :op2 (n3 / name-01\n                  :ARG0 (m4 / man)\n                  :ARG1 c3)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (x11 / NE\n                                                            :name (x12 / N\n                                                                       :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG1 (x8 / N\n                                 :quant 2)\n                       :location (x9 / N\n                                     :location x11))\n              :op2 (x7 / V\n                       :ARG0 (x10 / N)\n                       :ARG1 x6)))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time, and the men named the crash.\n(a / and\n      :op1 (n / name-01\n            :ARG1 (c / crash-01\n                  :ARG1 (b / bicycle)\n                  :location (c2 / city\n                        :name (n2 / name\n                              :op1 \"Marlborough\")))\n            :ARG2 (s / something)\n            :time (t / time))\n      :op2 (n3 / name-01\n            :ARG0 (m / man)\n            :ARG1 c))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG1 (x7 / N)\n                       :location (x8 / NE\n                                     :name (x9 / N\n                                               :op1 \"NE\")))\n             :ARG2 (x4 / N)\n             :time (x5 / N))\n    :op2 (x2 / V\n             :ARG0 (x6 / N)\n             :ARG1 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite is semantically identical to the source, with only minor punctuation differences."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

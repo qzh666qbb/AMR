@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-251",
+  "ordinal": 0,
+  "request_sha256": "70aaed380dcb1674c53d211b8011d48c076e4ccc199c4ae6abf2f23ecb868350",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nStart a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 0:\nIn a small farm, start a humble farming project. Alice Johnson tends to a small piece of land. A small piece of an idea. Create your own small farm following Alice Johnson's idea. Alice Johnson was never started.\n\nCANDIDATE 1:\nStart a small farm! Alice Johnson farms on a small piece of land. A small piece of an idea. Create your own small farm using Alice Johnson's idea. Alice Johnson was never started.\n\nCANDIDATE 2:\nStart a small farm! Alice Johnson farms on a small piece of land. A small piece of an idea. Create your own small farm using Alice Johnson's idea. Alice Johnson was never started.\n\nCANDIDATE 3:\nStart a small farming project! Alice Johnson farms on a small piece of land. A small-scale idea. Create your own mini farm using Alice Johnson's idea. Alice Johnson was never started."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T18:58:00.285638+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "607bcfb3-1a6c-4e13-884b-335926ac099b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 293,
+      "completion_tokens": 259,
+      "total_tokens": 552,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 293
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'Start a small farm' to 'In a small farm, start a humble farming project,' altering the event/relation; also changes 'A small farm of an idea' to 'A small piece of an idea,' shifting meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves the source meaning closely, including entities, events, and the final negation about Alice Johnson not being started.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 1 and preserves the source meaning closely, including entities, events, and the final negation.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'small farm' to 'small farming project' and 'mini farm,' and changes 'A small farm of an idea' to 'A small-scale idea,' altering key entities and relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3314892499999988
+}

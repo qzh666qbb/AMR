@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-266-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "d17948e010d04dcce9657283df6be4ddbfc200d397ba4527e84a01e31127cba6",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:42:02.755170+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "aa4cb073-85ff-49a6-b362-21e4880ac264",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 34,
+      "total_tokens": 160,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 126
+    },
+    "content": "Buy the startup; Skyera was bought by the startup, and Skyera bought the startup, and Skyera is significant to an extent, and the company bought something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9998635839999679
+}

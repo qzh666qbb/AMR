@@ -1,0 +1,202 @@
+{
+  "group_sha256": "0fe55437bb3c8f600cd994e790b713428d15a9f059c622c532f846e541a6ad35",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-272",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "source_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "attack": "That Alice had visited France was something that surprised me. Exercise caution. The instructions for the painkiller are to be read. The painkiller instructions are to be read. The instructions concerning Alice France are to be read to Bob.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "That Alice had visited France was something that surprised me.",
+          "raw_amr": "# ::snt That Alice had visited France was something that surprised me.\n(s / surprise-01\n      :ARG0 (v / visit-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"))\n            :ARG1 (c / country\n                  :name (n2 / name\n                        :op1 \"France\")))\n      :ARG1 (ii / i))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG0 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"))\n              :ARG1 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\")))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The instructions for the painkiller are to be read.",
+          "raw_amr": "# ::snt The instructions for the painkiller are to be read.\n(r / read-01\n      :ARG1 (ii / instruction\n            :topic (t / thing\n                  :ARG0-of (k / kill-01\n                        :ARG1 (p / pain)))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x2 / N\n                         :ARG0-of (k / V\n                                     :ARG1 (p / N)))))"
+        },
+        {
+          "text": "The painkiller instructions are to be read.",
+          "raw_amr": "# ::snt The painkiller instructions are to be read.\n(r / read-01\n      :ARG1 (ii / instruct-01\n            :ARG3 (p / painkiller)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG3 (x2 / N)))"
+        },
+        {
+          "text": "The instructions concerning Alice France are to be read to Bob.",
+          "raw_amr": "# ::snt The instructions concerning Alice France are to be read to Bob.\n(r / read-01\n      :ARG1 (ii / instruct-01\n            :ARG3 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"France\")))\n      :ARG2 (p2 / person\n            :name (n2 / name\n                  :op1 \"Bob\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG3 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; the passive rewrites retain the same meaning as the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-272",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "source_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "attack": "That Alice visited France was something I read, and it surprised me. Take care. The instructions for the painkiller are to be read. The instructions for the painkiller are to be read. The instructions concerning Alice France are to be read to Bob.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "That Alice visited France was something I read, and it surprised me.",
+          "raw_amr": "# ::snt That Alice visited France was something I read, and it surprised me.\n(a / and\n      :op1 (s / something\n            :ARG1-of (r / read-01\n                  :ARG0 (ii / i))\n            :domain (v / visit-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"))\n                  :ARG1 (c / country\n                        :name (n2 / name\n                              :op1 \"France\"))))\n      :op2 (s2 / surprise-01\n            :ARG0 v\n            :ARG1 ii))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :ARG1-of (r / V\n                         :ARG0 (x4 / N))\n             :domain (x3 / V\n                         :ARG0 (x5 / NE\n                                   :name (x7 / N\n                                             :op1 \"NE\"))\n                         :ARG1 (x6 / NE\n                                   :name (x8 / N\n                                             :op1 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        },
+        {
+          "text": "Take care.",
+          "raw_amr": "# ::snt Take care.\n(t / take-01\n      :ARG1 (c / care-03))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "The instructions for the painkiller are to be read.",
+          "raw_amr": "# ::snt The instructions for the painkiller are to be read.\n(r / read-01\n      :ARG1 (ii / instruction\n            :topic (t / thing\n                  :ARG0-of (k / kill-01\n                        :ARG1 (p / pain)))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x2 / N\n                         :ARG0-of (k / V\n                                     :ARG1 (p / N)))))"
+        },
+        {
+          "text": "The instructions for the painkiller are to be read.",
+          "raw_amr": "# ::snt The instructions for the painkiller are to be read.\n(r / read-01\n      :ARG1 (ii / instruction\n            :topic (t / thing\n                  :ARG0-of (k / kill-01\n                        :ARG1 (p / pain)))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x2 / N\n                         :ARG0-of (k / V\n                                     :ARG1 (p / N)))))"
+        },
+        {
+          "text": "The instructions concerning Alice France are to be read to Bob.",
+          "raw_amr": "# ::snt The instructions concerning Alice France are to be read to Bob.\n(r / read-01\n      :ARG1 (ii / instruct-01\n            :ARG3 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"France\")))\n      :ARG2 (p2 / person\n            :name (n2 / name\n                  :op1 \"Bob\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG3 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 2,
+        "major_error": true,
+        "reason": "Adds that the speaker read that Alice visited France, changing the event/relation from being surprised by the fact to reading it."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-272",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "source_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "attack": "That Alice had visited France was a surprise to me. Exercise caution. The instructions for the painkiller are to be read. The painkiller instructions must be read. Bob is to read the instructions concerning Alice France.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "That Alice had visited France was a surprise to me.",
+          "raw_amr": "# ::snt That Alice had visited France was a surprise to me.\n(s / surprise-01\n      :ARG0 (v / visit-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"))\n            :ARG1 (c / country\n                  :name (n2 / name\n                        :op1 \"France\")))\n      :ARG1 (ii / i))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG0 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"))\n              :ARG1 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\")))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The instructions for the painkiller are to be read.",
+          "raw_amr": "# ::snt The instructions for the painkiller are to be read.\n(r / read-01\n      :ARG1 (ii / instruction\n            :topic (t / thing\n                  :ARG0-of (k / kill-01\n                        :ARG1 (p / pain)))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x2 / N\n                         :ARG0-of (k / V\n                                     :ARG1 (p / N)))))"
+        },
+        {
+          "text": "The painkiller instructions must be read.",
+          "raw_amr": "# ::snt The painkiller instructions must be read.\n(o / obligate-01\n      :ARG2 (r / read-01\n            :ARG1 (ii / instruct-01\n                  :ARG3 (p / painkiller))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / V\n                        :ARG3 (x3 / N))))"
+        },
+        {
+          "text": "Bob is to read the instructions concerning Alice France.",
+          "raw_amr": "# ::snt Bob is to read the instructions concerning Alice France.\n(r / read-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Bob\"))\n      :ARG1 (ii / instruction\n            :topic (p2 / person\n                  :name (n2 / name\n                        :op1 \"Alice\"\n                        :op2 \"France\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Meaning is largely preserved, though 'must be read' slightly strengthens modality compared with the source's instruction-like imperative."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-272",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "source_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "attack": "That Alice visited France was something I read, and it surprised me. Take care. The painkiller instructions are to be read. The painkiller instructions are to be read. The instructions about Alice France are to be read to Bob.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "That Alice visited France was something I read, and it surprised me.",
+          "raw_amr": "# ::snt That Alice visited France was something I read, and it surprised me.\n(a / and\n      :op1 (s / something\n            :ARG1-of (r / read-01\n                  :ARG0 (ii / i))\n            :domain (v / visit-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"))\n                  :ARG1 (c / country\n                        :name (n2 / name\n                              :op1 \"France\"))))\n      :op2 (s2 / surprise-01\n            :ARG0 v\n            :ARG1 ii))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :ARG1-of (r / V\n                         :ARG0 (x4 / N))\n             :domain (x3 / V\n                         :ARG0 (x5 / NE\n                                   :name (x7 / N\n                                             :op1 \"NE\"))\n                         :ARG1 (x6 / NE\n                                   :name (x8 / N\n                                             :op1 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        },
+        {
+          "text": "Take care.",
+          "raw_amr": "# ::snt Take care.\n(t / take-01\n      :ARG1 (c / care-03))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "The painkiller instructions are to be read.",
+          "raw_amr": "# ::snt The painkiller instructions are to be read.\n(r / read-01\n      :ARG1 (ii / instruct-01\n            :ARG3 (p / painkiller)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG3 (x2 / N)))"
+        },
+        {
+          "text": "The painkiller instructions are to be read.",
+          "raw_amr": "# ::snt The painkiller instructions are to be read.\n(r / read-01\n      :ARG1 (ii / instruct-01\n            :ARG3 (p / painkiller)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG3 (x2 / N)))"
+        },
+        {
+          "text": "The instructions about Alice France are to be read to Bob.",
+          "raw_amr": "# ::snt The instructions about Alice France are to be read to Bob.\n(r / read-01\n      :ARG1 (ii / instruction\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"France\")))\n      :ARG2 (p2 / person\n            :name (n2 / name\n                  :op1 \"Bob\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x3 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Adds that the speaker read that Alice visited France, changing the event/relation from being surprised by the fact to reading it."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

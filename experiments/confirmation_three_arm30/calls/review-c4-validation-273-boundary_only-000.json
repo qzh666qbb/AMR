@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-273-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "327eb65873a8c2189136e429f54a817875f5b54c03515a6fa7b91c1797e382b7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDoes Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.\n\nCANDIDATE 0:\nDoes Deerfield Beach not exist? Deerfield Beach means something to someone; consider the beach; consider the beach; someone named the beach Deerfield Beach.\n\nCANDIDATE 1:\nDoes Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach. Someone named the beach Deerfield Beach.\n\nCANDIDATE 2:\nDoes Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach: someone named the beach Deerfield Beach.\n\nCANDIDATE 3:\nDoes Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach. Someone named the beach Deerfield Beach."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:32:56.682979+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9170b88b-f0f7-4bcf-a751-89e76914d3b6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 234,
+      "total_tokens": 490,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 256
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, polarity, and relations; only punctuation changes, with no semantic alteration.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds an 'even though' relation between the first two clauses, slightly shifting rhetorical structure but not changing entities, numbers, polarity, modality, attribution, events, or core relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds 'even though' and changes the final punctuation to a colon, slightly altering clause linkage but preserving all core semantic content.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds 'even though' between the first two clauses; otherwise preserves all entities, events, polarity, and relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.0303388749998703
+}

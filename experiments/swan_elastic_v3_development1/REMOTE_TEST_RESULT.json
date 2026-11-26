@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-10-14T06:16:52Z",
+  "stage": "swan-elastic-v3-p1b-remote-preflight",
+  "status": "pass",
+  "environment": {
+    "python": "3.10.12",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "disk_free_kib_before_start": 21280240
+  },
+  "tests": {
+    "pattern": "tests/test_swan_*.py",
+    "run": 50,
+    "passed": 49,
+    "failed": 0,
+    "skipped": 1,
+    "successful_run": true,
+    "skip_reason": "raw frozen allocations are not deployed on this host"
+  },
+  "prepare_replay": {
+    "status": "pass",
+    "calibration_rows": 1000,
+    "development_rows": 210,
+    "calibration_start_index": 0,
+    "v2_partial_reused": false
+  },
+  "deployment_sha_verification": {
+    "status": "pass",
+    "files_checked": 20,
+    "mismatches": 0
+  },
+  "pre_start_isolation": {
+    "v2_supervisor": "EXITED",
+    "v3_results_absent": true,
+    "v3_cache_absent": true
+  },
+  "first_heartbeat": {
+    "stage": "calibration",
+    "completed": 0,
+    "total": 1000
+  }
+}

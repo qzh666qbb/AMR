@@ -1,0 +1,79 @@
+{
+  "HALT.json": {
+    "at": "2026-10-23T03:01:04.163216+00:00",
+    "freeze_sha256": "0657aa9dc2a73173c57860d9e3921e63b5df938eaec671edd31962fb05f9643a",
+    "private_traceback": "private/prefill_coordinator.log",
+    "reason": "Parser prefill failure: RuntimeError"
+  },
+  "PREFILL_FAILURE.json": {
+    "at": "2026-10-23T03:01:04.163216+00:00",
+    "freeze_sha256": "0657aa9dc2a73173c57860d9e3921e63b5df938eaec671edd31962fb05f9643a",
+    "private_traceback": "private/prefill_coordinator.log",
+    "reason": "Parser prefill failure: RuntimeError"
+  },
+  "completion_markers": {
+    "CLEAN_COMPLETE.json": false,
+    "COMPLETE.json": false,
+    "FINAL_AUDIT.json": false,
+    "SIGNAL_COMPLETE.json": true
+  },
+  "current_gpu_mib_and_utilization": "14190, 24576, 80",
+  "exception_lines": {
+    "private/prefill/clean_0.log": [],
+    "private/prefill_coordinator.log": [
+      "RuntimeError: Global GPU memory gate failed",
+      "RuntimeError: Global GPU memory gate failed"
+    ],
+    "private/worker.log": []
+  },
+  "freeze_sha256": "0657aa9dc2a73173c57860d9e3921e63b5df938eaec671edd31962fb05f9643a",
+  "heartbeat.json": {
+    "at": "2026-10-23T02:59:57.107675+00:00",
+    "completed_pairs": 5,
+    "conservative_total_gpu_hours": 1.105789658585297,
+    "parser_calls": 1790,
+    "phase": "features_clean",
+    "s2match_calls": 196900,
+    "session_seconds": 2393.720441713929,
+    "total_pairs": 24
+  },
+  "parse_records": 2395,
+  "private/prefill/clean_0.json": {
+    "assigned": 6876,
+    "at": "2026-10-23T03:00:51.971992+00:00",
+    "cache_hits": 130,
+    "fixed_sample_replays": [
+      {
+        "arm": "unwatermarked",
+        "doc_id": 0,
+        "exact_parse_sha": true,
+        "index": 0,
+        "kind": "original_sentence"
+      },
+      {
+        "arm": "positive",
+        "doc_id": 0,
+        "exact_parse_sha": true,
+        "index": 0,
+        "kind": "S6"
+      },
+      {
+        "arm": "positive",
+        "doc_id": 0,
+        "exact_parse_sha": true,
+        "index": 0,
+        "kind": "S12"
+      }
+    ],
+    "freeze_sha256": "0657aa9dc2a73173c57860d9e3921e63b5df938eaec671edd31962fb05f9643a",
+    "fresh_parses": 546,
+    "peak_reserved_bytes": 2000683008,
+    "phase": "clean",
+    "processed": 676,
+    "shard": 0
+  },
+  "records_by_condition": {
+    "clean": 5
+  },
+  "supervisor_status": "multiscale_transfer3             STOPPED   Oct 23 11:01 AM\nmultiscale_transfer3_audit       EXITED    Oct 23 11:01 AM\nmultiscale_transfer3_prefill     EXITED    Oct 23 11:01 AM"
+}

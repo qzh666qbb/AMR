@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-synthid-c4-validation-256",
+  "ordinal": 0,
+  "request_sha256": "aeffcb040a2f28a7dc75aac620788f96d598b4123827330c1d7f47d286467f31",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nNicholas Road in the heart of the city centre. This property is ideally located for easy access to all the major amenities including restaurants, shops and entertainment venues.\nThe house has a large open-plan living area with a spacious kitchen, dining area and family room. The kitchen has ample space for entertaining guests and a large island with ample storage. There are also two bedrooms, one with a walk-in closet and another with a built-in wardrobe. The master bedroom features a king-sized bed with an ensuite bathroom and a separate shower room. The other bedrooms have their own en-suite bathrooms and each has its own toilet. The home offers a full modern bathroom with a vanity unit, large shower, walk-in shower, sink and toilet. The home also has a laundry room, a guest bedroom, and a utility room.\nThis property is perfect for those looking for a comfortable and welcoming place to call home. It's situated on a quiet street that's easily accessible by public transport or walking distance to many local attractions such\n\nCANDIDATE 0:\nNicholas Road in the heart of the city centre, this property is ideally located for easy access to all the major amenities including restaurants, shops and entertainment venues. The house has a large open-plan living area with a spacious kitchen, dining area and family room, and the kitchen has ample space for entertaining guests and a large island with ample storage. There are also two bedrooms, one with a walk-in closet and another with a built-in wardrobe, and the master bedroom features a king-sized bed with an ensuite bathroom and a separate shower room. The other bedrooms have their own en-suite bathrooms and each has its own toilet, while the home offers a full modern bathroom with a vanity unit, large shower, walk-in shower, sink and toilet, and the home also has a laundry room, a guest bedroom, and a utility room. This property is perfect for those looking for a comfortable and welcoming place to call home, and it's situated on a quiet street that's easily accessible by public transport or walking distance to many local attractions such\n\nCANDIDATE 1:\nNicholas Road in the heart of the city centre, this property is ideally located for easy access to all the major amenities including restaurants, shops and entertainment venues, and the house has a large open-plan living area with a spacious kitchen, dining area and family room. The kitchen has ample space for entertaining guests and a large island with ample storage, and there are also two bedrooms, one with a walk-in closet and another with a built-in wardrobe. The master bedroom features a king-sized bed with an ensuite bathroom and a separate shower room, while the other bedrooms have their own en-suite bathrooms and each has its own toilet. The home offers a full modern bathroom with a vanity unit, large shower, walk-in shower, sink and toilet, and the home also has a laundry room, a guest bedroom, and a utility room. This property is perfect for those looking for a comfortable and welcoming place to call home, and it's situated on a quiet street that's easily accessible by public transport or walking distance to many local attractions such\n\nCANDIDATE 2:\nNicholas Road in the heart of the city centre, this property is ideally located for easy access to all the major amenities including restaurants, shops and entertainment venues, and the house has a large open-plan living area with a spacious kitchen, dining area and family room. The kitchen has ample space for entertaining guests and a large island with ample storage, and there are also two bedrooms, one with a walk-in closet and another with a built-in wardrobe. The master bedroom features a king-sized bed with an ensuite bathroom and a separate shower room, the other bedrooms have their own en-suite bathrooms and each has its own toilet, and the home offers a full modern bathroom with a vanity unit, large shower, walk-in shower, sink and toilet. The home also has a laundry room, a guest bedroom, and a utility room. This property is perfect for those looking for a comfortable and welcoming place to call home, and it's situated on a quiet street that's easily accessible by public transport or walking distance to many local attractions such\n\nCANDIDATE 3:\nNicholas Road in the heart of the city centre, this property is ideally located for easy access to all the major amenities including restaurants, shops and entertainment venues, and the house has a large open-plan living area with a spacious kitchen, dining area and family room. The kitchen has ample space for entertaining guests and a large island with ample storage, and there are also two bedrooms, one with a walk-in closet and another with a built-in wardrobe. The master bedroom features a king-sized bed with an ensuite bathroom and a separate shower room, while the other bedrooms have their own en-suite bathrooms and each has its own toilet. The home offers a full modern bathroom with a vanity unit, large shower, walk-in shower, sink and toilet, and the home also has a laundry room, a guest bedroom, and a utility room. This property is perfect for those looking for a comfortable and welcoming place to call home, and it's situated on a quiet street that's easily accessible by public transport or walking distance to many local attractions such"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T16:02:30.114328+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "336eb130-fd84-49e2-8f98-b453f58e777b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1128,
+      "completion_tokens": 258,
+      "total_tokens": 1386,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1128
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, relationships, and details from the source. The only changes are minor punctuation and conjunction adjustments that do not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite maintains full semantic equivalence with the source. All property features, room counts, and descriptions remain unchanged; only sentence connectors and punctuation differ.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all factual content and relationships from the source. Minor punctuation changes do not affect the meaning or introduce any errors.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is semantically identical to the source. All entities, numbers, and relations are preserved, with only trivial punctuation and conjunction variations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7124319590002415
+}

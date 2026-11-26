@@ -1,0 +1,248 @@
+{
+  "provenance": {
+    "calibration_rows": "experiments/swan_elastic_v4_development1/results/calibration_rows.jsonl",
+    "n_cal": 1000,
+    "development_rows": "experiments/swan_elastic_v4_development1/results/development_rows.jsonl",
+    "n_dev": 210,
+    "p2_rows": "experiments/swan_elastic_v4_p2_formal/results/development_rows.jsonl",
+    "n_p2": 5000,
+    "note": "只读冻结行级数据；不重跑 Parser、不用 GPU、不新增生成。"
+  },
+  "P1_unit_independence": {
+    "pooled_within_doc_unit_var": 0.02738,
+    "pooled_within_doc_unit_sd": 0.1655,
+    "by_N": [
+      {
+        "N": 2,
+        "count": 77,
+        "var_U": 0.0392,
+        "ratio": 0.7158,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 1
+      },
+      {
+        "N": 3,
+        "count": 189,
+        "var_U": 0.07558,
+        "ratio": 0.92,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 2
+      },
+      {
+        "N": 4,
+        "count": 193,
+        "var_U": 0.1027,
+        "ratio": 0.9376,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 3
+      },
+      {
+        "N": 5,
+        "count": 188,
+        "var_U": 0.12793,
+        "ratio": 0.9344,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 4
+      },
+      {
+        "N": 6,
+        "count": 147,
+        "var_U": 0.15298,
+        "ratio": 0.9311,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 5
+      },
+      {
+        "N": 7,
+        "count": 77,
+        "var_U": 0.16603,
+        "ratio": 0.8662,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 6
+      },
+      {
+        "N": 8,
+        "count": 52,
+        "var_U": 0.2393,
+        "ratio": 1.0923,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 7
+      },
+      {
+        "N": 9,
+        "count": 34,
+        "var_U": 0.20243,
+        "ratio": 0.8214,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 8
+      },
+      {
+        "N": 10,
+        "count": 22,
+        "var_U": 0.19234,
+        "ratio": 0.7024,
+        "expected_if_indep": 1.0,
+        "n_minus_1": 9
+      }
+    ],
+    "ratio_flat_check": {
+      "min": 0.7024,
+      "max": 1.0923
+    },
+    "rho_hat": -0.0193,
+    "verdict": "单元近似独立 (rho~0)，KARW 的 n_eff 相关修正在此处无靶子"
+  },
+  "P2_threshold_rules": {
+    "n_fit": 500,
+    "trials": 400,
+    "empirical_q99": {
+      "median": 1.2,
+      "p05": 0.2,
+      "p95": 2.4,
+      "max": 3.6
+    },
+    "normal_analytic": {
+      "median": 1.0,
+      "p05": 0.4,
+      "p95": 2.0,
+      "max": 2.6
+    },
+    "note": "解析阈值用全部样本估 2 个参数；经验分位仅由尾部约 10 个点决定，故方差更大。"
+  },
+  "P3_search_multiplicity": {
+    "threshold": 0.1127,
+    "observed_spread": 2.81,
+    "permutation_p": 0.8421,
+    "coarse_strata": {
+      "edges<=12": {
+        "n": 1774,
+        "fpr": 1.69
+      },
+      "13-21": {
+        "n": 1672,
+        "fpr": 1.85
+      },
+      ">21": {
+        "n": 1554,
+        "fpr": 1.93
+      }
+    },
+    "verdict": "搜索尺寸效应不显著，此前 0%~5.8% 的散布是多重比较假象"
+  },
+  "P4_multiview_fusion": {
+    "null_corr_matrix": [
+      [
+        1.0,
+        0.832,
+        0.631
+      ],
+      [
+        0.832,
+        1.0,
+        0.65
+      ],
+      [
+        0.631,
+        0.65,
+        1.0
+      ]
+    ],
+    "signal_direction_pos_mean_z": [
+      1.113,
+      1.702,
+      1.013
+    ],
+    "rules": {
+      "fixed_025_05_025": {
+        "fpr": 2.2,
+        "tpr_stress": 10.0,
+        "tpr_baseline": 0.0
+      },
+      "equal_weight": {
+        "fpr": 2.64,
+        "tpr_stress": 10.0,
+        "tpr_baseline": 0.0
+      },
+      "lda_direction": {
+        "fpr": 2.44,
+        "tpr_stress": 10.0,
+        "tpr_baseline": 0.0
+      },
+      "corr_aware_lda": {
+        "fpr": 2.6,
+        "tpr_stress": 22.0,
+        "tpr_baseline": 6.7
+      },
+      "single_relation": {
+        "fpr": 2.16,
+        "tpr_stress": 10.7,
+        "tpr_baseline": 0.0
+      },
+      "max_or": {
+        "fpr": 1.16,
+        "tpr_stress": 6.7,
+        "tpr_baseline": 0.0
+      },
+      "incumbent_S_recorded": {
+        "fpr": 1.96,
+        "tpr_stress": 80.7,
+        "tpr_baseline": 83.3
+      }
+    },
+    "note": "三视图统计量为 Σview/√N；不含 hop 惩罚与偏移，故弱于现役 utility。",
+    "verdict": "朴素三视图融合弱于现役统计量，融合不能提升检出率"
+  },
+  "P5_attack_effect": {
+    "paired_docs": 609,
+    "clean": {
+      "mean": -0.2676,
+      "sd": 0.1673,
+      "fpr": 1.15
+    },
+    "stress": {
+      "mean": -0.2492,
+      "sd": 0.1677,
+      "fpr": 1.38
+    },
+    "per_variant": {
+      "semicolon_all": {
+        "mean": -0.249,
+        "sd": 0.1684,
+        "delta": 0.0186
+      },
+      "semicolon_pairs": {
+        "mean": -0.2489,
+        "sd": 0.1688,
+        "delta": 0.0187
+      },
+      "comma_all": {
+        "mean": -0.2508,
+        "sd": 0.169,
+        "delta": 0.0168
+      },
+      "newline_all": {
+        "mean": -0.247,
+        "sd": 0.1691,
+        "delta": 0.0206
+      },
+      "space_all": {
+        "mean": -0.2501,
+        "sd": 0.1631,
+        "delta": 0.0175
+      }
+    },
+    "sd_change_pct": 0.25,
+    "paired_delta_mean": 0.0184,
+    "paired_delta_se": 0.00974,
+    "paired_t": 1.89,
+    "paired_frac_positive": 52.9,
+    "unpaired_control": {
+      "fit_clean_docs": 391,
+      "test_stress_docs": 391,
+      "clean_fpr": 1.02,
+      "stress_fpr": 2.51,
+      "warning": "非配对下 stress FPR 显著更高，但主要由两组文档构成不同导致，非攻击效应。"
+    },
+    "verdict": "攻击只带来约 +0.11σ 的零分布均值抬升，标准差基本不变；非配对的 2.5x 膨胀是抽样假象"
+  }
+}

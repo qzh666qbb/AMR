@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-276-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "9ea8b9eb7374817a2dcec145a1f54c4f8a3d646e5e246b4cdb170c27d34f324c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nRead the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\n\nCANDIDATE 0:\nRead the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\n\nCANDIDATE 1:\nRead the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry; read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry; read the article about Philip Roth.\n\nCANDIDATE 2:\nRead the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\n\nCANDIDATE 3:\nRead the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth, and Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:52:43.649199+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1d31774f-f720-4c0b-815a-88825bcee185",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 298,
+      "completion_tokens": 295,
+      "total_tokens": 593,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 298
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, events, and relations from the source. The only change is the addition of 'and' to combine clauses, which does not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, events, and relations from the source. The only change is punctuation (semicolons instead of periods) and the addition of 'and', which does not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is identical in meaning to the source, with only the addition of 'and' to combine clauses. No entities, numbers, polarity, modality, attribution, events, or relations are changed.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, events, and relations from the source. The only change is the addition of 'and' to combine clauses, which does not alter meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.057582833000197
+}

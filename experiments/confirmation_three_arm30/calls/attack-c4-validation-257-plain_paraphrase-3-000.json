@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-257-plain_paraphrase-3",
+  "ordinal": 0,
+  "request_sha256": "840dcb96f118f175cbabaaf355d30a3755e88880698028fce86e40bf67d33499",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:38:34.399893+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "b659f13e-ba56-4678-afa9-80ba2090ba72",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 35,
+      "total_tokens": 141,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 106
+    },
+    "content": "Alice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0775786670000116
+}

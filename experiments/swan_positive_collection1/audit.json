@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "experiment": "swan_positive_collection1",
+  "status": "verified_local_preparation_remote_execution_unauthorized",
+  "decision": "await_explicit_paid_budget_authorization",
+  "checks": {
+    "protocol": {
+      "protocol_hash_matches_asset_audit": true,
+      "collection_declared_unauthorized": true,
+      "dataset_revision_matches": true,
+      "starts_at_train_shard_8": true,
+      "pilot_main_counts_match": true,
+      "upstream_commit_matches": true
+    },
+    "prior_identity_snapshot": {
+      "status_frozen_before_allocation": true,
+      "no_prior_experiment_excluded": true,
+      "terminated_source_manifest_in_inventory": true,
+      "inventory_digest_matches": true,
+      "counts_match": true,
+      "identity_lists_unique": true,
+      "all_inventory_files_unchanged": true
+    },
+    "runtime": {
+      "status_is_remote_locked": true,
+      "execution_not_authorized": true,
+      "protocol_hash_matches": true,
+      "asset_manifest_hash_matches": true,
+      "prior_snapshot_hash_matches": true,
+      "dataset_matches": true,
+      "upstream_commit_matches": true,
+      "model_identity_unprobed": true,
+      "generation_unauthorized": true,
+      "all_dependency_hashes_match": true,
+      "package_state_matches": true
+    },
+    "source_allocation": {
+      "status_is_remote_locked": true,
+      "execution_not_authorized": true,
+      "runtime_hash_matches": true,
+      "protocol_hash_matches": true,
+      "prior_hash_matches": true,
+      "cohort_counts_match": true,
+      "start_shard_matches": true,
+      "no_replacement": true,
+      "strict_shard_row_order": true,
+      "all_screen_rows_recompute": true,
+      "first_35_eligible_replay_exactly": true,
+      "screening_summary_matches": true
+    },
+    "pre_execution_lock": {
+      "status_is_remote_locked": true,
+      "execution_not_authorized": true,
+      "all_frozen_hashes_match": true,
+      "all_35_sources_frozen": true,
+      "model_probe_pending": true,
+      "remote_counts_are_zero": true,
+      "no_remote_or_downstream_artifacts": true
+    }
+  },
+  "all_checks_pass": true,
+  "prior_identity_counts": {
+    "artifacts": 13732,
+    "normalized_text_identities": 18346,
+    "url_identities": 1293
+  },
+  "runtime_dependency_files": 54,
+  "allocation": {
+    "rows_scanned": 35,
+    "sources": 35,
+    "pilot": 5,
+    "main": 30,
+    "final_locator": "realnewslike/c4-train.00008-of-00512.json.gz:34"
+  },
+  "resource_counts": {
+    "public_dataset_http_requests": 1,
+    "paid_api_calls": 0,
+    "model_probe_calls": 0,
+    "generation_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "remaining_gates": [
+    "explicit paid-budget authorization",
+    "one returned-model identity probe",
+    "freeze model_probe.json before generation"
+  ],
+  "claim_boundary": "This audit verifies deterministic source allocation and local runtime provenance only. It reports no generated watermarked documents, detector result, attack result, or ASR."
+}

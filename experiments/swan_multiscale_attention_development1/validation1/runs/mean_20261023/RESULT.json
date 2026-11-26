@@ -1,0 +1,163 @@
+{
+  "version": "swan-score-msa-v1",
+  "status": "exploratory_oracle_slot_evaluation",
+  "config": {
+    "n_templates": 100,
+    "hidden_dim": 16,
+    "n_heads": 2,
+    "mode": "mean",
+    "std_floor": 0.05
+  },
+  "parameters": 2,
+  "history": [],
+  "checkpoint_sha256": "987bde2e17b95b0c4195dba67c92788db60e488ec58d3c1dc69cf358e58f3fa5",
+  "cache_audit_sha256": "25521a30bdcd4f5df7b7bfecc03c184d3d649e3670b16fd159e64fc5dae249fe",
+  "limitations": [
+    "Historical carrier slots use known source spans; not blind detection.",
+    "Previously inspected data are development evidence, not fresh confirmation.",
+    "Bank ordering inherited from legacy caches; no independent historical proof.",
+    "No independent human-test FPR or document-level detection result.",
+    "Candidate count/compute confounding remains; fusion does not solve it."
+  ],
+  "evaluation": {
+    "test_positive_n": 1652,
+    "test_negative_n": 1652,
+    "test_documents": 15,
+    "positive_abstain": 0,
+    "negative_abstain": 0,
+    "working_points": {
+      "0.01": {
+        "calibration": {
+          "alpha": 0.01,
+          "n": 434,
+          "n_abstain": 0,
+          "threshold": 1.0179088115692139,
+          "status": "calibrated_exploratory"
+        },
+        "calibration_fpr": 0.004608294930875576,
+        "tpr": 0.46246973365617433,
+        "fpr": 0.005447941888619854,
+        "tpr_ci": [
+          0.4096198070289456,
+          0.5101415106391676
+        ],
+        "fpr_ci": [
+          0.0006079027355623101,
+          0.012463081411150769
+        ],
+        "per_attack": {
+          "baseline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5677966101694916,
+            "fpr": 0.00423728813559322
+          },
+          "comma": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.3474576271186441,
+            "fpr": 0.0
+          },
+          "merge": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.2711864406779661,
+            "fpr": 0.00423728813559322
+          },
+          "newline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5677966101694916,
+            "fpr": 0.00423728813559322
+          },
+          "semicolon": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5677966101694916,
+            "fpr": 0.00423728813559322
+          },
+          "space": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.3432203389830508,
+            "fpr": 0.0
+          },
+          "split": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5720338983050848,
+            "fpr": 0.0211864406779661
+          }
+        }
+      },
+      "0.05": {
+        "calibration": {
+          "alpha": 0.05,
+          "n": 434,
+          "n_abstain": 0,
+          "threshold": 0.5623276233673096,
+          "status": "calibrated_exploratory"
+        },
+        "calibration_fpr": 0.04608294930875576,
+        "tpr": 0.7221549636803875,
+        "fpr": 0.018765133171912834,
+        "tpr_ci": [
+          0.665652683487188,
+          0.7719148455842514
+        ],
+        "fpr_ci": [
+          0.002556454196028187,
+          0.04309327036599764
+        ],
+        "per_attack": {
+          "baseline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.7838983050847458,
+            "fpr": 0.01694915254237288
+          },
+          "comma": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.6567796610169492,
+            "fpr": 0.00847457627118644
+          },
+          "merge": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5847457627118644,
+            "fpr": 0.00847457627118644
+          },
+          "newline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.7838983050847458,
+            "fpr": 0.01694915254237288
+          },
+          "semicolon": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.809322033898305,
+            "fpr": 0.01694915254237288
+          },
+          "space": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.6483050847457628,
+            "fpr": 0.012711864406779662
+          },
+          "split": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.788135593220339,
+            "fpr": 0.05084745762711865
+          }
+        }
+      }
+    },
+    "ci_method": "source-document bootstrap; model and threshold held fixed",
+    "bootstrap_repetitions": 1500,
+    "independent_human_test_fpr": null,
+    "document_level_tpr_fpr": null
+  }
+}

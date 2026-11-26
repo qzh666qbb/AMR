@@ -1,0 +1,117 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 5,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "ebe65c1d073cb73fa8869c7c92248d4810b807d4bfc0235d8fc322cf89a6daac",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    2,
+    1,
+    36,
+    17,
+    32,
+    25,
+    37,
+    43,
+    15,
+    12
+  ],
+  "attempt": 24,
+  "call_id": "anchor1-pilot-0000-slot-05-attempt-24",
+  "template_index": 15,
+  "template_sha256": "3f8e0fe1fb8906e01a974b2ced848e327944d164c7abf306f5492c06e3dbaa50",
+  "user_prompt_sha256": "a52978c4519c2fd37c95ac9bbb30e8af07a6c657a8b9b97f6dc8eea9d57b066b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Marketing professionals help government agencies creatively sell or dispose of obsolete government property.",
+  "candidate_sha256": "df6bedca1d35e6e3fe3ae68581282e1d3a11e7e486e6bf0832c8c98741c444ee",
+  "call_sha256": "89d45fd14f643bb9591914fd851451c0c7a928f12f2f94da3f7d80829fd742ec",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 833,
+    "completion_tokens": 14,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 577
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "317ed8ae-9097-40d3-9b4e-f4b1aa23f498",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "dispose",
+      "government",
+      "property",
+      "sell"
+    ],
+    "prior_token_jaccard": [
+      0.19230769230769232,
+      0.08,
+      0.07142857142857142,
+      0.14285714285714285,
+      0.18181818181818182
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "assist",
+        "come",
+        "dispose",
+        "government",
+        "job",
+        "property",
+        "sell",
+        "way"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "dispose",
+        "government",
+        "help",
+        "marketing",
+        "professional",
+        "property",
+        "sell"
+      ]
+    }
+  },
+  "raw_amr": "(h / help-01\n      :ARG0 (p / professional\n            :ARG0-of (m / market-01))\n      :ARG1 (o / or\n            :op1 (s / sell-01\n                  :ARG0 (a / agency\n                        :mod (g / government-organization\n                              :ARG0-of (g2 / govern-01)))\n                  :ARG1 (p2 / property\n                        :mod (o2 / obsolete)\n                        :mod g)\n                  :manner (c / creative))\n            :op2 (d / dispose-01\n                  :ARG0 a\n                  :ARG1 p2\n                  :manner c))\n      :ARG2 a)",
+  "raw_amr_sha256": "5131e66fc765da1e94582fdb0b62fe188511366c55cd9b9940a4e54c75456869",
+  "normalized_amr": "(x0 / help-01\n    :ARG0 (x1 / professional\n              :ARG0-of (m / market-01))\n    :ARG1 (x2 / or\n              :op1 (x4 / sell-01\n                       :ARG0 (x3 / agency\n                                 :mod (x6 / government-organization\n                                          :ARG0-of (g2 / govern-01)))\n                       :ARG1 (x7 / property\n                                 :mod (x9 / obsolete)\n                                 :mod x6)\n                       :manner (x8 / creative))\n              :op2 (x5 / dispose-01\n                       :ARG0 x3\n                       :ARG1 x7\n                       :manner x8))\n    :ARG2 x3)",
+  "normalized_amr_sha256": "1d533f3bec2f3c71275c352608701cabfeece492442762a429de260354513ac9",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / ADJ\n              :ARG0-of (m / V))\n    :ARG1 (x2 / N\n              :op1 (x4 / V\n                       :ARG0 (x3 / N\n                                 :mod (x6 / N\n                                          :ARG0-of (g2 / V)))\n                       :ARG1 (x7 / N\n                                 :mod (x9 / ADJ)\n                                 :mod x6)\n                       :manner (x8 / ADJ))\n              :op2 (x5 / V\n                       :ARG0 x3\n                       :ARG1 x7\n                       :manner x8))\n    :ARG2 x3)",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / ADJ\n              :ARG0-of (m / V))\n    :ARG1 (x2 / N\n              :op1 (x4 / V\n                       :ARG0 (x3 / N\n                                 :mod (x6 / N\n                                          :ARG0-of (g2 / V)))\n                       :ARG1 (x7 / N\n                                 :mod (x9 / ADJ)\n                                 :mod x6)\n                       :manner (x8 / ADJ))\n              :op2 (x5 / V\n                       :ARG0 x3\n                       :ARG1 x7\n                       :manner x8))\n    :ARG2 x3)",
+  "candidate_template_amr_sha256": "10d3a9e15422ed1644e447485877d48bef0c7dbcb6a8a79b7c0f37b6b25a603d",
+  "score_seed": 345376240,
+  "threshold": 0.75,
+  "score": 0.3043478260869565,
+  "accepted": false
+}

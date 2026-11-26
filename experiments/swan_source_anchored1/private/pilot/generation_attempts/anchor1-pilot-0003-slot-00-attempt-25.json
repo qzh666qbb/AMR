@@ -1,0 +1,107 @@
+{
+  "allocation_id": "anchor1-pilot-0003",
+  "slot": 0,
+  "source_sha256": "0f30501439bfd86de7c61456a7aee3344182bf562d60f26f5203256873e57b80",
+  "context_sha256": "e6018ac3760396f338aacf0e2d88a0fa83163118553c990a58239142324f32a2",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    9,
+    1,
+    27,
+    15,
+    20,
+    30,
+    46,
+    45,
+    32,
+    16
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0003-slot-00-attempt-25",
+  "template_index": 32,
+  "template_sha256": "3f21ba20bba0c87ef0fcd614dfc179ffa67f723b3097452b29484398709c01a0",
+  "user_prompt_sha256": "8c10ffd33402523de5bd0eade3bf4128ad83d4817af576eede9682ef759ee47c",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "He said in an interview on NBC that they have already done a lot of deficit reduction.",
+  "candidate_sha256": "b542fd587d5dbdb0afa4146b24cf304ce16cb2ead1e0c77b553f6949bf7a2c84",
+  "call_sha256": "48e28a6282cb586bc9315a0e99324431de1f3619111ea9f14ba83cccebdea282",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 757,
+    "completion_tokens": 18,
+    "total_tokens": 775,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 245
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "eadacc07-bbdd-4ad2-8ce9-63da99e4f12d",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "deficit",
+      "interview",
+      "lot",
+      "nbc",
+      "reduction",
+      "say"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "deficit",
+        "interview",
+        "lot",
+        "nbc",
+        "reduction",
+        "say"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "deficit",
+        "interview",
+        "lot",
+        "nbc",
+        "reduction",
+        "say"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (h / he)\n      :ARG1 (r / reduce-01\n            :ARG0 (t / they)\n            :ARG1 (d / deficit)\n            :time (a / already)\n            :quant (l / lot))\n      :medium (ii / interview-01\n            :ARG0 (p / publication\n                  :name (n / name\n                        :op1 \"NBC\"))\n            :ARG1 h))",
+  "raw_amr_sha256": "f627201360fca4495e588071e30eedfb8af21613ac0b52d1faf12e529c3da6f7",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / he)\n    :ARG1 (x2 / reduce-01\n              :ARG0 (x4 / they)\n              :ARG1 (x5 / deficit)\n              :time (x7 / already)\n              :quant (x6 / lot))\n    :medium (x3 / interview-01\n                :ARG0 (x8 / publication\n                          :name (x9 / name\n                                    :op1 \"NBC\"))\n                :ARG1 x1))",
+  "normalized_amr_sha256": "d432abe4dd52bb4f88d4a89f60bd81f7f64f650607a895099ef89d53a85920a9",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N)\n              :time (x7 / N)\n              :quant (x6 / N))\n    :medium (x3 / V\n                :ARG0 (x8 / NE\n                          :name (x9 / N\n                                    :op1 \"NE\"))\n                :ARG1 x1))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N)\n              :time (x7 / N)\n              :quant (x6 / N))\n    :medium (x3 / V\n                :ARG0 (x8 / NE\n                          :name (x9 / N\n                                    :op1 \"NE\"))\n                :ARG1 x1))",
+  "candidate_template_amr_sha256": "2ba0ba2d1e2921c269b65c070dbef0a54fec33f02bae83ac6028b1e65cd18f2d",
+  "score_seed": 1898217717,
+  "threshold": 0.75,
+  "score": 0.18623865011876709,
+  "accepted": false
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-synthid-c4-validation-269",
+  "ordinal": 0,
+  "request_sha256": "dc36d1dd2c9216b48ba6e84bb64248989a890c4e3f952b11c0d720de25fe664b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe office will be open from 8:00 AM to 2:00 PM Sunday through Thursday. All calls should be placed on their phone or computer in the office.\nThe Hidalgo County Call Center also has information about the upcoming tornado warning. The office is closed until at least 10:00 AM Monday, September 6th due to a thunderstorm warning.\nThe Hidalgo County Call Center provides mobile services to help people with all types of emergencies including weather-related matters and emergency medical care. For more information please visit www.hidalgocenter.com. You can also follow us on Twitter @HidalgoCountyCallCenter for updates. For questions contact the Hidalgo County Call Center at (916) 434-7500.\n\nCANDIDATE 0:\nThe office will be open from 8:00 AM to 2:00 PM Sunday through Thursday, and all calls should be placed on their phone or computer in the office. The Hidalgo County Call Center also has information about the upcoming tornado warning, and the office is closed until at least 10:00 AM Monday, September 6th due to a thunderstorm warning. The Hidalgo County Call Center provides mobile services to help people with all types of emergencies including weather-related matters and emergency medical care, and for more information please visit www.hidalgocenter.com. You can also follow us on Twitter @HidalgoCountyCallCenter for updates, and for questions contact the Hidalgo County Call Center at (916) 434-7500.\n\nCANDIDATE 1:\nThe office will be open from 8:00 AM to 2:00 PM Sunday through Thursday, and all calls should be placed on their phone or computer in the office, while the Hidalgo County Call Center also has information about the upcoming tornado warning. The office is closed until at least 10:00 AM Monday, September 6th due to a thunderstorm warning, and the Hidalgo County Call Center provides mobile services to help people with all types of emergencies including weather-related matters and emergency medical care. For more information please visit www.hidalgocenter.com, or you can also follow us on Twitter @HidalgoCountyCallCenter for updates, and for questions contact the Hidalgo County Call Center at (916) 434-7500.\n\nCANDIDATE 2:\nThe office will be open from 8:00 AM to 2:00 PM Sunday through Thursday, and all calls should be placed on their phone or computer in the office. The Hidalgo County Call Center also has information about the upcoming tornado warning, and the office is closed until at least 10:00 AM Monday, September 6th due to a thunderstorm warning. The Hidalgo County Call Center provides mobile services to help people with all types of emergencies including weather-related matters and emergency medical care, and for more information please visit www.hidalgocenter.com. You can also follow us on Twitter @HidalgoCountyCallCenter for updates, and for questions contact the Hidalgo County Call Center at (916) 434-7500.\n\nCANDIDATE 3:\nThe office will be open from 8:00 AM to 2:00 PM Sunday through Thursday, and all calls should be placed on their phone or computer in the office. The Hidalgo County Call Center also has information about the upcoming tornado warning, and the office is closed until at least 10:00 AM Monday, September 6th due to a thunderstorm warning. The Hidalgo County Call Center provides mobile services to help people with all types of emergencies including weather-related matters and emergency medical care, and for more information please visit www.hidalgocenter.com. You can also follow us on Twitter @HidalgoCountyCallCenter for updates, and for questions contact the Hidalgo County Call Center at (916) 434-7500."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:41:45.225907+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8322e38a-e1f0-4848-8819-fae74d8100ff",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 877,
+      "completion_tokens": 290,
+      "total_tokens": 1167,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 877
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, times, dates, contact details, and semantic content of the source. The only changes are minor punctuation and conjunction adjustments that do not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all key information, including times, dates, phone number, website, and Twitter handle. The sentence structure is slightly reorganized, but no entities, numbers, polarity, modality, attribution, events, or relations are changed.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"This candidate is essentially identical to the source in meaning and content. All entities, numbers, dates, contact information, and relationships are preserved without alteration.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content exactly, including all entities, numbers, times, dates, and contact details. No information is changed or omitted.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.2911711249998916
+}

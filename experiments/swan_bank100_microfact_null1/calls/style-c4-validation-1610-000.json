@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1610",
+  "ordinal": 0,
+  "request_sha256": "880239912a7dfed4bf0249e88584fa5ef2e2bd61f35ae69b05c61db337d37cb3",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"Tony Porter warned that too many CCTV cameras are useless.\",\"Tony Porter told BBC Radio 5 live about public misunderstanding of surveillance.\",\"Tony Porter serves as surveillance camera commissioner for England and Wales.\",\"Local authorities with many CCTV cameras should inform communities about numbers.\",\"The United Kingdom has one of the largest totals of CCTV cameras.\",\"The British Security Industry Association estimates between four and five point nine million cameras.\",\"Organisations and local authorities were meant to carry out annual CCTV reviews.\",\"Many organisations and local authorities failed to carry out annual CCTV reviews.\",\"A West Midlands local authority review reduced ineffective cameras and saved two hundred fifty thousand pounds.\",\"Tony Porter regarded redundant cameras as useless after serving their intended purpose.\",\"Tony Porter expressed concern about drones and police officers wearing cameras.\",\"Tony Porter called for a public debate and greater regulation of cameras.\",\"Dyfed-Powys police could stop monitoring CCTV after a review found no deterrence.\",\"The report found removing Powys Country Council CCTV cameras did not significantly raise crime.\",\"Assistant Chief Constable Mark Bates said camera location and number should reflect risk of harm.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:56.827888+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6c2ca008-b82c-47d8-893a-17797409fb0e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 110,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 351
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 2, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is a list of disconnected factual claims rather than connected prose, with no transitions or narrative flow. Fluency is poor because it reads as bullet points. Coherence is weak because the claims are not integrated into an interpretable passage. Nonredundancy is moderate: there is some repetition about CCTV reviews and useless cameras, but most facts are distinct.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.2510249590000058
+}

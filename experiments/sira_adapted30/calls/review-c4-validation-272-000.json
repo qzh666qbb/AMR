@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-272",
+  "ordinal": 0,
+  "request_sha256": "b87f5b8093a8e6d6925f82ae95b588f76e0be761ad34607209ab7a054a6f167a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 0:\nBeing surprised by the news that Alice traveled to France, I need you to focus. Adhere to the directions for the pain reliever. Read the pain killer instructions. Inform Bob about Alice and France.\n\nCANDIDATE 1:\nI was surprised to hear that Alice had traveled to France. Focus. Adhere to the directions for the pain reliever. Read the pain killer instructions. Inform Bob about Alice and France.\n\nCANDIDATE 2:\nIt surprised me to hear that Alice had gone to France. Make sure you follow the directions for the pain reliever. Read the instructions for the pain medication. Let Bob know the information about Alice and France.\n\nCANDIDATE 3:\nLearning about Alice's trip to France came as a surprise to me. Read the pain killer instructions. Follow the pain medication guidelines. Inform Bob about Alice and France."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:07:57.532285+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "735043fd-cb2a-48a7-a8f0-607def1d8982",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 283,
+      "completion_tokens": 319,
+      "total_tokens": 602,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 283
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main events and entities, including Alice visiting France, surprise, painkiller instructions, and informing Bob about Alice and France. Minor wording shifts such as 'focus' for 'Be careful' and 'news' for the original reading event do not change core meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves all source content: surprise at Alice visiting France, caution/focus, repeated painkiller instruction reading, and informing Bob about Alice and France. No changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves the source meaning, including Alice going to France, the surprise, painkiller instructions, and informing Bob about Alice and France. Wording changes are semantically equivalent.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and events, including Alice's trip to France, surprise, painkiller instructions, and informing Bob about Alice and France. It omits or merges the repeated instruction and the explicit caution, but no major semantic error is introduced.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.0493829170000026
+}

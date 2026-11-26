@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Zero-download WP2a preflight for canonical direct-unit adapters, score-blind stable cohort splits, and synthetic text-pair scorer integration with exact pairwise certificates.",
+  "decision": {
+    "canonical_unit_adapter": "pass",
+    "stable_null_cohort_split": "pass",
+    "synthetic_pairwise_integration": "pass",
+    "official_detector_k0_equivalence": "not_run",
+    "real_arrow_cohorts": "not_materialized",
+    "wp2_current_host": "no_go",
+    "wp2_authorized": false,
+    "overall_certified_resegmentation_project": "conditional_go"
+  },
+  "implemented_contract": {
+    "accepted_raw_types": [
+      "string",
+      "list_of_strings"
+    ],
+    "string_segmentation": "exactly one call to an injected sentence splitter",
+    "list_segmentation": "elements copied directly without sentence splitter",
+    "canonical_tape": "ASCII-space join of P0",
+    "atoms": "maximal non-whitespace spans",
+    "candidate_units": "exact canonical-tape substrings over atom spans",
+    "semstamp_preprocessing": "no added prefix",
+    "simmark_preprocessing": "one ASCII leading space on every non-first unit",
+    "null_deduplication": "raw SHA256",
+    "positive_overlap_policy": "retain null identity and exclude colliding positive",
+    "null_order": "SHA256(system_id || data_revision || decimal row_index || raw_text_sha256), then stable identity tie-breakers",
+    "null_split": "floor 20 percent detector-fit, floor 40 percent certificate calibration, remainder independent test"
+  },
+  "verification": {
+    "additive_unit_test_command": "python3 scripts/test_certified_resegmentation.py -q",
+    "additive_unit_tests_run": 12,
+    "additive_unit_tests_status": "pass",
+    "pairwise_unit_test_command": "python3 scripts/test_certified_resegmentation_pairwise.py -q",
+    "pairwise_unit_tests_run": 13,
+    "pairwise_unit_tests_status": "pass",
+    "calibration_unit_test_command": "python3 scripts/test_certified_resegmentation_calibration.py -q",
+    "calibration_unit_tests_run": 10,
+    "calibration_unit_tests_status": "pass",
+    "adapter_unit_test_command": "python3 scripts/test_certified_resegmentation_wp2_adapter.py -q",
+    "adapter_unit_tests_run": 13,
+    "adapter_unit_tests_status": "pass",
+    "total_unit_tests_run": 48,
+    "audit_command": "python3 scripts/audit_certified_resegmentation_wp2_adapter.py --output experiments/certified_resegmentation_wp2_adapter_preflight1/audit_results.json",
+    "audit_status": "pass",
+    "synthetic_dp_oracle_comparisons": 500,
+    "synthetic_oracle_threat_members": 3831,
+    "direct_p0_k0_checks": 500,
+    "maximum_dp_oracle_score_error": 0.0,
+    "maximum_rendered_witness_error": 0.0,
+    "cohort_null_input": 110,
+    "cohort_unique_null": 103,
+    "cohort_duplicate_null_removed": 7,
+    "cohort_sizes": {
+      "detector_fit": 20,
+      "certificate_calibration": 41,
+      "independent_test": 42
+    },
+    "positive_overlap_excluded": 2,
+    "input_permutation_invariance": "pass",
+    "expected_fail_closed_paths": "8/8 pass",
+    "py_compile": "pass",
+    "json_invariant_check": "pass"
+  },
+  "excluded_scope": [
+    "official NLTK segmentation of real Arrow fields",
+    "official SemStamp region, mask, hit, or z-score execution",
+    "official SimMark embedding, cosine, soft-count, or z-score execution",
+    "model or dataset payload acquisition",
+    "dependency installation",
+    "real Arrow schema, row-count, duplicate, overlap, or eligibility claims",
+    "real detector-fit, certificate-calibration, or test cohort materialization",
+    "real FPR, TPR, certificate non-vacuity, or device equivalence claims",
+    "watermark generation",
+    "SWAN execution"
+  ],
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "watermark_detector_calls": 0,
+    "llm_judge_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_payload_downloads": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "network_access": 0
+  },
+  "reference_artifacts": {
+    "experiments/certified_resegmentation_wp2_readiness1/PROTOCOL.md": "9e3017c1d6645452d232d191ec95e3b127c1ba7d31d1082a7793d9347b08d2ec",
+    "experiments/certified_resegmentation_wp2_readiness1/CONCLUSION.md": "83ab9ffa8194274c825fa887b097569505d5a7f6edf522f4a554c415a7f6d542",
+    "experiments/certified_resegmentation_wp2_readiness1/evidence_manifest.json": "dd42508d8fba68adcb8caf087eea48bdaaa4a6768c1250b7f2bd15afcd97a188"
+  },
+  "output_artifacts": {
+    "scripts/certified_resegmentation.py": "770cbf45e6e200fe3ee6d10de39a534dfb71900955e951cd9be9c1c288c3fef0",
+    "scripts/certified_resegmentation_wp2_adapter.py": "a3fb4b068dd576fc38842362b5f3560fc35fbce83668adea4ff1ae581e772d8d",
+    "scripts/test_certified_resegmentation.py": "fd9b9ab5ce72c1dd5626704d9d25410b7708c375925515f50b54600e2c79c7c0",
+    "scripts/test_certified_resegmentation_pairwise.py": "c9e4f1a61db6137559b60720dcf0d08bf0454dd8d31729f74659395c8a63383f",
+    "scripts/test_certified_resegmentation_calibration.py": "6348fadd866db19d9c7ea4d59734d055d950e8a71f50ba3d25a27d87909f869b",
+    "scripts/test_certified_resegmentation_wp2_adapter.py": "fcea52d6fae7b0a9cc4b1fd51be05364fb7a04602c4955f22ae63fb3190693fa",
+    "scripts/audit_certified_resegmentation_wp2_adapter.py": "0f280457abe39b489844598080605f6830d8e4c16ce599685bc7bd1e75068ba9",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/PROTOCOL.md": "c20c805788f63445daf0918b053269f47155d98422140e4085379eef9c1e5f8d",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/CONCLUSION.md": "cd65ea54b3d7fbeefcd5eef9f5cee47e24ceb06cc6983d6e839ad7cc7e45298b",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/audit_results.json": "4f45a184b33109b7ac2fead2552fc70e02ee1bcbfeb9b4b64b1e58e81372d4da",
+    "\u4efb\u52a1\u6e05\u5355.md": "2f37b170a32c7ef5f3c42f5d3e3cb2539a055f1c3b5b958eb913d9040d38bc79"
+  }
+}

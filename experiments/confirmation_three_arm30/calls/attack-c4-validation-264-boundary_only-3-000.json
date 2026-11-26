@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-264-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "e262e2331cd45775d501956f135abfe5a2a6ce24c034523d028dc8402476151b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nJere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:32:21.232826+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "54c1fb5c-1815-4bab-be20-cfeaf2ce6664",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 146,
+      "completion_tokens": 54,
+      "total_tokens": 200,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 146
+    },
+    "content": "Jere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1753182499999184
+}

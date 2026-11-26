@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-277-plain_paraphrase-1",
+  "ordinal": 0,
+  "request_sha256": "abbfdbe5a96a1c66a8c51a86598e6f7b246c3cf120759b099929c41ea8df69e0",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nBuffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:58:38.562112+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5de20fe8-cf5e-4167-92f6-8e1bbdba12b1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 109,
+      "completion_tokens": 43,
+      "total_tokens": 152,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 109
+    },
+    "content": "Buffalo Hospital was in operation in 2000. Buffalo Hospital runs something. Buffalo Hospital runs something. Buffalo Hospital was in operation in 2000. Lately, Buffalo Hospital carried out a procedure on something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9789229999996678
+}

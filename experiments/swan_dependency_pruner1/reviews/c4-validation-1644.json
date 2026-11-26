@@ -1,0 +1,72 @@
+{
+  "prompt_id": "c4-validation-1644",
+  "source_sha256": "37e0997dbc4c170916b3bff8d10b7c285f320dbf96aa5cb6232583b5281a3bf4",
+  "passage_sha256": "b7002ddc81511ec07cfca9ea9c855b09cca2bc321743383d98a2c2cca2940d42",
+  "runtime_sha256": "dbb79768107fb9c45d5e66ec5d0d3c0366d41e2e64f4e6a367ea9dc70bddb7e5",
+  "style_request_sha256": "290bb4fd2e996a311d58352042460b9895a4d0e2fe1768a4f9086678351f98a0",
+  "grounding_request_sha256": "8e42950a00ac66cf07746833ef36c18f8eb75f30d1bce450363b623671a6afb0",
+  "style_response": {
+    "id": "5714dfe3-4aa4-4b21-a18e-f4a227e22029",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 218,
+      "completion_tokens": 92,
+      "total_tokens": 310,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 218
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 2, \"severe_problem\": true, \"reason\": \"The passage consists of disconnected, fragmentary sentences with grammatical errors ('inspire homeowners to.', 'with love, to.', 'is is'), making it largely nonsensical and incoherent. It also repeats the claim about Tamara Day not being a host, adding redundancy.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "e48e52c1-3e31-467b-8bd7-8e456ce3be3f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1025,
+      "completion_tokens": 226,
+      "total_tokens": 1251,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 257
+    },
+    "content": "{\"faithfulness\": 3, \"atomicity\": 4, \"self_containment\": 3, \"unsupported_claim\": true, \"contradiction\": true, \"duplicate_fact\": true, \"issues\": [\"Fragment: 'the concept of TV makeovers inspire homeowners to.' is incomplete and not a full proposition.\", \"Fragment: 'Every part is created with love, to.' is incomplete and not a full proposition.\", \"Contradiction: 'Tamara Day is is not a host.' contradicts 'Tamara Day is not a fake host on Bargain Mansions.'\", \"Duplicate: 'Tamara Day is is not a host.' and 'Tamara Day is not a fake host on Bargain Mansions.' are near-duplicates.\", \"Unsupported: 'Tamara Day is is not a host.' is not explicitly supported by SOURCE.\"], \"reason\": \"Most candidate facts are directly supported by SOURCE, but two are incomplete fragments, one is an unsupported and contradictory claim about Tamara Day, and two Tamara Day claims are near-duplicates.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 2,
+    "severe_problem": true,
+    "reason": "The passage consists of disconnected, fragmentary sentences with grammatical errors ('inspire homeowners to.', 'with love, to.', 'is is'), making it largely nonsensical and incoherent. It also repeats the claim about Tamara Day not being a host, adding redundancy."
+  },
+  "grounding": {
+    "faithfulness": 3,
+    "atomicity": 4,
+    "self_containment": 3,
+    "unsupported_claim": true,
+    "contradiction": true,
+    "duplicate_fact": true,
+    "issues": [
+      "Fragment: 'the concept of TV makeovers inspire homeowners to.' is incomplete and not a full proposition.",
+      "Fragment: 'Every part is created with love, to.' is incomplete and not a full proposition.",
+      "Contradiction: 'Tamara Day is is not a host.' contradicts 'Tamara Day is not a fake host on Bargain Mansions.'",
+      "Duplicate: 'Tamara Day is is not a host.' and 'Tamara Day is not a fake host on Bargain Mansions.' are near-duplicates.",
+      "Unsupported: 'Tamara Day is is not a host.' is not explicitly supported by SOURCE."
+    ],
+    "reason": "Most candidate facts are directly supported by SOURCE, but two are incomplete fragments, one is an unsupported and contradictory claim about Tamara Day, and two Tamara Day claims are near-duplicates."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

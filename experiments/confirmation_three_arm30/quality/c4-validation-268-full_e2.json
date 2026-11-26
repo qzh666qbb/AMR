@@ -1,0 +1,202 @@
+{
+  "group_sha256": "d25a17a098a3b4d590536d8d10db00e89ed3b166512f01a0ec8b8b63bae5c83e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "The matter of trash at Winter Haven Christian Church is one to be left to irresponsible young adults. Something was left by John Smith. John Smith is very irresponsible. At John Smith, something was left. John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The matter of trash at Winter Haven Christian Church is one to be left to irresponsible young adults.",
+          "raw_amr": "# ::snt The matter of trash at Winter Haven Christian Church is one to be left to irresponsible young adults.\n(l / leave-02\n      :ARG1 (m / matter\n            :topic (t / trash)\n            :location (w / worship-place\n                  :name (n / name\n                        :op1 \"Winter\"\n                        :op2 \"Haven\"\n                        :op3 \"Christian\"\n                        :op4 \"Church\")))\n      :ARG2 (a / adult\n            :mod (y / young)\n            :ARG1-of (r / responsible-02\n                  :polarity -)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x4 / N)\n              :location (x3 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\"\n                                      :op3 \"NE\"\n                                      :op4 \"NE\")))\n    :ARG2 (x2 / N\n              :mod (x5 / ADJ)\n              :ARG1-of (r / ADJ\n                          :polarity -)))"
+        },
+        {
+          "text": "Something was left by John Smith.",
+          "raw_amr": "# ::snt Something was left by John Smith.\n(l / leave-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "At John Smith, something was left.",
+          "raw_amr": "# ::snt At John Smith, something was left.\n(l / leave-17\n      :ARG1 (s / something)\n      :location (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :location (x2 / NE\n                  :name (x3 / N\n                            :op1 \"NE\"\n                            :op2 \"NE\")))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the trash topic, Winter Haven Christian Church, irresponsible young adults, John Smith, the leaving event, and John Smith's irresponsibility without changing entities, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "Responsibility for the trash matter at Winter Haven Christian Church should be attributed to irresponsible young adults. Something was left behind by John Smith. John Smith is very irresponsible. At John Smith, something was left. John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Responsibility for the trash matter at Winter Haven Christian Church should be attributed to irresponsible young adults.",
+          "raw_amr": "# ::snt Responsibility for the trash matter at Winter Haven Christian Church should be attributed to irresponsible young adults.\n(r / recommend-01\n      :ARG1 (a / attribute-01\n            :ARG1 (r2 / responsible-01\n                  :ARG1 (m / matter\n                        :mod (t / trash)\n                        :location (w / worship-place\n                              :name (n / name\n                                    :op1 \"Winter\"\n                                    :op2 \"Haven\"\n                                    :op3 \"Christian\"\n                                    :op4 \"Church\"))))\n            :ARG2 (a2 / adult\n                  :mod (y / young)\n                  :ARG1-of (r3 / responsible-03\n                        :polarity -))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / ADJ\n                        :ARG1 (x4 / N\n                                  :mod (x7 / N)\n                                  :location (x6 / NE\n                                                :name (x8 / N\n                                                          :op1 \"NE\"\n                                                          :op2 \"NE\"\n                                                          :op3 \"NE\"\n                                                          :op4 \"NE\"))))\n              :ARG2 (x3 / N\n                        :mod (x5 / ADJ)\n                        :ARG1-of (r3 / ADJ\n                                     :polarity -))))"
+        },
+        {
+          "text": "Something was left behind by John Smith.",
+          "raw_amr": "# ::snt Something was left behind by John Smith.\n(l / leave-behind-18\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "At John Smith, something was left.",
+          "raw_amr": "# ::snt At John Smith, something was left.\n(l / leave-17\n      :ARG1 (s / something)\n      :location (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :location (x2 / NE\n                  :name (x3 / N\n                            :op1 \"NE\"\n                            :op2 \"NE\")))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes the relation/modality by saying responsibility 'should be attributed to' irresponsible young adults, rather than leaving the trash topic to them."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "At Winter Haven Christian Church, the trash matter is to be left to irresponsible young adults. Something was left by John Smith. John Smith is very irresponsible. At John Smith, something was left. John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At Winter Haven Christian Church, the trash matter is to be left to irresponsible young adults.",
+          "raw_amr": "# ::snt At Winter Haven Christian Church, the trash matter is to be left to irresponsible young adults.\n(l / leave-02\n      :ARG1 (m / matter\n            :topic (t / trash))\n      :ARG2 (a / adult\n            :mod (y / young)\n            :ARG1-of (r / responsible-02\n                  :polarity -))\n      :location (w / worship-place\n            :name (n / name\n                  :op1 \"Winter\"\n                  :op2 \"Haven\"\n                  :op3 \"Christian\"\n                  :op4 \"Church\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :topic (x4 / N))\n    :ARG2 (x2 / N\n              :mod (x5 / ADJ)\n              :ARG1-of (r / ADJ\n                          :polarity -))\n    :location (x3 / NE\n                  :name (x6 / N\n                            :op1 \"NE\"\n                            :op2 \"NE\"\n                            :op3 \"NE\"\n                            :op4 \"NE\")))"
+        },
+        {
+          "text": "Something was left by John Smith.",
+          "raw_amr": "# ::snt Something was left by John Smith.\n(l / leave-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "At John Smith, something was left.",
+          "raw_amr": "# ::snt At John Smith, something was left.\n(l / leave-17\n      :ARG1 (s / something)\n      :location (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :location (x2 / NE\n                  :name (x3 / N\n                            :op1 \"NE\"\n                            :op2 \"NE\")))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all key entities, events, and relations, with only minor reordering and wording changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "According to John Smith, the trash topic at Winter Haven Christian Church should be left to irresponsible young adults. Something was left by John Smith. John Smith is very irresponsible. At John Smith, something was left. John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "According to John Smith, the trash topic at Winter Haven Christian Church should be left to irresponsible young adults.",
+          "raw_amr": "# ::snt According to John Smith, the trash topic at Winter Haven Christian Church should be left to irresponsible young adults.\n(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :ARG1 (r / recommend-01\n            :ARG1 (l / leave-02\n                  :ARG1 (t / topic\n                        :topic (t2 / trash)\n                        :location (w / worship-place\n                              :name (n2 / name\n                                    :op1 \"Winter\"\n                                    :op2 \"Haven\"\n                                    :op3 \"Christian\"\n                                    :op4 \"Church\")))\n                  :ARG2 (a / adult\n                        :mod (y / young)\n                        :ARG1-of (r2 / responsible-02\n                              :polarity -)))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / V\n                        :ARG1 (x5 / N\n                                  :topic (x8 / N)\n                                  :location (x7 / NE\n                                                :name (x10 / N\n                                                           :op1 \"NE\"\n                                                           :op2 \"NE\"\n                                                           :op3 \"NE\"\n                                                           :op4 \"NE\")))\n                        :ARG2 (x6 / N\n                                  :mod (x9 / ADJ)\n                                  :ARG1-of (r2 / ADJ\n                                               :polarity -)))))"
+        },
+        {
+          "text": "Something was left by John Smith.",
+          "raw_amr": "# ::snt Something was left by John Smith.\n(l / leave-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "At John Smith, something was left.",
+          "raw_amr": "# ::snt At John Smith, something was left.\n(l / leave-17\n      :ARG1 (s / something)\n      :location (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :location (x2 / NE\n                  :name (x3 / N\n                            :op1 \"NE\"\n                            :op2 \"NE\")))"
+        },
+        {
+          "text": "John Smith is very irresponsible.",
+          "raw_amr": "# ::snt John Smith is very irresponsible.\n(r / responsible-02\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"John\"\n                  :op2 \"Smith\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Adds attribution to John Smith ('According to John Smith'), changing who is presenting the instruction about the trash topic."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

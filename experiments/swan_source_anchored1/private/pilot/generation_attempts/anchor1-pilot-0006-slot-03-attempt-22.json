@@ -1,0 +1,109 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 3,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "b4e2c399822d53aa8707cb7facec63a8bbd052bc2603ee9c6ed8cd51c8831bfc",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    48,
+    11,
+    42,
+    46,
+    36,
+    29,
+    5,
+    47,
+    39,
+    41
+  ],
+  "attempt": 22,
+  "call_id": "anchor1-pilot-0006-slot-03-attempt-22",
+  "template_index": 47,
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "8e35f4d8e2ca846b021d9a1ba2880ab38ddb11f1340fa46da7ef5be2e6c9599b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Steve O'Donnell said integrity is a big piece of NASCAR's connection to the cars.",
+  "candidate_sha256": "96193e2635392884a77021eabeb24d97368d71c9d472f645d0b4e663c34f8e2b",
+  "call_sha256": "d773103d0561ffb81898eba5ba8cea8941c6fc0267674480a702ee162ece21b1",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 18,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 147
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "0a77b9fb-fc9d-4185-a1aa-b10825bef309",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "integrity",
+      "piece",
+      "say"
+    ],
+    "prior_token_jaccard": [
+      0.07692307692307693,
+      0.16,
+      0.3157894736842105
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "integrity",
+        "o&apos;donnell",
+        "piece",
+        "say",
+        "think"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "car",
+        "connection",
+        "integrity",
+        "nascar",
+        "o'donnell",
+        "piece",
+        "say",
+        "steve"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Steve\"\n                  :op2 \"O'Donnell\"))\n      :ARG1 (p2 / piece\n            :mod (b / big)\n            :part-of (c / connect-01\n                  :ARG1 (c2 / company\n                        :name (n2 / name\n                              :op1 \"NASCAR\"))\n                  :ARG2 (c3 / car))\n            :domain (ii / integrity)))",
+  "raw_amr_sha256": "a67d632d51648b41e81409b0ae2cbe1ca943489ddf3aa52926adabc509f5381e",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Steve\"\n                        :op2 \"O'Donnell\"))\n    :ARG1 (x2 / piece\n              :mod (x5 / big)\n              :part-of (c / connect-01\n                          :ARG1 (c2 / company\n                                    :name (n2 / name\n                                              :op1 \"NASCAR\"))\n                          :ARG2 (c3 / car))\n              :domain (x4 / integrity)))",
+  "normalized_amr_sha256": "ff804b10d6bff645cb9066e0ca086821f506a7bca1d855f2a8624c9ae9dbd9eb",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x5 / ADJ)\n              :part-of (c / V\n                          :ARG1 (c2 / NE\n                                    :name (n2 / N\n                                              :op1 \"NE\"))\n                          :ARG2 (c3 / N))\n              :domain (x4 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x5 / ADJ)\n              :part-of (c / V\n                          :ARG1 (c2 / NE\n                                    :name (n2 / N\n                                              :op1 \"NE\"))\n                          :ARG2 (c3 / N))\n              :domain (x4 / N)))",
+  "candidate_template_amr_sha256": "652cdac27fcc3a6468430953956bcd32f955e36d4c4b2f419db252c3853dd05e",
+  "score_seed": 1399364152,
+  "threshold": 0.75,
+  "score": 0.5454545454545454,
+  "accepted": false
+}

@@ -1,0 +1,108 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 3,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "b4e2c399822d53aa8707cb7facec63a8bbd052bc2603ee9c6ed8cd51c8831bfc",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    48,
+    11,
+    42,
+    46,
+    36,
+    29,
+    5,
+    47,
+    39,
+    41
+  ],
+  "attempt": 20,
+  "call_id": "anchor1-pilot-0006-slot-03-attempt-20",
+  "template_index": 5,
+  "template_sha256": "8c3063d0ae2ff08a1f3ee2dd2b7f39877182304f9efaca5956e25d75da2290e3",
+  "user_prompt_sha256": "e12849d18433250753aea2f395b88c98d66a019bf4b6260022f3f3ccd00bd509",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "NASCAR executive Steve O'Donnell said that the integrity is a big piece to it.",
+  "candidate_sha256": "8398574c7775dfe5095ae9a1195ee8c5d2421ac6da27b514902e8865a78467be",
+  "call_sha256": "18fccfc68dfa18ecd196d4ffddec1311446466f50d971099df106bc2c4a9ad3a",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 813,
+    "completion_tokens": 18,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 173
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "391a58bd-848e-4622-9a25-ea59ff1cf023",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "integrity",
+      "piece",
+      "say"
+    ],
+    "prior_token_jaccard": [
+      0.12,
+      0.2608695652173913,
+      0.3157894736842105
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "integrity",
+        "o&apos;donnell",
+        "piece",
+        "say",
+        "think"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "executive",
+        "integrity",
+        "nascar",
+        "o'donnell",
+        "piece",
+        "say",
+        "steve"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Steve\"\n                  :op2 \"O'Donnell\")\n            :ARG0-of (h / have-org-role-91\n                  :ARG1 (o / organization\n                        :name (n2 / name\n                              :op1 \"NASCAR\"))\n                  :ARG2 (e / executive)))\n      :ARG1 (p2 / piece\n            :mod (b / big)\n            :domain (ii / integrity)\n            :part-of (ii2 / it)))",
+  "raw_amr_sha256": "c5e8d927469653ece87e5522e5dc0027dc666b34c12cd6d00d136a016b714ca9",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Steve\"\n                        :op2 \"O'Donnell\")\n              :ARG0-of (h / have-org-role-91\n                          :ARG1 (o / organization\n                                   :name (n2 / name\n                                             :op1 \"NASCAR\"))\n                          :ARG2 (e / executive)))\n    :ARG1 (x2 / piece\n              :mod (x5 / big)\n              :domain (x4 / integrity)\n              :part-of (ii2 / it)))",
+  "normalized_amr_sha256": "be4f13f3323a64e8773c7c4cef68205e5f027fc79ded952a7b66f01b076fd3e9",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / N\n              :mod (x5 / ADJ)\n              :domain (x4 / N)\n              :part-of (ii2 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / N\n              :mod (x5 / ADJ)\n              :domain (x4 / N)\n              :part-of (ii2 / N)))",
+  "candidate_template_amr_sha256": "0e6c49ff04b45f30477d133b7f44441707135761bc40e1c8f25e70366a71fc7c",
+  "score_seed": 639077819,
+  "threshold": 0.75,
+  "score": 0.5,
+  "accepted": false
+}

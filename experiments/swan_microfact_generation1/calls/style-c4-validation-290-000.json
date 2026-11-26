@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-290",
+  "ordinal": 0,
+  "request_sha256": "921c683d03401382a7f1e023be4ece0a0832705e8fa109163b2b3fbf4ed4e3f2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nAsia-Pacific equities struggled for direction Friday after little movement in U.S. stocks. Australian stocks stood out by hitting fresh 2017 highs on commodity gains. The S&P/ASX 200 was recently up 0.5% at 5,964. The S&P/ASX 200 hit a 2017 high for the second day. The S&P/ASX 200 moved closer to 2015's peak of 5,996.90. BHP Billiton rose 1.3%, putting the week's gain at 4.2%. Rio Tinto added 1% to hit a six-year high. Higher metals prices were helping Korean steel producers, with Posco climbing 0.6%. Korea's Kospi was flat and most regional benchmarks were within 0.2%. Japanese markets were closed Friday for a holiday. Some investors have paused ahead of today's U.S. jobs report. Weekly jobless claims are at 44-year lows. Nickel has risen 23% over the past month on supply expectations. Chinese tech giant Tencent Holdings rose 1.4%, hitting record highs again. Hong Kong's Hang Seng Index gained 0.5% after Alibaba's positive quarterly results."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T05:41:44.840930+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c8646f5d-6a35-465f-8ad7-5aa9ed790ab1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 97,
+      "total_tokens": 471,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 374
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The prose is generally fluent and readable, but coherence is weakened by abrupt shifts between topics and regions. Nonredundancy is poor due to repeated references to the S&P/ASX 200 hitting highs and moving toward 2015's peak, which could have been combined into one sentence.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5627027499999997
+}

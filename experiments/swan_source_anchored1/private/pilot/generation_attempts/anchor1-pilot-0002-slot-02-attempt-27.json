@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 2,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "ef2a4d3b83db172e04dbb7b293a4d681e0dc6b67176d848d001ef86ab74fa01a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    40,
+    7,
+    1,
+    22,
+    48,
+    45,
+    22,
+    4,
+    34,
+    27
+  ],
+  "attempt": 27,
+  "call_id": "anchor1-pilot-0002-slot-02-attempt-27",
+  "template_index": 27,
+  "template_sha256": "34c29f73b9ddc0d3295711cb3abccdbfb99212aa1783be2e84310a5dfa3ce506",
+  "user_prompt_sha256": "03487a468d33cb14ade8623dd2c5ffcdff6f5aae2e8f094ed36f71ef9d81acb3",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "I will collaborate with stakeholders and cultural activists on a shared journey together.",
+  "candidate_sha256": "afa489bb2f65b141d562838f0577a51552fa844f554caaa2c23f6d0df90454d6",
+  "call_sha256": "7af494112826e1a1a3af39621dd536793f0b66cecb8b8238d6b4f83371969a1c",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 723,
+    "completion_tokens": 14,
+    "total_tokens": 737,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 467
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "ba1cd9cc-f84e-44e5-a48e-a7d5e67157c2",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "activist",
+      "journey",
+      "stakeholder"
+    ],
+    "prior_token_jaccard": [
+      0.043478260869565216,
+      0.09523809523809523
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "activist",
+        "go",
+        "journey",
+        "stakeholder",
+        "work"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "activist",
+        "collaborate",
+        "journey",
+        "share",
+        "stakeholder"
+      ]
+    }
+  },
+  "raw_amr": "(c / collaborate-01\n      :ARG0 (ii / i)\n      :ARG1 (a / and\n            :op1 (s / stake-01)\n            :op2 (a2 / activist\n                  :mod (c2 / culture)))\n      :ARG2 (j / journey-01\n            :ARG1-of (s2 / share-01))\n      :mod (t / together))",
+  "raw_amr_sha256": "363ce41fd7a655afa1bf47c8518650a09faafdcde7e5ea98fd6ec22fab6947e9",
+  "normalized_amr": "(x0 / collaborate-01\n    :ARG0 (x1 / i)\n    :ARG1 (x2 / and\n              :op1 (x5 / stake-01)\n              :op2 (x6 / activist\n                       :mod (x7 / culture)))\n    :ARG2 (x3 / journey-01\n              :ARG1-of (s2 / share-01))\n    :mod (x4 / together))",
+  "normalized_amr_sha256": "128af4c4f377d38cde21706f02ba63ae29349c4651e1787328a043db97d2dc28",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x5 / V)\n              :op2 (x6 / N\n                       :mod (x7 / N)))\n    :ARG2 (x3 / N\n              :ARG1-of (s2 / V))\n    :mod (x4 / N))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x5 / V)\n              :op2 (x6 / N\n                       :mod (x7 / N)))\n    :ARG2 (x3 / N\n              :ARG1-of (s2 / V))\n    :mod (x4 / N))",
+  "candidate_template_amr_sha256": "12201a9d5cf3a8a1925d07578c8f5cbcda9c1b220cdddf59d77e758f4d3775ed",
+  "score_seed": 2531431164,
+  "threshold": 0.75,
+  "score": 0.4,
+  "accepted": false
+}

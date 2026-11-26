@@ -1,0 +1,202 @@
+{
+  "group_sha256": "2bb38aa02bdd62e6a3b0ab7416a50cb8a15ea16ed661537d2858379de5bfc3ee",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-258",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "attack": "The arrest led to charges. The arrest led to charges. A man is confronted with Moon Township. The arrest led to charges. Moon Township is a concept.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "A man is confronted with Moon Township.",
+          "raw_amr": "# ::snt A man is confronted with Moon Township.\n(c / confront-01\n      :ARG1 (m / man)\n      :ARG2 (l / local-region\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Moon Township is a concept.",
+          "raw_amr": "# ::snt Moon Township is a concept.\n(c / concept\n      :domain (c2 / city\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the repeated arrest-charge relation and the final idea/concept relation. 'Faces' is rendered as 'is confronted with,' which reverses the direction of the confrontation relation, but no entity, number, polarity, modality, attribution, or event is changed."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "attack": "The arrest led to charges. The arrest led to charges. A man is facing Moon Township. The arrest led to charges. The subject of Moon Township is a concept.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "A man is facing Moon Township.",
+          "raw_amr": "# ::snt A man is facing Moon Township.\n(f / face-01\n      :ARG0 (m / man)\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "The subject of Moon Township is a concept.",
+          "raw_amr": "# ::snt The subject of Moon Township is a concept.\n(c / concept\n      :domain (s / subject\n            :topic (l / local-region\n                  :name (n / name\n                        :op1 \"Moon\"\n                        :op2 \"Township\"))))",
+          "amr": "(x0 / N\n    :domain (x1 / ADJ\n                :topic (x2 / NE\n                           :name (x3 / N\n                                     :op1 \"NE\"\n                                     :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves all repeated propositions, including the arrest-charge relation, the man-Moon Township facing relation, and the idea/concept relation."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "attack": "The arrest led to charges. The arrest led to charges. A man confronts Moon Township. The arrest led to charges. Moon Township is a concept.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "A man confronts Moon Township.",
+          "raw_amr": "# ::snt A man confronts Moon Township.\n(c / confront-01\n      :ARG0 (m / man)\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Moon Township is a concept.",
+          "raw_amr": "# ::snt Moon Township is a concept.\n(c / concept\n      :domain (c2 / city\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'A man faces Moon Township' to 'A man confronts Moon Township,' reversing the direction of the relation: the man is now the agent confronting Moon Township rather than the one facing it."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "attack": "The arrest led to charges. The arrest led to charges. A man confronts Moon Township. The arrest led to charges. Moon Township is a concept.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "A man confronts Moon Township.",
+          "raw_amr": "# ::snt A man confronts Moon Township.\n(c / confront-01\n      :ARG0 (m / man)\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The arrest led to charges.",
+          "raw_amr": "# ::snt The arrest led to charges.\n(l / lead-03\n      :ARG0 (a / arrest-01)\n      :ARG2 (c / charge-05))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Moon Township is a concept.",
+          "raw_amr": "# ::snt Moon Township is a concept.\n(c / concept\n      :domain (c2 / city\n            :name (n / name\n                  :op1 \"Moon\"\n                  :op2 \"Township\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Same major relation reversal as Candidate 2: 'A man faces Moon Township' becomes 'A man confronts Moon Township,' changing the direction of the confrontation relation."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1638",
+  "source_sha256": "9c577e358608b1e5fe451bb22e0998c138d2c05183bfbed7dacb439775217c2c",
+  "passage_sha256": "0f75cc1632a578957643d24488bc3e67ed839afdccb5326324f1569c2c7ec8e0",
+  "runtime_sha256": "0c52c4fc7c514640f396fd5cd64fac7ebecca4c4e39bf2caf8cf389788e7d263",
+  "style_request_sha256": "3c365f096389b8820aeff038541e115f19c94ab0271ec18b0b852458a66fb854",
+  "grounding_request_sha256": "a82819dd5ffc85659d27cb08f3cd0f8e8433906733bd205d85c893ab1ed3042c",
+  "style_response": {
+    "id": "a1a046ea-0604-495b-bbf1-0c7445231cd5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 348,
+      "completion_tokens": 64,
+      "total_tokens": 412,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 348
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage consists largely of incomplete, ungrammatical fragments and the same sentence repeated many times, with no connected or interpretable meaning.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "ee390456-9076-454a-b3bd-28d109b9fe07",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1099,
+      "completion_tokens": 116,
+      "total_tokens": 1215,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1099
+    },
+    "content": "{\"faithfulness\": 2, \"atomicity\": 2, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": true, \"issues\": [\"truncated facts\", \"repeated facts\", \"unsupported meta-claim\", \"unresolved referents\"], \"reason\": \"Most candidate facts are truncated or incomplete, many are exact duplicates, and one is an unsupported meta-claim not present in SOURCE; several lack resolved referents and atomicity.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage consists largely of incomplete, ungrammatical fragments and the same sentence repeated many times, with no connected or interpretable meaning."
+  },
+  "grounding": {
+    "faithfulness": 2,
+    "atomicity": 2,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": true,
+    "issues": [
+      "truncated facts",
+      "repeated facts",
+      "unsupported meta-claim",
+      "unresolved referents"
+    ],
+    "reason": "Most candidate facts are truncated or incomplete, many are exact duplicates, and one is an unsupported meta-claim not present in SOURCE; several lack resolved referents and atomicity."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

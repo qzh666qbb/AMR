@@ -1,0 +1,114 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 1,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "c597c7f18e1e13a97bebfd790e62d6d333270576b8c0afba145851d042a40317",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    25,
+    23,
+    49,
+    29,
+    3,
+    21,
+    12,
+    16,
+    43,
+    14
+  ],
+  "attempt": 2,
+  "call_id": "anchor1-pilot-0006-slot-01-attempt-02",
+  "template_index": 25,
+  "template_sha256": "4f9c15353406fdc0bb582c43e91dc89c15ac0443c6c7838f5e7748649f95cfa3",
+  "user_prompt_sha256": "6073337d960bbeef8a5955d331c7f1f90e645a7b0d5891af54e2ed991b828e80",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "NASCAR executive Steve O'Donnell said he wanted to go all in on gambling last year.",
+  "candidate_sha256": "b0c3ac9116ddbd864d547af4364f573e9d7c1c314f413244f2c01389db2986cc",
+  "call_sha256": "2b2c5b051300ddaa9824dd8e02aadd2f6c0134c33c7fb10a7fb1452871107018",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 765,
+    "completion_tokens": 19,
+    "total_tokens": 784,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 253
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d50b0bed-f3f9-4559-a6a3-4457ecc73843",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "executive",
+      "gambling",
+      "nascar",
+      "say",
+      "steve",
+      "want",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.11538461538461539
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "executive",
+        "gambling",
+        "nascar",
+        "o&apos;donnell",
+        "say",
+        "steve",
+        "want",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "executive",
+        "gambling",
+        "nascar",
+        "o'donnell",
+        "say",
+        "steve",
+        "want",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Steve\"\n                  :op2 \"O'Donnell\")\n            :ARG0-of (h / have-org-role-91\n                  :ARG1 (o / organization\n                        :name (n2 / name\n                              :op1 \"NASCAR\"))\n                  :ARG2 (e / executive)))\n      :ARG1 (w / want-01\n            :ARG0 p\n            :ARG1 (g / go-06\n                  :ARG0 p\n                  :ARG1 (g2 / gamble-01)\n                  :ARG2 (a / all)\n                  :time (y / year\n                        :mod (l / last)))))",
+  "raw_amr_sha256": "f06bc9d6ce9f26e3e8f76c46daca27a7883a688a214c5d02a3ce561ec37de68b",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Steve\"\n                        :op2 \"O'Donnell\")\n              :ARG0-of (h / have-org-role-91\n                          :ARG1 (o / organization\n                                   :name (n2 / name\n                                             :op1 \"NASCAR\"))\n                          :ARG2 (e / executive)))\n    :ARG1 (x2 / want-01\n              :ARG0 x1\n              :ARG1 (x4 / go-06\n                        :ARG0 x1\n                        :ARG1 (x5 / gamble-01)\n                        :ARG2 (x6 / all)\n                        :time (x7 / year\n                                  :mod (x8 / last)))))",
+  "normalized_amr_sha256": "1ca20aae4519f036e9d9f84c70af95e103260a4ec2685c4c0bfa544d8f5e8153",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / V\n                        :ARG0 x1\n                        :ARG1 (x5 / V)\n                        :ARG2 (x6 / N)\n                        :time (x7 / N\n                                  :mod (x8 / ADJ)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / V\n                        :ARG0 x1\n                        :ARG1 (x5 / V)\n                        :ARG2 (x6 / N)\n                        :time (x7 / N\n                                  :mod (x8 / ADJ)))))",
+  "candidate_template_amr_sha256": "f1d61191cd96e619abb0ecedf2ca0760f2c064ead3f9a9be1a9f9222d5b12bac",
+  "score_seed": 1105133647,
+  "threshold": 0.75,
+  "score": 0.25,
+  "accepted": false
+}

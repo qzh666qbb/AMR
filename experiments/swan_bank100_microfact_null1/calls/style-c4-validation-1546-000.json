@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1546",
+  "ordinal": 0,
+  "request_sha256": "0749d7f99ab2670e0d138d87c2ea1fa310cf0b52261ec3242910d19265982a43",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nThree of four National Assembly parties signed an electoral-reform pact this month. The Coalition Avenir Québec currently leads and signed the electoral-reform pact. Quebec voters go to the polls on October first. A winning pact party would introduce legislation within its first year. The pact would move Quebec to a mixed-proportional voting system. The pact is not legally binding but bears party leaders' signatures. British Columbia holds an electoral reform plebiscite next fall. Quebec could become the first province with a proportional voting system. Justin Trudeau never sought a mandate for a specific voting formula. A Quebec vote for four parties would back mixed-proportional representation. Quebec pact implementation is not conditional on a referendum. British Columbia lowered its referendum threshold to a simple majority. Trudeau ditched his promise after Liberals could not get reform. Philippe Couillard's Liberals are offside on the multi-party consensus. Quebec's last majority PQ government had less popular support than runner-up Liberals."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:59:55.834789+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d670a234-6d8f-45cb-aadb-f14d995651ab",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 90,
+      "total_tokens": 404,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is mostly fluent and readable, but coherence is weakened by abrupt shifts between Quebec, British Columbia, and federal politics, and by some disconnected claims. Nonredundancy suffers from repeated references to the Quebec pact and its signing, plus filler-like transitions.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1893715829999962
+}

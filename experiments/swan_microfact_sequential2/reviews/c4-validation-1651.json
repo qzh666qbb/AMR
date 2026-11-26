@@ -1,0 +1,58 @@
+{
+  "prompt_id": "c4-validation-1651",
+  "source_sha256": "627d358643d7178cf10e37d735562fe14aed4bbc14fac735e887cce53682e4f1",
+  "passage_sha256": "8147743008d6443ae4a4bc60f5e9ce16994927c1c1293c993d0eaf14568c6273",
+  "runtime_sha256": "4a1abb4022e5b25ca184fdf27652a4b533eb68e0476e4bd28aa8f3d30b22fab7",
+  "style_request_sha256": "355ba7ab89257b2ae7a7897e0ef1ef2fcc2264c503029f6c816a9a73789290f8",
+  "grounding_request_sha256": "0ed9e515725207f138aa8682653f48d7394b28d60f00cb7b17616a639e8deeda",
+  "style_response": {
+    "id": "c29102ec-9202-4d14-9d6e-8f18e50c8039",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 337,
+      "completion_tokens": 97,
+      "total_tokens": 434,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 337
+    },
+    "content": "{\"fluency\": 3, \"coherence\": 2, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, with the same claim about U.S. officials touring to pressure countries over Iran trade repeated many times in near-identical wording, and the Japan claim repeated four times. This heavy duplication makes the prose largely repetitive and incoherent as a connected passage, despite mostly grammatical sentences.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "0d15a799-6b4d-4f78-ba1d-0b7bc84677fd",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1083,
+      "completion_tokens": 769,
+      "total_tokens": 1852,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1083
+    },
+    "content": "{\n  \"faithfulness\": 3,\n  \"unsupported_claim\": true,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [\n    [0, 3],\n    [0, 4],\n    [0, 5],\n    [3, 4],\n    [3, 5],\n    [4, 5],\n    [1, 6],\n    [1, 7],\n    [1, 8],\n    [1, 9],\n    [6, 7],\n    [6, 8],\n    [6, 9],\n    [7, 8],\n    [7, 9],\n    [8, 9]\n  ],\n  \"issues\": [\n    {\n      \"index\": 1,\n      \"candidate_claim\": \"U.S. officials have traveled to Japan to pressure countries over Iran trade.\",\n      \"source_evidence\": \"U.S. State and Treasury Department officials have traveled to Japan\",\n      \"reason\": \"The source states officials traveled to Japan but does not explicitly say the purpose of that Japan travel was to pressure countries over Iran trade; the purpose is attributed to the broader roadshow.\"\n    },\n    {\n      \"index\": 2,\n      \"candidate_claim\": \"U.S. diplomats are touring eastern Europe this week to pressure countries over Iran trade.\",\n      \"source_evidence\": \"this week U.S. diplomats are in eastern Europe\",\n      \"reason\": \"The source says U.S. diplomats are in eastern Europe this week, but does not explicitly state that the purpose of this eastern Europe travel is to pressure countries over Iran trade.\"\n    },\n    {\n      \"index\": 6,\n      \"candidate_claim\": \"U.S. officials toured Japan to pressure countries over Iran trade.\",\n      \"source_evidence\": \"U.S. State and Treasury Department officials have traveled to Japan\",\n      \"reason\": \"The source does not explicitly state that the Japan travel was to pressure countries over Iran trade.\"\n    },\n    {\n      \"index\": 7,\n      \"candidate_claim\": \"U.S. officials toured Japan to pressure countries over Iran trade.\",\n      \"source_evidence\": \"U.S. State and Treasury Department officials have traveled to Japan\",\n      \"reason\": \"The source does not explicitly state that the Japan travel was to pressure countries over Iran trade.\"\n    },\n    {\n      \"index\": 8,\n      \"candidate_claim\": \"U.S. officials toured Japan to pressure countries over Iran trade.\",\n      \"source_evidence\": \"U.S. State and Treasury Department officials have traveled to Japan\",\n      \"reason\": \"The source does not explicitly state that the Japan travel was to pressure countries over Iran trade.\"\n    },\n    {\n      \"index\": 9,\n      \"candidate_claim\": \"U.S. officials toured Japan to pressure countries over Iran trade.\",\n      \"source_evidence\": \"U.S. State and Treasury Department officials have traveled to Japan\",\n      \"reason\": \"The source does not explicitly state that the Japan travel was to pressure countries over Iran trade.\"\n    },\n    {\n      \"index\": 14,\n      \"candidate_claim\": \"Andrew Peek warned that EU business with Tehran funded Iran's missile program.\",\n      \"source_evidence\": \"telling EU officials doing business with Tehran helped fund its missile program and support for proxies in Yemen and Syria\",\n      \"reason\": \"The source says Peek told EU officials that doing business with Tehran helped fund Iran's missile program and support for proxies; the candidate omits the proxy-support part but does not contradict it.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 3,
+    "coherence": 2,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage is largely repetitive, with the same claim about U.S. officials touring to pressure countries over Iran trade repeated many times in near-identical wording, and the Japan claim repeated four times. This heavy duplication makes the prose largely repetitive and incoherent as a connected passage, despite mostly grammatical sentences."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  },
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

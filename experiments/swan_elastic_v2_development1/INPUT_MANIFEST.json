@@ -1,0 +1,58 @@
+{
+  "claim_limits": [
+    "P1 inputs are observed development assets.",
+    "P1 does not estimate independent FPR or formal TPR.",
+    "P1 Go only authorizes fresh-source P2 preparation."
+  ],
+  "configuration": {
+    "abstain_calibration_statistic": -1000000000000.0,
+    "alpha": 0.01,
+    "capitalization_gap_words": 12,
+    "green_threshold": 0.75,
+    "long_gap_stride_words": 40,
+    "max_boundary_hops": 3,
+    "max_span_words": 80,
+    "score_center": 0.65
+  },
+  "dependencies": {
+    "experiments/swan_elastic_length_boundary_audited2/INPUT_MANIFEST.json": "3e4ba2599fa50d99db0eaadd9eb3b57b942c31119609918d99a8e46159a0f07b",
+    "experiments/swan_elastic_length_boundary_audited2/inputs/calibration_windows.jsonl": "754aae94f4210a681f3caa62449248a497595fc62af3ad024674367c1ed0e2ae",
+    "experiments/swan_elastic_length_boundary_audited2/inputs/stress_rows.jsonl": "6570ae7b5c91542eead1b4873143ddc1ebf2ac5bae5711416bc351e61fda1d77",
+    "experiments/swan_elastic_v2_preflight1/DECISION.md": "c7b87ca9faec9c5101aedb99d4159d4b6cb2848871d8208e0a7e3e56ee1a8325",
+    "experiments/swan_elastic_v2_preflight1/PRECHECK.json": "1b9014bcfabd2dd30b4909a3d8b7c67671a4d04b6fac93ce6c3492f7ad3d4ac3",
+    "experiments/swan_elastic_v2_preflight1/PROTOCOL.md": "ee5fd49d67209c31ec305389f098e8add4850284cc56ecff19b0979734d833fe"
+  },
+  "gates": {
+    "minimum_all_five_conditional_survival": 0.8,
+    "minimum_baseline_detection": 0.8,
+    "missing_recovery_evidence": "stop",
+    "selected_invalid_edges": 0
+  },
+  "outputs": {
+    "calibration": {
+      "bytes": 842291,
+      "path": "experiments/swan_elastic_v2_development1/inputs/calibration_rows.jsonl",
+      "rows": 1000,
+      "sha256": "754aae94f4210a681f3caa62449248a497595fc62af3ad024674367c1ed0e2ae"
+    },
+    "development": {
+      "bytes": 352880,
+      "path": "experiments/swan_elastic_v2_development1/inputs/development_rows.jsonl",
+      "rows": 210,
+      "sha256": "50177525d7d4f823536db69248c0caa3fbe4bbf38a6d1b7e8cb0c685bfdc72fb"
+    }
+  },
+  "selection": {
+    "calibration_rows": 1000,
+    "detector_score_used_for_selection": false,
+    "development_cohorts": [
+      "confirmation_baseline_positive",
+      "confirmation_boundary_attack",
+      "confirmation_punctuation_stress"
+    ],
+    "development_rows": 210,
+    "test_used_for_fitting": false
+  },
+  "status": "frozen_before_parser_execution",
+  "version": "swan-elastic-v2-development:v1"
+}

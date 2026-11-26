@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-277-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "644819f4611aec8847b46292df3fd65ae47d301f4be1f6e3345ebf13974554dc",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 0:\nBuffalo Hospital operated in 2000, and Buffalo Hospital operates something; Buffalo Hospital operates something, and Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 1:\nBuffalo Hospital operated in 2000, and Buffalo Hospital operates something; Buffalo Hospital operates something, and Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 2:\nBuffalo Hospital operated in 2000, and Buffalo Hospital operates something; Buffalo Hospital operates something, and Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 3:\nBuffalo Hospital operated in 2000, and it operates something, and it operates something, and it operated in 2000; recently, Buffalo Hospital performed a procedure on something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:59:18.291731+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d8565f09-4a3c-4707-b9c0-215e559e6178",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 286,
+      "completion_tokens": 203,
+      "total_tokens": 489,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 286
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations; pronouns correctly refer to Buffalo Hospital.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.0283275829997365
+}

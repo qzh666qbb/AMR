@@ -1,0 +1,187 @@
+{
+  "threshold": 2.33,
+  "checks": {
+    "candidate_alignment": true,
+    "z_reconstructed_from_matches": true,
+    "saved_quality_gate_consistent": true,
+    "retry_indices_are_failures": true
+  },
+  "counts": {
+    "candidates": 1000,
+    "raw_low_candidates": 934,
+    "quality_candidates": 467,
+    "valid_candidates": 431,
+    "raw_paragraphs": 249,
+    "quality_paragraphs": 202,
+    "valid_paragraphs": 191,
+    "retry_candidates": 236,
+    "retry_quality_candidates": 122,
+    "retry_new_successes": 27,
+    "combined_successes_using_saved_flags": 218
+  },
+  "exact_expected_valid_asr": {
+    "1": {
+      "random": 0.431,
+      "min_z": 0.431,
+      "quality_only": 0.431,
+      "quality_then_min_z": 0.431
+    },
+    "2": {
+      "random": 0.431,
+      "min_z": 0.4586666666666666,
+      "quality_only": 0.6036666666666664,
+      "quality_then_min_z": 0.6153333333333332
+    },
+    "3": {
+      "random": 0.431,
+      "min_z": 0.472,
+      "quality_only": 0.6873333333333331,
+      "quality_then_min_z": 0.71
+    },
+    "4": {
+      "random": 0.431,
+      "min_z": 0.48,
+      "quality_only": 0.7333333333333333,
+      "quality_then_min_z": 0.764
+    }
+  },
+  "feedback_gain_over_quality_random_k4": {
+    "mean": 0.030666666666666665,
+    "paired_paragraph_bootstrap_ci95": [
+      0.017333333333333336,
+      0.046
+    ],
+    "seed": 20260911,
+    "repeats": 2000,
+    "scope": "Sampling uncertainty across saved paragraphs; not new-generation uncertainty"
+  },
+  "sentence_mechanism": {
+    "maximum_z_by_n": {
+      "1": 1.7320508075688774,
+      "2": 2.4494897427831783,
+      "3": 3.0,
+      "4": 3.464101615137755,
+      "5": 3.8729833462074166,
+      "6": 4.242640687119286
+    },
+    "selected_sentence_count_histogram": {
+      "1": 165,
+      "2": 34,
+      "3": 23,
+      "4": 8,
+      "5": 19,
+      "6": 1
+    },
+    "valid_successes_with_single_amr": 132,
+    "all_candidates_single_amr": 669,
+    "interpretation": "At N=1, even G=N gives z<2.33. A threshold ceiling, not proof of preserved template matches."
+  },
+  "inventory": [
+    {
+      "method": "roundtrip_zh",
+      "file": "experiments/planE_e1_roundtrip/zh/records.json",
+      "rows": 30,
+      "paragraphs": 30,
+      "rows_by_strategy": {
+        "roundtrip_zh": 30
+      },
+      "nonempty_outputs": 30,
+      "budget_from_code": "2 API stages per candidate",
+      "status": "pilot",
+      "full_usage_records": false
+    },
+    {
+      "method": "roundtrip_de",
+      "file": "experiments/planE_e1_roundtrip/de/records.json",
+      "rows": 30,
+      "paragraphs": 30,
+      "rows_by_strategy": {
+        "roundtrip_de": 30
+      },
+      "nonempty_outputs": 30,
+      "budget_from_code": "2 API stages per candidate",
+      "status": "pilot",
+      "full_usage_records": false
+    },
+    {
+      "method": "joint",
+      "file": "experiments/planE_e2_joint250/candidates.json",
+      "rows": 1000,
+      "paragraphs": 250,
+      "rows_by_strategy": {
+        "joint": 1000
+      },
+      "nonempty_outputs": 1000,
+      "budget_from_code": "1 API call per candidate; K=4",
+      "status": "full_candidate_quality_labels",
+      "full_usage_records": false
+    },
+    {
+      "method": "combo_prompt",
+      "file": "experiments/planE_e3_combo30/candidates.json",
+      "rows": 120,
+      "paragraphs": 30,
+      "rows_by_strategy": {
+        "combo_prompt": 120
+      },
+      "nonempty_outputs": 120,
+      "budget_from_code": "1 API call simulating a chain; K=4",
+      "status": "not_multistep_execution",
+      "full_usage_records": false
+    },
+    {
+      "method": "targeted",
+      "file": "experiments/targeted_sentence_controlled30/candidates.json",
+      "rows": 89,
+      "paragraphs": 30,
+      "rows_by_strategy": {
+        "top_margin": 30,
+        "near_threshold": 30,
+        "random_green": 29
+      },
+      "nonempty_outputs": 89,
+      "budget_from_code": "1 call per paragraph/strategy",
+      "status": "sentence_level_proxy",
+      "full_usage_records": true
+    }
+  ],
+  "nested_pool_overlap": {
+    "30": {
+      "rows": 120,
+      "same_source_and_attack_as_250": 0
+    },
+    "100": {
+      "rows": 400,
+      "same_source_and_attack_as_250": 400
+    }
+  },
+  "unverified": [
+    "Independent parser-disagreement arm not located in current project artifacts",
+    "Raw formal_250x5 baseline directory absent; no fresh baseline or conditional ASR recomputation",
+    "Retry evaluator uses within-group AMR index instead of global position; parse validity needs recheck",
+    "Semantic review labels reused, not reassessed"
+  ],
+  "input_sha256": {
+    "experiments/planE_e2_joint250/quality_aware_reviews.json": "90cf42ba80fafa745a2188b419b77e4b3d175d58b1289baee312f1a1b2c56761",
+    "experiments/planE_e2_joint250/candidates.json": "7639278355407eec7cd6312d67e35a5f3c1c74925343fc09db09fd4608df116c",
+    "experiments/planE_e2_joint250/rows.json": "951c952445af98ca4b9caeff8ff53f7dec6f887395769fac48c79fb8abaf2397",
+    "experiments/planE_e2_joint250/parsed.json": "fcc9bd3f5538687aca0b1c76c4d1cba2a407b65d3a44baaa2dfbadb34eeb2cd5",
+    "experiments/planE_e2_joint250/detection/machine_amr_matches.json": "f2cf12f79408f947c9a812cf4627bcc727c04d80932b2070a91037e36658fa01",
+    "experiments/planE_e2_joint250/detection/machine_z_scores.npy": "0059cdeb0bd3970cdaf7381e4f1763dd125a71c50b71dfb4bd3f10317a3a047a",
+    "experiments/planE_e2_joint250/quality_aware_selected.json": "e4cedf0910563178101be990a339d60cc09acc042ca186ad33949e0be70848ad",
+    "experiments/planE_e2_joint250/adaptive_retry/evaluated.json": "a51323f883d71b8073056f405ba97ee085c1af41cb72feb861cad4502dc10ad5",
+    "experiments/planE_e1_roundtrip/zh/records.json": "98eb5a7633070af8270e3f90990f168d721f8a2c805046f64bff5bdda55dceb6",
+    "experiments/planE_e1_roundtrip/de/records.json": "e8be6c1174ff33a85810d2e8fba4e0df62e5ea3f7e6d9541850595ddc36c1234",
+    "experiments/planE_e3_combo30/candidates.json": "849e21274e02dc5150abd5503ca093a28745acb299991bdb0613e2b4c869566a",
+    "experiments/targeted_sentence_controlled30/candidates.json": "2014e7356860ce50411cb67a6e3b1e99204921828156f83f55c11a95c5ab1bfb",
+    "experiments/planE_e2_joint30/candidates.json": "f628bad6858f8367b18f27ad6c1975fecdadc2ca3860032ca3d8ef05afabba5e",
+    "experiments/planE_e2_joint100/candidates.json": "6a26360e46bdb7425d15326c3d46f105437fa3479851da8e9b92488f90ec0997",
+    "scripts/run_planE_e2_candidates30.py": "e0ebf00cb1f5f7402ca86eb6b5121f5e9f42eecffe0d6119769d98935c41ff68",
+    "scripts/extend_planE_e2_to250.py": "85bd51002c8d012488f8c6c0271c241deb272cec09ef2b8d97abc85d4ec7c4ec",
+    "scripts/quality_aware_select_e2_250.py": "52ea53b7278b20f0f4d6042f2eac2fbcac0cec4a904c58a6043eb6b131cde91b",
+    "scripts/evaluate_adaptive_retry.py": "939ad1beb85fac0bbf384ce8a9dd482f087b4f191099979af3b74a834565d746",
+    "scripts/run_planE_e3_combo30.py": "d691754317923c5d5580a4758311ec48907625fc0bd8b776c659cb5acc3170cc",
+    "scripts/run_plane_e1_roundtrip30.py": "0780a722a32f969496c8d2e00bfaa3e74448787fb4cec206d62a34c8fa5889ab",
+    "scripts/generate_targeted_sentence_controlled.py": "a613e332c07ffe1cd371544907915ea129a3d5f07b0bb9a344d4315c3e5dfad3"
+  }
+}

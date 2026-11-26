@@ -1,0 +1,197 @@
+{
+  "group_sha256": "7f701b41096a9f9594f440fa80428262b266de895e31fe8ddb3a2ba77486bc66",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-266",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "attack": "Buy the startup. The startup was acquired by Skyera. Skyera acquired the startup. Skyera holds importance to some degree. The company purchased something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Buy the startup.",
+          "raw_amr": "# ::snt Buy the startup.\n(b / buy-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The startup was acquired by Skyera.",
+          "raw_amr": "# ::snt The startup was acquired by Skyera.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera acquired the startup.",
+          "raw_amr": "# ::snt Skyera acquired the startup.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera holds importance to some degree.",
+          "raw_amr": "# ::snt Skyera holds importance to some degree.\n(h / hold-01\n      :ARG1 (ii / important-01\n            :ARG1 (f / facility\n                  :name (n / name\n                        :op1 \"Skyera\"))\n            :degree (d / degree\n                  :mod (s / some))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / ADJ\n              :ARG1 (x2 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"))\n              :degree (x3 / N\n                          :mod (x5 / N))))"
+        },
+        {
+          "text": "The company purchased something.",
+          "raw_amr": "# ::snt The company purchased something.\n(p / purchase-01\n      :ARG0 (c / company)\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, relations, polarity, and events are preserved; wording changes are synonymous."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "attack": "Purchase the startup. Skyera was acquired by the startup. Skyera acquired the startup. Skyera is important to a degree. The company purchased something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Purchase the startup.",
+          "raw_amr": "# ::snt Purchase the startup.\n(p / purchase-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera was acquired by the startup.",
+          "raw_amr": "# ::snt Skyera was acquired by the startup.\n(a / acquire-01\n      :ARG0 (s / startup)\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Skyera\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "Skyera acquired the startup.",
+          "raw_amr": "# ::snt Skyera acquired the startup.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera is important to a degree.",
+          "raw_amr": "# ::snt Skyera is important to a degree.\n(ii / important-01\n      :ARG1 (b / broadcast-program\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :degree (s / somewhat))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "The company purchased something.",
+          "raw_amr": "# ::snt The company purchased something.\n(p / purchase-01\n      :ARG0 (c / company)\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 2,
+        "major_error": true,
+        "reason": "Reverses the relation in 'Skyera was acquired by the startup' compared with the source's 'Skyera was bought by the startup.'"
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "attack": "Skyera was acquired by the startup. Skyera acquired the startup. Skyera holds significance to a degree. The company purchased something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Skyera was acquired by the startup.",
+          "raw_amr": "# ::snt Skyera was acquired by the startup.\n(a / acquire-01\n      :ARG0 (s / startup)\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Skyera\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "Skyera acquired the startup.",
+          "raw_amr": "# ::snt Skyera acquired the startup.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera holds significance to a degree.",
+          "raw_amr": "# ::snt Skyera holds significance to a degree.\n(h / hold-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / significant-02\n            :ARG1 f\n            :degree (s2 / somewhat)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / ADJ\n              :ARG1 x1\n              :degree (x4 / N)))"
+        },
+        {
+          "text": "The company purchased something.",
+          "raw_amr": "# ::snt The company purchased something.\n(p / purchase-01\n      :ARG0 (c / company)\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": false,
+        "reason": "Omits the initial imperative 'Buy the startup,' but preserves the remaining semantic content without changing entities or relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "attack": "Buy the startup. Skyera was acquired by the startup. Skyera acquired the startup. Skyera is important to a degree. The company purchased something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Buy the startup.",
+          "raw_amr": "# ::snt Buy the startup.\n(b / buy-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera was acquired by the startup.",
+          "raw_amr": "# ::snt Skyera was acquired by the startup.\n(a / acquire-01\n      :ARG0 (s / startup)\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Skyera\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "Skyera acquired the startup.",
+          "raw_amr": "# ::snt Skyera acquired the startup.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera is important to a degree.",
+          "raw_amr": "# ::snt Skyera is important to a degree.\n(ii / important-01\n      :ARG1 (b / broadcast-program\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :degree (s / somewhat))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :degree (x2 / N))"
+        },
+        {
+          "text": "The company purchased something.",
+          "raw_amr": "# ::snt The company purchased something.\n(p / purchase-01\n      :ARG0 (c / company)\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Reverses the relation in 'Skyera was acquired by the startup' compared with the source's 'Skyera was bought by the startup.'"
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

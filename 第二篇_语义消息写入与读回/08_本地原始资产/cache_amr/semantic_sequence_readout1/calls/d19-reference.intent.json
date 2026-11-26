@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:28.672443+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Did Priya FairbrookT Linden ask Nolan FairbrookT to sort the illustrated postcards for the display?\"}, {\"slot\": 1, \"text\": \"Did Priya FairbrookT ask Felix whether to sort the illustrated postcards by region or season for the display?\"}, {\"slot\": 2, \"text\": \"When did Felix FairbrookT Linden sort the illustrated postcards for the display?\"}, {\"slot\": 3, \"text\": \"Where did Priya FairbrookT Linden put the stack of illustrated postcards after she finished sorting them for the display?\"}, {\"slot\": 4, \"text\": \"Please sort the illustrated postcards by region for the display, Priya FairbrookT Linden.\"}, {\"slot\": 5, \"text\": \"Did Priya FairbrookT Linden ask Iris when to sort the illustrated postcards by region for the display?\"}, {\"slot\": 6, \"text\": \"Should Priya FairbrookT hand the sorted postcards to Nolan FairbrookT, or is there another person who needs them first?\"}, {\"slot\": 7, \"text\": \"Please, Priya, sort the postcards by region for the display.\"}]\nPARAPHRASE\nDid Priya FairbrookT Linden ask Nolan FairbrookT to sort the illustrated postcards for the display? Priya FairbrookT asked Felix whether to sort the illustrated postcards by region or season for the display, didn’t she? When was it that Felix FairbrookT Linden sorted the illustrated postcards for the display? After Priya FairbrookT Linden finished sorting the illustrated postcards for the display, where did she put the stack of them? Priya FairbrookT Linden, please sort the illustrated postcards by region for the display. Did Priya FairbrookT Linden ask Iris when to sort the illustrated postcards by region for the display? Should Priya FairbrookT hand the sorted postcards to Nolan FairbrookT, or is there another person who needs them first? Priya, please sort the postcards by region for the display.",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "4dbb7876d8b8ce4a4a3ac219153d2ec2bdcd4753adb23db7e55fb1b26e1bb1e5"
+}

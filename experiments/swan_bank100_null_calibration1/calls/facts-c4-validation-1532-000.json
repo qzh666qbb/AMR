@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1532",
+  "ordinal": 0,
+  "request_sha256": "201a42d028633d633c5087d12b7475ce5cc2f273612569c5ea944ec5cd2e5bc1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nAvoiding malware on our smartphones and computers is pretty easy: just don’t install apps or visit suspicious sounding and looking websites. Granted this isn’t a guarantee that you can’t get infected, but usually practicing such habits can help. Unfortunately for owners of certain Alcatel handsets, their phones actually came with malware preinstalled. This is according to a report from ZDNet who obtained a report published by a UK mobile security firm called Upstream, found that a weather app named “Weather Forecast-World Weather Accurate Radar” actually had malware in it, in which it subscribed owners of devices the app was installed on to premium phone numbers without their knowledge. What’s even more damning is the fact that the app seems to have been developed by TCL who actually makes the Alcatel phones. Now to TCL’s credit, the app was not created with malicious intent and it seems that at some point in time, it managed to get compromised and infected with malware. Prior to that the app had actually been available via Google’s Play Store which means that Google’s own protection should have detected it, so like we said it is unclear at which point in time it managed to get infected. It has since been theorized that it managed to get infected via a TCL developer who might have his/her system compromised. Google has since removed the app from the Play Store after being notified by Upstream, who also notified TCL. Filed in Cellphones. Read more about Alcatel, Android, Hack, Malware and Security.\n\nCANDIDATE:\nAvoiding malware on smartphones and computers is generally easy by not installing apps or visiting suspicious websites, though this isn’t a guarantee against infection, but such habits usually help. Certain Alcatel handset owners, however, had phones that came with malware preinstalled, according to a ZDNet report citing a UK mobile security firm called Upstream. Upstream found a weather app named “Weather Forecast-World Weather Accurate Radar” contained malware that subscribed device owners to premium phone numbers without their knowledge. The app seems to have been developed by TCL, which makes Alcatel phones, but TCL did not create it with malicious intent, and it was compromised at some point. The app had been on Google’s Play Store, and it is unclear when it became infected, though one theory suggests a TCL developer’s system was compromised."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:50.136602+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6c35c4f6-9529-46b3-b7b0-5c2a3bbc994a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 636,
+      "completion_tokens": 32,
+      "total_tokens": 668,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 636
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5051701250000065
+}

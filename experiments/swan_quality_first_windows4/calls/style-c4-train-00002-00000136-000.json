@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000136",
+  "ordinal": 0,
+  "request_sha256": "9294d52fd3b6520cfe0ce75e1df6992b77f540191cc819be8170178a553c6757",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nIt's a very personal meditation on race in America with a cover that recalls Trayvon Martin — a black hoodie against a white background. You and your partner go to see the film The House We Live In. You ask a friend to pick up your child from school. On your way home your phone rings. Your neighbor tells you he is standing at his window watching a menacing black guy casing both your homes. The guy is walking back and forth talking to himself and seems disturbed. You tell your neighbor that your friend, whom he has met, is babysitting. He says, no, it's not him. He's met your friend and this isn't that nice young man. Anyway, he wants you to know, he's called the police. Your partner calls your friend and asks him if there's a guy walking back and forth in front of your home. Your friend says that if anyone were outside he would see him because he is standing outside."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:44:13.078224+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "297a231a-6e98-4e9a-8075-69c11ccbcb0e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 341,
+      "completion_tokens": 80,
+      "total_tokens": 421,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 341
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 4, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and coherent, with a clear narrative sequence. It is mostly nonredundant, though the opening sentence about a meditation on race feels slightly disconnected from the rest. No severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9618402080000052
+}

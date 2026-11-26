@@ -1,0 +1,114 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 1,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "f6d60e34ce4e53f88dd466e85d1539baf381754dab73ee7c3519912552203d2a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    40,
+    4,
+    23,
+    32,
+    12,
+    12,
+    27,
+    14,
+    45
+  ],
+  "attempt": 13,
+  "call_id": "anchor1-pilot-0001-slot-01-attempt-13",
+  "template_index": 32,
+  "template_sha256": "3f21ba20bba0c87ef0fcd614dfc179ffa67f723b3097452b29484398709c01a0",
+  "user_prompt_sha256": "b0be509b2c418b076fba42ffd73f8d30689c255046a5dc370e0d1784367fcdf5",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Red meat was included in a lower category because evidence for it causing cancer remains debatable.",
+  "candidate_sha256": "883912f8518a2ab06ec1684e2583ac0b57233b8b651a6735b48be9965c5f1ab5",
+  "call_sha256": "6c147a68184246d42633dc3d14de6397bd858d8d08d4ee85465c28a3204a0a48",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 807,
+    "completion_tokens": 18,
+    "total_tokens": 825,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 167
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "ac2388db-4403-481c-8105-a2447f5e82c3",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "cancer",
+      "category",
+      "cause",
+      "evidence",
+      "include",
+      "meat"
+    ],
+    "prior_token_jaccard": [
+      0.06896551724137931
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "cause",
+        "debate",
+        "evidence",
+        "include",
+        "lot",
+        "mean",
+        "meat",
+        "room"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "cause",
+        "evidence",
+        "include",
+        "meat",
+        "remain"
+      ]
+    }
+  },
+  "raw_amr": "(ii / include-01\n      :ARG1 (m / meat\n            :ARG1-of (r / red-02))\n      :ARG2 (c / category\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (l / low-04\n                        :ARG1 c)\n                  :ARG3 (m2 / more)))\n      :ARG1-of (c2 / cause-01\n            :ARG0 (r2 / remain-01\n                  :ARG1 (e / evidence-01\n                        :ARG1 (c3 / cause-01\n                              :ARG0 m\n                              :ARG1 (c4 / cancer)))\n                  :ARG3 (d / debate-01\n                        :ARG1 e))))",
+  "raw_amr_sha256": "b6b8cd4a7bdffa4dabdf83a89dc3a6515b11376107b7940901d4472d9f35c72f",
+  "normalized_amr": "(x0 / include-01\n    :ARG1 (x1 / meat\n              :ARG1-of (r / red-02))\n    :ARG2 (x2 / category\n              :ARG1-of (h / have-degree-91\n                          :ARG2 (l / low-04\n                                   :ARG1 x2)\n                          :ARG3 (m2 / more)))\n    :ARG1-of (c2 / cause-01\n                 :ARG0 (r2 / remain-01\n                           :ARG1 (e / evidence-01\n                                    :ARG1 (c3 / cause-01\n                                              :ARG0 x1\n                                              :ARG1 (c4 / cancer)))\n                           :ARG3 (d / debate-01\n                                    :ARG1 e))))",
+  "normalized_amr_sha256": "6514f66c6ee251bdc26670e42c3cc3bf4540a7b3315c31f979a4cf051c6ea743",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (r / ADJ))\n    :ARG2 (x2 / N\n              :ARG1-of (h / N\n                          :ARG2 (l / ADJ\n                                   :ARG1 x2)\n                          :ARG3 (m2 / N)))\n    :ARG1-of (c2 / V\n                 :ARG0 (r2 / V\n                           :ARG1 (e / V\n                                    :ARG1 (c3 / V\n                                              :ARG0 x1\n                                              :ARG1 (c4 / N)))\n                           :ARG3 (d / V\n                                    :ARG1 e))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (r / ADJ))\n    :ARG2 (x2 / N\n              :ARG1-of (h / N\n                          :ARG2 (l / ADJ\n                                   :ARG1 x2)\n                          :ARG3 (m2 / N)))\n    :ARG1-of (c2 / V\n                 :ARG0 (r2 / V\n                           :ARG1 (e / V\n                                    :ARG1 (c3 / V\n                                              :ARG0 x1\n                                              :ARG1 (c4 / N)))\n                           :ARG3 (d / V\n                                    :ARG1 e))))",
+  "candidate_template_amr_sha256": "1096ca242db54ec0ee4eab4c447b4ae5f1ab08aa0d9b5a072e988cef64a59d60",
+  "score_seed": 1101970959,
+  "threshold": 0.75,
+  "score": 0.14899092009501366,
+  "accepted": false
+}

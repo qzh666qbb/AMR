@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-263-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "317c798f7a719d1694adb2a23d3e23295e98b0a4e1c78e2394bc5d198cf9f298",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:26:20.248164+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a78df424-3017-4db3-80e6-462e01cc42d6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 26,
+      "total_tokens": 151,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 125
+    },
+    "content": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.6140489160000016
+}

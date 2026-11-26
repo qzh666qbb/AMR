@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1534",
+  "ordinal": 0,
+  "request_sha256": "02015e7a68fbd8124f21ba1f189708d216a37feba1c5343d6b2d77c45d3b4cbf",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nReview Tod's answers to staff and reader questions. Deborah and I will celebrate our 24th wedding anniversary this year. We met in College at Kent State University and were married one week after we graduated. We are blessed with two wonderful children - a sophomore daughter and a 7th grade son. My wife is a 8 year U.S. Army Vet and is a current local elementary school teacher. My education is a precise fit for my role as Your County Commissioner. I have a bachelor's degree in Business Management from Kent State University (1990) and a master's degree in Urban and Regional Planning from the University of Tennessee (1994). Currently I work as your County Commissioner. In addition, I own a small private practice firm in Port St. Lucie specializing in Land Planning and Landscape Architecture. Prior to my private sector work, I provided close to 10 years of service in Michigan and Florida working as both an assistant city manager and a city manager. My Michigan municipal experiences taught me how to work through very tough economic conditions in both urban and rural environments. While in Jupiter, I coordinated the successful $670 Million effort to attract the Scripps Research Institute to Northern Palm Beach County and Jupiter. During my time in Michigan, I also served as a private consultant to cities, counties, villages and townships across the State, providing services in economic development, municipal management, recruiting, and municipal planning. Between the time of my undergraduate and graduate degrees, I served as an economic development director in Tennessee. My graduate thesis focused on the public / private partnerships that helped to shape the City of Chattanooga, TN into a successful downtown and partner in the Atlanta Olympics. I also served overseas where I spent time in both Geneva, Switzerland with the United Nations and in Zambia, Africa with a nondenominational missions organization.\n\nCANDIDATE:\nTod and Deborah will celebrate their 24th wedding anniversary this year, having met at Kent State University and married one week after graduating. They have two children, a sophomore daughter and a seventh grade son, and his wife is an eight year U.S. Army veteran and local elementary school teacher. Tod holds a bachelor's degree in Business Management from Kent State University in 1990 and a master's degree in Urban and Regional Planning from the University of Tennessee in 1994. He currently serves as County Commissioner and owns a small private practice firm in Port St. Lucie specializing in Land Planning and Landscape Architecture. Before private sector work, he provided close to ten years of service in Michigan and Florida as assistant city manager and city manager, coordinating the $670 million effort to attract Scripps Research Institute."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:55.794213+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "912b1f6a-ddae-4d80-9eb4-585d26150f57",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 680,
+      "completion_tokens": 32,
+      "total_tokens": 712,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 680
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9071869160000006
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-261-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "5ef05193cceb12707859d7af2de5dfebc0fc91ec3f89b439bb1f750bf19202e2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nTell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T04:44:24.248883+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1ff292e2-7fd5-4795-8c36-52ad97ae75ac",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 142,
+      "completion_tokens": 49,
+      "total_tokens": 191,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 142
+    },
+    "content": "Tell the men the name of the Marlborough bicycle crash; the two men crashed at the Marlborough location, and the men named the crash. The bicycle crash in Marlborough was named something at the time, and the men named the crash.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.163897042000002
+}

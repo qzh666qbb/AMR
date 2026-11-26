@@ -1,0 +1,79 @@
+{
+  "manifest_sha256": "7c590f52670cc205bfe462f9e2befe7ffaa6d768d8606ca0cb3ba8ae17906f8a",
+  "slot": 1,
+  "attempt": 0,
+  "call_id": "coherent-slot-01-attempt-00",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen turn it into a concise internal briefing.\nSLOT 2/10 PURPOSE: State that Maria Lopez received the report.\nRECENT ACCEPTED SENTENCES:\n- The United Nations released a housing report.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "e55318b64b3d924f81964e4f965711592251d3801a32ce48486d8f71e38cdc81",
+  "prior_selected_sha256": [
+    "e62f24e8579de2936b8fc8c8b2be164e8e0ae8064218d698a7a7f6581cc5e103"
+  ],
+  "slot_purpose": "State that Maria Lopez received the report.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "d9a2283e266d3cd9e1aac7e454a151f1de703c369ec60fde235e4c21bf16bfeb",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "8e63f05aa19f32ce5e2d87692bc0daf2ce78dce33fdc20a59fb25e0752e3fca6",
+  "candidate": "Maria Lopez received the report.",
+  "candidate_sha256": "cda508943f57bb2a4223d5e76b04b8115129b9a340245213ad1a69ca352f38f8",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 6,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 287
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6cebf859-8414-4610-b642-ffd5d0129f34",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 5,
+    "theme_overlap": [
+      "lopez",
+      "maria",
+      "report"
+    ],
+    "prior_token_jaccard": [
+      0.2
+    ]
+  },
+  "score_computed": true,
+  "selected": true,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(r / receive-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Maria\"\n                  :op2 \"Lopez\"))\n      :ARG1 (r2 / report-01))",
+  "raw_amr_sha256": "0cec6aef18811bf17dcbe46201635fb32ca14901aa13f54911deae4eec6478ad",
+  "normalized_amr": "(x0 / receive-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Maria\"\n                        :op2 \"Lopez\"))\n    :ARG1 (x2 / report-01))",
+  "normalized_amr_sha256": "8ef682de0e7c877e549cec313bd01d1949464bfcc09c62814f17a4fcbf9c9c44",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))",
+  "candidate_template_before_final_normalization_sha256": "943d37028847bb05a812e3a64fef0b2706fb2d6c7bd5ddd9242ba8cb58b5ad25",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))",
+  "candidate_template_amr_sha256": "943d37028847bb05a812e3a64fef0b2706fb2d6c7bd5ddd9242ba8cb58b5ad25",
+  "score_seed": 3989335111,
+  "threshold": 0.75,
+  "score": 0.9501601412241358,
+  "official_score_accepted": true,
+  "status": "accepted"
+}

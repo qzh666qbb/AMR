@@ -1,0 +1,44 @@
+{
+  "call_id": "baseline-wm-004-s1-a04",
+  "request_sha256": "0e30a7b26b0e37e9caba214d428520da5fb2781b9f22b4bd8f83b1afd0c60882",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"V\" for a verb or event. Realize it as the main predicate.\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n        - \"ADJ\" for an adjective or state.\n        - \"NUM\" for a number or quantity.\n        - \"LOC\" for a location.\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Preserve the AMR graph structure: realize every listed role (such as :ARG0, :ARG1, :ARG2, :name, and :op1) and do not add extra clauses.\n        - Do not introduce semantic roles that are absent from the AMR. In particular, if the root has no :ARG0, do not invent an agent; use a natural agentless passive or another construction whose parser omits :ARG0.\n        - For a verbal root, use canonical active English: realize :ARG0 as the standalone grammatical subject, :ARG1 as the direct object/theme, and :ARG2 as a secondary complement.\n        - Never turn an :ARG0 named entity into a possessive modifier. For example, use \"IBM Corporation launched a server\", not \"IBM Corporation's server launched something\".\n        - Quoted :op1, :op2, and :op3 values under :name indicate the required number of words in that entity's name.\n        - Use the context only to choose topical words and entities. Do not summarize or copy all facts from the context.\n        - Prefer the shortest natural sentence that realizes the complete AMR structure.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence.\n\n        AMR:\n        (x0 / N\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / X)\n    :ARG4 (x3 / NE\n              :quant 1\n              :name (x5 / N\n                        :op1 \"NE\")))\n\n        Context: Barely a day after Robert Downey Jr. The acclaimed actor Robert Downey Jr. announced a surprising update.\n\n        Please output only that one sentence.\n\nAdditional frozen constraints for this experiment:\n- Realize every role and replace every placeholder with ordinary English.\n- Emit no AMR notation, labels, explanations, quotation wrapper, or list.\n- Add one new fact that is consistent with the running context.\n- Do not restate a fact already present in the running context.\n- Return exactly one complete sentence.\n\nCorrection feedback:\nThe previous sentence was: The announcement about Robert Downey Jr. surprised one Marvel fan.\nIts normalized template was:\n(x0 / V\n    :ARG0 (x1 / V\n              :topic (x3 / NE\n                         :name (x4 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"\n                                   :op3 \"NE\")))\n    :ARG1 (x2 / N\n              :quant 1\n              :ARG0-of (f / V\n                          :ARG1 (c / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\")))))\nThe normalized template matched the target at 0.500, below 0.750. Correct role, node-type, name-token-count, and extra-edge mismatches while returning only one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 120,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T18:48:53.151695+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8fe438a4-17e9-4e34-b4bd-6a33cc77f327",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 991,
+      "completion_tokens": 14,
+      "total_tokens": 1005,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 223
+    },
+    "content": "The news about Robert Downey Jr. excited one fan of Marvel.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7132962919999954
+}

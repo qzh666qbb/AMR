@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 6,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "4da8b14e8203407922ea942e9f80a40ece87caccc8f57f501d830a77b27d5472",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    35,
+    31,
+    21,
+    18,
+    11,
+    0,
+    43,
+    6,
+    2,
+    26
+  ],
+  "attempt": 8,
+  "call_id": "anchor1-pilot-0002-slot-06-attempt-08",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "9c6a4dbf91ffa972034f38914ab1bf271f6c33a523d31ce389aedc6136bffbfd",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The minister will first tackle the pressing issues facing the department.",
+  "candidate_sha256": "f16be87ff3713f7b1a364b628d47dd0a26f3add16ebac0ff613cc05361c25884",
+  "call_sha256": "aac7b647f5e4ccb0935d525731c7aad6beda2443687bb9c37f443552d8e676a4",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 715,
+    "completion_tokens": 12,
+    "total_tokens": 727,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 203
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "f3f3713f-68aa-41dd-9295-421979e30571",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "tackle"
+    ],
+    "prior_token_jaccard": [
+      0.05263157894736842,
+      0.0,
+      0.05,
+      0.05555555555555555,
+      0.041666666666666664,
+      0.045454545454545456
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "tackle",
+        "thing"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "department",
+        "face",
+        "issue",
+        "minister",
+        "press",
+        "tackle"
+      ]
+    }
+  },
+  "raw_amr": "(t / tackle-01\n      :ARG0 (p / person\n            :ARG0-of (h / have-org-role-91\n                  :ARG2 (m / minister)))\n      :ARG1 (ii / issue-02\n            :ARG0-of (p2 / press-01)\n            :ARG0-of (f / face-01\n                  :ARG1 (d / department)))\n      :ord (o / ordinal-entity\n            :value 1))",
+  "raw_amr_sha256": "82484c87c17311eb36d584a3e98dc634c9fb2dbfb3374cef7d96eb2c2eed7040",
+  "normalized_amr": "(x0 / tackle-01\n    :ARG0 (x1 / person\n              :ARG0-of (h / have-org-role-91\n                          :ARG2 (m / minister)))\n    :ARG1 (x2 / issue-02\n              :ARG0-of (p2 / press-01)\n              :ARG0-of (f / face-01\n                          :ARG1 (d / department)))\n    :ord (x3 / ordinal-entity\n             :value 1))",
+  "normalized_amr_sha256": "7dae1e454ef00a870855d13e59988267a1f5b643b340dffdb2e8ea264cc2afc4",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (m / NE)))\n    :ARG1 (x2 / V\n              :ARG0-of (p2 / V)\n              :ARG0-of (f / V\n                          :ARG1 (d / NE)))\n    :ord (x3 / ADJ\n             :value 1))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (m / NE)))\n    :ARG1 (x2 / V\n              :ARG0-of (p2 / V)\n              :ARG0-of (f / V\n                          :ARG1 (d / NE)))\n    :ord (x3 / ADJ\n             :value 1))",
+  "candidate_template_amr_sha256": "b3d64ce0727dfc115328a4eed0c2149b3773d0e590c5b61560c5f2cdeafbaf1f",
+  "score_seed": 2138730356,
+  "threshold": 0.75,
+  "score": 0.32,
+  "accepted": false
+}

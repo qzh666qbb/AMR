@@ -1,0 +1,50 @@
+{
+  "status": "MODEL_A2_PARTIAL_NO_FULL_CALIBRATION",
+  "human_review": false,
+  "original_human_reviews": 0,
+  "source_rows": 5400,
+  "counts": {
+    "eligible_pairs": 8374465,
+    "supported_pairs": 1239658,
+    "unknown_pairs": 1043024,
+    "MODEL_A2_COMPLETE": 4995,
+    "MODEL_SUPPORT_PENDING": 405
+  },
+  "counts_by_role": {
+    "calibration": {
+      "MODEL_A2_COMPLETE": 2366,
+      "MODEL_SUPPORT_PENDING": 34
+    },
+    "development": {
+      "MODEL_A2_COMPLETE": 120
+    },
+    "null_test": {
+      "MODEL_A2_COMPLETE": 2029,
+      "MODEL_SUPPORT_PENDING": 371
+    },
+    "positive_test": {
+      "MODEL_A2_COMPLETE": 480
+    }
+  },
+  "unique_valid_review_tasks": 2900,
+  "provider_response_counts": {
+    "MODEL_REVIEW_VALID": 2900,
+    "MODEL_REVIEW_INVALID": 45,
+    "HTTP_ERROR_NO_RETRY": 767
+  },
+  "provider_usage": {
+    "total_tokens": 40223913,
+    "prompt_tokens": 33424736,
+    "completion_tokens": 6799177
+  },
+  "evaluation": null,
+  "formal_three_arm_confirmed": false,
+  "limitations": [
+    "Model substitution, not independent human truth or human inventory",
+    "Deduplicated exact payloads expanded to all original event observation IDs",
+    "No new event identity grouping; extracted observations are not complete fact inventory",
+    "Unavailable positive texts retained; zero detection does not measure valid watermark sensitivity",
+    "Unknown support forbids full-row Oracle; never silently maps unknown to false",
+    "A2 uses newly calibrated frozen Null sources; not a deployable detector"
+  ]
+}

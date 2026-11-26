@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1643",
+  "source_sha256": "6eb6c9f5620bcf0b7dd0adcfc8b7d2c26fc0dd96664e20f593ddceee0d4a0e91",
+  "passage_sha256": "96c04459bdd77043ba1f567ed6da28ed2dcbf8174877f273309911ec66bbe460",
+  "runtime_sha256": "0c52c4fc7c514640f396fd5cd64fac7ebecca4c4e39bf2caf8cf389788e7d263",
+  "style_request_sha256": "fc04d926b9a66fd7126ece0564925bc510bf1c77e0226e26043caf9361fce85e",
+  "grounding_request_sha256": "55f0ba566f8ccb33d79ed6084ca7a0273a2f035e1b76e72d6d6fbd7b876e07cd",
+  "style_response": {
+    "id": "01d8cc3f-49e9-4fa4-8197-3932b45fe88b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 365,
+      "completion_tokens": 92,
+      "total_tokens": 457,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 365
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, repeating the same claim ('Apple's iPhones shouldn't be banned from the U.') many times with only minor variations, and includes truncated fragments like 'infringe one' and 'infr.' It lacks coherent development or connected argument.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "ef40573f-8381-4a1b-a3d7-d41747216839",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 182,
+      "total_tokens": 1672,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1490
+    },
+    "content": "{\"faithfulness\": 2, \"atomicity\": 3, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": true, \"issues\": [\"truncated facts\", \"unresolved referents\", \"near-duplicate propositions\", \"unsupported attribution to ITC\"], \"reason\": \"Most candidate facts are truncated or incomplete versions of the source sentence 'Apple Inc.'s iPhones shouldn't be banned from the U.S. even though they infringe a patent owned by Qualcomm Inc., a U.S. International Trade Commission judge found Friday.' They are near-duplicates of one another, lack resolved referents (e.g., 'the U.'), and some attribute findings to the International Trade Commission rather than to the administrative law judge, which is not explicitly supported by the source.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 2,
+    "coherence": 1,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage is largely repetitive, repeating the same claim ('Apple's iPhones shouldn't be banned from the U.') many times with only minor variations, and includes truncated fragments like 'infringe one' and 'infr.' It lacks coherent development or connected argument."
+  },
+  "grounding": {
+    "faithfulness": 2,
+    "atomicity": 3,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": true,
+    "issues": [
+      "truncated facts",
+      "unresolved referents",
+      "near-duplicate propositions",
+      "unsupported attribution to ITC"
+    ],
+    "reason": "Most candidate facts are truncated or incomplete versions of the source sentence 'Apple Inc.'s iPhones shouldn't be banned from the U.S. even though they infringe a patent owned by Qualcomm Inc., a U.S. International Trade Commission judge found Friday.' They are near-duplicates of one another, lack resolved referents (e.g., 'the U.'), and some attribute findings to the International Trade Commission rather than to the administrative law judge, which is not explicitly supported by the source."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

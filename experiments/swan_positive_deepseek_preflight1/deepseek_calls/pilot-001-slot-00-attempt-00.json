@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "call_id": "pilot-001-slot-00-attempt-00",
+  "request_sha256": "ea5c49e65fded5e42b024767c55c4695fc98c27ba2fcd05fc9867ad9f59bc08c",
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\")))\n    :ARG2 (x3 / NE))\n\n        Context: The FINANCIAL -- With the number of displaced people in the world at more than 60 million in 2015 \u2013 a total that counts both those living inside and outside of their.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "cost": {
+    "completed_before_call_usd": 0.0015105,
+    "reserve": {
+      "request_body_bytes": 2159,
+      "input_token_bound": 3183,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0010149
+    },
+    "actual": {
+      "prompt_tokens": 476,
+      "cached_prompt_tokens": 256,
+      "uncached_prompt_tokens": 220,
+      "completion_tokens": 11,
+      "conservative_peak_cost_usd": 0.000156
+    }
+  },
+  "started_at": "2026-09-17T07:46:55.465205+00:00",
+  "response": {
+    "id": "7aa66cf5-2e22-4262-8872-17cf30253721",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 476,
+      "completion_tokens": 11,
+      "total_tokens": 487,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 220
+    },
+    "text": "Tell the displaced people about the financial situation in France.",
+    "stop_reason": "stop",
+    "response_metadata": {
+      "provider": "deepseek",
+      "response_id": "7aa66cf5-2e22-4262-8872-17cf30253721",
+      "model": "deepseek-flash"
+    },
+    "text_sha256": "ab9df7d1305cf003f5f63b40490f04054bd855576389dac6644f5515acf0e004"
+  }
+}

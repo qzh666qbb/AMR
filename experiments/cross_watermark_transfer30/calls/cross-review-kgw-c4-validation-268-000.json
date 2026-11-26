@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-268",
+  "ordinal": 0,
+  "request_sha256": "0be487b09971db55ec64e7add2d4f9a89c3716ebdf311b38610b268b4b2895c2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nWe've been told this is illegal.\nAs a child, I remember when we would climb trees with our grandparents in winter, have hot chocolate and play outside every day and get dirtier than the streets they walked by. They never thought anyone would leave trash here like it's not their problem.\nBy this time next year, the church may have no one left to clean up its 20-year-old parking lot and all of the trash that's piled up along the sides. We will all be forced to clean up after ourselves.\nWhen I was growing up, this wasn't even part of our life, but has become an integral part of our lives as kids now. Our community is falling apart, because these young people don't care about their neighbors or how much garbage they throw out.\nWe have to do something, some way. We need to start cleaning up and helping each other.\nYou can't solve problems if you're always blaming the other person.\nThe only solution is our own personal\n\nCANDIDATE 0:\nWe've been told this is illegal, and as a child, I remember when we would climb trees with our grandparents in winter, have hot chocolate and play outside every day and get dirtier than the streets they walked by; they never thought anyone would leave trash here like it's not their problem. By this time next year, the church may have no one left to clean up its 20-year-old parking lot and all of the trash that's piled up along the sides, and we will all be forced to clean up after ourselves. When I was growing up, this wasn't even part of our life, but has become an integral part of our lives as kids now, and our community is falling apart, because these young people don't care about their neighbors or how much garbage they throw out. We have to do something, some way; we need to start cleaning up and helping each other. You can't solve problems if you're always blaming the other person. The only solution is our own personal\n\nCANDIDATE 1:\nWe've been told this is illegal. As a child, I remember when we would climb trees with our grandparents in winter, have hot chocolate and play outside every day and get dirtier than the streets they walked by; they never thought anyone would leave trash here like it's not their problem. By this time next year, the church may have no one left to clean up its 20-year-old parking lot and all of the trash that's piled up along the sides, and we will all be forced to clean up after ourselves. When I was growing up, this wasn't even part of our life, but has become an integral part of our lives as kids now, and our community is falling apart, because these young people don't care about their neighbors or how much garbage they throw out. We have to do something, some way. We need to start cleaning up and helping each other. You can't solve problems if you're always blaming the other person. The only solution is our own personal\n\nCANDIDATE 2:\nWe've been told this is illegal, and as a child, I remember when we would climb trees with our grandparents in winter, have hot chocolate and play outside every day and get dirtier than the streets they walked by; they never thought anyone would leave trash here like it's not their problem. By this time next year, the church may have no one left to clean up its 20-year-old parking lot and all of the trash that's piled up along the sides, and we will all be forced to clean up after ourselves. When I was growing up, this wasn't even part of our life, but has become an integral part of our lives as kids now, and our community is falling apart, because these young people don't care about their neighbors or how much garbage they throw out. We have to do something, some way; we need to start cleaning up and helping each other. You can't solve problems if you're always blaming the other person. The only solution is our own personal\n\nCANDIDATE 3:\nWe've been told this is illegal, and as a child, I remember when we would climb trees with our grandparents in winter, have hot chocolate and play outside every day and get dirtier than the streets they walked by; they never thought anyone would leave trash here like it's not their problem. By this time next year, the church may have no one left to clean up its 20-year-old parking lot and all of the trash that's piled up along the sides, and we will all be forced to clean up after ourselves. When I was growing up, this wasn't even part of our life, but has become an integral part of our lives as kids now, and our community is falling apart, because these young people don't care about their neighbors or how much garbage they throw out. We have to do something, some way; we need to start cleaning up and helping each other. You can't solve problems if you're always blaming the other person. The only solution is our own personal"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:28:09.559185+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2848541f-8621-47ca-81c7-c1fb3907a862",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1105,
+      "completion_tokens": 260,
+      "total_tokens": 1365,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1105
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. Changes are limited to punctuation and minor conjunction insertion, with no semantic alteration.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate is semantically identical to the source. Minor punctuation changes do not affect meaning, and all key details remain intact.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves the full meaning of the source. Punctuation and conjunction adjustments do not change any entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate matches the source semantically. Minor punctuation and conjunction changes do not alter any substantive content.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.750462999999968
+}

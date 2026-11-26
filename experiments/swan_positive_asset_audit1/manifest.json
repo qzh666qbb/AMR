@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "experiment": "swan_positive_asset_audit1",
+  "created_at": "2026-09-16",
+  "status": "frozen_offline_audit",
+  "protocol_sha256": "d85c5de2f44306abf780ab44869c8f19300439c8ecd2d728e70100680c1223a1",
+  "scope": {
+    "question": "Does any checked public or local asset meet the joint gate for a traceable, independent, normal-form, blind-quality-qualified SWAN positive?",
+    "absence_claim": "No qualifying asset was found in the explicitly checked public locations and local candidate families.",
+    "not_claimed": "Universal nonexistence of public or private SWAN watermarked text."
+  },
+  "joint_gate": {
+    "traceable_swan_injection": "Complete SWAN generation trace or official pre-generated SWAN release; detector hits and failed-injection fallbacks are insufficient.",
+    "independent_document": "Standalone independently allocated document; nested prefixes and cross-document concatenations are excluded.",
+    "normal_form": "100 to 220 whitespace words and at least 8 frozen-segmenter sentence units.",
+    "blind_quality": "Two detector-blind human ratings at least 4/5 for fluency, coherence, nonredundancy, and prompt consistency, with no severe error.",
+    "detector_policy": "Original detection is an outcome and is never an inclusion gate."
+  },
+  "official_snapshot": {
+    "query_date": "2026-09-16",
+    "repository": "https://github.com/amazon-science/SWAN",
+    "main_commit": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+    "recursive_tree_truncated": false,
+    "tracked_file_count": 36,
+    "release_count": 0,
+    "tag_count": 0,
+    "repository_has_downloads": false,
+    "reachable_commit_count": 5,
+    "reachable_commits": [
+      "4938e59a801d3e349dbb189de2527e24523e8e43",
+      "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+      "cce0ead8753b84904879055d2964bb1a17c8429c",
+      "accaaa982af14679883caa0febc0e1e00a80545a",
+      "9706efd696ddbb07783cac9087b6e62e5d97ac58"
+    ],
+    "tracked_paths": [
+      "LICENSE",
+      "README.md",
+      "amr_bank/__init__.py",
+      "amr_bank/analyze_amr_distribution.py",
+      "amr_bank/artifacts/human_parsed_amrs_250.json",
+      "amr_bank/artifacts/normalized_amr_examples.json",
+      "amr_bank/artifacts/normalized_template_amr_distribution.json",
+      "amr_bank/artifacts/normalized_template_groups.json",
+      "amr_bank/banks/amr_bank_100.json",
+      "amr_bank/banks/amr_bank_50.json",
+      "amr_bank/banks/amr_bank_500.json",
+      "amr_bank/banks/amr_bank_800.json",
+      "amr_bank/build_curated_amr_bank.py",
+      "amr_bank/create_examples.py",
+      "amr_bank/display_top_templates.py",
+      "detection/__init__.py",
+      "detection/detect_end_to_end.py",
+      "detection/detect_from_parsed_amrs.py",
+      "detection/detection_utils.py",
+      "detection/evaluate_z_scores.py",
+      "detection/parse_human_text.py",
+      "detection/parse_machine_text.py",
+      "evaluation/__init__.py",
+      "evaluation/paraphrase_gen.py",
+      "evaluation/sampling_efficiency.py",
+      "evaluation/text_quality_eval.py",
+      "injection/__init__.py",
+      "injection/injection_amr_utils.py",
+      "injection/watermark_generation.py",
+      "requirements.txt",
+      "utils/__init__.py",
+      "utils/amr_utils.py",
+      "utils/bedrock_utils.py",
+      "utils/load_c4_realnews_data.py",
+      "utils/s2match_patch.py",
+      "utils/text_utils.py"
+    ],
+    "data_bearing_paths": [
+      "amr_bank/artifacts/human_parsed_amrs_250.json",
+      "amr_bank/artifacts/normalized_amr_examples.json",
+      "amr_bank/artifacts/normalized_template_amr_distribution.json",
+      "amr_bank/artifacts/normalized_template_groups.json",
+      "amr_bank/banks/amr_bank_100.json",
+      "amr_bank/banks/amr_bank_50.json",
+      "amr_bank/banks/amr_bank_500.json",
+      "amr_bank/banks/amr_bank_800.json"
+    ],
+    "api_urls": {
+      "repository_metadata": "https://api.github.com/repos/amazon-science/SWAN",
+      "recursive_tree": "https://api.github.com/repos/amazon-science/SWAN/git/trees/2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a?recursive=1",
+      "releases": "https://api.github.com/repos/amazon-science/SWAN/releases?per_page=100",
+      "tags": "https://api.github.com/repos/amazon-science/SWAN/tags?per_page=100"
+    },
+    "human_urls": {
+      "repository": "https://github.com/amazon-science/SWAN",
+      "releases": "https://github.com/amazon-science/SWAN/releases",
+      "paper_abstract": "https://arxiv.org/abs/2605.04305v1",
+      "paper_html": "https://arxiv.org/html/2605.04305v1"
+    },
+    "targeted_searches": [
+      "site:huggingface.co amazon-science SWAN semantic watermark",
+      "site:zenodo.org SWAN semantic watermark",
+      "\"amazon-science/SWAN\" watermarked dataset"
+    ],
+    "readme_observation": "README downloads C4 REALNEWS prompts and human references, then instructs users to generate output/watermarked locally.",
+    "paper_observation": "The paper points to the official code repository and does not provide a separate pre-generated watermarked-text asset in the checked links.",
+    "result": "no_pre_generated_watermarked_text_found_in_checked_public_locations"
+  },
+  "local_evidence": {
+    "experiments/confirmation_three_arm30/final_analysis.json": "bda4333775b71c67a9f3369d24c836a800fd33b901f040b1c2fbc4d7ec13a2c3",
+    "experiments/swan_sentence_growth1/summary.json": "15d154d3a421792bd705bf0f96bb4a431b9cabb62e4947809b558ecbf799d1ca",
+    "experiments/swan_generator_comparison1/summary.json": "47aa7b45ce2e89276ebfd029d9326389ec1a0adc26a135c5a163840f9445ff8b",
+    "experiments/grounded_injection5/summary.json": "c35d2e3b6b7b399fe2fde03d82e632b9ef0d435597cac293f2f9cce5ec374980",
+    "experiments/swan_quality_first_windows4/summary.json": "6152abf3548e95d89dd6442eeea4cc376ff250419caf833efe07121d48572094",
+    "experiments/swan_quality_first_windows4/manifest.json": "f2d1ea804d595d4db9e1208638864d9acc2e8c7016ccbb8e318c5b353848aaf8",
+    "experiments/swan_oracle_composition1/summary.json": "af7ad93a20f2c1c3db094168c00ab866e2f08f5bab49e84734c364bcdc0b414e",
+    "experiments/swan_oracle_composition1/manifest.json": "063474923c4d274ecee6b4bf03aee16dd50cd4e3d9ac24b3fc4673ddad15948b",
+    "experiments/swan_final_confirmation1/PAUSED.md": "932272bba614c9a2fc026a2b6a2d567e5e4d0792313d80a99948d5dd1018929b",
+    "experiments/swan_final_confirmation1/manifest.json": "997435d05450d1efe23418359752268895cd8c7932fd5d43141d692766b10f02",
+    "experiments/swan_final_confirmation1/source_manifest.json": "584cb3da23f5059b4db2d51c3c606d2334e6774a626cee6c184d05523565be77",
+    "experiments/swan_final_confirmation1/allocation_journal.json": "60fee86266db045771283a49f8867554d320c003c48f715960158d99ad6d6e7d",
+    "experiments/swan_known_positive1/summary.json": "70ecd42f61b7febb052bbdb0b55f483a68a4e65159a198d0512f63ff6c05cce6"
+  },
+  "final_baseline_collection": {
+    "directory": "experiments/swan_final_confirmation1/baselines",
+    "file_count": 66,
+    "shasum_listing_sha256": "70d7cd2bb7bc63107195ace0c87649520ef7be2c7803ec4c526497481a860614"
+  },
+  "expected_inventory": {
+    "official_public_release": {
+      "candidate_units": 0,
+      "independent_documents": 0,
+      "normal_form_documents": 0,
+      "blind_quality_pass_documents": 0,
+      "joint_qualified_documents": 0
+    },
+    "confirmation_three_arm30": {
+      "candidate_units": 30,
+      "independent_documents": 30,
+      "normal_form_documents": 0,
+      "blind_quality_pass_documents": null,
+      "joint_qualified_documents": 0,
+      "all_five_slots_accepted": 21,
+      "original_detected": 29,
+      "word_min": 17,
+      "word_max": 46,
+      "word_mean": 30.9
+    },
+    "swan_sentence_growth1": {
+      "candidate_units": 3,
+      "independent_documents": 1,
+      "normal_form_documents": 1,
+      "saved_automated_quality_pass_documents": 0,
+      "blind_quality_pass_documents": null,
+      "joint_qualified_documents": 0,
+      "nested_prefixes": true
+    },
+    "swan_generator_comparison1": {
+      "candidate_units": 3,
+      "independent_documents": 1,
+      "normal_form_watermarked_documents": 0,
+      "saved_automated_quality_pass_documents": 0,
+      "blind_quality_pass_documents": null,
+      "joint_qualified_documents": 0
+    },
+    "grounded_injection5": {
+      "candidate_units": 5,
+      "independent_documents": 5,
+      "length_only_documents": 4,
+      "normal_form_documents": 1,
+      "saved_automated_quality_pass_documents": 0,
+      "blind_quality_pass_documents": null,
+      "fully_injected_documents": 0,
+      "original_detected": 0,
+      "joint_qualified_documents": 0
+    },
+    "swan_quality_first_windows4": {
+      "candidate_units": 30,
+      "independent_documents": 30,
+      "normal_form_documents": 30,
+      "saved_automated_quality_pass_documents": 14,
+      "blind_quality_pass_documents": null,
+      "traceable_injected_documents": 0,
+      "joint_qualified_documents": 0
+    },
+    "swan_oracle_composition1": {
+      "candidate_units": 6,
+      "independent_documents": 0,
+      "normal_form_documents": 6,
+      "saved_quality_pass_documents": 0,
+      "blind_quality_pass_documents": null,
+      "accepted_slots": 137,
+      "total_slots": 150,
+      "original_detected": 6,
+      "joint_qualified_documents": 0
+    },
+    "swan_final_confirmation1": {
+      "allocated_documents": 250,
+      "candidate_units": 66,
+      "independent_documents": 66,
+      "normal_form_documents": 56,
+      "blind_quality_pass_documents": null,
+      "minimum_injection_evidence_documents": 0,
+      "accepted_slots": 27,
+      "slot_checkpoints": 558,
+      "joint_qualified_documents": 0
+    },
+    "swan_known_positive1": {
+      "candidate_units": 3,
+      "independent_documents": 0,
+      "normal_form_documents": 0,
+      "blind_quality_pass_documents": null,
+      "joint_qualified_documents": 0
+    }
+  },
+  "new_collection": {
+    "status": "frozen_not_authorized",
+    "execution_authorized": false,
+    "reason": "The fixed upstream backend is a paid remote model and no paid API call is authorized in this run.",
+    "not_continuation_of": "swan_final_confirmation1",
+    "dataset": {
+      "name": "allenai/c4",
+      "configuration": "realnewslike",
+      "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "start_train_shard": 8,
+      "selection": "first 35 nonempty, prompt-nonempty, prior-identity-unique records in increasing shard and row order"
+    },
+    "allocation": {
+      "pilot": 5,
+      "main": 30,
+      "freeze_all_before_generation": true,
+      "replacement_allowed": false,
+      "pilot_in_main": false
+    },
+    "generation": {
+      "swan_commit": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+      "backend": "aws_bedrock",
+      "requested_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "paper_equivalent_model": false,
+      "prompt_words": 32,
+      "sentence_slots": 16,
+      "max_new_tokens": 50,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "max_templates_per_slot": 10,
+      "max_retries_per_template": 5,
+      "max_trials_per_slot": 50,
+      "acceptance_s2match": 0.75,
+      "bank_size": 50,
+      "maximum_generation_requests": 28000,
+      "model_probe_requests": 1
+    },
+    "qualification": {
+      "complete_single_sentence_slots": 16,
+      "accepted_slots": 16,
+      "word_min": 100,
+      "word_max": 220,
+      "segmenter_units": 16,
+      "blind_human_raters": 2,
+      "minimum_dimension_score": 4,
+      "dimensions": [
+        "fluency",
+        "coherence",
+        "nonredundancy",
+        "prompt_consistency"
+      ],
+      "severe_error_allowed": false,
+      "original_detector_is_inclusion_gate": false
+    },
+    "pilot_continue_rule": "At least one of five pilot allocations passes every pre-detection baseline gate.",
+    "pilot_parameter_tuning_allowed": false,
+    "attack_authorized": false,
+    "pre_execution_requirements": [
+      "explicit user authorization for paid API budget",
+      "fresh prior-identity snapshot including the terminated run",
+      "35 frozen source identities",
+      "returned model identity probe",
+      "runtime and dependency hash manifest"
+    ]
+  },
+  "resource_policy": {
+    "network_calls_for_offline_audit": 0,
+    "generation_calls_for_offline_audit": 0,
+    "parser_calls_for_offline_audit": 0,
+    "s2match_calls_for_offline_audit": 0,
+    "detector_calls_for_offline_audit": 0,
+    "attack_calls_for_offline_audit": 0
+  }
+}

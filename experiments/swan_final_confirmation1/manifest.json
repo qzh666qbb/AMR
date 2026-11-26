@@ -1,0 +1,133 @@
+{
+  "created_at": "2026-09-15T18:16:55.380787+00:00",
+  "status": "preregistered_before_source_acquisition",
+  "protocol": {
+    "workflow": "swan_final_segmentation_audit",
+    "paper_track": "swan_specific_segmentation_audit",
+    "sample_size_minimum": 104,
+    "source_allocation": 250,
+    "human_calibration": 250,
+    "human_test": 250,
+    "dataset": {
+      "name": "allenai/c4",
+      "configuration": "realnewslike",
+      "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "watermarked_source_start_shard": 6
+    },
+    "baseline": {
+      "sentence_slots": 8,
+      "word_range": [
+        100,
+        220
+      ],
+      "minimum_detector_units": 8,
+      "minimum_accepted_target_slots": 5,
+      "target_s2match_threshold": 0.75,
+      "maximum_templates_per_slot": 2,
+      "maximum_attempts_per_template": 5,
+      "maximum_attempts_per_slot": 10
+    },
+    "detector": {
+      "bank_size": 50,
+      "green_s2match_threshold": 0.65,
+      "null_probability": 0.25,
+      "official_z_threshold": 2.33,
+      "calibration_false_positives_maximum": 2,
+      "calibration_denominator": 250,
+      "minimum_original_tpr": 0.8
+    },
+    "conditions": {
+      "C0": "original",
+      "C1": "swordstamp_merge_adjacent_ratio_1.0",
+      "C2": "swordstamp_boundary_exchange_ratio_1.0",
+      "C3": "swordstamp_uniform_rechunk_16_words",
+      "C4a": "strict_semicolon_merge_0.25",
+      "C4b": "strict_semicolon_merge_0.50",
+      "C4c": "strict_semicolon_merge_0.75",
+      "C4d": "strict_semicolon_merge_1.00",
+      "C5": "C4d_with_original_detector_spans"
+    },
+    "s2match_repeats": 5,
+    "remote_generation_request_cap": 20417,
+    "cross_watermark_extension": false,
+    "dipper_baseline": false,
+    "defense_experiment": false
+  },
+  "power": {
+    "test": "one_sided_unconditional_exact_mcnemar",
+    "sample_size": 104,
+    "alpha": 0.025,
+    "favorable_discordance_probability": 0.25,
+    "reverse_discordance_probability": 0.05,
+    "net_difference": 0.2,
+    "power": 0.9678883268813759,
+    "binomial_precision": {
+      "trials": 104,
+      "successes_at_maximum": 52,
+      "lower": 0.4003389254006171,
+      "upper": 0.599661074599383,
+      "maximum_width": 0.1993221491987659
+    }
+  },
+  "external_versions": {
+    "swan_upstream_commit": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+    "swordstamp_commit": "b7925dc76d56403ee94f80c9b7737c6d10306088",
+    "swordstamp_local_head": "b7925dc76d56403ee94f80c9b7737c6d10306088",
+    "workspace_head": "6f2a7df11aaed0d86a0aeb7abb724d6f8c154b96"
+  },
+  "protocol_sha256": "2e8fee7060a51c788e62b1dafe6e454c08b1a5864a646edf242de75a7e4c8203",
+  "claims_sha256": "15a0485f50ab8301cd861c062d909b0050f2c7b8f04d10f2a4f5aa2eae0e63f0",
+  "claims_digest": "b8f6d88075fa7ea49c65c960e61506f3d7700a636756a90811150f593bd7e0bb",
+  "dependencies": {
+    ".nltk_data/tokenizers/punkt_tab/english/abbrev_types.txt": "92a3e070f43d9b4c5534758ca40ad7343b04e7e29bfe0c2eb658a39445a4f779",
+    ".nltk_data/tokenizers/punkt_tab/english/collocations.tab": "8e2da1225e4dd2cc9dba261ee231ccb134859e21b46006e7f472c5ee269af0cf",
+    ".nltk_data/tokenizers/punkt_tab/english/ortho_context.tab": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c",
+    ".nltk_data/tokenizers/punkt_tab/english/sent_starters.txt": "f3f8535483e1dba487241b764945168123bca3209a9645e59acd1225dc76edac",
+    "experiments/literature_novelty_audit1/report.md": "35bf187df6429211ba328a284ae1b6a5bf245c5792e9b2709e97ca45fe0ed779",
+    "experiments/swan_final_confirmation1/claims.json": "15a0485f50ab8301cd861c062d909b0050f2c7b8f04d10f2a4f5aa2eae0e63f0",
+    "experiments/swan_final_confirmation1/protocol.md": "2e8fee7060a51c788e62b1dafe6e454c08b1a5864a646edf242de75a7e4c8203",
+    "experiments/swan_sentence_growth1/injection_provenance.json": "2eae37b4805612e40309a243560be9781a7a9d519433cfa780e7947b111708da",
+    "models/bart-large-tokenizer/config.json": "1ef73a85a141b1c46315c3c0f72c4dc678842c5d198f939510e6543ac847b17b",
+    "models/bart-large-tokenizer/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "models/bart-large-tokenizer/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "models/bart-large-tokenizer/tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+    "models/bart-large-tokenizer/vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+    "models/model_parse_xfm_bart_large-v0_1_0/amrlib_meta.json": "b00300d24324b34e12c07b5b2cf6c74799334d59a6feecb4e5c0d38dfb0a914b",
+    "models/model_parse_xfm_bart_large-v0_1_0/config.json": "9fb73729a55302b4ca6e03c1ef2a93610c397f6d87f3ecb919881be700264508",
+    "models/model_parse_xfm_bart_large-v0_1_0/model_parse_xfm_bart_large.json": "697dbf01fe82e2498443a49eb3c9956ffaaff317d8ce6c07098e66658d739334",
+    "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b",
+    "scripts/prepare_swan_final_confirmation.py": "a8374fe7253794abb4457f68ee4f395e94b6ad5c379ae8f7dbe78c1e845fbb47",
+    "scripts/swan_final_structural.py": "79bf21021450ca9d320ed86048bcc62b86744b3b7c35b837fa5bb32c641a308e",
+    "scripts/test_swan_final_confirmation.py": "c8208cca57b5bcbddb07281856a0cee29422c1b2c663c18b9ed654a41d7eb43b",
+    "third_party/SWAN/amr-metric-suite/py3-Smatch-and-S2match/smatch/s2match.py": "6537611b61dd3d58eddfa4c471afa03b1473987fc10362288615433dd7e941b2",
+    "third_party/SWAN/amr_bank/artifacts/normalized_amr_examples.json": "b741531e08b464d667fb70bfb3a564539e4fa82bb246c4fbb459108b47262de2",
+    "third_party/SWAN/amr_bank/banks/amr_bank_50.json": "f0a88c1af73d12078586d10ef68804c12ed5b79cabc07c9f6c2a34bb084ef5a4",
+    "third_party/SWAN/injection/injection_amr_utils.py": "ed941de9606e27e36bcedcf3d701e477015205d38c795ee95b8eb8906ca10060",
+    "third_party/SWAN/utils/amr_utils.py": "9213da1f8976b51719c5cb95ecf39b69f0de0a4b87a00d36da3b57a2cd60ef11",
+    "third_party/SWAN/utils/text_utils.py": "6aa4f88e4a1b02505e549dbf969d87c0f26e2fce2bd545e3a8cc2dc326ff4a54",
+    "third_party/SwordStamp/LICENSE": "d634fb473ed5fbe05fabe5e7483ee9c582e32ab4b3fed4f5e14d2678e100bf93",
+    "third_party/SwordStamp/attacks/simple/structural.py": "3fb55b95fc5e5d8f208cb34556b9b40533a6648a9871f83a3100084964f63798",
+    "vectors/glove.6B.100d.txt": "95dde4dfd627ab26608d33e76d1195ec059734bd29089ea52cadb08d07c64544",
+    "任务规划.md": "c1d741eb5e61962300bc29d0aa943870b3843eaa8400a294d4a0361e9a82253e"
+  },
+  "packages": {
+    "torch": "2.4.1",
+    "transformers": "4.45.2",
+    "amrlib": "0.8.0",
+    "penman": "1.3.1",
+    "spacy": "3.8.2",
+    "nltk": "3.9.1",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "requests": "2.32.5"
+  },
+  "prohibitions": [
+    "source_acquisition_before_manifest",
+    "attack_score_visible_to_quality_raters",
+    "post_hoc_sample_replacement",
+    "post_hoc_threshold_or_quality_gate_change",
+    "adaptive_attack_rescue",
+    "cross_watermark_extension",
+    "defense_branch"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-14T03:43:56.933873Z",
+  "scope": "execution_readiness_not_experiment_result",
+  "status": "engineering_stop_before_P1_decision",
+  "stage": "calibration_stopped",
+  "local_readiness": {
+    "p0_decision": "Go",
+    "p0_precheck_sha256": "1b9014bcfabd2dd30b4909a3d8b7c67671a4d04b6fac93ce6c3492f7ad3d4ac3",
+    "v2_code_sha256": "78add0bc0d7282e43681ae557ec51620c440304810832bd3819094a91f748c12",
+    "p1_runner_sha256": "2b3e9ce46df0f9b1680ec0f22def76a5fb647d85b698778e5b41f8ca253b9fc7",
+    "p1_input_manifest_sha256": "5c7a170e05260d77b0efc78707c982e9691d6bc947fb76ed2e461a93e82a421a",
+    "calibration_rows": 1000,
+    "calibration_sha256": "754aae94f4210a681f3caa62449248a497595fc62af3ad024674367c1ed0e2ae",
+    "development_rows": 210,
+    "development_sha256": "50177525d7d4f823536db69248c0caa3fbe4bbf38a6d1b7e8cb0c685bfdc72fb",
+    "local_swan_tests": {
+      "passed": 39,
+      "failed": 0
+    },
+    "prepare_replay_identical": true
+  },
+  "connectivity_probe": {
+    "ssh": "connected_via_corrected_endpoint",
+    "remote_workspace_observed": true,
+    "python": "3.10.12",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "disk_free_gib_observed": 21
+  },
+  "execution": {
+    "auto_resume_watcher_active": false,
+    "auto_resume_script_sha256": "65dc851c8da627254956ff5727ef02b659ec581bb559e71174cb265c20ddf3af",
+    "auto_resume_retry_interval_seconds": 300,
+    "auto_resume_max_attempts": 864,
+    "auto_resume_status_path": "experiments/swan_elastic_v2_development1/WAIT_REMOTE_STATUS.json",
+    "auto_resume_pid_path": "experiments/swan_elastic_v2_development1/WAIT_REMOTE.pid",
+    "auto_resume_log_path": "experiments/swan_elastic_v2_development1/WAIT_REMOTE.log",
+    "remote_sync_completed": true,
+    "remote_tests_completed": true,
+    "remote_tests_passed": 39,
+    "remote_tests_skipped": 1,
+    "remote_sha_verification_completed": true,
+    "supervisor_registered": true,
+    "p1_started": true,
+    "heartbeat_stage": "calibration",
+    "heartbeat_completed": 144,
+    "heartbeat_total": 1000,
+    "development_completed": 0,
+    "development_total": 210,
+    "model_execution_active": false,
+    "new_model_calls": null,
+    "local_result_artifact_present": false,
+    "local_heartbeat_present": false
+  },
+  "blocker": "PENMAN_structural_validity_failure",
+  "resume_instructions": "START.md",
+  "note": "The frozen fail-closed gate stopped execution. This partial is not a P1 Go/No-Go result and must not be resumed with changed code."
+}

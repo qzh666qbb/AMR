@@ -1,0 +1,132 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 2,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "282af780925f73f7e72182860abfa20512da7b8bcc14bf0d592cac0b0ab93bae",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    26,
+    25,
+    34,
+    29,
+    38,
+    14,
+    30,
+    48,
+    4,
+    9
+  ],
+  "attempt": 7,
+  "call_id": "anchor1-pilot-0000-slot-02-attempt-07",
+  "template_index": 34,
+  "template_sha256": "ac4e5456c2179cc5c261efa79c23250b463aabcdb3f8bd1a87732a65ae99e29c",
+  "user_prompt_sha256": "f428edf64a13735756f6fec1ce11813e10849626d8e95f4fea4a55e2f52df7fc",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agency PR departments produce news releases, hold press conferences, and promote agency activities.",
+  "candidate_sha256": "346091d1d69879522c3e53d4f57c77cde09eb4c7ab7b8f53b0d5e19b2ab34298",
+  "call_sha256": "787f9a8db01854de027a661438fdd6992b79caa41c98873d2dc1779bf0b46a1b",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 17,
+    "total_tokens": 844,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 187
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "2398bb6a-ef23-4f78-b246-5fdbb8191916",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "activity",
+      "agency",
+      "conference",
+      "department",
+      "government",
+      "hold",
+      "news",
+      "pr",
+      "press",
+      "produce",
+      "promote",
+      "release"
+    ],
+    "prior_token_jaccard": [
+      0.06666666666666667,
+      0.037037037037037035
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "area",
+        "business",
+        "conference",
+        "department",
+        "encourage",
+        "government",
+        "hold",
+        "news",
+        "pr",
+        "press",
+        "produce",
+        "promote",
+        "release",
+        "tourism"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "conference",
+        "department",
+        "government",
+        "hold",
+        "news",
+        "pr",
+        "press",
+        "produce",
+        "promote",
+        "release"
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (p / produce-01\n            :ARG0 (d / department\n                  :topic (r / relation-03\n                        :ARG2 (p2 / public))\n                  :part-of (a2 / agency\n                        :mod (g / government-organization\n                              :ARG0-of (g2 / govern-01))))\n            :ARG1 (r2 / release-01\n                  :ARG1 (n / news)))\n      :op2 (h / hold-04\n            :ARG0 d\n            :ARG1 (c / conference\n                  :mod (p3 / press)))\n      :op3 (p4 / promote-02\n            :ARG0 d\n            :ARG1 (a3 / activity-06\n                  :ARG0 a2)))",
+  "raw_amr_sha256": "8c23dd693e5e351b7da848b063b7a43591ff92064013eec343512c6119aa64af",
+  "normalized_amr": "(x0 / and\n    :op1 (x1 / produce-01\n             :ARG0 (x4 / department\n                       :topic (x8 / relation-03\n                                  :ARG2 (x12 / public))\n                       :part-of (x11 / agency\n                                     :mod (x13 / government-organization\n                                               :ARG0-of (g2 / govern-01))))\n             :ARG1 (x5 / release-01\n                       :ARG1 (x9 / news)))\n    :op2 (x2 / hold-04\n             :ARG0 x4\n             :ARG1 (x6 / conference\n                       :mod (x10 / press)))\n    :op3 (x3 / promote-02\n             :ARG0 x4\n             :ARG1 (x7 / activity-06\n                       :ARG0 x11)))",
+  "normalized_amr_sha256": "8c64735fe9026092fbb3fe8a012e2ccc2b35f56a39190c55666a9b90db91d897",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :topic (x8 / N\n                                  :ARG2 (x12 / N))\n                       :part-of (x11 / N\n                                     :mod (x13 / N\n                                               :ARG0-of (g2 / V))))\n             :ARG1 (x5 / V\n                       :ARG1 (x9 / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N\n                       :mod (x10 / N)))\n    :op3 (x3 / V\n             :ARG0 x4\n             :ARG1 (x7 / N\n                       :ARG0 x11)))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :topic (x8 / N\n                                  :ARG2 (x12 / N))\n                       :part-of (x11 / N\n                                     :mod (x13 / N\n                                               :ARG0-of (g2 / V))))\n             :ARG1 (x5 / V\n                       :ARG1 (x9 / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N\n                       :mod (x10 / N)))\n    :op3 (x3 / V\n             :ARG0 x4\n             :ARG1 (x7 / N\n                       :ARG0 x11)))",
+  "candidate_template_amr_sha256": "fc3200b85d5b8336a7ce192f3de1828b2e95bfd2364fb34b8414e1120a741490",
+  "score_seed": 1899129131,
+  "threshold": 0.75,
+  "score": 0.16032627118501064,
+  "accepted": false
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "experiment": "swan_source_anchored1",
+  "phase": "pilot",
+  "status": "closure_verified_with_unresolved_parser_warning_stop",
+  "decision": "branch_C_stop_source_anchored_route",
+  "pilot_passed": false,
+  "failure_reason": "structural_eligibility_5_of_8",
+  "checks": {
+    "manifest_sha256_verified": true,
+    "journal_chain_and_accounting_verified": true,
+    "all_eight_allocations_terminal": true,
+    "attempt_response_slot_document_chains_verified": true,
+    "structural_attrition_is_5_of_8": true,
+    "all_completed_slots_are_fallbacks": true,
+    "pilot_gate_failed_before_quality": true,
+    "quality_is_unperformed_not_failed": true,
+    "main_and_downstream_artifacts_absent": true,
+    "parser_warning_limitation_disclosed": true,
+    "parser_warning_stop_resolved": false
+  },
+  "blocking_findings": [
+    {
+      "code": "parser_warning_stop_unresolved",
+      "source": "operator_observed_stderr_not_machine_recoverable",
+      "concepts": [
+        "cause-01",
+        "more",
+        "ordinal-entity",
+        "name",
+        "temporal-quantity"
+      ],
+      "effect": "main_remains_prohibited"
+    }
+  ],
+  "gate": {
+    "counts": {
+      "allocated": 8,
+      "structure_pass": 5,
+      "baseline_quality_pass": null,
+      "C2_constructed": null,
+      "C2_quality_pass": null,
+      "common_quality_pairs": null
+    },
+    "gates": {
+      "structural_upper_bound": false
+    },
+    "passed": false,
+    "reason": "Too few structurally eligible documents",
+    "branch": "C",
+    "unperformed_quality_is_pending_not_failed": true
+  },
+  "accounting": {
+    "calls": 1891,
+    "actual_peak_nanodollars": 491967300,
+    "exposure_nanodollars": 491967300,
+    "uncertain_or_invalid_calls": 0,
+    "new_calls": 0
+  },
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "attrition_sha256": "f8030c985ae925fb2b196e4a47d4f2e1809d1c65e43171b24ad1856763eed3b6",
+  "artifact_hashes_sha256": "e281142b4723f3eed974212cc576201fef6d08bc0b8507b3e30628a7a029a8e5",
+  "new_api_calls": 0,
+  "new_neural_parser_calls": 0,
+  "new_s2match_calls": 0,
+  "new_detector_calls": 0,
+  "confirmatory_attack_tests_performed": false
+}

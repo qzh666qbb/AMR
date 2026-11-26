@@ -1,0 +1,107 @@
+{
+  "status": "frozen_after_narrative_scan_before_api_or_amr",
+  "created_at": "2026-09-15T11:16:57.214558+00:00",
+  "dataset": {
+    "name": "allenai/c4",
+    "first_eligible_row": 4300,
+    "maximum_row": 54300,
+    "scanned_through_row": 13862,
+    "selection": "first five frozen narrative mixed windows",
+    "source_acquisition_sha256": "e4d30191198802575698126f88ac448ca5cd2c3a8defe069c9b7cac98d8dd10d",
+    "dataset_stream_http_requests": 2
+  },
+  "screening": {
+    "eligible_rows_scanned": 9563,
+    "duplicate_rows": 0,
+    "base_window_rows": 18,
+    "selected_documents": 0
+  },
+  "sources": [],
+  "protocol": {
+    "workflow": "swan_natural_narrative_window_preflight",
+    "target_documents": 5,
+    "window_sentences": 12,
+    "window_total_word_range": [
+      100,
+      220
+    ],
+    "short_slot_word_range": [
+      7,
+      10
+    ],
+    "minimum_short_slots": 8,
+    "narrative_filters": {
+      "maximum_source_lines": 8,
+      "minimum_multi_sentence_lines": 3,
+      "minimum_verbal_roots": 10,
+      "minimum_unique_prefix2": 8,
+      "maximum_prefix3_frequency": 2,
+      "maximum_pair_jaccard": 0.65,
+      "minimum_adjacent_overlap": 4
+    },
+    "quality": "deterministic narrative window pass and all style dimensions >=4",
+    "graph_scale": {
+      "minimum_compatible_slots": 7,
+      "minimum_compatible_fraction": 0.75,
+      "median_triples_range": [
+        8,
+        16
+      ],
+      "bank_sha256": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777",
+      "s2match_optimization": false
+    },
+    "continuation_gate": {
+      "minimum_joint_documents": 3,
+      "denominator": 5
+    },
+    "api_cap": 6,
+    "new_generation_calls": 0,
+    "no_watermark_injection_detection_or_attack": true
+  },
+  "dependencies": {
+    ".nltk_data/tokenizers/punkt_tab/english/abbrev_types.txt": "92a3e070f43d9b4c5534758ca40ad7343b04e7e29bfe0c2eb658a39445a4f779",
+    ".nltk_data/tokenizers/punkt_tab/english/collocations.tab": "8e2da1225e4dd2cc9dba261ee231ccb134859e21b46006e7f472c5ee269af0cf",
+    ".nltk_data/tokenizers/punkt_tab/english/ortho_context.tab": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c",
+    ".nltk_data/tokenizers/punkt_tab/english/sent_starters.txt": "f3f8535483e1dba487241b764945168123bca3209a9645e59acd1225dc76edac",
+    "experiments/swan_natural_mixed_windows1/audit.json": "e058dc072baaa8d1abfe65d41a5218a98a825bba69b8f4ddbae74b052935d3da",
+    "experiments/swan_natural_mixed_windows1/manifest.json": "b87592a8b07cd9fd62a1abd2e5af8a07743a5511dcbd999086202b64306b22c7",
+    "experiments/swan_natural_mixed_windows1/protocol.md": "a8a9cf9cc3693c7d9982a527eb220799a89956ae8c9feb2e3a4330a052b868ff",
+    "experiments/swan_natural_mixed_windows1/recovery_verification.json": "2d7e3c1a772260d3d5ff519a77ad2a60919fd9618fe6f9cdd2b99f9994b7cd73",
+    "experiments/swan_natural_mixed_windows1/summary.json": "93f2a4e0e63ec1ed51548d406d32d1f85f6dda92521d437742431f17ac706cab",
+    "experiments/swan_natural_narrative_windows2/protocol.md": "b35321c6c32dd101265c9e7c0688f608ed8088a19cf3c36719670b0cd63ed3ab",
+    "models/bart-large-tokenizer/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "models/bart-large-tokenizer/tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+    "models/model_parse_xfm_bart_large-v0_1_0/amrlib_meta.json": "b00300d24324b34e12c07b5b2cf6c74799334d59a6feecb4e5c0d38dfb0a914b",
+    "models/model_parse_xfm_bart_large-v0_1_0/config.json": "9fb73729a55302b4ca6e03c1ef2a93610c397f6d87f3ecb919881be700264508",
+    "models/model_parse_xfm_bart_large-v0_1_0/model_parse_xfm_bart_large.json": "697dbf01fe82e2498443a49eb3c9956ffaaff317d8ce6c07098e66658d739334",
+    "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b",
+    "scripts/audit_swan_natural_mixed_windows.py": "c5f23bc777d66a610481a4a0436cc4b49682b42c43b5579f9d3b875be1b4908d",
+    "scripts/audit_swan_natural_narrative_windows.py": "103c018f254532577a3a79bec5ac32dbc6ecabd6d5520f2a757b7d0d9dc17d4c",
+    "scripts/feedback2_runtime.py": "d084c47ff2f31ae760729b92e076bf1b614e5e86b018c59767ec0e779b989ca9",
+    "scripts/prepare_confirmation_experiment.py": "e4f0d7bdd2528a46e2299f09319aedd1ea67cf6ebf1650a6decf7823c5fe6dad",
+    "scripts/run_confirmation_experiment.py": "5e86478ad02f62d404e17e5b4631f580642bde79391b7028dc41c0b0741d5f33",
+    "scripts/run_segmentation_intervention.py": "fd9256e7cd51a06557760572ceb8ff11496013ddce2510d4521316a523da1ade",
+    "scripts/run_swan_atomic_fact_preflight.py": "8c397a23ce2383ee164507ca05ad6a7c0ec867e3fee8075458b3d1e232a6ef52",
+    "scripts/run_swan_constrained_microfact.py": "b1013a3f82949c68e7174a036ee8be34d4f14891aa6a00a271650efeefad7336",
+    "scripts/run_swan_known_positive_audit.py": "7b636737b311c7729355df774dfc9989698933f1e0c32b0a8a4ed4fa8a79974e",
+    "scripts/run_swan_natural_mixed_windows.py": "98b327d7cfe581d74d5e1d5cfd002bb1146e4ce030b290f8a28a5073428b9dc0",
+    "scripts/run_swan_natural_narrative_windows.py": "280f1f06821db63651b6ee5d55098f5658727ff0b2b021da437abde3473b9768",
+    "scripts/run_swan_sentence_growth.py": "3d7713353a65425fa35266da185ac0eae815d0d2744e22226a1f2b0e96ac0a0c",
+    "scripts/supervise_confirmation_experiment.py": "61ba8105c5e056253e17ccb1a3182a5c98cfcdf092ed0cfd80a0b79c6a30c507",
+    "third_party/SWAN/amr_bank/banks/amr_bank_100.json": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777",
+    "third_party/SWAN/utils/amr_utils.py": "9213da1f8976b51719c5cb95ecf39b69f0de0a4b87a00d36da3b57a2cd60ef11",
+    "third_party/SWAN/utils/s2match_patch.py": "0a58a75ba190516c23146bcd1cbd4bbaeb62c58d080edc2491ee9819e64c6781",
+    "vectors/glove.6B.100d.txt": "95dde4dfd627ab26608d33e76d1195ec059734bd29089ea52cadb08d07c64544"
+  },
+  "packages": {
+    "amrlib": "0.8.0",
+    "nltk": "3.9.1",
+    "numpy": "2.0.2",
+    "penman": "1.3.1",
+    "requests": "2.32.5",
+    "spacy": "3.8.2",
+    "torch": "2.4.1",
+    "transformers": "4.45.2",
+    "en_core_web_sm": "3.8.0"
+  }
+}

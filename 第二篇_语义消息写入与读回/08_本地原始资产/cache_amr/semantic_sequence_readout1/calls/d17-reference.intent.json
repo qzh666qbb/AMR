@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:25.665963+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Did Owen FairbrookR place the dyed wool beneath the green glass?\"}, {\"slot\": 1, \"text\": \"What color does Iris FairbrookR see in the dyed wool through the green glass with Nolan?\"}, {\"slot\": 2, \"text\": \"Under which colored glass does Nolan FairbrookR examine the dyed wool?\"}, {\"slot\": 3, \"text\": \"Please tell Priya FairbrookR what Owen FairbrookR placed beneath the green glass.\"}, {\"slot\": 4, \"text\": \"Which particular dyed wool did Felix FairbrookR Linden place beneath the green glass?\"}, {\"slot\": 5, \"text\": \"Under which particular colored glass did Hazel FairbrookR Linden examine the dyed wool with Owen FairbrookR Linden?\"}, {\"slot\": 6, \"text\": \"Tell Owen exactly what color the dyed wool appears through the green glass.\"}, {\"slot\": 7, \"text\": \"Could you tell Iris which particular dyed wool was laid under that colored glass?\"}]\nPARAPHRASE\nDid Owen FairbrookR place the dyed wool beneath the green glass? Through the green glass with Nolan, what color does Iris FairbrookR see in the dyed wool? Nolan FairbrookR examines the dyed wool under which colored glass? Please tell Priya FairbrookR what Owen FairbrookR placed beneath the green glass. Which particular dyed wool did Felix FairbrookR Linden place beneath the green glass? With Owen FairbrookR Linden, under which particular colored glass did Hazel FairbrookR Linden examine the dyed wool? Tell Owen exactly what color the dyed wool appears through the green glass. Could you tell Iris which particular dyed wool was laid under that colored glass?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "723193fc806f634ee4623006c79accef317a03db7ef1405099304495604c55f0"
+}

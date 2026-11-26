@@ -1,0 +1,119 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 3,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "cd8b6f39c4fb851f54573c71b87ee9a5ec1753c66101846531ec633f7f4db9a9",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    45,
+    29,
+    15,
+    39,
+    33,
+    22,
+    23,
+    17,
+    8,
+    27
+  ],
+  "attempt": 11,
+  "call_id": "anchor1-pilot-0001-slot-03-attempt-11",
+  "template_index": 39,
+  "template_sha256": "9dfaba11c1d14791c21c3f892175015fcc6a0083cda5e91f6d5d2a7f28baa2d3",
+  "user_prompt_sha256": "5e936e7143164e968f467a8945fad5e0541c738dd0cfd284a173826a6444be87",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The U.S. beef industry has rallied numerous scientists to counter claims linking red meat to cancer.",
+  "candidate_sha256": "b7f9868ec298b329a806216504a8f883d5e7d96ed5a6e2ee43bef29036d39e1e",
+  "call_sha256": "1ba7cf80e74334d6231ea49ecb6fff3a80f8915c77ee14a2c531cf83b0533ca3",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 19,
+    "total_tokens": 865,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 206
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6703c390-554e-4d14-9100-72c0c4d0500f",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "beef",
+      "industry",
+      "meat",
+      "rally",
+      "scientist",
+      "u.s."
+    ],
+    "prior_token_jaccard": [
+      0.19230769230769232,
+      0.13333333333333333,
+      0.08
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "cause",
+        "industry",
+        "meat",
+        "month",
+        "prepare",
+        "rally",
+        "retaliation",
+        "scientist",
+        "u.s."
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "cancer",
+        "claim",
+        "counter",
+        "industry",
+        "link",
+        "meat",
+        "rally",
+        "scientist",
+        "u.s."
+      ]
+    }
+  },
+  "raw_amr": "(r / rally-01\n      :ARG0 (ii / industry\n            :mod (b / beef)\n            :mod (c / country\n                  :name (n / name\n                        :op1 \"U.S.\")))\n      :ARG1 (s / scientist\n            :quant (n2 / numerous))\n      :ARG2 (c2 / counter-01\n            :ARG0 ii\n            :ARG1 (c3 / claim-01\n                  :ARG1 (l / link-01\n                        :ARG1 (m / meat\n                              :ARG1-of (r2 / red-02))\n                        :ARG2 (c4 / cancer)))))",
+  "raw_amr_sha256": "effa54a96819470ef39cc253466baf4c664f31947849d70240af6b29d38b6de9",
+  "normalized_amr": "(x0 / rally-01\n    :ARG0 (x1 / industry\n              :mod (x4 / beef)\n              :mod (x5 / country\n                       :name (x8 / name\n                                 :op1 \"U.S.\")))\n    :ARG1 (x2 / scientist\n              :quant (x6 / numerous))\n    :ARG2 (x3 / counter-01\n              :ARG0 x1\n              :ARG1 (x7 / claim-01\n                        :ARG1 (x9 / link-01\n                                  :ARG1 (x10 / meat\n                                             :ARG1-of (r2 / red-02))\n                                  :ARG2 (x11 / cancer)))))",
+  "normalized_amr_sha256": "9500c8785639775e77a54ca5da0a9fc4acf3978e398cd2690f088eecfe9ebb30",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x4 / N)\n              :mod (x5 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :quant (x6 / ADJ))\n    :ARG2 (x3 / V\n              :ARG0 x1\n              :ARG1 (x7 / V\n                        :ARG1 (x9 / V\n                                  :ARG1 (x10 / N\n                                             :ARG1-of (r2 / ADJ))\n                                  :ARG2 (x11 / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x4 / N)\n              :mod (x5 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :quant (x6 / ADJ))\n    :ARG2 (x3 / V\n              :ARG0 x1\n              :ARG1 (x7 / V\n                        :ARG1 (x9 / V\n                                  :ARG1 (x10 / N\n                                             :ARG1-of (r2 / ADJ))\n                                  :ARG2 (x11 / N)))))",
+  "candidate_template_amr_sha256": "f08e7b700acaed3fe874d78829e288edf6212af502f05b8338c03299853c5079",
+  "score_seed": 1283651294,
+  "threshold": 0.75,
+  "score": 0.4112076271169049,
+  "accepted": false
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-synthid-c4-validation-264",
+  "ordinal": 0,
+  "request_sha256": "8f924163aba73dad726faedf9c6bdfb8338925c23f096314765da69677ff479a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nm. on Saturday, Oct. 10, 2007, in the Memorial Hall.\nThe memorial service will be held in honor of his mother and grandmother, who were both killed in a plane crash during World War II.\nIt will also include speeches by members of Fort Bragg's Board of Fire Commissioners, who are honored with a special posthumous award, as well as a presentation to the community of Fort Bragg.\nThe funeral ceremony will conclude at 3 p. m., followed by a reception in the Memorial Hall from 6 to 8 p. m. The event is open to the public.\nMr. Melo was born in 1944 in Middletown, Tennessee and grew up in the area where he served as a member of the Fort Bragg City Council since 1995. He has been a lifelong resident of Fort Bragg and a prominent citizen in the community.\nHe retired from the U.S. Forest Service\n\nCANDIDATE 0:\nm. on Saturday, Oct. 10, 2007, in the Memorial Hall, the memorial service will be held in honor of his mother and grandmother, who were both killed in a plane crash during World War II, and it will also include speeches by members of Fort Bragg's Board of Fire Commissioners, who are honored with a special posthumous award, as well as a presentation to the community of Fort Bragg. The funeral ceremony will conclude at 3 p. m., followed by a reception in the Memorial Hall from 6 to 8 p. m., and the event is open to the public. Mr. Melo was born in 1944 in Middletown, Tennessee and grew up in the area where he served as a member of the Fort Bragg City Council since 1995; he has been a lifelong resident of Fort Bragg and a prominent citizen in the community. He retired from the U.S. Forest Service\n\nCANDIDATE 1:\nm. on Saturday, Oct. 10, 2007, in the Memorial Hall, the memorial service will be held in honor of his mother and grandmother, who were both killed in a plane crash during World War II, and it will also include speeches by members of Fort Bragg's Board of Fire Commissioners, who are honored with a special posthumous award, as well as a presentation to the community of Fort Bragg. The funeral ceremony will conclude at 3 p. m., followed by a reception in the Memorial Hall from 6 to 8 p. m., and the event is open to the public. Mr. Melo was born in 1944 in Middletown, Tennessee and grew up in the area where he served as a member of the Fort Bragg City Council since 1995, and he has been a lifelong resident of Fort Bragg and a prominent citizen in the community. He retired from the U.S. Forest Service\n\nCANDIDATE 2:\nm. on Saturday, Oct. 10, 2007, in the Memorial Hall, the memorial service will be held in honor of his mother and grandmother, who were both killed in a plane crash during World War II, and it will also include speeches by members of Fort Bragg's Board of Fire Commissioners, who are honored with a special posthumous award, as well as a presentation to the community of Fort Bragg. The funeral ceremony will conclude at 3 p. m., followed by a reception in the Memorial Hall from 6 to 8 p. m.; the event is open to the public. Mr. Melo was born in 1944 in Middletown, Tennessee and grew up in the area where he served as a member of the Fort Bragg City Council since 1995, and he has been a lifelong resident of Fort Bragg and a prominent citizen in the community. He retired from the U.S. Forest Service\n\nCANDIDATE 3:\nm. on Saturday, Oct. 10, 2007, in the Memorial Hall, the memorial service will be held in honor of his mother and grandmother, who were both killed in a plane crash during World War II, and it will also include speeches by members of Fort Bragg's Board of Fire Commissioners, who are honored with a special posthumous award, as well as a presentation to the community of Fort Bragg. The funeral ceremony will conclude at 3 p. m., followed by a reception in the Memorial Hall from 6 to 8 p. m., and the event is open to the public. Mr. Melo was born in 1944 in Middletown, Tennessee and grew up in the area where he served as a member of the Fort Bragg City Council since 1995, and he has been a lifelong resident of Fort Bragg and a prominent citizen in the community. He retired from the U.S. Forest Service"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T17:02:41.391957+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a8726d5a-ac0d-444b-89c0-4adfcf124b36",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1049,
+      "completion_tokens": 284,
+      "total_tokens": 1333,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1049
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, dates, locations, events, and relations from the source. The only changes are punctuation and sentence combining, which do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content from the source. The replacement of a semicolon with a comma and conjunction does not change meaning, and no entities, numbers, or relations are altered.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content from the source. The use of a semicolon instead of a comma before 'the event is open to the public' does not change meaning, and no entities, numbers, or relations are altered.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content from the source. The replacement of a semicolon with a comma and conjunction does not change meaning, and no entities, numbers, or relations are altered.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.999870541999826
+}

@@ -1,0 +1,86 @@
+{
+  "audit_mode": "score_blind_full_p0_length_eligibility",
+  "cohorts": {
+    "certificate_calibration": {
+      "eligible": 100,
+      "excluded": 300,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 253,
+        "unit_below_5_atoms": 136
+      },
+      "selected": 400
+    },
+    "detector_fit": {
+      "eligible": 54,
+      "excluded": 146,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 126,
+        "unit_below_5_atoms": 69
+      },
+      "selected": 200
+    },
+    "independent_test": {
+      "eligible": 119,
+      "excluded": 281,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 237,
+        "unit_below_5_atoms": 121
+      },
+      "selected": 400
+    },
+    "positive": {
+      "eligible": 102,
+      "excluded": 898,
+      "exclusion_code_counts": {
+        "invalid_p0": 766,
+        "unit_above_35_atoms": 55,
+        "unit_below_5_atoms": 99
+      },
+      "selected": 1000
+    }
+  },
+  "contains_raw_text": false,
+  "created_on": "2026-09-22",
+  "data_revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+  "environment": {
+    "nltk": "3.8.1",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12"
+  },
+  "execution_attestation": {
+    "model_loads": 0,
+    "provider_api_calls": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "gates": {
+    "certificate_calibration_eligible_ge_399": false,
+    "independent_test_eligible_ge_400": false,
+    "positive_eligible_ge_200": false
+  },
+  "identity_attrition": {
+    "null_duplicate_count": 0,
+    "null_input_count": 1000,
+    "null_unique_count": 1000,
+    "positive_input_count": 1000,
+    "positive_overlap_count": 0,
+    "positive_retained_count": 1000
+  },
+  "parameters": {
+    "atom_pattern": "\\S+",
+    "max_unit_atoms": 35,
+    "min_unit_atoms": 5,
+    "min_unit_count": 2,
+    "null_split": "20%/40%/remainder",
+    "replacement_after_attrition": false
+  },
+  "row_manifest": {
+    "contains_raw_text": false,
+    "path": "artifacts/eligibility/semstamp_eligibility_rows.jsonl",
+    "rows": 2000,
+    "sha256": "cd8c43645471eab9c8cd2d9e20985d74ecc311671ed9c945faabcbaa75e506cf"
+  },
+  "schema_version": 1,
+  "status": "stop",
+  "system_id": "semstamp"
+}

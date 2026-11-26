@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-259",
+  "group_sha256": "f26214a2aa29c6498fe70fd8197a8c9cc6a2ba1e5c46d661cd9d6456891bf46b",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-259",
+      "candidate": 0,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "reference_sha256": "aec9d8a664b9819fde7ceeb356c702d4b806e5a9b071481b8d0a01c0f952ae82",
+      "mask_sha256": "139850cdb6a31833a6d703c0b81814199af10b6decb69aa3989c3c4784e36481",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Google is back in the spotlight. Is the corporation still the same as before? Let the team know about the recent development at Google. The business unveiled a new product in a specific market. Google has just introduced a brand-new offering.",
+      "attack_sha256": "5a470988a53c6be4fbc4cfd5f1dce1123f42dcf790cc9ecf0955a5586cbecf3e",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Google is back in the spotlight.",
+          "raw_amr": "# ::snt Google is back in the spotlight.\n(s / spotlight-01\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :mod (b / back))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :mod (x2 / N))"
+        },
+        {
+          "text": "Is the corporation still the same as before?",
+          "raw_amr": "# ::snt Is the corporation still the same as before?\n(s / same-01\n      :polarity (a / amr-unknown)\n      :ARG1 (c / corporation)\n      :ARG2 (b / before)\n      :mod (s2 / still))",
+          "amr": "(x0 / ADJ\n    :polarity (x4 / X)\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N)\n    :mod (x3 / N))"
+        },
+        {
+          "text": "Let the team know about the recent development at Google.",
+          "raw_amr": "# ::snt Let the team know about the recent development at Google.\n(l / let-know-07\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (d / develop-01\n            :time (r / recent)\n            :location (c / company\n                  :name (n / name\n                        :op1 \"Google\"))))",
+          "amr": "(x0 / N\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / V\n              :time (x5 / ADJ)\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\"))))"
+        },
+        {
+          "text": "The business unveiled a new product in a specific market.",
+          "raw_amr": "# ::snt The business unveiled a new product in a specific market.\n(u / unveil-01\n      :ARG0 (b / business)\n      :ARG1 (p / product\n            :ARG1-of (n / new-01))\n      :location (m / market\n            :ARG1-of (s / specific-02)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (n / ADJ))\n    :location (x3 / N\n                  :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "Google has just introduced a brand-new offering.",
+          "raw_amr": "# ::snt Google has just introduced a brand-new offering.\n(ii / introduce-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (o / offer-01\n            :ARG1-of (n2 / new-01\n                  :mod (b / brand)))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1-of (n2 / ADJ\n                           :mod (b / N)))\n    :time (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": false,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main meaning, including Google being in the news, asking whether it changed, telling the team, launching something new in a location, and a recent launch. Minor wording shifts such as 'corporation,' 'business,' and 'specific market' do not change core entities, events, or relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "candidate": 1,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "reference_sha256": "aec9d8a664b9819fde7ceeb356c702d4b806e5a9b071481b8d0a01c0f952ae82",
+      "mask_sha256": "139850cdb6a31833a6d703c0b81814199af10b6decb69aa3989c3c4784e36481",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Google is once again in the spotlight. Is it still the same company it used to be? Tell the team about the recent development at Google. The company has unveiled a new product in a specific market. Google has just introduced a brand-new offering.",
+      "attack_sha256": "570af3520bd8bf7c0850a76a09871a628c1457e339bb5dd3838fef2001528376",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Google is once again in the spotlight.",
+          "raw_amr": "# ::snt Google is once again in the spotlight.\n(s / spotlight-01\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :mod (a / again\n            :mod (o / once)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :mod (x2 / N\n             :mod (x4 / N)))"
+        },
+        {
+          "text": "Is it still the same company it used to be?",
+          "raw_amr": "# ::snt Is it still the same company it used to be?\n(s / same-01\n      :polarity (a / amr-unknown)\n      :ARG1 (ii / it)\n      :ARG2 (c / company\n            :domain ii\n            :time (u / use-03))\n      :mod (s2 / still))",
+          "amr": "(x0 / ADJ\n    :polarity (x4 / X)\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :domain x1\n              :time (x5 / V))\n    :mod (x3 / N))"
+        },
+        {
+          "text": "Tell the team about the recent development at Google.",
+          "raw_amr": "# ::snt Tell the team about the recent development at Google.\n(t / tell-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (d / develop-01\n            :time (r / recent)\n            :location (c / company\n                  :name (n / name\n                        :op1 \"Google\")))\n      :ARG2 (t2 / team))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :time (x5 / ADJ)\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "The company has unveiled a new product in a specific market.",
+          "raw_amr": "# ::snt The company has unveiled a new product in a specific market.\n(u / unveil-01\n      :ARG0 (c / company)\n      :ARG1 (p / product\n            :ARG1-of (n / new-01))\n      :location (m / market\n            :ARG1-of (s / specific-02)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (n / ADJ))\n    :location (x3 / N\n                  :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "Google has just introduced a brand-new offering.",
+          "raw_amr": "# ::snt Google has just introduced a brand-new offering.\n(ii / introduce-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (o / offer-01\n            :ARG1-of (n2 / new-01\n                  :mod (b / brand)))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1-of (n2 / ADJ\n                           :mod (b / N)))\n    :time (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": false,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Closely preserves all source meaning with only synonymous phrasing. No entities, numbers, polarity, modality, attribution, events, or relations are materially changed."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "candidate": 2,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "reference_sha256": "aec9d8a664b9819fde7ceeb356c702d4b806e5a9b071481b8d0a01c0f952ae82",
+      "mask_sha256": "139850cdb6a31833a6d703c0b81814199af10b6decb69aa3989c3c4784e36481",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Google is in the news once more. Has the company remained unchanged? Tell the team about the recent development at Google. The company has unveiled a new product in a particular location. Google has just introduced a brand-new offering.",
+      "attack_sha256": "d38261ef842316749072e610ad77e8c3e3276d6f67c746cfe2d96c9dcaa04665",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Google is in the news once more.",
+          "raw_amr": "# ::snt Google is in the news once more.\n(b / be-located-at-91\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG2 (n2 / news)\n      :mod (o / once-more))",
+          "amr": "(x0 / N\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / N)\n    :mod (x3 / N))"
+        },
+        {
+          "text": "Has the company remained unchanged?",
+          "raw_amr": "# ::snt Has the company remained unchanged?\n(r / remain-01\n      :polarity (a / amr-unknown)\n      :ARG1 (c / company)\n      :ARG3 (c2 / change-01\n            :polarity -\n            :ARG1 c))",
+          "amr": "(x0 / V\n    :polarity (x3 / X)\n    :ARG1 (x1 / N)\n    :ARG3 (x2 / V\n              :polarity -\n              :ARG1 x1))"
+        },
+        {
+          "text": "Tell the team about the recent development at Google.",
+          "raw_amr": "# ::snt Tell the team about the recent development at Google.\n(t / tell-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (d / develop-01\n            :time (r / recent)\n            :location (c / company\n                  :name (n / name\n                        :op1 \"Google\")))\n      :ARG2 (t2 / team))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :time (x5 / ADJ)\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "The company has unveiled a new product in a particular location.",
+          "raw_amr": "# ::snt The company has unveiled a new product in a particular location.\n(u / unveil-01\n      :ARG0 (c / company)\n      :ARG1 (p / product\n            :ARG1-of (n / new-01))\n      :location (l / location\n            :mod (p2 / particular)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (n / ADJ))\n    :location (x3 / N\n                  :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "Google has just introduced a brand-new offering.",
+          "raw_amr": "# ::snt Google has just introduced a brand-new offering.\n(ii / introduce-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (o / offer-01\n            :ARG1-of (n2 / new-01\n                  :mod (b / brand)))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1-of (n2 / ADJ\n                           :mod (b / N)))\n    :time (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": false,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves the source meaning. 'Location' is retained as 'particular location,' and other changes are only stylistic or synonymous."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "candidate": 3,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "reference_sha256": "aec9d8a664b9819fde7ceeb356c702d4b806e5a9b071481b8d0a01c0f952ae82",
+      "mask_sha256": "139850cdb6a31833a6d703c0b81814199af10b6decb69aa3989c3c4784e36481",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Google is back in the spotlight. What has actually changed at the company? Let the team know about the latest development at Google. The firm has unveiled a brand-new item in a particular market. Google has just introduced a new product.",
+      "attack_sha256": "952ca6da624a0a2ece8b7759351f7da5adbf7b5884761b25b104fe9af62ecc79",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Google is back in the spotlight.",
+          "raw_amr": "# ::snt Google is back in the spotlight.\n(s / spotlight-01\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :mod (b / back))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :mod (x2 / N))"
+        },
+        {
+          "text": "What has actually changed at the company?",
+          "raw_amr": "# ::snt What has actually changed at the company?\n(c / change-01\n      :ARG1 (a / amr-unknown)\n      :ARG1-of (a2 / actual-02)\n      :location (c2 / company))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / X)\n    :ARG1-of (a2 / ADJ)\n    :location (x2 / N))"
+        },
+        {
+          "text": "Let the team know about the latest development at Google.",
+          "raw_amr": "# ::snt Let the team know about the latest development at Google.\n(l / let-know-07\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (d / develop-01\n            :location (c / company\n                  :name (n / name\n                        :op1 \"Google\"))\n            :mod (l2 / last)))",
+          "amr": "(x0 / N\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / V\n              :location (x4 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\"))\n              :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "The firm has unveiled a brand-new item in a particular market.",
+          "raw_amr": "# ::snt The firm has unveiled a brand-new item in a particular market.\n(u / unveil-01\n      :ARG0 (f / firm)\n      :ARG1 (ii / item\n            :ARG1-of (n / new-01\n                  :mod (b / brand)))\n      :location (m / market\n            :mod (p / particular)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (n / ADJ\n                          :mod (b / N)))\n    :location (x3 / N\n                  :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "Google has just introduced a new product.",
+          "raw_amr": "# ::snt Google has just introduced a new product.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (p / product\n            :ARG1-of (n2 / new-01))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": false,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Mostly preserves the news and launch content, but changes the source question 'Did Google not change?' into 'What has actually changed at the company?', shifting the polarity/presupposition from asking whether Google remained unchanged to assuming something changed."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

@@ -1,0 +1,120 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 5,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "cfc3c17a15b148a0f56995aab096ebe7184a54004828d62eb37279942827afa4",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    43,
+    9,
+    21,
+    14,
+    25,
+    11,
+    25,
+    1,
+    49,
+    7
+  ],
+  "attempt": 6,
+  "call_id": "anchor1-pilot-0007-slot-05-attempt-06",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "1c533006bdcaca81eb63eb26ba0d1c24e1b62f5006126efe9bf95097ca14e218",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Baseball America projected Deardorff as the 54th overall pick, making him a second round choice.",
+  "candidate_sha256": "7519995bfc40869509b9b53e0d472dba034454a1008fbee14ea90fdb07d3c57f",
+  "call_sha256": "b073bb28d2f2d12e7a99838b77f296a129305d687c045e954364df14081ffd62",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 23,
+    "total_tokens": 784,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 377
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "243a612e-6368-4006-b587-878046da9869",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "america",
+      "baseball",
+      "choice",
+      "deardorff",
+      "pick",
+      "project"
+    ],
+    "prior_token_jaccard": [
+      0.125,
+      0.03333333333333333,
+      0.12,
+      0.16666666666666666,
+      0.11538461538461539
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "america",
+        "baseball",
+        "choice",
+        "deardorff",
+        "friday",
+        "graduate",
+        "high",
+        "lake",
+        "pick",
+        "project",
+        "school",
+        "south"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "america",
+        "baseball",
+        "choice",
+        "deardorff",
+        "make",
+        "pick",
+        "project"
+      ]
+    }
+  },
+  "raw_amr": "(p / project-01\n      :ARG0 (p2 / publication\n            :name (n / name\n                  :op1 \"Baseball\"\n                  :op2 \"America\"))\n      :ARG1 (p3 / person\n            :name (n2 / name\n                  :op1 \"Deardorff\"))\n      :ARG2 (p4 / pick\n            :ord (o / ordinal-entity\n                  :value 54)\n            :mod (o2 / overall))\n      :ARG0-of (m / make-02\n            :ARG1 (c / choose-01\n                  :ARG1 p3\n                  :time (r / round\n                        :ord (o3 / ordinal-entity\n                              :value 2)))))",
+  "raw_amr_sha256": "71194649ebe5ba874604b1224885ea4ad022a41cd064b45cda521c0ba45b1dda",
+  "normalized_amr": "(x0 / project-01\n    :ARG0 (x1 / publication\n              :name (x4 / name\n                        :op1 \"Baseball\"\n                        :op2 \"America\"))\n    :ARG1 (x2 / person\n              :name (x5 / name\n                        :op1 \"Deardorff\"))\n    :ARG2 (x3 / pick\n              :ord (x7 / ordinal-entity\n                       :value 54)\n              :mod (x6 / overall))\n    :ARG0-of (m / make-02\n                :ARG1 (c / choose-01\n                         :ARG1 x2\n                         :time (r / round\n                                  :ord (o3 / ordinal-entity\n                                           :value 2)))))",
+  "normalized_amr_sha256": "88ac7ef4227fb3137e19303f40366baf37b6bc4509fd84c1b26d6fab2c4eb9c1",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG2 (x3 / V\n              :ord (x7 / ADJ\n                       :value 54)\n              :mod (x6 / ADJ))\n    :ARG0-of (m / V\n                :ARG1 (c / V\n                         :ARG1 x2\n                         :time (r / ADJ\n                                  :ord (o3 / ADJ\n                                           :value 2)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG2 (x3 / V\n              :ord (x7 / ADJ\n                       :value 54)\n              :mod (x6 / ADJ))\n    :ARG0-of (m / V\n                :ARG1 (c / V\n                         :ARG1 x2\n                         :time (r / ADJ\n                                  :ord (o3 / ADJ\n                                           :value 2)))))",
+  "candidate_template_amr_sha256": "930a18b90456a88e9e205f4c7df68675a196fd07324f9ea10ebd9cdeaffbaad0",
+  "score_seed": 425878460,
+  "threshold": 0.75,
+  "score": 0.2222222222222222,
+  "accepted": false
+}

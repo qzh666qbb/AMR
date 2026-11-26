@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-255",
+  "ordinal": 0,
+  "request_sha256": "cac4c2081b4597734c0d0429338165b2ff852a279d19812312ed4cd762993d9c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\n\nCANDIDATE 0:\nThe panel set a deadline for New York. New York is important to a certain issue. A certain issue hinges on New York. The New York panel is important for a specific reason. That New York panel is crucial to a certain goal.\n\nCANDIDATE 1:\nThe panel set a deadline for New York. New York is important to a certain issue. That issue relies on New York. The New York panel is important for a particular goal. That New York-based panel is essential to some objective.\n\nCANDIDATE 2:\nA deadline was set for New York by the panel. New York is important to a certain issue. That issue relies on New York. The New York panel is important to a specific aim. This New York-based panel is necessary for a particular goal.\n\nCANDIDATE 3:\nA deadline was set for New York by the panel. New York is important to a certain issue. A certain issue relies on New York. The panel from New York is important for a specific goal. That New York-based panel is crucial to an objective."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:00:11.457604+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "853b4776-e903-4785-b6e4-17bd038266ef",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 331,
+      "completion_tokens": 301,
+      "total_tokens": 632,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 331
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the committee/panel, deadline, New York, and importance relations. Minor lexical shifts such as 'hinges on' and 'crucial' do not change entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core meaning and relations. 'New York-based panel' slightly changes the entity description from 'New York committee/panel' to a panel based in New York, but it does not clearly alter the main event or relation.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the deadline, panel, New York, and importance relations. 'New York-based panel' is a minor entity modification, but the overall semantic content remains intact.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and relations. 'The panel from New York' and 'New York-based panel' are minor rephrasings of the New York committee/panel, with no major change to events or attribution.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.0431491669999957
+}

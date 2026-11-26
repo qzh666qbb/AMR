@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1592",
+  "ordinal": 0,
+  "request_sha256": "a1074c0e8d3bce6b42e1789c8cb1bc8a4536168d16d41abe7b1d533a9d7b3848",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nMichael Fitzgerald first came to New York 21 years ago. Michael Fitzgerald had studied jewellery design at NCAD in Dublin. Michael Fitzgerald ran a successful business on George's Street. Michael Fitzgerald tried New York on a six month holiday visa. Michael Fitzgerald had attended the World Cup in 1994. New York was recovering from a crack epidemic during the 1980s. Cheap rental opportunities existed across New York at that time. Michael Fitzgerald met his wife in New York. Fitzgerald Jewelry was founded by Fitzgerald and his wife Hiroyo. Hiroyo originally came from Japan. Fitzgerald Jewelry began as a small studio and workshop in 2001. New York magazine endorsed the couple's wedding and engagement rings. Fitzgerald opened a school teaching ring making and stone setting. The couple opened their first ground floor space in 2009. A larger venue was required in 2015."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:33.571802+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6fb27056-4ca5-446e-af8a-fb6c0c208b97",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 77,
+      "total_tokens": 374,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 297
+    },
+    "content": "{\"fluency\": 3, \"coherence\": 2, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The passage is grammatically fluent but reads as a list of disconnected, repetitive sentences, with 'Michael Fitzgerald' repeated at the start of five consecutive sentences and several claims restated or only loosely linked.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5279538340000016
+}

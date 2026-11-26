@@ -1,0 +1,112 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 4,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "9c7b1e68d83cc84415f53c51865447abb90d310fbc5edb4fe938ab48489ea4a3",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    37,
+    6,
+    4,
+    13,
+    19,
+    32,
+    7,
+    1,
+    38
+  ],
+  "attempt": 14,
+  "call_id": "anchor1-pilot-0004-slot-04-attempt-14",
+  "template_index": 13,
+  "template_sha256": "9dcb804fb841dceb30d86f67b58f0988e9644b4787271e23f56ecbce4aa26208",
+  "user_prompt_sha256": "27f1c0a92174dc3b8fc48a06102f5ba1fc8cd9b4214ef68982b2e26da78ca3db",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The network generally offers one special value item to its customers each day.",
+  "candidate_sha256": "b4c7cd0414d992d0271384d16a580782fa7269d047100186e5a9e2a0410e419b",
+  "call_sha256": "a15ef717bac93c6f61c4f85531c9d09848fee3b11115bc48784bb8e7c4b54abe",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 14,
+    "total_tokens": 842,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 188
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "38b5aee9-a279-45eb-b3bd-a80c252ee6e9",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "customer",
+      "day",
+      "item",
+      "network",
+      "offer",
+      "value"
+    ],
+    "prior_token_jaccard": [
+      0.08,
+      0.08,
+      0.038461538461538464,
+      0.1111111111111111
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "customer",
+        "day",
+        "item",
+        "network",
+        "offer",
+        "value"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "customer",
+        "day",
+        "item",
+        "network",
+        "offer",
+        "value"
+      ]
+    }
+  },
+  "raw_amr": "(o / offer-01\n      :ARG0 (n / network)\n      :ARG1 (ii / item\n            :quant 1\n            :ARG1-of (v / value-01\n                  :ARG1-of (s / special-02)))\n      :ARG3 (c / customer\n            :poss n)\n      :frequency (r / rate-entity-91\n            :ARG3 (t / temporal-quantity\n                  :quant 1\n                  :unit (d / day)))\n      :ARG1-of (g / general-02))",
+  "raw_amr_sha256": "bb035e37bb3edde2d110e8a7d2f4f23cb0175527fae8d528620da78ced133a8f",
+  "normalized_amr": "(x0 / offer-01\n    :ARG0 (x1 / network)\n    :ARG1 (x2 / item\n              :quant 1\n              :ARG1-of (v / value-01\n                          :ARG1-of (s / special-02)))\n    :ARG3 (x3 / customer\n              :poss x1)\n    :frequency (x4 / rate-entity-91\n                   :ARG3 (x5 / temporal-quantity\n                             :quant 1\n                             :unit (x6 / day)))\n    :ARG1-of (g / general-02))",
+  "normalized_amr_sha256": "276cee66ae0dc85c5e671f2c2f341b3f91bdafa5d45504ca2a5dfc292ed245f2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :quant 1\n              :ARG1-of (v / V\n                          :ARG1-of (s / ADJ)))\n    :ARG3 (x3 / N\n              :poss x1)\n    :frequency (x4 / N\n                   :ARG3 (x5 / NUM\n                             :quant 1\n                             :unit (x6 / N)))\n    :ARG1-of (g / ADJ))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :quant 1\n              :ARG1-of (v / V\n                          :ARG1-of (s / ADJ)))\n    :ARG3 (x3 / N\n              :poss x1)\n    :frequency (x4 / N\n                   :ARG3 (x5 / NUM\n                             :quant 1\n                             :unit (x6 / N)))\n    :ARG1-of (g / ADJ))",
+  "candidate_template_amr_sha256": "b9dd79e860c158acfc5d63836670a582e3c6d968534931c93366148c4add0aa1",
+  "score_seed": 2371059518,
+  "threshold": 0.75,
+  "score": 0.27923279404016604,
+  "accepted": false
+}

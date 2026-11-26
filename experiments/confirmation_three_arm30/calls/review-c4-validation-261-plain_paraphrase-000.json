@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-261-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "bcc17ea569e9dce1218a8d31cfcd85834255aeff8c1f53315e83214799532808",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nTell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 0:\nInstruct the men to state the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash its name. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 1:\nInform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash a name. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 2:\nInform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 3:\nInform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash its name. The bicycle crash in Marlborough was named something at the time. The men named the crash."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T04:44:26.557316+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "44712793-78b0-4636-b453-b2eed5a7799f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 299,
+      "total_tokens": 641,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 342
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves most meaning, but 'Instruct the men to state' changes the original imperative 'Tell the men' into a command to state, slightly shifting the speech act while keeping the core event and entities intact.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves meaning, but 'Inform the men of the name' changes 'Tell the men the name' into informing rather than telling, and 'gave the crash a name' weakens the definite naming relation present in the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and events, but 'Inform the men of the name' differs from 'Tell the men the name' in speech act, though no major entity, number, polarity, or event change occurs.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core meaning and all entities/events, but 'Inform the men of the name' changes the original imperative 'Tell the men' into an informing construction, a minor semantic shift.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.2148621250000033
+}

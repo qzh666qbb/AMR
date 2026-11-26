@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-267-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "9af916936bb259f42d9a36ee324cfe0aa5323673bfe5ab876063c23ebafe5d54",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nLook at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:47:26.322079+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d41f74cb-1be9-437e-b18a-60daf4124334",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 34,
+      "total_tokens": 162,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 128
+    },
+    "content": "Looking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0688051659999473
+}

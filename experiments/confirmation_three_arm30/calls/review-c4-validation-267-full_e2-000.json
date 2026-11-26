@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-267-full_e2",
+  "ordinal": 0,
+  "request_sha256": "7ba360dcf36a60d84026ac0705cec5f5888d58deab432bcd5aa7f6e2b05d4602",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nLook at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.\n\nCANDIDATE 0:\nRegarding the University of Delaware’s coastal campus, an observation of something is made by a device.\n\nCANDIDATE 1:\nRegarding the coastal campus—approximately that of the University of Delaware—an observation of something is made by a device; the coastal campus is to be looked at.\n\nCANDIDATE 2:\nRegarding the coastal campus, which concerns the University of Delaware, a device makes an observation; the coastal campus is to be looked at.\n\nCANDIDATE 3:\nRegarding the coastal campus, which concerns the University of Delaware, observation of something is carried out by a device; the coastal campus is to be looked at."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:48:18.666958+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c809e639-f30b-41e8-820f-8e381cb64f5c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 238,
+      "completion_tokens": 266,
+      "total_tokens": 504,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 238
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the coastal campus, University of Delaware relation, device observation, and observed something. Omits the repeated 'Look at the coastal campus' imperatives, but no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the relation between the coastal campus and the University of Delaware by saying 'approximately that of,' which weakens or alters the attribution.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves the coastal campus, its concern with the University of Delaware, the device making an observation, and the instruction to look at the coastal campus.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves the coastal campus, its concern with the University of Delaware, the device carrying out an observation, and the instruction to look at the coastal campus.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5602294160000838
+}

@@ -1,0 +1,50 @@
+{
+  "allocation_id": "final1-pilot-0007",
+  "slot": 2,
+  "attempt": 20,
+  "call_id": "final1-pilot-0007-slot-02-attempt-20",
+  "template_index": 15,
+  "template": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG3 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\")))\n    :ARG2 (x2 / X))",
+  "template_sha256": "3f8e0fe1fb8906e01a974b2ced848e327944d164c7abf306f5492c06e3dbaa50",
+  "user_prompt_sha256": "a31a40b9c6ff2079b46a6b91bf4582fb38e3e9bd14bf774c53bdef17c70b0f80",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "d489315878ba2c2885ec802910f078ab91faf7c26af01065e7bf5df31717423f",
+  "candidate": "Tell the man that a British holidaymaker died in Greece after reportedly falling victim to a drugs overdose as he waited for his flight home.",
+  "candidate_sha256": "3ac31253a6da249bd026bd52f545c3ae6b05a9d7c8da135c1d7f7c95ccc2cf1d",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 27,
+    "total_tokens": 525,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "57507fc5-60a7-4881-aecd-dd1a72120b42",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "raw_amr": "(t / tell-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (d / die-01\n            :ARG1 (p / person\n                  :ARG0-of (m / make-01\n                        :ARG1 (h / holiday-01))\n                  :mod (c / country\n                        :name (n / name\n                              :op1 \"Britain\")))\n            :location (c2 / country\n                  :name (n2 / name\n                        :op1 \"Greece\"))\n            :time (a / after\n                  :op1 (f / fall-07\n                        :ARG1 p\n                        :ARG2 (v / victim\n                              :ARG1-of (c3 / cause-01\n                                    :ARG0 (o / overdose\n                                          :mod (d2 / drug))))\n                        :time (w / wait-01\n                              :ARG1 p\n                              :ARG2 (f2 / fly-01\n                                    :destination (h2 / home)))\n                        :ARG1-of (r / report-01))))\n      :ARG2 (m2 / man))",
+  "raw_amr_sha256": "7a9cc581eaa380a3d3174d977aa0157354cf0df2c302b67d0f0ac0ece68f6c0f",
+  "normalized_amrs": [
+    "(x0 / tell-01\n    :mode imperative\n    :ARG0 (x1 / you)\n    :ARG1 (x2 / die-01\n              :ARG1 (x4 / person\n                        :ARG0-of (m / make-01\n                                    :ARG1 (h / holiday-01))\n                        :mod (x7 / country\n                                 :name (x10 / name\n                                            :op1 \"Britain\")))\n              :location (x5 / country\n                            :name (x8 / name\n                                      :op1 \"Greece\"))\n              :time (x6 / after\n                        :op1 (x9 / fall-07\n                                 :ARG1 x4\n                                 :ARG2 (x11 / victim\n                                            :ARG1-of (c3 / cause-01\n                                                         :ARG0 (o / overdose\n                                                                  :mod (d2 / drug))))\n                                 :time (x12 / wait-01\n                                            :ARG1 x4\n                                            :ARG2 (x13 / fly-01\n                                                       :destination (x14 / home)))\n                                 :ARG1-of (r / report-01))))\n    :ARG2 (x3 / man))",
+    "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG0-of (m / V\n                                    :ARG1 (h / N))\n                        :mod (x7 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\")))\n              :location (x5 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\"))\n              :time (x6 / N\n                        :op1 (x9 / V\n                                 :ARG1 x4\n                                 :ARG2 (x11 / N\n                                            :ARG1-of (c3 / V\n                                                         :ARG0 (o / N\n                                                                  :mod (d2 / N))))\n                                 :time (x12 / V\n                                            :ARG1 x4\n                                            :ARG2 (x13 / V\n                                                       :destination (x14 / N)))\n                                 :ARG1-of (r / V))))\n    :ARG2 (x3 / N))"
+  ],
+  "normalized_amr_sha256": [
+    "aea21a6b204c56c5733710b8385a999bcc9ff59d7aa35ba9e059dd59a7d208b8",
+    "bbc5a2b81414e2474db03ebd991d2ab2a69b75c893e58289269dbb29fb4ffa21"
+  ],
+  "candidate_template_before_final_normalization": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG0-of (m / V\n                                    :ARG1 (h / N))\n                        :mod (x7 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\")))\n              :location (x5 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\"))\n              :time (x6 / N\n                        :op1 (x9 / V\n                                 :ARG1 x4\n                                 :ARG2 (x11 / N\n                                            :ARG1-of (c3 / V\n                                                         :ARG0 (o / N\n                                                                  :mod (d2 / N))))\n                                 :time (x12 / V\n                                            :ARG1 x4\n                                            :ARG2 (x13 / V\n                                                       :destination (x14 / N)))\n                                 :ARG1-of (r / V))))\n    :ARG2 (x3 / N))",
+  "candidate_template_before_final_normalization_sha256": "bbc5a2b81414e2474db03ebd991d2ab2a69b75c893e58289269dbb29fb4ffa21",
+  "candidate_template_amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG0-of (m / V\n                                    :ARG1 (h / N))\n                        :mod (x7 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\")))\n              :location (x5 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\"))\n              :time (x6 / N\n                        :op1 (x9 / V\n                                 :ARG1 x4\n                                 :ARG2 (x11 / N\n                                            :ARG1-of (c3 / V\n                                                         :ARG0 (o / N\n                                                                  :mod (d2 / N))))\n                                 :time (x12 / V\n                                            :ARG1 x4\n                                            :ARG2 (x13 / V\n                                                       :destination (x14 / N)))\n                                 :ARG1-of (r / V))))\n    :ARG2 (x3 / N))",
+  "candidate_template_amr_sha256": "bbc5a2b81414e2474db03ebd991d2ab2a69b75c893e58289269dbb29fb4ffa21",
+  "score_seed": 1953116593,
+  "threshold": 0.75,
+  "score": 0.42522940942696064,
+  "accepted": false
+}

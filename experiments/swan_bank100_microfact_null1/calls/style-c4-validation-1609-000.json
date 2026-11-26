@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1609",
+  "ordinal": 0,
+  "request_sha256": "485d344821bdd9fa72fa1409ffdf41ae8507aa5e5cfd69f04fbf4f892f9d2b95",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"Joystan Lobo is an Indian voter residing in Oman who fell prey to an online scam.\",\"Joystan Lobo wanted to come to his native place in Mangaluru from Muscat to vote.\",\"Joystan Lobo booked a ticket late in March for the 2019 Lok Sabha election.\",\"Joystan Lobo booked his ticket for March 29 by the Puttur man.\",\"Joystan Lobo made a video clip to display his ticket online.\",\"Joystan Lobo openly voiced his support of a party candidate in the video.\",\"Joystan Lobo flaunted his Air India ticket for the flight back home.\",\"The video reached an online spammer who utilised the PNR details.\",\"The online spammer cancelled the booking causing Joystan Lobo to lose money.\",\"Joystan Lobo was unaware about the cancellation of his ticket initially.\",\"The ticket was cancelled on March 30 at around 11:15 am Oman time.\",\"Joystan Lobo came to know about the cancellation of the ticket on April 1.\",\"Joystan Lobo rebooked the ticket on the same day for April 4.\",\"Joystan Lobo paid Rs 21,045 for his round-trip tickets.\",\"Joystan Lobo got a refund of only Rs 9,000 after the cancellation.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:54.144019+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "523eb947-b102-4a77-ae97-ea717cf298ec",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 411,
+      "completion_tokens": 124,
+      "total_tokens": 535,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 411
+    },
+    "content": "{\"fluency\":3,\"coherence\":4,\"nonredundancy\":3,\"severe_problem\":false,\"reason\":\"The passage is a readable sequence of related facts about a scam incident, with generally clear connections. Fluency is moderate due to awkward phrasing such as 'booked his ticket for March 29 by the Puttur man' and 'made a video clip to display his ticket online.' Coherence is good because the events form an interpretable narrative. Nonredundancy is only fair because several facts repeat the same information about booking, the ticket, and the cancellation.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5528432920000057
+}

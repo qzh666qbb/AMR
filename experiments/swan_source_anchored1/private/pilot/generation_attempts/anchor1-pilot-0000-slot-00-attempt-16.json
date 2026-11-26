@@ -1,0 +1,129 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 0,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "5b185640781f623e363921892d20c32fca66b510908c8efb7a8ac5d5fb6f9673",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    10,
+    37,
+    5,
+    49,
+    22,
+    46,
+    20,
+    6,
+    18,
+    5
+  ],
+  "attempt": 16,
+  "call_id": "anchor1-pilot-0000-slot-00-attempt-16",
+  "template_index": 46,
+  "template_sha256": "9e3d251b67e74a9e3bb779290a4c053c5e265e20aa09c14ea6c5535d0a068f9f",
+  "user_prompt_sha256": "d3bd5e7972cda14e2bff3cbd7d9268a2fb65d282b3329089e31f1d85650a84dc",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agencies at all levels employ marketing professionals in public relations, property disposal, bond sales, and purchasing.",
+  "candidate_sha256": "fe272de29168417de20b469591a28bd732e62adbe340dc902d579c1377f7852b",
+  "call_sha256": "1ead495961d22c6c13ab046a1add0a1570669a6899c0df17494ffd4e1a5d7f51",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 21,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 249
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "982ce6fa-de0b-439a-afc0-fabad46b5540",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "bond",
+      "disposal",
+      "employ",
+      "government",
+      "level",
+      "marketing",
+      "professional",
+      "property",
+      "purchasing",
+      "relation",
+      "sale"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "area",
+        "bond",
+        "disposal",
+        "employ",
+        "government",
+        "include",
+        "level",
+        "limit",
+        "marketing",
+        "professional",
+        "property",
+        "purchasing",
+        "relation",
+        "sale",
+        "state"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "bond",
+        "disposal",
+        "employ",
+        "government",
+        "level",
+        "marketing",
+        "professional",
+        "property",
+        "purchasing",
+        "relation",
+        "sale"
+      ]
+    }
+  },
+  "raw_amr": "(e / employ-01\n      :ARG0 (a / agency\n            :mod (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :mod (l / level\n                  :mod (a2 / all)))\n      :ARG1 (p / professional\n            :ARG0-of (m / market-01))\n      :ARG2 (a3 / and\n            :op1 (r / relate-01\n                  :ARG2 (p2 / public))\n            :op2 (d / dispose-01\n                  :ARG1 (p3 / property))\n            :op3 (s / sell-01\n                  :ARG1 (b / bond))\n            :op4 (p4 / purchase-01\n                  :ARG1 b)))",
+  "raw_amr_sha256": "d96ae8f0552ea2bef05f54e56987781b05c6ec5feabf92d3cb0f21e621018f24",
+  "normalized_amr": "(x0 / employ-01\n    :ARG0 (x1 / agency\n              :mod (x4 / government-organization\n                       :ARG0-of (g2 / govern-01))\n              :mod (x5 / level\n                       :mod (x10 / all)))\n    :ARG1 (x2 / professional\n              :ARG0-of (m / market-01))\n    :ARG2 (x3 / and\n              :op1 (x6 / relate-01\n                       :ARG2 (x11 / public))\n              :op2 (x7 / dispose-01\n                       :ARG1 (x12 / property))\n              :op3 (x8 / sell-01\n                       :ARG1 (x13 / bond))\n              :op4 (x9 / purchase-01\n                       :ARG1 x13)))",
+  "normalized_amr_sha256": "b6a9b561f83e324414017843b185808eed0793c9a55470fb4c0187c36b1d9c29",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x4 / N\n                       :ARG0-of (g2 / V))\n              :mod (x5 / N\n                       :mod (x10 / N)))\n    :ARG1 (x2 / ADJ\n              :ARG0-of (m / V))\n    :ARG2 (x3 / N\n              :op1 (x6 / V\n                       :ARG2 (x11 / N))\n              :op2 (x7 / V\n                       :ARG1 (x12 / N))\n              :op3 (x8 / V\n                       :ARG1 (x13 / N))\n              :op4 (x9 / V\n                       :ARG1 x13)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x4 / N\n                       :ARG0-of (g2 / V))\n              :mod (x5 / N\n                       :mod (x10 / N)))\n    :ARG1 (x2 / ADJ\n              :ARG0-of (m / V))\n    :ARG2 (x3 / N\n              :op1 (x6 / V\n                       :ARG2 (x11 / N))\n              :op2 (x7 / V\n                       :ARG1 (x12 / N))\n              :op3 (x8 / V\n                       :ARG1 (x13 / N))\n              :op4 (x9 / V\n                       :ARG1 x13)))",
+  "candidate_template_amr_sha256": "428c54ed565534089ebd446935736d91ba1296a1aa1de955273b47819ead69e2",
+  "score_seed": 1393331028,
+  "threshold": 0.75,
+  "score": 0.24390243902439024,
+  "accepted": false
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-validation-1644",
+  "ordinal": 0,
+  "request_sha256": "cc56b5764bcdfe935ba121d6f72a09602ccef8f09d7c735de53acc6cf21303a5",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nThe national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. Angie's List and Ariana Huffington's book were featured in a. I have been a spokesperson for Flooring America and am. The national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. The national contest with Angie's List and Ariana Huffington's book. In the past year, Angie's List and Ariana Huffington’s book. In the past year, Angie's List and Ariana Huffington’s book. In the past year, Angie's List and Ariana Huffington's book. I have been a spokesperson for Flooring America and am. I have been a spokesperson for Flooring America and am."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T08:12:56.193006+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "dd0a8f89-3bb9-46e9-9db0-580ebde169a1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 379,
+      "completion_tokens": 55,
+      "total_tokens": 434,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 379
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage consists almost entirely of repeated, incomplete sentence fragments with no connected meaning or development.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1556376249999971
+}

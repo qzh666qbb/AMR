@@ -1,0 +1,114 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 1,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "f6d60e34ce4e53f88dd466e85d1539baf381754dab73ee7c3519912552203d2a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    40,
+    4,
+    23,
+    32,
+    12,
+    12,
+    27,
+    14,
+    45
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0001-slot-01-attempt-25",
+  "template_index": 14,
+  "template_sha256": "d5952a15f6c49600b677c8247a058d257f70b7fe9383ea466face066ec2053d4",
+  "user_prompt_sha256": "c404ab53dc2f43173170a1358b9d2d28933ec1b9e8aeae64a522c477692e777c",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Red meat was placed in a lower category because evidence linking it to cancer remains open to debate.",
+  "candidate_sha256": "61be5c8386de5b01674bf9c7765b3a5fca6f37bf9f9150e9c6b8315877853d1c",
+  "call_sha256": "4ebad328ed12cf0b09e62043f3cf9f3b5028afc713adb187bc47ba9410d158a5",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 19,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 174
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "108c5390-ca05-4736-bd2f-361acd63913d",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "cancer",
+      "category",
+      "debate",
+      "evidence",
+      "meat"
+    ],
+    "prior_token_jaccard": [
+      0.10344827586206896
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "cause",
+        "debate",
+        "evidence",
+        "include",
+        "lot",
+        "mean",
+        "meat",
+        "room"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "debate",
+        "evidence",
+        "link",
+        "meat",
+        "place",
+        "remain"
+      ]
+    }
+  },
+  "raw_amr": "(c / cause-01\n      :ARG0 (r / remain-01\n            :ARG1 (e / evidence-01\n                  :ARG0-of (l / link-01\n                        :ARG1 (m / meat\n                              :ARG1-of (r2 / red-02))\n                        :ARG2 (c2 / cancer)))\n            :ARG3 (o / open-08\n                  :ARG1 e\n                  :ARG2 (d / debate-01\n                        :ARG1 e)))\n      :ARG1 (p / place-01\n            :ARG1 m\n            :ARG2 (c3 / category\n                  :ARG1-of (h / have-degree-91\n                        :ARG2 (l2 / low-04\n                              :ARG1 c3)\n                        :ARG3 (m2 / more)))))",
+  "raw_amr_sha256": "36b5c31c7f2ae43814921e31291b0203b5fb5c5d016f9dd688d2cbda3fff4c02",
+  "normalized_amr": "(x0 / cause-01\n    :ARG0 (x1 / remain-01\n              :ARG1 (x3 / evidence-01\n                        :ARG0-of (l / link-01\n                                    :ARG1 (x5 / meat\n                                              :ARG1-of (r2 / red-02))\n                                    :ARG2 (c2 / cancer)))\n              :ARG3 (x4 / open-08\n                        :ARG1 x3\n                        :ARG2 (x7 / debate-01\n                                  :ARG1 x3)))\n    :ARG1 (x2 / place-01\n              :ARG1 x5\n              :ARG2 (x6 / category\n                        :ARG1-of (h / have-degree-91\n                                    :ARG2 (l2 / low-04\n                                              :ARG1 x6)\n                                    :ARG3 (m2 / more)))))",
+  "normalized_amr_sha256": "0ac59bba716bcbc16c89ff663bf4d44d9eeabeeedf8ace0b0c9f21b5fae92c1a",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / V\n                        :ARG0-of (l / V\n                                    :ARG1 (x5 / N\n                                              :ARG1-of (r2 / ADJ))\n                                    :ARG2 (c2 / N)))\n              :ARG3 (x4 / V\n                        :ARG1 x3\n                        :ARG2 (x7 / V\n                                  :ARG1 x3)))\n    :ARG1 (x2 / V\n              :ARG1 x5\n              :ARG2 (x6 / N\n                        :ARG1-of (h / N\n                                    :ARG2 (l2 / ADJ\n                                              :ARG1 x6)\n                                    :ARG3 (m2 / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :ARG1 (x3 / V\n                        :ARG0-of (l / V\n                                    :ARG1 (x5 / N\n                                              :ARG1-of (r2 / ADJ))\n                                    :ARG2 (c2 / N)))\n              :ARG3 (x4 / V\n                        :ARG1 x3\n                        :ARG2 (x7 / V\n                                  :ARG1 x3)))\n    :ARG1 (x2 / V\n              :ARG1 x5\n              :ARG2 (x6 / N\n                        :ARG1-of (h / N\n                                    :ARG2 (l2 / ADJ\n                                              :ARG1 x6)\n                                    :ARG3 (m2 / N)))))",
+  "candidate_template_amr_sha256": "72d7b1cca2b947b184ca8bfbeca80aabd70f0ebfbd380d6d7a3a3b855bffd780",
+  "score_seed": 488657809,
+  "threshold": 0.75,
+  "score": 0.20512820512820512,
+  "accepted": false
+}

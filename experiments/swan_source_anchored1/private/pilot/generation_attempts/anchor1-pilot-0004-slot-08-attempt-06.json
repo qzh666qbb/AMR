@@ -1,0 +1,118 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 8,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "b8c4368d274edb10332f5c1762b04f600a86f9c055da6312658b3a79d0298c09",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    16,
+    27,
+    8,
+    41,
+    46,
+    19,
+    22,
+    31,
+    43,
+    21
+  ],
+  "attempt": 6,
+  "call_id": "anchor1-pilot-0004-slot-08-attempt-06",
+  "template_index": 8,
+  "template_sha256": "e5dd0a43f1e1e1c822ecffcd1ecb6bd501adebcadb60a9bade66e20b4514a39e",
+  "user_prompt_sha256": "d38779eb86e8fe44eff383ea3a8aa49fd1c00d8a456394130595216fa1482f76",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "HSN is also offering specially-priced items over the Thanksgiving weekend, though this is not a new shift.",
+  "candidate_sha256": "6fbd3567c0c2243496548f6d6152631af72ec9415016f7764198465e57d9ac3b",
+  "call_sha256": "169cda5d3f1bc8c2083cc03a3b62cf11ea113250f694f1475a6e49c4f24f2820",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 22,
+    "total_tokens": 850,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 316
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "1c410195-bde3-486c-86c2-f1de385fb15d",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "item",
+      "offer",
+      "price",
+      "shift",
+      "thanksgiving",
+      "weekend"
+    ],
+    "prior_token_jaccard": [
+      0.07142857142857142,
+      0.034482758620689655,
+      0.034482758620689655,
+      0.13793103448275862,
+      0.037037037037037035,
+      0.06060606060606061,
+      0.03225806451612903,
+      0.07142857142857142
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "item",
+        "offer",
+        "past",
+        "price",
+        "shift",
+        "thanksgiving",
+        "weekend"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "hsn",
+        "item",
+        "offer",
+        "price",
+        "shift",
+        "thanksgiving",
+        "weekend"
+      ]
+    }
+  },
+  "raw_amr": "(o / offer-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"HSN\"))\n      :ARG1 (ii / item\n            :ARG1-of (p / price-01\n                  :ARG1-of (s / special-02)))\n      :mod (a / also)\n      :time (w / weekend\n            :mod (f / festival\n                  :name (n2 / name\n                        :op1 \"Thanksgiving\")))\n      :concession (s2 / shift\n            :domain (t / this)\n            :ARG1-of (n3 / new-01\n                  :polarity -)))",
+  "raw_amr_sha256": "2489032a946665eb8332579cb2d0cf6e5afcfa5ef082ef5df40239a0c4927816",
+  "normalized_amr": "(x0 / offer-01\n    :ARG0 (x1 / company\n              :name (x6 / name\n                        :op1 \"HSN\"))\n    :ARG1 (x2 / item\n              :ARG1-of (p / price-01\n                          :ARG1-of (s / special-02)))\n    :mod (x4 / also)\n    :time (x5 / weekend\n              :mod (x8 / festival\n                       :name (x9 / name\n                                 :op1 \"Thanksgiving\")))\n    :concession (x3 / shift\n                    :domain (x7 / this)\n                    :ARG1-of (n3 / new-01\n                                 :polarity -)))",
+  "normalized_amr_sha256": "3495326cc880b5d5725d272662b672d84bfe580494071f66b547a025e4e05575",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x6 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V\n                          :ARG1-of (s / ADJ)))\n    :mod (x4 / N)\n    :time (x5 / N\n              :mod (x8 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")))\n    :concession (x3 / N\n                    :domain (x7 / N)\n                    :ARG1-of (n3 / ADJ\n                                 :polarity -)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x6 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V\n                          :ARG1-of (s / ADJ)))\n    :mod (x4 / N)\n    :time (x5 / N\n              :mod (x8 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\")))\n    :concession (x3 / N\n                    :domain (x7 / N)\n                    :ARG1-of (n3 / ADJ\n                                 :polarity -)))",
+  "candidate_template_amr_sha256": "9d6f9706998c9131c4642db05da284753351f507562177a1a080746379577967",
+  "score_seed": 3247489018,
+  "threshold": 0.75,
+  "score": 0.368421052631579,
+  "accepted": false
+}

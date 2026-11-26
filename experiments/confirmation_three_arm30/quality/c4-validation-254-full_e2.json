@@ -1,0 +1,182 @@
+{
+  "group_sha256": "c38bf8afbe4df6ff33ab1fc8fcfd8e31ec479adef98264e761882e2648ce74b0",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "Regarding Alice Smith, there is a question; a concept by Alice Smith is also what the question concerns. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding Alice Smith, there is a question; a concept by Alice Smith is also what the question concerns.",
+          "raw_amr": "# ::snt Regarding Alice Smith, there is a question; a concept by Alice Smith is also what the question concerns.\n(a / and\n      :op1 (q / question-01\n            :topic (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\")))\n      :op2 (c / concern-01\n            :ARG0 (c2 / concept\n                  :source p)\n            :ARG1 q\n            :mod (a2 / also)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :topic (x3 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :op2 (x2 / V\n             :ARG0 (x4 / N\n                       :source x3)\n             :ARG1 x1\n             :mod (x5 / N)))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the entities, relations, and repeated content without changing meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "Regarding Alice Smith, the question pertains to a concept of hers. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding Alice Smith, the question pertains to a concept of hers.",
+          "raw_amr": "# ::snt Regarding Alice Smith, the question pertains to a concept of hers.\n(p / pertain-01\n      :ARG0 (t / thing\n            :ARG1-of (q / question-01))\n      :ARG1 (c / concept\n            :poss (p2 / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG1-of (q / V))\n    :ARG1 (x2 / N\n              :poss (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        },
+        {
+          "text": "Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, question the concept by Alice Smith.\n(q / question-03\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (c / concept\n            :source (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Semantically equivalent overall, though 'a concept of hers' is slightly less explicit than 'a concept by Alice Smith'."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "Regarding Alice Smith, there is a question—one that pertains to a concept attributed to Alice Smith. Alice, you must question the concept by Alice Smith. The concept by Alice Smith is what Alice must question. It is the concept by Alice Smith that Alice must question.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding Alice Smith, there is a question—one that pertains to a concept attributed to Alice Smith.",
+          "raw_amr": "# ::snt Regarding Alice Smith, there is a question—one that pertains to a concept attributed to Alice Smith.\n(q / question-01\n      :ARG1-of (p / pertain-01\n            :ARG0 (c / concept\n                  :ARG1-of (a / attribute-01\n                        :ARG2 (p2 / person\n                              :name (n / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Smith\")))))\n      :topic p2)",
+          "amr": "(x0 / V\n    :ARG1-of (p / V\n                :ARG0 (c / N\n                         :ARG1-of (a / V\n                                     :ARG2 (x1 / NE\n                                               :name (x2 / N\n                                                         :op1 \"NE\"\n                                                         :op2 \"NE\")))))\n    :topic x1)"
+        },
+        {
+          "text": "Alice, you must question the concept by Alice Smith.",
+          "raw_amr": "# ::snt Alice, you must question the concept by Alice Smith.\n(s / say-01\n      :ARG1 (o / obligate-01\n            :ARG1 (y / you)\n            :ARG2 (q / question-03\n                  :ARG0 y\n                  :ARG1 (c / concept\n                        :source (p / person\n                              :name (n / name\n                                    :op1 \"Alice\"\n                                    :op2 \"Smith\")))))\n      :ARG2 p)",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x3 / N)\n              :ARG2 (x4 / V\n                        :ARG0 x3\n                        :ARG1 (x6 / N\n                                  :source (x2 / NE\n                                              :name (x5 / N\n                                                        :op1 \"NE\"\n                                                        :op2 \"NE\")))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "The concept by Alice Smith is what Alice must question.",
+          "raw_amr": "# ::snt The concept by Alice Smith is what Alice must question.\n(o / obligate-01\n      :ARG1 (q / question-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))\n            :ARG1 (c / concept\n                  :source p)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / N\n                        :source x2)))"
+        },
+        {
+          "text": "It is the concept by Alice Smith that Alice must question.",
+          "raw_amr": "# ::snt It is the concept by Alice Smith that Alice must question.\n(o / obligate-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Smith\"))\n      :ARG2 (q / question-03\n            :ARG0 p\n            :ARG1 (c / concept\n                  :source p)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :source x1)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes modality/attribution by adding 'you must question' and 'Alice must question,' altering the source's descriptive question-concerns relation."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "Regarding Alice Smith, the question pertains to a concept of hers. Concerning Alice, the concept by Alice Smith is what is questioned by Alice. The concept by Alice Smith is questioned by Alice. By Alice, the concept of Alice Smith is questioned.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding Alice Smith, the question pertains to a concept of hers.",
+          "raw_amr": "# ::snt Regarding Alice Smith, the question pertains to a concept of hers.\n(p / pertain-01\n      :ARG0 (t / thing\n            :ARG1-of (q / question-01))\n      :ARG1 (c / concept\n            :poss (p2 / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Smith\"))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG1-of (q / V))\n    :ARG1 (x2 / N\n              :poss (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))"
+        },
+        {
+          "text": "Concerning Alice, the concept by Alice Smith is what is questioned by Alice.",
+          "raw_amr": "# ::snt Concerning Alice, the concept by Alice Smith is what is questioned by Alice.\n(q / question-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Smith\"))\n      :ARG1 (c / concept)\n      :topic p)",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :topic x1)"
+        },
+        {
+          "text": "The concept by Alice Smith is questioned by Alice.",
+          "raw_amr": "# ::snt The concept by Alice Smith is questioned by Alice.\n(q / question-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Smith\"))\n      :ARG1 (c / concept))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "By Alice, the concept of Alice Smith is questioned.",
+          "raw_amr": "# ::snt By Alice, the concept of Alice Smith is questioned.\n(q / question-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Smith\"))\n      :ARG1 (c / concept\n            :topic p))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic x1))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes the relation by stating the concept is questioned by Alice, whereas the source says the question concerns the concept."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

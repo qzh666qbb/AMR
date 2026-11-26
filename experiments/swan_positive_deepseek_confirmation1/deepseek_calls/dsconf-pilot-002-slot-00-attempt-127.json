@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "call_id": "dsconf-pilot-002-slot-00-attempt-127",
+  "phase": "pilot",
+  "request_sha256": "74815ce266ee148a4cf98e9a783c766f53772d089e6dde64238fdb81a14c63b0",
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG2-of (r / V\n                          :ARG1 (e / V\n                                   :ARG1 (c / NE\n                                            :name (n / N\n                                                     :op1 \"NE\"\n                                                     :op2 \"NE\"\n                                                     :op3 \"NE\"))\n                                   :ARG3 (c2 / NE\n                                             :name (n2 / N\n                                                       :op1 \"NE\"))))))\n\n        Context: EAST LANSING \u2014 Michigan State University said it's creating a new fund to help victims of former sports doctor Larry Nassar, months after a similar program was suspended over fraud allegations.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "cost": {
+    "completed_before_call_usd": 0.0864318,
+    "reserve": {
+      "request_body_bytes": 2606,
+      "input_token_bound": 3630,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.001149
+    },
+    "actual": {
+      "prompt_tokens": 525,
+      "cached_prompt_tokens": 384,
+      "uncached_prompt_tokens": 141,
+      "completion_tokens": 15,
+      "conservative_peak_cost_usd": 0.0001755
+    }
+  },
+  "started_at": "2026-09-17T19:00:18.282892+00:00",
+  "completed_at": "2026-09-17T19:00:18.972291+00:00",
+  "response": {
+    "id": "51d9846f-9a56-470e-949e-fb06e90f4b7e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 525,
+      "completion_tokens": 15,
+      "total_tokens": 540,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 141
+    },
+    "text": "Create a fund to help victims of Larry Nassar at Michigan State University.",
+    "text_sha256": "f413f6535bf7a046b5025c2a70c3ec6ba7453971d010d23ce39040a53731638a",
+    "stop_reason": "stop",
+    "response_metadata": {
+      "provider": "deepseek",
+      "response_id": "51d9846f-9a56-470e-949e-fb06e90f4b7e",
+      "model": "deepseek-flash"
+    }
+  }
+}

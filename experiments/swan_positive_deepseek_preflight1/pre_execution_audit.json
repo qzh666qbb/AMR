@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "verified_awaiting_rotated_credential_and_authorization",
+  "all_checks_pass": true,
+  "checks": {
+    "dependencies_match": true,
+    "remote_unauthorized": true,
+    "current_model_frozen": true,
+    "non_equivalence_explicit": true,
+    "protocol_bounds_match": true,
+    "pricing_is_peak_all_cache_miss": true,
+    "budget_recomputed": true,
+    "template_is_not_authorization": true,
+    "no_remote_or_downstream_artifacts": true,
+    "all_resource_counts_zero": true,
+    "credential_file_locally_restricted_and_ignored": true,
+    "credential_not_frozen": true
+  },
+  "dependency_checks": {
+    "scripts/run_swan_positive_deepseek_preflight.py": true,
+    "scripts/test_swan_positive_deepseek_preflight.py": true,
+    "scripts/run_swan_positive_collection.py": true,
+    "experiments/swan_positive_collection1/source_manifest.json": true,
+    "experiments/swan_positive_collection1/execution_contract_v3.json": true,
+    "third_party/SWAN_official_2ca0c207_clean/injection/injection_amr_utils.py": true,
+    "third_party/swan_s2match_runtime_711a231d/provenance.json": true
+  },
+  "conservative_total_bound_usd": 0.056698,
+  "recommended_authorization": {
+    "max_cost_usd": 0.08,
+    "max_model_calls": 51,
+    "contingency": "25 percent, rounded up to one cent"
+  },
+  "credential": {
+    "content_read_or_frozen": false,
+    "mode": "0o600",
+    "git_ignored": true,
+    "rotation_required_because_preexisting_value_was_exposed": true
+  },
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "claim_boundary": "Pre-execution evidence only; no model output, SWAN positive, detector result, or attack result."
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1560",
+  "ordinal": 0,
+  "request_sha256": "63f9b4d2741851857a5bb58cdb14c49ceaf28189278562504f8d13784a71fe3c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"The Eagle County Fair and Rodeo dates back to 1939 when hundreds of folks from the region came to the county seat to share in a day of competition and camaraderie. Along with the ropin\\u2019 and wranglin\\u2019 the 4-H exhibits featured livestock, arts and crafts. Housed in the Eagle River Center, the 4-H exhibits are not to be missed today. This is where the hard work and dedication of local youth comes to fruition. 4-H is the largest youth development organization in the nation, helping youngsters pursue interests that range from photography to computers, but we checked in with those raising everything from steers, sheep, chickens, pigs, even bunnies at this year\\u2019s fair. These kids have worked countless hours to raise an animal worthy of the annual auction. This dedication to tend to and care for some living being other than oneself speaks volumes to the character these kids possess. The 4-H emblem is the four-leaf clover, which stands for Head, Heart, Hands and Health and these kids exemplify all of these qualities. Logan Story is a 14-year-old 4-H exhibitor who has been showing animals since she was 5 years old. In almost a decade, she has learned much more than how to take care of and show an animal at the Eagle River Center. \\u201cBeing in 4-H is just like being in one big family, plus you learn so much about responsibility, not only for the animals you raise, but also the money you raise and where it goes. I typically pay back my parents first and then use it towards my next animal and put some away for college,\\u201d Story said. It also helps them learn how to handle stress. \\u201cThis whole week is really hectic and you are running around getting your animal ready to show and your parents are running around trying to help but once I enter the show ring, all that goes away. I just focus on my animal in that exact moment and what I am doing and it really helps calm your mindset,\\u201d Story said. I\\u2019ve had they opportunity over the years to interview the 4-Hers and have always enjoyed it because these kids were all so well spoken and poised, have a lot of respect for their craft and I sensed they were destined for success later in life because of the core values learned through 4-H. The Junior Livestock Auction, which was held on Saturday, July 28, was an opportunity for kids to showcase their hard work and earn money to buy a new animal for next year\\u2019s auction or put it towards a college fund. These kids learn business and people skills and also become stewards of the community.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"The Eagle County Fair and Rodeo dates back to 1939.\\\",\\\"Hundreds of folks from the region came to the county seat.\\\",\\\"The 4-H exhibits featured livestock, arts and crafts.\\\",\\\"The 4-H exhibits are housed in the Eagle River Center.\\\",\\\"4-H is the largest youth development organization in the nation.\\\",\\\"Local youth raise steers, sheep, chickens, pigs, and bunnies.\\\",\\\"The 4-H emblem is the four-leaf clover.\\\",\\\"The four-leaf clover stands for Head, Heart, Hands and Health.\\\",\\\"Logan Story is a 14-year-old 4-H exhibitor.\\\",\\\"Logan Story has been showing animals since she was 5 years old.\\\",\\\"Logan Story said being in 4-H is like being in one big family.\\\",\\\"Logan Story said 4-H teaches responsibility for animals and money.\\\",\\\"Logan Story said she typically pays back her parents first.\\\",\\\"The Junior Livestock Auction was held on Saturday, July 28.\\\",\\\"The auction lets kids earn money for a new animal.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:04.452112+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a1e113a4-7a92-48a4-8ff9-d78a5e5d4463",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1016,
+      "completion_tokens": 59,
+      "total_tokens": 1075,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1016
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2527852500000023
+}

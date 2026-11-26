@@ -1,0 +1,102 @@
+{
+  "compatibility_gate": {
+    "original_detected_min": 24,
+    "parent_clean_empirical_FPR_max": 0.01
+  },
+  "conditions": [
+    "original",
+    "merged_sentence",
+    "merged_exact_clause"
+  ],
+  "cross_flow_success": false,
+  "documents": 30,
+  "experiment": "short_text_multiparser_replication1",
+  "flow_results": {
+    "amrbart": {
+      "compatible": false,
+      "direction_pass": false,
+      "merged_detected": 0,
+      "merged_restored_mcnemar": {
+        "b_only": 0,
+        "p_exact": 1.0,
+        "r_only": 0
+      },
+      "original_detected": 5,
+      "original_merged_mcnemar": {
+        "a_only": 5,
+        "b_only": 0,
+        "p_exact": 0.0625
+      },
+      "original_restored_agreement": 25,
+      "parent_clean_FPR": 0.0175,
+      "parse_erasures": {
+        "merged_exact_clause": 7,
+        "merged_sentence": 0,
+        "original": 7
+      },
+      "replication_pass": false,
+      "restored_detected": 0
+    },
+    "amrlib": {
+      "compatible": false,
+      "direction_pass": false,
+      "merged_detected": 0,
+      "merged_restored_mcnemar": {
+        "b_only": 0,
+        "p_exact": 1.0,
+        "r_only": 0
+      },
+      "original_detected": 9,
+      "original_merged_mcnemar": {
+        "a_only": 9,
+        "b_only": 0,
+        "p_exact": 0.00390625
+      },
+      "original_restored_agreement": 21,
+      "parent_clean_FPR": 0.005,
+      "parse_erasures": {
+        "merged_exact_clause": 1,
+        "merged_sentence": 6,
+        "original": 1
+      },
+      "replication_pass": false,
+      "restored_detected": 0
+    },
+    "ensemble": {
+      "compatible": false,
+      "direction_pass": false,
+      "merged_detected": 0,
+      "merged_restored_mcnemar": {
+        "b_only": 0,
+        "p_exact": 1.0,
+        "r_only": 0
+      },
+      "original_detected": 6,
+      "original_merged_mcnemar": {
+        "a_only": 6,
+        "b_only": 0,
+        "p_exact": 0.03125
+      },
+      "original_restored_agreement": 24,
+      "parent_clean_FPR": 0.0075,
+      "parse_erasures": {
+        "merged_exact_clause": 8,
+        "merged_sentence": 6,
+        "original": 8
+      },
+      "replication_pass": false,
+      "restored_detected": 0
+    }
+  },
+  "new_detector_calls": 90,
+  "new_parser_calls": 504,
+  "new_provider_calls": 0,
+  "passing_flows": [],
+  "scope": "17-46 word texts; same Bank A; ensemble is dependent on both parser flows",
+  "status": "STOP",
+  "threshold_mapping": {
+    "merged_exact_clause": "semicolon_all",
+    "merged_sentence": "semicolon_all",
+    "original": "clean"
+  }
+}

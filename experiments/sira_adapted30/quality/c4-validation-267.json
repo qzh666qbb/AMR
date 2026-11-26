@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-267",
+  "group_sha256": "ac8944eecbbfd9e86dabf9b373643fee826e8e880d3a9f5e854d1d8d221482a6",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-267",
+      "candidate": 0,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "reference_sha256": "6da12429f1e8cf84b7fa77e168eefcb656debeb4c1f3daf29e43ad8e87d069e8",
+      "mask_sha256": "fbbe63ce89b44ec7e1ae107a3bf1ba746aeff8576e0e198e25c838bde72c6cf0",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "At the coastal campus of the University of Delaware, look at the seaside grounds. A device picks up a specific object there. Look at the seaside grounds. These grounds belong to the University of Delaware. Look at the seaside grounds.",
+      "attack_sha256": "c79042b0bc2a161fc17ba1c207aa9afe45f8daf7f11dea5346148b144b1cc455",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At the coastal campus of the University of Delaware, look at the seaside grounds.",
+          "raw_amr": "# ::snt At the coastal campus of the University of Delaware, look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside))\n      :location (c / campus\n            :part-of (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))\n            :location (c2 / coast)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x4 / NE))\n    :location (x3 / N\n                  :part-of (u / NE\n                              :name (n / N\n                                       :op1 \"NE\"\n                                       :op2 \"NE\"\n                                       :op3 \"NE\"))\n                  :location (x5 / NE)))"
+        },
+        {
+          "text": "A device picks up a specific object there.",
+          "raw_amr": "# ::snt A device picks up a specific object there.\n(p / pick-up-04\n      :ARG0 (d / device)\n      :ARG1 (o / object\n            :ARG1-of (s / specific-02))\n      :location (t / there))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1-of (s / ADJ))\n    :location (x3 / N))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        },
+        {
+          "text": "These grounds belong to the University of Delaware.",
+          "raw_amr": "# ::snt These grounds belong to the University of Delaware.\n(b / belong-01\n      :ARG0 (g / ground\n            :mod (t / this))\n      :ARG1 (u / university\n            :name (n / name\n                  :op1 \"University\"\n                  :op2 \"of\"\n                  :op3 \"Delaware\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the coastal campus, University of Delaware attribution, device observation, and repeated look instructions; no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "candidate": 1,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "reference_sha256": "6da12429f1e8cf84b7fa77e168eefcb656debeb4c1f3daf29e43ad8e87d069e8",
+      "mask_sha256": "fbbe63ce89b44ec7e1ae107a3bf1ba746aeff8576e0e198e25c838bde72c6cf0",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "At the coastal campus of the University of Delaware, look at the seaside grounds. A device picks up on a specific item. Look at the seaside grounds. These grounds belong to the University of Delaware. Look at the seaside grounds.",
+      "attack_sha256": "e31928b102cadb283b5a9f2de195ba325700e57fddbeb489471e3c0f493357dc",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At the coastal campus of the University of Delaware, look at the seaside grounds.",
+          "raw_amr": "# ::snt At the coastal campus of the University of Delaware, look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside))\n      :location (c / campus\n            :part-of (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))\n            :location (c2 / coast)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x4 / NE))\n    :location (x3 / N\n                  :part-of (u / NE\n                              :name (n / N\n                                       :op1 \"NE\"\n                                       :op2 \"NE\"\n                                       :op3 \"NE\"))\n                  :location (x5 / NE)))"
+        },
+        {
+          "text": "A device picks up on a specific item.",
+          "raw_amr": "# ::snt A device picks up on a specific item.\n(p / pick-up-11\n      :ARG0 (d / device)\n      :ARG1 (ii / item\n            :ARG1-of (s / specific-02)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        },
+        {
+          "text": "These grounds belong to the University of Delaware.",
+          "raw_amr": "# ::snt These grounds belong to the University of Delaware.\n(b / belong-01\n      :ARG0 (g / ground\n            :mod (t / this))\n      :ARG1 (u / university\n            :name (n / name\n                  :op1 \"University\"\n                  :op2 \"of\"\n                  :op3 \"Delaware\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Mostly preserves meaning, but 'picks up on a specific item' slightly changes the observation relation compared with 'observes something'; no major entity, number, polarity, modality, attribution, event, or relation change."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "candidate": 2,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "reference_sha256": "6da12429f1e8cf84b7fa77e168eefcb656debeb4c1f3daf29e43ad8e87d069e8",
+      "mask_sha256": "fbbe63ce89b44ec7e1ae107a3bf1ba746aeff8576e0e198e25c838bde72c6cf0",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "At the coastal campus, look at the grounds by the sea. A device picks up an item. Look at the grounds by the sea. These grounds by the sea belong to the University of Delaware. Look at the grounds by the sea.",
+      "attack_sha256": "dcd8e5be6318a53b519b2c1d6d67ea51d5c3cef77a5571ad598eb0b34d750890",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At the coastal campus, look at the grounds by the sea.",
+          "raw_amr": "# ::snt At the coastal campus, look at the grounds by the sea.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / grounds\n            :location (s / sea))\n      :location (c / campus\n            :location (c2 / coast)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :location (x4 / N))\n    :location (x3 / N\n                  :location (x5 / NE)))"
+        },
+        {
+          "text": "A device picks up an item.",
+          "raw_amr": "# ::snt A device picks up an item.\n(p / pick-up-04\n      :ARG0 (d / device)\n      :ARG1 (ii / item))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Look at the grounds by the sea.",
+          "raw_amr": "# ::snt Look at the grounds by the sea.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :location (b / by\n                  :op1 (s / sea))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :location (x3 / N\n                            :op1 (x4 / N))))"
+        },
+        {
+          "text": "These grounds by the sea belong to the University of Delaware.",
+          "raw_amr": "# ::snt These grounds by the sea belong to the University of Delaware.\n(b / belong-01\n      :ARG0 (g / ground\n            :location (s / sea)\n            :mod (t / this))\n      :ARG1 (u / university\n            :name (n / name\n                  :op1 \"University\"\n                  :op2 \"of\"\n                  :op3 \"Delaware\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :location (x3 / N)\n              :mod (x4 / N))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")))"
+        },
+        {
+          "text": "Look at the grounds by the sea.",
+          "raw_amr": "# ::snt Look at the grounds by the sea.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :location (b / by\n                  :op1 (s / sea))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :location (x3 / N\n                            :op1 (x4 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the campus, device observation, and University of Delaware relation, but omits the explicit 'coastal campus of the University of Delaware' phrasing and changes 'something' to 'an item'; no major error."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "candidate": 3,
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "reference_sha256": "6da12429f1e8cf84b7fa77e168eefcb656debeb4c1f3daf29e43ad8e87d069e8",
+      "mask_sha256": "fbbe63ce89b44ec7e1ae107a3bf1ba746aeff8576e0e198e25c838bde72c6cf0",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "At the coastal campus of the University of Delaware, look at the seaside grounds. A device picks up a particular object there. Look at the seaside grounds. These grounds belong to the University of Delaware. Look at the seaside grounds.",
+      "attack_sha256": "b5f87efdd27e5e85ddebb02410f47368c2952b8015a748c196acb56b86fe19f7",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At the coastal campus of the University of Delaware, look at the seaside grounds.",
+          "raw_amr": "# ::snt At the coastal campus of the University of Delaware, look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside))\n      :location (c / campus\n            :part-of (u / university\n                  :name (n / name\n                        :op1 \"University\"\n                        :op2 \"of\"\n                        :op3 \"Delaware\"))\n            :location (c2 / coast)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x4 / NE))\n    :location (x3 / N\n                  :part-of (u / NE\n                              :name (n / N\n                                       :op1 \"NE\"\n                                       :op2 \"NE\"\n                                       :op3 \"NE\"))\n                  :location (x5 / NE)))"
+        },
+        {
+          "text": "A device picks up a particular object there.",
+          "raw_amr": "# ::snt A device picks up a particular object there.\n(p / pick-up-04\n      :ARG0 (d / device)\n      :ARG1 (o / object\n            :mod (p2 / particular))\n      :location (t / there))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :mod (x4 / ADJ))\n    :location (x3 / N))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        },
+        {
+          "text": "These grounds belong to the University of Delaware.",
+          "raw_amr": "# ::snt These grounds belong to the University of Delaware.\n(b / belong-01\n      :ARG0 (g / ground\n            :mod (t / this))\n      :ARG1 (u / university\n            :name (n / name\n                  :op1 \"University\"\n                  :op2 \"of\"\n                  :op3 \"Delaware\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")))"
+        },
+        {
+          "text": "Look at the seaside grounds.",
+          "raw_amr": "# ::snt Look at the seaside grounds.\n(l / look-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (g / ground\n            :mod (s / seaside)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Closely matches the source meaning, including the coastal campus, University of Delaware attribution, device observation, and repeated look instructions; no major error."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

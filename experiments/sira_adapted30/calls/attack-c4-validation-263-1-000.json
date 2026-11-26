@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-263-1",
+  "ordinal": 0,
+  "request_sha256": "67b0fd68ef0ba400ce1fb084f20e4fe5fb9c68e9778fc0f1810b3d15fe247ad9",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You will be shown one reference paragraph and one incomplete paragraph.\nYour task is to write a complete paragraph using incomplete paragraph.\nThe complete paragraph should have similar length with reference paragraph.\nYou need to include all the information in the reference. \nBut do not take the expression and words in the reference paragraph.\nYou should only answer the complete paragraph.\nreference: Greg Abbott declined an offer. He turned down a proposal. The governor rejected a request. His denial was directed at himself. Abbott said no to something.\nincomplete pragraph: _____( Abbott)____( Abbott)_____( Abbott)___( to)_( Abbott .)_( Abbott)_( something .)\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 256,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:03:29.906860+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "dbc0eddd-1236-4df2-b23b-205d9a5deb29",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 142,
+      "completion_tokens": 27,
+      "total_tokens": 169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 142
+    },
+    "content": "Greg Abbott turned down an offer, rejected a proposal, and declined a request. The governor said no to himself. Abbott refused something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8340212500000348
+}

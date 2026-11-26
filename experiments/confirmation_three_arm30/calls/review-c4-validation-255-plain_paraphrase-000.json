@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-255-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "ccad999d64436c320962761b947f827fdc513cfe35e4cb346e0d5b9de8393fc9",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\n\nCANDIDATE 0:\nThe committee set a deadline for New York. New York matters to something. New York matters to something. The New York committee matters to something. The New York committee matters to something.\n\nCANDIDATE 1:\nThe committee set a deadline for New York. New York matters to something. New York matters to something. The New York committee matters to something. The New York committee matters to something.\n\nCANDIDATE 2:\nThe committee imposed a deadline on New York. New York matters to something. New York matters to something. The New York committee matters to something. The New York committee matters to something.\n\nCANDIDATE 3:\nThe committee set a deadline for New York. New York matters to something. New York matters to something. The New York committee matters to something. The New York committee matters to something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:26:19.430776+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1bb6338c-9dfd-4be9-b9cd-0dacefc87dda",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 283,
+      "completion_tokens": 230,
+      "total_tokens": 513,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 283
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and repeated statements are preserved; 'gave a deadline' is accurately paraphrased as 'set a deadline for,' and 'is important to' as 'matters to.'\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning, entities, relations, and repetition.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"'Imposed a deadline on' is a valid paraphrase of 'gave a deadline'; all other content and repetition are preserved.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning, entities, relations, and repetition.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.485417124999998
+}

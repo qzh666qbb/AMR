@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-synthid-c4-validation-253",
+  "ordinal": 0,
+  "request_sha256": "df25eb109d67e10f85d0cfa7ceaa688bdfeb4d8f36c47f5a4f5b21e18874d2f9",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe city is now known as Quezon City because of the former governor, Ferdinand Marcos, who was born here.\nMy mother was a teacher and my father worked in the government. My brothers were all college students at that time. We moved to the Philippines after I graduated from high school.\nWhat did you do after you came back?\nI became an attorney for a while but then changed careers, working with a law firm in San Francisco. I started out as a patent attorney, which is very important work.\nWhen I got married, I had two children and they were young. They were both adopted. One was named after my late grandfather and the other was named after my uncle. It was a great honor for me to be able to adopt them.\nWhat's your favorite place to live?\nQuezon City has always been like home to me. It's beautiful, it's clean, and it's safe. There are so many things to see and do there. I'm not sure where else\n\nCANDIDATE 0:\nThe city is now known as Quezon City because of the former governor, Ferdinand Marcos, who was born here, and my mother was a teacher and my father worked in the government. My brothers were all college students at that time, and we moved to the Philippines after I graduated from high school. What did you do after you came back? I became an attorney for a while but then changed careers, working with a law firm in San Francisco, and I started out as a patent attorney, which is very important work. When I got married, I had two children and they were young, and they were both adopted. One was named after my late grandfather and the other was named after my uncle, and it was a great honor for me to be able to adopt them. What's your favorite place to live? Quezon City has always been like home to me, and it's beautiful, it's clean, and it's safe. There are so many things to see and do there. I'm not sure where else\n\nCANDIDATE 1:\nThe city is now known as Quezon City because of the former governor, Ferdinand Marcos, who was born here, and my mother was a teacher while my father worked in the government. My brothers were all college students at that time, and we moved to the Philippines after I graduated from high school. What did you do after you came back? I became an attorney for a while but then changed careers, working with a law firm in San Francisco, and I started out as a patent attorney, which is very important work. When I got married, I had two children and they were young; they were both adopted, one was named after my late grandfather and the other was named after my uncle, and it was a great honor for me to be able to adopt them. What's your favorite place to live? Quezon City has always been like home to me, it's beautiful, it's clean, and it's safe, and there are so many things to see and do there. I'm not sure where else\n\nCANDIDATE 2:\nThe city is now known as Quezon City because of the former governor, Ferdinand Marcos, who was born here; my mother was a teacher and my father worked in the government, while my brothers were all college students at that time, and we moved to the Philippines after I graduated from high school. What did you do after you came back? I became an attorney for a while but then changed careers, working with a law firm in San Francisco, and I started out as a patent attorney, which is very important work. When I got married, I had two children and they were young; they were both adopted, one was named after my late grandfather and the other was named after my uncle, and it was a great honor for me to be able to adopt them. What's your favorite place to live? Quezon City has always been like home to me: it's beautiful, it's clean, and it's safe, and there are so many things to see and do there. I'm not sure where else\n\nCANDIDATE 3:\nThe city is now known as Quezon City because of the former governor, Ferdinand Marcos, who was born here, and my mother was a teacher while my father worked in the government. My brothers were all college students at that time, and we moved to the Philippines after I graduated from high school. What did you do after you came back? I became an attorney for a while but then changed careers, working with a law firm in San Francisco, and I started out as a patent attorney, which is very important work. When I got married, I had two children and they were young; they were both adopted, one was named after my late grandfather and the other was named after my uncle, and it was a great honor for me to be able to adopt them. What's your favorite place to live? Quezon City has always been like home to me, it's beautiful, it's clean, and it's safe, and there are so many things to see and do there. I'm not sure where else"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:37:12.707802+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "17b109b8-7b22-4649-be1f-760557c3ed87",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1120,
+      "completion_tokens": 229,
+      "total_tokens": 1349,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1120
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations from the source. The only changes are minor punctuation and conjunction adjustments that do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content, including entities, numbers, events, and relations. Minor punctuation and conjunction changes do not affect meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite maintains all key information and relationships from the source. Punctuation and conjunction variations are semantically neutral.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, events, and relations. Minor punctuation and conjunction changes do not alter the meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8103851670000495
+}

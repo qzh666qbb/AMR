@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-276-plain_paraphrase-1",
+  "ordinal": 0,
+  "request_sha256": "c7b9c58ffaaad3607d17a023ea230218464d993b6a62554488216b922cf67968",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nRead the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:51:51.203146+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9bb2de13-ba0d-4722-a666-e05893d54325",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 39,
+      "total_tokens": 150,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 111
+    },
+    "content": "Read the piece about Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece about Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece about Philip Roth.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8449645840000812
+}

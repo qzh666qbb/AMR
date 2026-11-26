@@ -1,0 +1,183 @@
+{
+  "prompt_id": "c4-validation-272",
+  "pair_index": 1,
+  "source_slots": [
+    2,
+    3
+  ],
+  "manifest_sha256": "9fde56f2fca625a536d404dbdffdcd600105879dc8b37ef75c5ff0167124480c",
+  "composed_raw_amr": "(m / multi-sentence\n    :snt1 (a2 / read-01\n        :mode imperative\n        :ARG0 (a3 / you)\n        :ARG1 (a0 / instruct-01\n            :ARG3 (a1 / painkiller)))\n    :snt2 (b2 / read-01\n        :mode imperative\n        :ARG0 (b3 / you)\n        :ARG1 (b0 / instruct-01\n            :ARG3 (b1 / painkiller))))",
+  "composed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / V\n                        :ARG3 (x7 / N)))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / V\n                        :ARG3 (x8 / N))))",
+  "reparsed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (ii / V\n                                     :ARG3 (p / N))))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 x4))",
+  "triple_counts": {
+    "original_sum": 16,
+    "composition": 19,
+    "reparse": 18
+  },
+  "bank": {
+    "composition_scores": [
+      0.17981662770087858,
+      0.31151895009237435,
+      0.17382274011084928,
+      0.20056470012790303,
+      0.36176394204275736,
+      0.14899092009501372,
+      0.20056470012790303,
+      0.24878214494225787,
+      0.24878214494225787,
+      0.2186267334341054,
+      0.11481007869019567,
+      0.34285714285714286,
+      0.1190623038268696,
+      0.24048940677751598,
+      0.37037037037037035,
+      0.3030995190087967,
+      0.2951232158769863,
+      0.2576672215473385,
+      0.1862386501187671,
+      0.24048940677751598,
+      0.4210526315789474,
+      0.30769230769230765,
+      0.27923279404016604,
+      0.19313637790094368,
+      0.17981662770087858,
+      0.41379310344827586,
+      0.24048940677751598,
+      0.37037037037037035,
+      0.17382274011084928,
+      0.1682155549459832,
+      0.1190623038268696,
+      0.24048940677751598,
+      0.27748777705097993,
+      0.17382274011084928,
+      0.22545881885392122,
+      0.2424916369296179,
+      0.3504588188539213,
+      0.3529411764705882,
+      0.3290957929759099,
+      0.17981662770087858,
+      0.37037037037037035,
+      0.3870967741935483,
+      0.22545881885392122,
+      0.46511627906976744,
+      0.1682155549459832,
+      0.2951232158769863,
+      0.2576672215473385,
+      0.26666666666666666,
+      0.27923279404016604,
+      0.14485228342570772
+    ],
+    "composition_max": 0.46511627906976744,
+    "composition_green": false,
+    "saved_original_max": [
+      0.7777777777777778,
+      0.7777777777777778
+    ],
+    "saved_original_green": [
+      true,
+      true
+    ],
+    "saved_reparse_max": 0.5,
+    "saved_reparse_green": false
+  },
+  "targets": [
+    {
+      "slot": 2,
+      "text_sha256": "04151e07fb55371eb2c48a853fac96715ebad33b922910d42a427b79131237bc",
+      "raw_amr_sha256": "a2d9f9f2b75082a9a492661ff0e527ecadb80d1a1e9d6eb4410f888eea12b034",
+      "amr_sha256": "7ea6779f1e8a2e5d6bea431ace57289fa0b640cd3924330a7cb9b6a2bfeddfb7",
+      "chosen_template_sha256": "4f9c15353406fdc0bb582c43e91dc89c15ac0443c6c7838f5e7748649f95cfa3",
+      "chosen_template_index": 25,
+      "accepted": true,
+      "saved_target_score": 0.7777777777777778,
+      "saved_bank_max": 0.7777777777777778,
+      "scores": {
+        "original": {
+          "observations": [
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778,
+            0.7777777777777778
+          ],
+          "median": 0.7777777777777778
+        },
+        "composition": {
+          "observations": [
+            0.41379310344827586,
+            0.41379310344827586,
+            0.41379310344827586,
+            0.41379310344827586,
+            0.41379310344827586
+          ],
+          "median": 0.41379310344827586
+        },
+        "reparse": {
+          "observations": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "median": 0.5
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "text_sha256": "04151e07fb55371eb2c48a853fac96715ebad33b922910d42a427b79131237bc",
+      "raw_amr_sha256": "a2d9f9f2b75082a9a492661ff0e527ecadb80d1a1e9d6eb4410f888eea12b034",
+      "amr_sha256": "7ea6779f1e8a2e5d6bea431ace57289fa0b640cd3924330a7cb9b6a2bfeddfb7",
+      "chosen_template_sha256": "29417c5149be37653f7bbbc2994c12c7ddf1fd6b2b1aa114aaf9003c6e0fbbe6",
+      "chosen_template_index": 40,
+      "accepted": true,
+      "saved_target_score": 0.75,
+      "saved_bank_max": 0.7777777777777778,
+      "scores": {
+        "original": {
+          "observations": [
+            0.75,
+            0.75,
+            0.75,
+            0.75,
+            0.75
+          ],
+          "median": 0.75
+        },
+        "composition": {
+          "observations": [
+            0.37037037037037035,
+            0.37037037037037035,
+            0.37037037037037035,
+            0.37037037037037035,
+            0.37037037037037035
+          ],
+          "median": 0.37037037037037035
+        },
+        "reparse": {
+          "observations": [
+            0.3846153846153846,
+            0.3846153846153846,
+            0.3846153846153846,
+            0.3846153846153846,
+            0.3846153846153846
+          ],
+          "median": 0.3846153846153846
+        }
+      }
+    }
+  ],
+  "composition_reparse_similarity": {
+    "observations": [
+      0.8205128205128205,
+      0.8205128205128205,
+      0.8205128205128205,
+      0.8205128205128205,
+      0.8205128205128205
+    ],
+    "median": 0.8205128205128205
+  },
+  "new_s2match_observations": 85,
+  "elapsed_seconds": 0.07465895800000055
+}

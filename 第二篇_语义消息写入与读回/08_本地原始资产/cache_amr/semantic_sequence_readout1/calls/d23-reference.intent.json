@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:35.354217+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Owen, please compare the copper bells in the rehearsal room and tell me whether their tones differ.\"}, {\"slot\": 1, \"text\": \"Owen, is Iris FairbrookX\\u2019s assessment of the darker bell\\u2019s tone at the back of the rehearsal room something Nolan should hear?\"}, {\"slot\": 2, \"text\": \"Can you tell me what Nolan thinks about the darker bell\\u2019s tone when heard from the back of the rehearsal room?\"}, {\"slot\": 3, \"text\": \"Owen, please ask Priya FairbrookX whether she recalls which copper bell produced the darker tone.\"}, {\"slot\": 4, \"text\": \"Owen, could you tell me which specific feature of the darker copper bell\\u2019s tone Felix FairbrookX Linden identifies as different?\"}, {\"slot\": 5, \"text\": \"Does Hazel FairbrookX know which particular quality of the bell\\u2019s tone is being asked about?\"}, {\"slot\": 6, \"text\": \"Does Owen FairbrookX Linden know what Priya FairbrookX told Iris FairbrookX Linden about the darker bell?\"}, {\"slot\": 7, \"text\": \"Does Iris FairbrookX know whether the darker copper bell\\u2019s tone differs from the other bell\\u2019s tone?\"}]\nPARAPHRASE\nOwen, please compare the copper bells in the rehearsal room and tell me whether their tones differ. Is Iris FairbrookX’s assessment of the darker bell’s tone at the back of the rehearsal room something Nolan should hear, Owen? Can you tell me what Nolan thinks about the darker bell’s tone when heard from the back of the rehearsal room? Owen, please ask Priya FairbrookX whether she recalls which copper bell produced the darker tone. Owen, could you tell me which specific feature of the darker copper bell’s tone Felix FairbrookX Linden identifies as different? Does Hazel FairbrookX know which particular quality of the bell’s tone is being asked about? Does Owen FairbrookX Linden know what Priya FairbrookX told Iris FairbrookX Linden about the darker bell? Does Iris FairbrookX know whether the darker copper bell’s tone differs from the other bell’s tone?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "f67505ca393c12bd2dec292eced0aaa4101c263eb36414ed166906387a532a39"
+}

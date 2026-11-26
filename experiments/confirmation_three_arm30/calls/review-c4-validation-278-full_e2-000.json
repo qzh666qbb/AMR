@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-278-full_e2",
+  "ordinal": 0,
+  "request_sha256": "0e57aa0c105499f7750ddd1fbd15007a617d223c51967a22008892b203e0cc2c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nA daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.\n\nCANDIDATE 0:\nNoelle Foley, one of Mick Foley's daughters, holds significance for him. Today, she is speaking. Something is discussed by Mick Foley. Mick Foley has a daughter: Noelle Foley.\n\nCANDIDATE 1:\nTo Mick Foley, Noelle Foley—one of his daughters—holds importance; that same Noelle Foley is speaking today, while something is being discussed by Mick Foley, and Mick Foley’s daughter Noelle Foley is one among his daughters.\n\nCANDIDATE 2:\nNoelle Foley, one of Mick Foley’s daughters, holds significance for Mick Foley. Today, Noelle Foley speaks, and Mick Foley talks about something. Mick Foley has a daughter who is Noelle Foley.\n\nCANDIDATE 3:\nNoelle Foley, one of Mick Foley's daughters, holds significance for him. Today, she is speaking. Something is discussed by Mick Foley. Mick Foley has a daughter: Noelle Foley."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T16:07:18.131395+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "fcd9d401-f98e-43d1-802a-12641bbb1715",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 305,
+      "completion_tokens": 232,
+      "total_tokens": 537,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 305
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, relations, events, and polarity; only rephrases and omits the redundant final sentence without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves core meaning but adds 'one among his daughters,' which slightly changes the relation from a specific daughter to one of multiple daughters, though this is already implied in the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves all entities, relations, events, and polarity; wording changes are semantically equivalent.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, relations, events, and polarity; only omits the redundant final source sentence without meaning loss.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8928844170004595
+}

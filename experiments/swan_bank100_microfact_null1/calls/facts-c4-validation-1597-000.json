@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1597",
+  "ordinal": 0,
+  "request_sha256": "50ba7325668aeca09a3665dbed92e525aea596d4dacdaca8986424a14667271d",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"LITTLE ROCK \\u2014 The amounts of lottery-funded scholarships would increase as students advance through college under a bill that cleared a House committee Wednesday. The House Rules Committee endorsed House Bill 1295 by Rep. Jeremy Gillam, R-Judsonia, and Sen. Johnny Key, R-Mountain Home. Under the bill, the Academic Challenge Scholarship for students attending four-year schools would be awarded in the following amounts: $2,000 for freshmen, $3,000 for sophomores, $4,000 for juniors and $5,000 for seniors. Students attending two-year schools would receive $2,000 per year. Currently, students receive $4,500 each year to attend a four-year school and $2,250 each year to attend a two-year school. Under HB 1295, students already in the program would continue to receive those amounts but students entering the program in the 2013-14 school year would receive the tiered amounts. The measure also would increase the amount of funding available for scholarships for nontraditional students from $12 million to $16 million, under an amendment Gillam presented Wednesday. Gillam said that if scholarship amounts are not changed and lottery revenue stays at its current level, the program will be unable to meet all its obligations next fiscal year. He said his bill would keep the program solvent. Rep. Darrin Williams, D-Little Rock, said the lottery was sold to voters as a way to increase the percentage of Arkansans holding degrees from four-year schools \\u2014 a statistic in which the state generally ranks at or near the bottom nationally. \\\"It appears that the hit here is being felt much more deeply by our four-year institutions,\\\" Williams said. Gillam replied that more than 90 percent of students attending four-year institutions in Arkansas on a lottery scholarship also receive a significant amount of other financial aid. \\\"I do not think that this is going to be that significant a deterrent to go to universities,\\\" he said. Rep. John Burris, R-Harrison, praised the bill and said he hoped the tiered approach would give students a new incentive to retain their scholarships. The committee endorsed the measure in a voice vote. No \\\"no\\\" votes were heard. The bill advances to the House. Shane Broadway, interim director of the state Department of Higher Education, told reporters later that the department has not taken a position on the bill but said he believed it would prevent the program from running out of funds next year. The Legislative Oversight Committee on the lottery last year considered a proposal by Key to create a tiered scholarship system but voted instead to recommend lowering scholarship amounts to $3,300 per year for four-year schools and $1,650 per year for two-year schools. To date, no bill containing that proposal has been filed. Also Wednesday, the House Rules Committee endorsed HB 1275 by Rep. Jeff Wardlaw, D-Warren, which would require a business applying for an alcohol permit to publish a notice of the application in a newspaper located in the same county where the business is located if there is one, or in the newspaper with the nearest physical address if there is not. Current law merely requires that the notice appear in a newspaper that is circulated locally. Testifying in support of the bill, Michael Langley, director of the state Alcoholic Beverage Control Division, said legal notices are more likely to be read by a business\\u2019 neighbors in the local paper than in the statewide paper. The bill goes to the House. The panel also endorsed HB 1280 by Rep. David Kizzia, D-Malvern, which would add gas grill lighters to a state law banning the sale of cigarette, cigar and pipe lighters shaped like objects that would appeal to children. Kizzia showed the committee a gas grill lighter shaped like a duck to demonstrate the type of device his bill would target.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"The House Rules Committee endorsed House Bill 1295 on Wednesday in Little Rock.\\\",\\\"House Bill 1295 was sponsored by Rep Jeremy Gillam and Sen Johnny Key.\\\",\\\"The Academic Challenge Scholarship amounts would increase as students advance through college.\\\",\\\"Freshmen at four-year schools would receive $2,000 under the bill.\\\",\\\"Sophomores at four-year schools would receive $3,000 under the bill.\\\",\\\"Juniors at four-year schools would receive $4,000 under the bill.\\\",\\\"Seniors at four-year schools would receive $5,000 under the bill.\\\",\\\"Students attending two-year schools would receive $2,000 per year.\\\",\\\"Currently students receive $4,500 yearly to attend a four-year school.\\\",\\\"Currently students receive $2,250 yearly to attend a two-year school.\\\",\\\"Students already in the program would continue receiving those current amounts.\\\",\\\"Students entering the program in the 2013-14 school year would receive tiered amounts.\\\",\\\"The bill would increase nontraditional student scholarship funding from $12 million to $16 million.\\\",\\\"Gillam said the program would be unable to meet obligations next fiscal year.\\\",\\\"The committee endorsed the measure in a voice vote with no no votes.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:43.478736+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5d2926b3-525d-4f87-a9d8-d2e4cf3049a4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1282,
+      "completion_tokens": 59,
+      "total_tokens": 1341,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1282
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5680334160000058
+}

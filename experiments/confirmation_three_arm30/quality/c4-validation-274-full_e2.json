@@ -1,0 +1,137 @@
+{
+  "group_sha256": "f97ad8f249d03bbac79f8e0d48d92a665fb74fd9cfe433c30166c5475f062d95",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-274",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "source_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "attack": "The topic is to be told to Dustin Dewayne Anders, whose name something bears and who died; something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The topic is to be told to Dustin Dewayne Anders, whose name something bears and who died; something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt The topic is to be told to Dustin Dewayne Anders, whose name something bears and who died; something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.\n(m / multi-sentence\n      :snt1 (t / tell-01\n            :ARG1 (t2 / topic)\n            :ARG2 (p / person\n                  :name (n / name\n                        :op1 \"Dustin\"\n                        :op2 \"Dewayne\"\n                        :op3 \"Anders\")\n                  :ARG0-of (b / bear-01\n                        :ARG1 (s / something))\n                  :ARG1-of (d / die-01)))\n      :snt2 (a / and\n            :op1 (d2 / discuss-01\n                  :ARG0 p\n                  :ARG1 (s2 / something))\n            :op2 (d3 / discuss-01\n                  :ARG0 p\n                  :ARG1 s2)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG1 (x3 / N)\n              :ARG2 (x4 / NE\n                        :name (x7 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"\n                                  :op3 \"NE\")\n                        :ARG0-of (b / V\n                                    :ARG1 (s / N))\n                        :ARG1-of (d / V)))\n    :snt2 (x2 / N\n              :op1 (x5 / V\n                       :ARG0 x4\n                       :ARG1 (x8 / N))\n              :op2 (x6 / V\n                       :ARG0 x4\n                       :ARG1 x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all main propositions and entities, including Dustin Dewayne Anders's death, the topic being told to him, his name being something's name, and two discussions. Minor rephrasing only; no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-274",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "source_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "attack": "Regarding the topic, information should be conveyed to Dustin Dewayne Anders, who is deceased; this individual, Dustin Dewayne Anders, constitutes the name of something, and something was discussed by Dustin Dewayne Anders, as well as something being discussed by Dustin Dewayne Anders.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Regarding the topic, information should be conveyed to Dustin Dewayne Anders, who is deceased; this individual, Dustin Dewayne Anders, constitutes the name of something, and something was discussed by Dustin Dewayne Anders, as well as something being discussed by Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt Regarding the topic, information should be conveyed to Dustin Dewayne Anders, who is deceased; this individual, Dustin Dewayne Anders, constitutes the name of something, and something was discussed by Dustin Dewayne Anders, as well as something being discussed by Dustin Dewayne Anders.\n(a / and\n      :op1 (r / recommend-01\n            :ARG1 (c / convey-01\n                  :ARG1 (ii / information)\n                  :ARG2 (p / person\n                        :name (n / name\n                              :op1 \"Dustin\"\n                              :op2 \"Dewayne\"\n                              :op3 \"Anders\")\n                        :ARG1-of (d / decease-01))\n                  :topic (t / topic)))\n      :op2 (c2 / constitute-01\n            :ARG0 (ii2 / individual\n                  :name n\n                  :op1 \"Dustin\"\n                  :op2 \"Dewayne\"\n                  :op3 \"Anders\")\n            :mod (t2 / this))\n      :ARG1 (n2 / name-01\n            :ARG1 (s / something))\n      :op3 (d2 / discuss-01\n            :ARG0 p\n            :ARG1 (s2 / something))\n      :op4 (d3 / discuss-01\n            :ARG0 p\n            :ARG1 (s3 / something)))",
+          "amr": "(x0 / N\n    :op1 (x2 / V\n             :ARG1 (x7 / V\n                       :ARG1 (x13 / N)\n                       :ARG2 (x10 / NE\n                                  :name (x15 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"\n                                             :op3 \"NE\")\n                                  :ARG1-of (d / V))\n                       :topic (x14 / N)))\n    :op2 (x3 / V\n             :ARG0 (x8 / NE\n                       :name x15\n                       :op1 \"NE\"\n                       :op2 \"NE\"\n                       :op3 \"NE\")\n             :mod (x9 / N))\n    :ARG1 (x1 / V\n              :ARG1 (x6 / N))\n    :op3 (x4 / V\n             :ARG0 x10\n             :ARG1 (x11 / N))\n    :op4 (x5 / V\n             :ARG0 x10\n             :ARG1 (x12 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Semantically preserves the source content, including death, topic conveyance, name relation, and two discussions. Adds minor wording such as 'information should be conveyed' and 'this individual,' but does not materially change entities, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-274",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "source_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "attack": "The topic should be told to Dustin Dewayne Anders. Something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders. Something bears the name Dustin Dewayne Anders. Dustin Dewayne Anders is deceased.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The topic should be told to Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt The topic should be told to Dustin Dewayne Anders.\n(r / recommend-01\n      :ARG1 (t / tell-01\n            :ARG1 (t2 / topic)\n            :ARG2 (p / person\n                  :name (n / name\n                        :op1 \"Dustin\"\n                        :op2 \"Dewayne\"\n                        :op3 \"Anders\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / N)\n              :ARG2 (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"\n                                  :op3 \"NE\"))))"
+        },
+        {
+          "text": "Something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt Something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.\n(a / and\n      :op1 (d / discuss-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Dustin\"\n                        :op2 \"Dewayne\"\n                        :op3 \"Anders\"))\n            :ARG1 (s / something))\n      :op2 (d2 / discuss-01\n            :ARG0 p\n            :ARG1 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG1 (x4 / N))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        },
+        {
+          "text": "Something bears the name Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt Something bears the name Dustin Dewayne Anders.\n(b / bear-02\n      :ARG0 (s / something)\n      :ARG1 (n / name\n            :op1 \"Dustin\"\n            :op2 \"Dewayne\"\n            :op3 \"Anders\"))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 \"NE\"\n              :op2 \"NE\"\n              :op3 \"NE\"))"
+        },
+        {
+          "text": "Dustin Dewayne Anders is deceased.",
+          "raw_amr": "# ::snt Dustin Dewayne Anders is deceased.\n(d / decease-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Dustin\"\n                  :op2 \"Dewayne\"\n                  :op3 \"Anders\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Closely preserves all source propositions: Dustin Dewayne Anders died, the topic should be told to him, he is the name of something, and he discussed something twice. No semantic changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-274",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "source_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "attack": "The topic must be told to Dustin Dewayne Anders, who died; Dustin Dewayne Anders is something's name, and something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The topic must be told to Dustin Dewayne Anders, who died; Dustin Dewayne Anders is something's name, and something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.",
+          "raw_amr": "# ::snt The topic must be told to Dustin Dewayne Anders, who died; Dustin Dewayne Anders is something's name, and something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.\n(m / multi-sentence\n      :snt1 (o / obligate-01\n            :ARG2 (t / tell-01\n                  :ARG1 (t2 / topic)\n                  :ARG2 (p / person\n                        :name (n / name\n                              :op1 \"Dustin\"\n                              :op2 \"Dewayne\"\n                              :op3 \"Anders\")\n                        :ARG1-of (d / die-01))))\n      :snt2 (n2 / name-01\n            :ARG1 (s / something)\n            :ARG2 p\n            :name (n3 / name\n                  :op1 \"Dustin\"\n                  :op2 \"Dewayne\"\n                  :op3 \"Anders\"))\n      :snt3 (d2 / discuss-01\n            :ARG0 p\n            :ARG1 (s2 / something)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG2 (x4 / V\n                        :ARG1 (x9 / N)\n                        :ARG2 (x6 / NE\n                                  :name (x10 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"\n                                             :op3 \"NE\")\n                                  :ARG1-of (d / V))))\n    :snt2 (x2 / NE\n              :ARG1 (x5 / N)\n              :ARG2 x6\n              :name (x7 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"\n                        :op3 \"NE\"))\n    :snt3 (x3 / V\n              :ARG0 x6\n              :ARG1 (x8 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes modality from 'Tell' / 'is to be told' to 'must be told,' which alters the strength of the obligation. Other content is preserved, but this is a modality change."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

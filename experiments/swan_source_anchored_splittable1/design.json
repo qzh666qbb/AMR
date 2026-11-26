@@ -1,0 +1,104 @@
+{
+  "source_sha256": "eadab4bee80d29cc4b14f13ae74d87e828327050b03900cf5359be8433aa91e6",
+  "source_window_sha256": "c254bd077cc6bde31b99ae9cf9b89c7f3bd3be25503e1388ccbdf6ec4a8ac5f6",
+  "source_anchor_sha256": [
+    "fa0cde9fb404fdd12af187c46aeed58bfb3f5e63924aae08ec7e129bb9e8be3a",
+    "6227b067a1022a60cab00fab3f827457a8e7bcddcab39b1fe45fff1c0816c414",
+    "4393b6c286d325276b1fd2afaee91bba04a95199afc88571def51088ae55bc51",
+    "b1db25920cb9d96a497363d77b336f1a0be5380533306ed516cafb7ace516298",
+    "6cfe3f58a35474fef21f75e0de7e6c4ba53fb31e4928f0d6cbb7a049add9b503",
+    "d35fd4dee256ac873079a5ecb77d8bec4961be6deba2353f688d653aa12c7d94",
+    "9c39c1673d284b9024be3eb4988320519f2a0dc03100c74281e05b4a3209d3f9",
+    "ffb26e86e8e0c2c76b38e3efc0785a9644de3334d539f50ecec61ed9f0405bcf",
+    "e120daa183458174b9692ca19b738a7b53285c948b72612daef0ff8936d342f9",
+    "2c4ee17ad7bdfa9d2ac4ca0561165ac97a415f83aa34df61e13af13d710a9983"
+  ],
+  "source_anchor_schedule": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    8,
+    9,
+    9
+  ],
+  "extra_anchor_rule": "longest word count; first index wins ties",
+  "fixed_compound_slots": [
+    0,
+    1
+  ],
+  "template_schedule": [
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47
+  ],
+  "target_selection_limitation": "all 21 slots use favorable target 47",
+  "generation": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_output_tokens": 50
+  },
+  "surface": {
+    "min_words": 5,
+    "max_words": 12,
+    "minimum_anchor_content_lemma_overlap": 2,
+    "max_prior_token_jaccard": 0.8,
+    "historical_exact_collision_forbidden": true
+  },
+  "document_word_count": {
+    "minimum": 100,
+    "maximum": 220
+  },
+  "construction": {
+    "algorithm": "fixed_compound_hash_merge_v1",
+    "hash_namespace": "swan-source-anchored-splittable1",
+    "detector_feedback": false,
+    "required_detection_units": 20
+  },
+  "auxiliary_reviews": {
+    "count": 2,
+    "same_backend_as_generation": true,
+    "human_review": false,
+    "minimum_scores": {
+      "coherence": 4,
+      "naturalness": 3,
+      "nonredundancy": 3,
+      "task_consistency": 4,
+      "source_consistency": 5
+    }
+  }
+}

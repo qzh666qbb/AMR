@@ -1,0 +1,68 @@
+{
+  "prompt_id": "c4-validation-1651",
+  "source_sha256": "627d358643d7178cf10e37d735562fe14aed4bbc14fac735e887cce53682e4f1",
+  "passage_sha256": "28e1df262ff2a7caa962bba492d2fef67ef4aa0f8c54a5009d89ca679cc9f8b6",
+  "runtime_sha256": "6c5c4629860b281e41f5cfd76d19a75bed4c21a2d9eb0547ffb365400d0e8c1d",
+  "style_request_sha256": "3556a41a00764ec0ab8151390cd337be68d98fb5a7e32b376e7908c702588954",
+  "grounding_request_sha256": "51e12c215af2a1eee8f4b41d6fdeb55482df8f44a22a0925de91b548a4d5c20c",
+  "style_response": {
+    "id": "49b05405-38ed-4456-8bca-fa66730d168b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 205,
+      "completion_tokens": 101,
+      "total_tokens": 306,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 205
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"Sentences are grammatically fluent and mostly readable, but the passage is choppy and under-connected. 'Peek' appears without introduction, and the transition from European efforts to American lobbying to a diplomat's warning is abrupt. There is little repetition, though the two Peek sentences are somewhat list-like rather than integrated.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "2bd0b8a3-66f6-48f5-8db0-b0f7aea98d71",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 886,
+      "completion_tokens": 128,
+      "total_tokens": 1014,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 886
+    },
+    "content": "{\"faithfulness\": 5, \"atomicity\": 5, \"self_containment\": 4, \"unsupported_claim\": false, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Fact 3 and Fact 4 could be more self-contained by specifying 'Andrew Peek' instead of just 'Peek'.\"], \"reason\": \"All candidate facts are directly supported by the source text. Each fact expresses a single proposition, and no contradictions or duplicates are present. Minor self-containment issue: 'Peek' is not fully resolved without the source context.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 3,
+    "nonredundancy": 4,
+    "severe_problem": false,
+    "reason": "Sentences are grammatically fluent and mostly readable, but the passage is choppy and under-connected. 'Peek' appears without introduction, and the transition from European efforts to American lobbying to a diplomat's warning is abrupt. There is little repetition, though the two Peek sentences are somewhat list-like rather than integrated."
+  },
+  "grounding": {
+    "faithfulness": 5,
+    "atomicity": 5,
+    "self_containment": 4,
+    "unsupported_claim": false,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Fact 3 and Fact 4 could be more self-contained by specifying 'Andrew Peek' instead of just 'Peek'."
+    ],
+    "reason": "All candidate facts are directly supported by the source text. Each fact expresses a single proposition, and no contradictions or duplicates are present. Minor self-containment issue: 'Peek' is not fully resolved without the source context."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 2,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "ef2a4d3b83db172e04dbb7b293a4d681e0dc6b67176d848d001ef86ab74fa01a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    40,
+    7,
+    1,
+    22,
+    48,
+    45,
+    22,
+    4,
+    34,
+    27
+  ],
+  "attempt": 12,
+  "call_id": "anchor1-pilot-0002-slot-02-attempt-12",
+  "template_index": 48,
+  "template_sha256": "672a44f08e95cee630ae61f0b3efdbe3779f9ded0ea7817283046b370bfd36f4",
+  "user_prompt_sha256": "87423623a1ce1b0c92c30983524e3d73d2c3b56241c3cdea3512f15183feb756",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "I will collaborate with stakeholders and cultural activists on a shared journey.",
+  "candidate_sha256": "aad95f4127c1ee0ff81e4446cba38c772a5354ceccbb4fec218b9dda9d8de417",
+  "call_sha256": "fb7403903a9032c57b14d0d0bba988d9beb31123356ba67d6933339ab93c4dec",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 752,
+    "completion_tokens": 13,
+    "total_tokens": 765,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 240
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "88c26fba-dea7-47c7-a0fd-4d36c3eec47c",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 12,
+    "anchor_content_lemma_overlap": [
+      "activist",
+      "journey",
+      "stakeholder"
+    ],
+    "prior_token_jaccard": [
+      0.045454545454545456,
+      0.1
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "activist",
+        "go",
+        "journey",
+        "stakeholder",
+        "work"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "activist",
+        "collaborate",
+        "journey",
+        "share",
+        "stakeholder"
+      ]
+    }
+  },
+  "raw_amr": "(c / collaborate-01\n      :ARG0 (ii / i)\n      :ARG1 (a / and\n            :op1 (s / stake-01)\n            :op2 (a2 / activist\n                  :mod (c2 / culture)))\n      :ARG2 (j / journey-01\n            :ARG1-of (s2 / share-01)))",
+  "raw_amr_sha256": "a9bb61b77023ea7f2ee1c01f481eb2407b15feb06a5b2af3dabddd70ca029fa4",
+  "normalized_amr": "(x0 / collaborate-01\n    :ARG0 (x1 / i)\n    :ARG1 (x2 / and\n              :op1 (x4 / stake-01)\n              :op2 (x5 / activist\n                       :mod (x6 / culture)))\n    :ARG2 (x3 / journey-01\n              :ARG1-of (s2 / share-01)))",
+  "normalized_amr_sha256": "9b26e1a3f868548b45d6a60f5a1bb613cc341f10545ed1dab6ae81dcd61fc87d",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x4 / V)\n              :op2 (x5 / N\n                       :mod (x6 / N)))\n    :ARG2 (x3 / N\n              :ARG1-of (s2 / V)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x4 / V)\n              :op2 (x5 / N\n                       :mod (x6 / N)))\n    :ARG2 (x3 / N\n              :ARG1-of (s2 / V)))",
+  "candidate_template_amr_sha256": "2ebb3b2c85009156a15905395f66bd911d014999790a50ce0790181287552716",
+  "score_seed": 3548746738,
+  "threshold": 0.75,
+  "score": 0.4827586206896552,
+  "accepted": false
+}

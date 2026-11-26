@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "design_id": "semantic-innovation-validation:v1",
+  "date": "2026-10-26",
+  "status": "DESIGN_ONLY_NOT_AN_EXECUTION_FREEZE",
+  "protocol": "../../第二篇_创新验证_实验对比方案.md",
+  "new_empirical_experiments_run": false,
+  "current_evidence": {
+    "pilot": "experiments/semantic_fact_carrier_pilot1",
+    "originals_generated": 96,
+    "paraphrases_generated": 96,
+    "human_labels_completed": 0,
+    "carrier_gate": "NOT_EVALUATED",
+    "old_complete_blind_recovery": "0/12 for W/E1/C across old positive conditions",
+    "historical_stop_states_preserved": true
+  },
+  "candidate_innovation": "Core role, entity binding, direction and explicit-state constraints over a common local AMR mapping space",
+  "not_claimed_as_innovations": [
+    "AMR templates",
+    "S2Match soft concept matching",
+    "Generic event subgraphs",
+    "Edit-distance dynamic programming",
+    "Standard error-correcting codes",
+    "CTC"
+  ],
+  "literature_source_registry": "../semantic_sequence_literature_20261026/SOURCES.json",
+  "alphabet": {
+    "version": "transfer-direction-status:v1",
+    "symbols": {
+      "A": ["role_1", "role_2", "completed_and_received"],
+      "B": ["role_2", "role_1", "completed_and_received"],
+      "C": ["role_1", "role_2", "planned_and_explicitly_not_occurred"],
+      "D": ["role_2", "role_1", "planned_and_explicitly_not_occurred"]
+    },
+    "unknown_allowed": true,
+    "tense_alone_is_not_state_evidence": true,
+    "old_24_template_labels_are_a_different_task": true,
+    "new_template_count_per_class": 6,
+    "new_template_source": "P1 training scenes only"
+  },
+  "stages": [
+    {
+      "id": "P0",
+      "status": "NOT_RUN",
+      "static_checks_before_human_gate": true,
+      "development_gpu_inference_requires_G1": true,
+      "outputs": ["common input/mapping invariants", "small-domain oracle", "development timing and resource projection"]
+    },
+    {
+      "id": "P1",
+      "status": "GENERATION_COMPLETE_HUMAN_GATE_PENDING",
+      "scene_count": 24,
+      "symbols_per_scene": 4,
+      "original_count": 96,
+      "version_count": 192,
+      "training_scene_count": 16,
+      "calibration_scene_count": 8,
+      "training_text_count": 128,
+      "calibration_text_count": 64,
+      "split_rule": "Seed 20261026 grouped split of sorted scene IDs after independent labels are sealed; no result-dependent selection",
+      "human_facts_per_reviewer": 192,
+      "human_pairs_per_reviewer": 96,
+      "human_total_per_reviewer": 288,
+      "carrier_gate_point_min": 0.9,
+      "carrier_gate_scene_ci_lower_min": 0.8,
+      "frozen_existing_protocol_must_not_change": true
+    },
+    {
+      "id": "P2",
+      "status": "NOT_GENERATED",
+      "requires": ["G1", "G2", "P0 resource checks", "independent execution freeze"],
+      "scene_count": 96,
+      "topic_family_count": 12,
+      "scenes_per_topic_family": 8,
+      "development_related_topic_families": 6,
+      "unseen_topic_families": 6,
+      "symbols_per_scene": 4,
+      "source_text_count": 384,
+      "version_count": 1536,
+      "conditions": [
+        {"id": "C0", "count": 384, "type": "original"},
+        {"id": "C1", "count": 384, "type": "meaning_and_order_preserving_paraphrase", "primary": true},
+        {"id": "C2", "count": 128, "type": "voice_or_clause_rewrite"},
+        {"id": "C3", "count": 128, "type": "sentence_split_or_merge"},
+        {"id": "C4", "count": 128, "type": "add_one_or_two_noncarrier_events"},
+        {"id": "N1", "count": 128, "type": "reverse_role_direction"},
+        {"id": "N2", "count": 128, "type": "reverse_explicit_state"},
+        {"id": "N3", "count": 128, "type": "out_of_contract_or_missing_state"}
+      ],
+      "panel": "Each source has C0, C1, one of C2/C3/C4, one of N1/N2/N3; not a full factorial",
+      "allocation": {
+        "specialized_index": "(4 * scene_index + class_index) mod 3",
+        "negative_index": "(4 * scene_index + class_index + 1) mod 3",
+        "indices_zero_based": true,
+        "per_class_per_specialized_or_negative_condition": 32
+      },
+      "graph_diagnostic_text_count": 192,
+      "graph_diagnostic_sampling": "One source class scene_index mod 4 per scene, plus its C1; selected without parser outputs",
+      "human_facts_per_reviewer": 1536,
+      "human_pairs_per_reviewer": 1152,
+      "human_total_per_reviewer": 2688
+    },
+    {
+      "id": "P3",
+      "status": "NOT_GENERATED",
+      "requires": ["G3", "P3 development freeze", "P3 independent confirmation freeze"],
+      "development_source_documents": 32,
+      "confirmation_source_documents": 256,
+      "confirmation_topic_families": 16,
+      "confirmation_documents_per_topic_family": 16,
+      "carrier_count": 4,
+      "public_candidate_message_count": 256,
+      "test_message_coverage": "All 256 length-four messages once in confirmation",
+      "adjacent_repeats_and_unbalanced_messages_allowed": true,
+      "conditions": ["original", "order_preserving_paraphrase", "delete_one_carrier", "insert_one_noncarrier_event"],
+      "development_version_count": 128,
+      "confirmation_version_count": 1024,
+      "version_count": 1152,
+      "human_facts_per_reviewer": 1152,
+      "human_pairs_per_reviewer": 864,
+      "human_total_per_reviewer": 2016,
+      "matchers_frozen_before_P2_confirmation": true,
+      "decoder_parameters_frozen_on_P3_development_only": true
+    },
+    {
+      "id": "P4",
+      "status": "OPTIONAL_NOT_GENERATED",
+      "requires": ["G4", "independent ECC execution and testing family freeze"],
+      "development_source_prompts": 32,
+      "confirmation_source_prompts": 128,
+      "confirmation_payload_sampling": "128 of 256 four-symbol payloads without replacement under frozen seed",
+      "writing_arm_count": 4,
+      "conditions": ["original", "order_preserving_paraphrase", "delete_one_carrier", "insert_one_noncarrier_event", "delete_two_adjacent_carriers"],
+      "development_version_count": 640,
+      "confirmation_version_count": 2560,
+      "version_count": 3200,
+      "human_facts_per_reviewer": 3200,
+      "human_pairs_per_reviewer": 2560,
+      "human_total_per_reviewer": 5760,
+      "arms": [
+        {"id": "U4", "carrier_count": 4, "public_codebook_size": 256, "nominal_payload_bits": 8},
+        {"id": "R8", "carrier_count": 8, "public_codebook_size": 256, "nominal_payload_bits": 8, "encoding": "repeat the whole four-symbol payload twice"},
+        {"id": "H8", "carrier_count": 8, "public_codebook_size": 256, "nominal_payload_bits": 8, "encoding": "systematic GF4 parity code; see CODEBOOK_CHECK.md"},
+        {"id": "U8", "carrier_count": 8, "public_codebook_size": 65536, "nominal_payload_bits": 16, "encoding": "four-symbol payload followed by independent uniform four symbols"}
+      ],
+      "main_factorial": {"matchers": ["B-L", "M"], "writing_arms": ["R8", "H8"]},
+      "not_an_insertion_deletion_guarantee": true
+    }
+  ],
+  "planned_total_text_versions_including_existing_pilot": 6080,
+  "required_methods": ["B-W", "B-E1", "B-L", "M", "B-Rule", "B-C", "B-Text"],
+  "ablation_methods": ["M-binding", "M-state", "M-strict", "M-relaxed", "M-reject"],
+  "common_search": {
+    "input": "same R-context spans, raw graphs, normalization, role aliases, predicate mapping and new templates",
+    "short_window_diagnostic": [6, 12],
+    "main_context_sentence_widths": [1, 2, 3],
+    "max_verb_anchors_per_document": 32,
+    "native_tokenizer_context_only": true,
+    "no_silent_text_truncation": true,
+    "local_root_hops": 3,
+    "local_view_max_nodes": 12,
+    "max_common_mappings_per_document": 100000,
+    "cap_behavior": "B-L, M and shared-search ablations all abstain; no result-dependent pruning",
+    "complete_only_within_declared_finite_search_domain": true,
+    "common_objective": "soft triple F1 over each shared variable mapping",
+    "M_difference_from_B_L": "maximize only over mappings that meet every core contract; empty legal set is unknown",
+    "original_S2Match_search_separate_from_common_search_objective": true
+  },
+  "calibration": {
+    "max_configurations_per_method": 24,
+    "strong_text_model_candidate": "sentence-transformers/all-mpnet-base-v2",
+    "strong_text_readout": "frozen encoder, multiple prototypes, regularized fact-field classifier",
+    "strong_text_training_rows": 128,
+    "strong_text_calibration_rows": 64,
+    "model_revision_and_weight_sha": "REQUIRED_BEFORE_EXECUTION",
+    "confirmation_data_not_allowed_for_selection": true
+  },
+  "statistics": {
+    "seed": 20261026,
+    "bootstrap_replicates": 10000,
+    "interval": "paired stratified cluster percentile 95%",
+    "P2_cluster": "scene",
+    "P3_cluster": "source document",
+    "P4_cluster": "source prompt",
+    "H1": {
+      "condition": "P2/C1",
+      "endpoint": "full-assigned-denominator blind planned-event identity macro-F1",
+      "TP_rule": "actual target realized, correctly localized and correctly labeled",
+      "FN_rule": "every planned slot not correctly realized and recovered, including writer/parser/unknown failures",
+      "FP_rule": "accepted prediction without a corresponding correct planned target, even if its letter coincides",
+      "per_class_formula": "2 TP / (2 TP + FP + FN), zero denominator maps to zero",
+      "contrast": "M minus B-L",
+      "minimum_useful_point_gain": 0.05,
+      "ci_lower_must_exceed": 0
+    },
+    "secondary_test_family": [
+      "P2/C1 M vs B-W",
+      "P2/C1 M vs B-E1",
+      "P2/C1 M vs B-Text",
+      "P2/C1 M vs M-binding",
+      "P2/C1 M vs M-state",
+      "P2/N1+N2 old-symbol acceptance M vs M-relaxed"
+    ],
+    "secondary_p_values": "paired cluster permutation, 10000 draws if full enumeration impractical",
+    "secondary_correction": "Holm alpha 0.05",
+    "H2": {
+      "requires_H1": true,
+      "condition": "P3/order_preserving_paraphrase",
+      "endpoint": "complete unique correct message recovery",
+      "contrast": "M soft DP minus B-L soft DP",
+      "minimum_useful_point_gain": 0.05,
+      "ci_lower_must_exceed": 0
+    },
+    "power_verified": false,
+    "sample_size_change_rule": "Only a new frozen design before any P2 confirmation generation or labels; no automatic top-up or interim testing"
+  },
+  "gates": {
+    "G1": {"status": "NOT_EVALUATED", "source": "existing pilot frozen human gate"},
+    "G2": {"status": "NOT_EVALUATED", "original_known_position_BA_min": 0.8, "paraphrase_known_position_BA_min": 0.7, "paraphrase_blind_identity_F1_min": 0.6},
+    "G3": {"status": "NOT_EVALUATED", "requires_H1": true, "max_coverage_drop_vs_B_L": 0.05, "old_symbol_acceptance_point_reduction_min": 0.05, "P2_writing_point_min": 0.9, "P2_paraphrase_preservation_point_min": 0.9},
+    "G4": {"status": "NOT_EVALUATED", "requires_H2": true, "original_complete_recovery_min": 0.8, "paraphrase_complete_recovery_min": 0.6, "paraphrase_ci_lower_must_exceed": 0.4},
+    "G5": {"status": "NOT_EVALUATED", "contrast": "H8 minus R8 with M at equal eight carriers/eight nominal payload bits", "minimum_useful_point_gain": 0.05, "ci_lower_must_exceed": 0, "paired_interval_required": true, "both_matchers_must_be_reported": true}
+  },
+  "decoding": {
+    "exact_all_legal_messages": true,
+    "insertion_cost": 1,
+    "deletion_cost": 1,
+    "soft_substitution": "-log(max(q_i(c), 1e-6)) / log(4)",
+    "unknown_substitution_all_classes": 1,
+    "hard_ties_are_erasure": true,
+    "message_tie_tolerance": 1e-10,
+    "normalized_cost": "C1 / max(code_length, observation_count, 1)",
+    "normalized_gap": "(C2 - C1) / max(code_length, observation_count, 1)",
+    "C2_means_second_distinct_message_not_second_alignment": true,
+    "thresholds": "freeze on each stage's development/calibration data",
+    "rejections_ties_and_budget_failures_count_as_not_recovered": true
+  },
+  "implementation_resource_gates": {
+    "AMR_environment": "Linux plus NVIDIA CUDA",
+    "precision_change_FP16_or_quantization": false,
+    "two_replays": true,
+    "maximum_replay_error": 1e-6,
+    "VRAM_fraction_must_be_less_than": 0.8,
+    "parser_warning_not_captured": "FAIL_CLOSED",
+    "inference_time_or_cost_measured": false,
+    "budget_and_supervisor_configuration": "REQUIRED_AT_AUTHORIZED_EXECUTION_ONLY"
+  },
+  "artifact_policy": {
+    "private_text_human_packets_provider_receipts_credentials": "exclude from public artifacts",
+    "public_outputs": ["claim and source registries", "aggregate summaries", "SHA manifests", "scripts", "version metadata"],
+    "new_detection_or_authentication_claim": "Requires whole-flow recalibration and independent human-test FPR/TPR"
+  }
+}

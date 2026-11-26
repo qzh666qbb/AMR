@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00000-00023376",
+  "ordinal": 0,
+  "request_sha256": "e11b3cf593cc77d2921593e55e94e6e87d06692bec8c626eb56608c6a67d186e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nSouth Jersey goes 3-3 at 113, Kingsway's McKenzie Bell, Holy Cross' Chase Mullarkey and Gateay's Dante Mininno advance to pre-quarterfinals. That sets up a Mullarkey-Mininno showdown in the next round. Wind-swept fans still making their way into Boardwalk Hall. High winds, rain and some snow greeted them. Paulsboro's Georgio Mazzeo is the first South Jersey wrestler on the mat. Alan Maloney is the referee. South Jersey goes 2-5 in the first weight class. Mazzeo and Clearview's Carmen Giumarello are the winners. Giumarello knocks off Holy Cross' Connor Mullarkey 4-0. Wrestling about to begin from Atlantic City's Boardwalk Hall. The tournament will wrestle two rounds tonight - the preliminary and prequarterfinal round. All 32 seeds in each weight class will wrestle."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:34:40.226833+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "84c9d198-960f-4e33-8048-fadada5aa1b5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 341,
+      "completion_tokens": 106,
+      "total_tokens": 447,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 341
+    },
+    "content": "{\"fluency\": 3, \"coherence\": 2, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The passage is a disjointed collection of wrestling updates with abrupt shifts in time and topic, making it hard to follow as a coherent narrative. It repeats information about South Jersey's record and the tournament rounds, and includes filler like weather details. Fluency is moderate but coherence and nonredundancy are poor due to fragmented structure and repetition.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.0995712090000005
+}

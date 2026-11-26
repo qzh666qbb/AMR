@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000150",
+  "ordinal": 0,
+  "request_sha256": "9420c76afa4a1f5d52c6d0c1040366464472e7088d7d769ea98fa4323b037e37",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nSchiller told reporters that Apple currently has nearly 100 million Mac users. It's been four years since the Mac Pro got a significant update, but that's changing. Apple is working on a new Mac Pro and a new external Pro display, but don't expect them to be released any time soon. Apple told PCMag that \"Apple is working on a new Mac Pro with a modular design as well as a new display but they won't be shipping this year. iMac will also be updated this year.\" For now, Apple is updating the existing Mac Pro for customers who can't wait many months for the new model to come out. Starting today, the $2,999 Mac Pro will offer a 6-core Intel Xeon processor, dual AMD FirePro D500 GPUs, and 16GB of memory. The $3,999 version offers an 8-core processor and dual D700 GPUs. The Mac Pro upgrade comes after Apple last month quietly announced a new, $329 iPad to replace the aging iPad Air 2. The company also tweaked its iPhone lineup, adding a (PRODUCT)RED iPhone 7 or iPhone 7 Plus and releasing the iPhone SE in 32GB and 128GB capacities to replace the existing 16GB and 64GB models. Editor's Note: This story was updated at 12:25 p.m. ET with comment from Apple."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:44:15.444484+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e082e38c-8399-4611-b7cf-304aa21f34a3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 430,
+      "completion_tokens": 87,
+      "total_tokens": 517,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 430
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 4, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is fluent and generally coherent, with clear connections between Apple's Mac Pro updates and other product changes. It is mostly nonredundant, though the editor's note and some product details are slightly tangential or repetitive of the update theme.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1095264169999979
+}

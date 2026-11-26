@@ -1,0 +1,40 @@
+{
+  "scope": "baseline-review-medium",
+  "ordinal": 0,
+  "request_sha256": "5f09a16c6a32c81546ecf21e2a1efd3a2f6a9b4acb94c40adc3a6507d0721cb6",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nTheresa May was reported by the Sunday Telegraph to be getting on with the job. Read the Sunday Telegraph article about Brexit. Theresa May is busy with the job. Read the Sunday Telegraph article about Theresa May. Theresa May's job is busy with something. Theresa May's job is busy with something. Theresa May is getting on with the job. Theresa May was reported by the Sunday Telegraph to be getting on with something. Read the Sunday Telegraph article about Brexit. Theresa May is getting on with the job. Theresa May is busy with the job. Theresa May will get on with the job at some time. Theresa May is busy with the job. Read the Brexit article about the job. Getting on with the job means something. Read the Brexit article about the job. Getting on with the job means something. Read the Sunday Telegraph article about Brexit. Something is getting on with the job. Getting on with the job means something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T17:54:48.483488+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "b1f41bca-02ae-41ce-be48-f78301a1e02d",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 70,
+      "total_tokens": 377,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 179
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, cycling through a handful of near-identical sentences and filler phrases with no development or logical progression, making it incoherent and severely redundant.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.820129124999994
+}

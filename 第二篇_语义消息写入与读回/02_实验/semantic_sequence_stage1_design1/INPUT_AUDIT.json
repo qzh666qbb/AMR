@@ -1,0 +1,431 @@
+{
+  "schema": "semantic-sequence-stage1-input-audit/v1",
+  "date": "2026-10-23",
+  "status": "design_input_inventory_only",
+  "experiments_started": false,
+  "model_inference_calls": 0,
+  "provider_generation_calls": 0,
+  "remote_access_performed": false,
+  "normalization": {
+    "rule": "Python re.sub(r'\\s+', ' ', text).strip(); case preserved",
+    "note": "Existing merge summary uses strip().lower(); this audit explicitly uses its own rule."
+  },
+  "positive": {
+    "documents": 30,
+    "slots": 471,
+    "normalized_unique_texts": 326,
+    "duplicate_occurrences_beyond_first": 145,
+    "text_groups_with_multiple_intended_template_ids": 4,
+    "template_pool": [
+      9,
+      11,
+      13,
+      15,
+      17,
+      21,
+      29,
+      33,
+      37,
+      39,
+      43,
+      45,
+      47,
+      55,
+      61,
+      65,
+      67,
+      73,
+      83,
+      85,
+      87,
+      91,
+      97,
+      99
+    ],
+    "template_counts": {
+      "9": 18,
+      "11": 22,
+      "13": 12,
+      "15": 24,
+      "17": 16,
+      "21": 20,
+      "29": 26,
+      "33": 25,
+      "37": 7,
+      "39": 19,
+      "43": 24,
+      "45": 9,
+      "47": 24,
+      "55": 26,
+      "61": 26,
+      "65": 24,
+      "67": 23,
+      "73": 12,
+      "83": 22,
+      "85": 24,
+      "87": 15,
+      "91": 24,
+      "97": 7,
+      "99": 22
+    },
+    "document_word_count_range": [
+      79,
+      139
+    ],
+    "carrier_label_status": {
+      "carrier_positions_known_by_construction": 30
+    },
+    "sampling_caveat": "24 templates were selected by an earlier generation-feasibility screen; accepted carriers are a selected cohort."
+  },
+  "old_split_contamination": {
+    "split_rule": "first 15 sorted document IDs vs last 15",
+    "first15_slots": 235,
+    "last15_slots": 236,
+    "last15_occurrences_seen_in_first15": 79,
+    "last15_unseen_unique_texts": 144,
+    "document_connected_component_sizes_via_shared_text": [
+      30
+    ],
+    "interpretation": "Existing split is not an independent unseen-text evaluation; document resampling alone does not remove shared-text dependence."
+  },
+  "paired_negative": {
+    "documents": 30,
+    "slots": 471,
+    "template_index_meaning": "paired positive template metadata, not the negative sentence's ground-truth semantic class"
+  },
+  "score_inventory": {
+    "dataset5_eval/FUSION_RECOVERY.json": {
+      "rows": 3297,
+      "unique_keys": 3297,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 471,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 471,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/FUSION_RECOVERY.json",
+          "rows": 3297
+        }
+      ],
+      "vector_widths": {
+        "100": 3297
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    },
+    "dataset5_paired_neg_eval/FUSION_RECOVERY.json": {
+      "rows": 3297,
+      "unique_keys": 3297,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 471,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 471,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/FUSION_RECOVERY.json",
+          "rows": 3297
+        }
+      ],
+      "vector_widths": {
+        "100": 3297
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    },
+    "dataset5_eval/window6s1_pos": {
+      "rows": 3297,
+      "unique_keys": 3297,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 471,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 471,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s0/FUSION_RECOVERY.json",
+          "rows": 875
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s16/FUSION_RECOVERY.json",
+          "rows": 777
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s23/FUSION_RECOVERY.json",
+          "rows": 791
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s8/FUSION_RECOVERY.json",
+          "rows": 854
+        }
+      ],
+      "vector_widths": {
+        "100": 3297
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    },
+    "dataset5_paired_neg_eval/window6s1_neg": {
+      "rows": 3277,
+      "unique_keys": 3277,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 461,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 461,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s0/FUSION_RECOVERY.json",
+          "rows": 1111
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s10/FUSION_RECOVERY.json",
+          "rows": 1030
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s20/FUSION_RECOVERY.json",
+          "rows": 1136
+        }
+      ],
+      "vector_widths": {
+        "100": 3277
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    },
+    "dataset5_eval/sentence_pos": {
+      "rows": 3297,
+      "unique_keys": 3297,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 471,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 471,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s0/FUSION_RECOVERY.json",
+          "rows": 1113
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s10/FUSION_RECOVERY.json",
+          "rows": 1036
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s20/FUSION_RECOVERY.json",
+          "rows": 1148
+        }
+      ],
+      "vector_widths": {
+        "100": 3297
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    },
+    "dataset5_paired_neg_eval/sentence_neg": {
+      "rows": 3297,
+      "unique_keys": 3297,
+      "duplicate_key_occurrences": 0,
+      "attacks": {
+        "baseline": 471,
+        "comma": 471,
+        "merge": 471,
+        "newline": 471,
+        "semicolon": 471,
+        "space": 471,
+        "split": 471
+      },
+      "shards": [
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s0/FUSION_RECOVERY.json",
+          "rows": 1113
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s10/FUSION_RECOVERY.json",
+          "rows": 1036
+        },
+        {
+          "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s20/FUSION_RECOVERY.json",
+          "rows": 1148
+        }
+      ],
+      "vector_widths": {
+        "100": 3297
+      },
+      "use_limitation": "known-carrier-position aggregation; not blind sequence output"
+    }
+  },
+  "code_findings": [
+    {
+      "source": "scripts/run_dataset4_fusion_recovery.py",
+      "finding": "Known slot spans select overlapping candidates before elementwise maximum aggregation."
+    },
+    {
+      "source": "scripts/run_dataset4_fusion_recovery.py",
+      "finding": "unit_mode=sentence extracts constructed slot spans; this is not blind sentence segmentation."
+    },
+    {
+      "source": "src/core/multiview_alignment.py:event_groups",
+      "finding": "Equal signatures can be grouped without checking positional overlap; repeated event occurrences require separate treatment."
+    }
+  ],
+  "source_files": [
+    {
+      "path": "experiments/swan_multiview_development1/PROTOCOL.md",
+      "bytes": 8360,
+      "sha256": "3166a4de04b7c975fcce4607ddc205af74fc5eabb65e4de9349a4321396fc2e8"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5/documents.json",
+      "bytes": 446769,
+      "sha256": "9dd48a022b5c2b047c74e6192fbca0752437743316461bcd8c040dbb7b4d6927"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/FUSION_RECOVERY.json",
+      "bytes": 6991697,
+      "sha256": "7df8c8acf1917b1249e30d57c92d575071d0f56be4db8b4b89bb7b88c124f096"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s0/FUSION_RECOVERY.json",
+      "bytes": 4134766,
+      "sha256": "28c0f256faddca39e15a21bfa55fef74955ce1b0e96a7d3319a1319e87869d39"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s10/FUSION_RECOVERY.json",
+      "bytes": 3847851,
+      "sha256": "3660f95700c249a7dfd81853c7de8710cca94f5793b8c88fcf923975132834fe"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/sentence_pos/s20/FUSION_RECOVERY.json",
+      "bytes": 4269187,
+      "sha256": "f28b92d1efc175031c1674231f719ef268cdb87075c4d92a3e18c069e0226bd2"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s0/FUSION_RECOVERY.json",
+      "bytes": 3246260,
+      "sha256": "b06930e6e337a42b5d5e578d89f1048858dd9b4c25880955719c675bf13b7e59"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s16/FUSION_RECOVERY.json",
+      "bytes": 2872731,
+      "sha256": "1f7817f5e32a1c0b9ca0b9083716fe9c27c9b805d804a3ea1a3de32299252383"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s23/FUSION_RECOVERY.json",
+      "bytes": 2938071,
+      "sha256": "0c6258199ad7b0ee612c6477d063a3db5e35f54df0c57c4069297234020f12fc"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_eval/window6s1_pos/s8/FUSION_RECOVERY.json",
+      "bytes": 3167267,
+      "sha256": "33863e8f8ed084114b93b6ced5bda48c1ff673c88d767532186dab0d189602d6"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg/documents.json",
+      "bytes": 178960,
+      "sha256": "1716e87cb5126af1a53163beb8158d9f8176a05c67586157eadbd098af5b8551"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/FUSION_RECOVERY.json",
+      "bytes": 7123219,
+      "sha256": "550fe5c4c9ee00a1de21d747f3ccf5462715219607876cc08bd6171c639fdd99"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s0/FUSION_RECOVERY.json",
+      "bytes": 4157007,
+      "sha256": "5be8cd70cf29c171a88dfbebd88b62b23cb78226879b5d06e3bdc6a86f01fc56"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s10/FUSION_RECOVERY.json",
+      "bytes": 3871055,
+      "sha256": "f42fb57dfb7d2424d80c54892f67a17b121838db2946aa213eab96da55d983ad"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/sentence_neg/s20/FUSION_RECOVERY.json",
+      "bytes": 4293251,
+      "sha256": "09f93f288aa36b49ed8d6155ae68cd3d6e1ef77eef59b35c488b4233a77b4c98"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s0/FUSION_RECOVERY.json",
+      "bytes": 4153945,
+      "sha256": "8916a20da71e5ea24cd8e0d2c6fc793c8a543edda616d44bebc7e80e7efe27dc"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s10/FUSION_RECOVERY.json",
+      "bytes": 3850974,
+      "sha256": "8d1148ce1dbb186fd8f68fe8fbb6e1b395e58323bd79e8c66a90bfef86ba0706"
+    },
+    {
+      "path": "experiments/swan_multiview_development1/dataset5_paired_neg_eval/window6s1_neg/s20/FUSION_RECOVERY.json",
+      "bytes": 4246556,
+      "sha256": "4baa7aa7809aad9cca2ea517e23d0cd5778b08eee5b5e1d9b153fedaa41bd5db"
+    },
+    {
+      "path": "scripts/build_paired_negatives.py",
+      "bytes": 7307,
+      "sha256": "03b9f67ef43aca294473962e5f9d775f8346004a95168c7226ed14c59b5e77fe"
+    },
+    {
+      "path": "scripts/build_swan_multiview_docs.py",
+      "bytes": 9993,
+      "sha256": "8df3aa19603b5afbcf0a2e29805bf3cdee3a2787215222877bba3db0f046ee75"
+    },
+    {
+      "path": "scripts/merge_dataset5_shards.py",
+      "bytes": 4487,
+      "sha256": "082c88074f716fc8714147019eab424648aee8c5b93b29627177f12e44a16130"
+    },
+    {
+      "path": "scripts/run_dataset4_attack_recovery.py",
+      "bytes": 18510,
+      "sha256": "8560c07ead8e483f9f5826ab84e6b895d54070025c0dee504035d663fa49c73d"
+    },
+    {
+      "path": "scripts/run_dataset4_fusion_recovery.py",
+      "bytes": 19725,
+      "sha256": "0707ba029a236ec9e9ae96f4f2b09ee65f8ecab6aa81864452546950c2b0bd5a"
+    },
+    {
+      "path": "src/core/multiview_alignment.py",
+      "bytes": 11264,
+      "sha256": "c0e3c7cb1df56dd5d0d8118f4fa26fe1a60b28d2ed25f255cedffc57e24d93de"
+    },
+    {
+      "path": "src/core/multiview_candidates.py",
+      "bytes": 3892,
+      "sha256": "3822f0db7b8ee7f50f5d85a52cd4ccdbf485cb367ac0356cbd3d679d09e3d658"
+    },
+    {
+      "path": "src/core/multiview_views.py",
+      "bytes": 8375,
+      "sha256": "6875e8edf390664cd641a4d9d564408dceafd309811bbdbfb89f6193acd28fd3"
+    },
+    {
+      "path": "third_party/SWAN_official_2ca0c207_clean/amr_bank/banks/amr_bank_100.json",
+      "bytes": 26522,
+      "sha256": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777"
+    }
+  ],
+  "source_file_count": 27,
+  "contains_source_text_payloads": false
+}

@@ -1,0 +1,202 @@
+{
+  "group_sha256": "9cf898e4c93c4c33e649f575e9085aa0f62ac956b74f60125025b6c4921c64cc",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-277",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "source_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "attack": "In 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was in operation. A procedure was performed recently by Buffalo Hospital on something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "A procedure was performed recently by Buffalo Hospital on something.",
+          "raw_amr": "# ::snt A procedure was performed recently by Buffalo Hospital on something.\n(p / perform-02\n      :ARG0 (h / hospital\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (p2 / procedure\n            :topic (s / something))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x5 / N))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, times, events, and relations are preserved; passive rewrites do not change meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-277",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "source_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "attack": "In 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was operational. A procedure was performed recently by Buffalo Hospital on something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "In 2000, Buffalo Hospital was operational.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was operational.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "A procedure was performed recently by Buffalo Hospital on something.",
+          "raw_amr": "# ::snt A procedure was performed recently by Buffalo Hospital on something.\n(p / perform-02\n      :ARG0 (h / hospital\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (p2 / procedure\n            :topic (s / something))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x5 / N))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Meaning is preserved; 'was operational' is equivalent to 'was in operation' and no entities, numbers, or relations change."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-277",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "source_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "attack": "In 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was in operation. A procedure was performed recently by Buffalo Hospital on something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "A procedure was performed recently by Buffalo Hospital on something.",
+          "raw_amr": "# ::snt A procedure was performed recently by Buffalo Hospital on something.\n(p / perform-02\n      :ARG0 (h / hospital\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (p2 / procedure\n            :topic (s / something))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x5 / N))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "This is essentially identical to the source in meaning, with only stylistic passive rewrites."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-277",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "source_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "attack": "In 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was operational. A procedure was recently performed by Buffalo Hospital on something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 2000, Buffalo Hospital was in operation.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was in operation.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Something is operated by Buffalo Hospital.",
+          "raw_amr": "# ::snt Something is operated by Buffalo Hospital.\n(o / operate-01\n      :ARG0 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "In 2000, Buffalo Hospital was operational.",
+          "raw_amr": "# ::snt In 2000, Buffalo Hospital was operational.\n(o / operate-01\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :time (d / date-entity\n            :year 2000))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 2000))"
+        },
+        {
+          "text": "A procedure was recently performed by Buffalo Hospital on something.",
+          "raw_amr": "# ::snt A procedure was recently performed by Buffalo Hospital on something.\n(p / perform-02\n      :ARG0 (h / hospital\n            :name (n / name\n                  :op1 \"Buffalo\"\n                  :op2 \"Hospital\"))\n      :ARG1 (p2 / procedure\n            :topic (s / something))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x5 / N))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Meaning is preserved; the adverb placement change does not alter the event, participants, or temporal relation."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

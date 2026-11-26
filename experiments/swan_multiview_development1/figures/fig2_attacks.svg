@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+
+  <g font-family="PingFang SC, Helvetica Neue, Arial, sans-serif">
+    <!-- 表头 -->
+    <text x="72" y="58" font-size="14" font-weight="600" fill="#64748b">扰动</text>
+    <text x="380" y="58" font-size="14" font-weight="600" fill="#64748b">文本形态（示例）</text>
+    <text x="1240" y="58" font-size="14" font-weight="600" fill="#64748b">结构变化</text>
+    <line x1="60" y1="72" x2="1540" y2="72" stroke="#e2e8f0" stroke-width="1"/>
+
+    <!-- 分组标签 -->
+    <line x1="60" y1="100" x2="60" y2="496" stroke="#1d4ed8" stroke-width="3"/>
+    <line x1="60" y1="504" x2="60" y2="800" stroke="#c2410c" stroke-width="3"/>
+    <text transform="rotate(-90 38 298)" x="38" y="298" font-size="13" font-weight="600" fill="#1d4ed8" text-anchor="middle">保句界（4 类）</text>
+    <text transform="rotate(-90 38 652)" x="38" y="652" font-size="13" font-weight="600" fill="#c2410c" text-anchor="middle">破句界（3 类）</text>
+
+    <!-- 行分隔 -->
+    <g stroke="#f1f5f9" stroke-width="1">
+      <line x1="60" y1="200" x2="1540" y2="200"/>
+      <line x1="60" y1="300" x2="1540" y2="300"/>
+      <line x1="60" y1="400" x2="1540" y2="400"/>
+      <line x1="60" y1="500" x2="1540" y2="500"/>
+      <line x1="60" y1="600" x2="1540" y2="600"/>
+      <line x1="60" y1="700" x2="1540" y2="700"/>
+    </g>
+
+    <!-- 1 baseline -->
+    <text x="72" y="142" font-size="19" font-weight="600" fill="#0f172a">baseline</text>
+    <rect x="72" y="154" width="78" height="23" rx="11" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="111" y="170" font-size="12" fill="#1e40af" text-anchor="middle">保句界</text>
+    <text x="72" y="196" font-size="12" fill="#64748b">原样；句号分隔两个命题</text>
+    <text x="380" y="150" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#1d4ed8" font-weight="700">.</tspan> It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+
+    <!-- 2 semicolon -->
+    <text x="72" y="242" font-size="19" font-weight="600" fill="#0f172a">semicolon</text>
+    <rect x="72" y="254" width="78" height="23" rx="11" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="111" y="270" font-size="12" fill="#1e40af" text-anchor="middle">保句界</text>
+    <text x="72" y="296" font-size="12" fill="#64748b">句号 → 分号；边界标记仍在</text>
+    <text x="380" y="250" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#1d4ed8" font-weight="700">;</tspan> It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+
+    <!-- 3 newline -->
+    <text x="72" y="342" font-size="19" font-weight="600" fill="#0f172a">newline</text>
+    <rect x="72" y="354" width="78" height="23" rx="11" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="111" y="370" font-size="12" fill="#1e40af" text-anchor="middle">保句界</text>
+    <text x="72" y="396" font-size="12" fill="#64748b">句号保留；句子之间换行</text>
+    <text x="380" y="344" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#1d4ed8" font-weight="700">.</tspan> <tspan fill="#1d4ed8" font-weight="700">⏎</tspan></text>
+    <text x="380" y="376" font-size="19" font-family="Menlo, monospace" fill="#0f172a">It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+
+    <!-- 4 split -->
+    <text x="72" y="442" font-size="19" font-weight="600" fill="#0f172a">split</text>
+    <rect x="72" y="454" width="78" height="23" rx="11" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="111" y="470" font-size="12" fill="#1e40af" text-anchor="middle">保句界</text>
+    <text x="72" y="496" font-size="12" fill="#64748b">句内插入句号，新增一个边界</text>
+    <text x="380" y="460" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team<tspan fill="#1d4ed8" font-weight="700">.</tspan> shipped the build<tspan fill="#1d4ed8" font-weight="700">.</tspan> It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+    <text x="380" y="488" font-size="12" fill="#64748b">新增边界以虚线示意；原句末边界未丢失</text>
+
+    <!-- 5 merge -->
+    <text x="72" y="542" font-size="19" font-weight="600" fill="#0f172a">merge</text>
+    <rect x="72" y="554" width="78" height="23" rx="11" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="111" y="570" font-size="12" fill="#9a3412" text-anchor="middle">破句界</text>
+    <text x="72" y="596" font-size="12" fill="#64748b">删除句号，插入 “, and”</text>
+    <text x="380" y="550" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#c2410c" font-weight="700">, and</tspan> It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+    <text x="380" y="578" font-size="12" fill="#9a3412">两命题并入同一并列结构</text>
+
+    <!-- 6 comma -->
+    <text x="72" y="642" font-size="19" font-weight="600" fill="#0f172a">comma</text>
+    <rect x="72" y="654" width="78" height="23" rx="11" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="111" y="670" font-size="12" fill="#9a3412" text-anchor="middle">破句界</text>
+    <text x="72" y="696" font-size="12" fill="#64748b">句号 → 逗号；边界信号减弱</text>
+    <text x="380" y="650" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#c2410c" font-weight="700">,</tspan> It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+    <text x="380" y="678" font-size="12" fill="#9a3412">并列关系靠逗号暗示，归属开始模糊</text>
+
+    <!-- 7 space -->
+    <text x="72" y="742" font-size="19" font-weight="600" fill="#0f172a">space</text>
+    <rect x="72" y="754" width="78" height="23" rx="11" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="111" y="770" font-size="12" fill="#9a3412" text-anchor="middle">破句界</text>
+    <text x="72" y="796" font-size="12" fill="#64748b">删除句末标点，空格连接</text>
+    <text x="380" y="750" font-size="19" font-family="Menlo, monospace" fill="#0f172a">The team shipped the build<tspan fill="#c2410c" font-weight="700"> ∅ </tspan>It passed all checks<tspan fill="#1d4ed8" font-weight="700">.</tspan></text>
+    <text x="380" y="778" font-size="12" fill="#9a3412">边界信号完全消失，共享主语无法判定</text>
+
+    <!-- 右侧：结构示意 -->
+    <!-- 1 baseline -->
+    <rect x="1250" y="118" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1309" y="143" font-size="13" fill="#334155" text-anchor="middle">S1</text>
+    <line x1="1380" y1="112" x2="1380" y2="164" stroke="#1d4ed8" stroke-width="2"/>
+    <rect x="1392" y="118" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1451" y="143" font-size="13" fill="#334155" text-anchor="middle">S2</text>
+    <text x="1522" y="145" font-size="11" fill="#64748b">两个谓词</text>
+
+    <!-- 2 semicolon -->
+    <rect x="1250" y="218" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1309" y="243" font-size="13" fill="#334155" text-anchor="middle">S1</text>
+    <text x="1375" y="245" font-size="17" fill="#1d4ed8" text-anchor="middle">;</text>
+    <rect x="1392" y="218" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1451" y="243" font-size="13" fill="#334155" text-anchor="middle">S2</text>
+
+    <!-- 3 newline -->
+    <rect x="1250" y="318" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1309" y="343" font-size="13" fill="#334155" text-anchor="middle">S1</text>
+    <text x="1375" y="345" font-size="15" fill="#1d4ed8" text-anchor="middle">⏎</text>
+    <rect x="1392" y="318" width="118" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1451" y="343" font-size="13" fill="#334155" text-anchor="middle">S2</text>
+
+    <!-- 4 split -->
+    <rect x="1240" y="418" width="86" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1283" y="443" font-size="12" fill="#334155" text-anchor="middle">S1a</text>
+    <line x1="1330" y1="414" x2="1330" y2="462" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="1336" y="418" width="86" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1379" y="443" font-size="12" fill="#334155" text-anchor="middle">S1b</text>
+    <line x1="1426" y1="412" x2="1426" y2="464" stroke="#1d4ed8" stroke-width="2"/>
+    <rect x="1432" y="418" width="86" height="40" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="1475" y="443" font-size="12" fill="#334155" text-anchor="middle">S2</text>
+    <text x="1524" y="443" font-size="11" fill="#64748b">＋1 边界</text>
+
+    <!-- 5 merge -->
+    <rect x="1240" y="518" width="286" height="40" rx="5" fill="#fff7ed" stroke="#c2410c"/>
+    <line x1="1383" y1="514" x2="1383" y2="562" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="1312" y="543" font-size="12" fill="#9a3412" text-anchor="middle">S1</text>
+    <text x="1454" y="543" font-size="12" fill="#9a3412" text-anchor="middle">S2</text>
+    <text x="1532" y="543" font-size="11" fill="#c2410c">歧义</text>
+
+    <!-- 6 comma -->
+    <rect x="1240" y="618" width="286" height="40" rx="5" fill="#fff7ed" stroke="#c2410c"/>
+    <line x1="1383" y1="614" x2="1383" y2="662" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="1312" y="643" font-size="12" fill="#9a3412" text-anchor="middle">S1</text>
+    <text x="1454" y="643" font-size="12" fill="#9a3412" text-anchor="middle">S2</text>
+    <text x="1532" y="643" font-size="11" fill="#c2410c">歧义</text>
+
+    <!-- 7 space -->
+    <rect x="1240" y="718" width="286" height="40" rx="5" fill="#fff7ed" stroke="#c2410c"/>
+    <line x1="1383" y1="714" x2="1383" y2="762" stroke="#c2410c" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <text x="1312" y="743" font-size="12" fill="#9a3412" text-anchor="middle">S1</text>
+    <text x="1454" y="743" font-size="12" fill="#9a3412" text-anchor="middle">S2</text>
+    <text x="1532" y="743" font-size="11" fill="#c2410c">不可判定</text>
+
+    <!-- 图例与注 -->
+    <line x1="60" y1="840" x2="96" y2="840" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="104" y="845" font-size="12" fill="#475569">句界保留 / 新增</text>
+    <line x1="250" y1="840" x2="286" y2="840" stroke="#c2410c" stroke-width="3"/>
+    <text x="294" y="845" font-size="12" fill="#475569">句界破坏</text>
+    <text x="470" y="845" font-size="12" fill="#64748b">注：右侧方块表示解析后的谓词单元。虚线表示角色归属不确定；S1/S2 指原句的两个命题，本例中均为注入槽位。</text>
+    <text x="60" y="872" font-size="12" fill="#94a3b8">示例文本仅用于展示扰动形态；实际实验中扰动作用于 30 篇文档的全部 471 个载体。</text>
+  </g>
+</svg>

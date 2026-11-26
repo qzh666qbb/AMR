@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 6,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "10e750d81c1e2055c639b69da1edcdec73909a5d20bb152f7916161530b14b5a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    19,
+    8,
+    48,
+    15,
+    23,
+    45,
+    34,
+    37,
+    23,
+    36
+  ],
+  "attempt": 26,
+  "call_id": "anchor1-pilot-0004-slot-06-attempt-26",
+  "template_index": 23,
+  "template_sha256": "be476a2baf4c38e7f14706f690ba027094eb6ac44df6e6f0e9dcf328b6dd935b",
+  "user_prompt_sha256": "33ccd47a7a448f3671f53759316bc2fa9a6f647dc3adda392bfb14663796b018",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC will offer a specially priced deal every hour during its Black Friday coverage.",
+  "candidate_sha256": "f3e851def79cc6d42df397c901e9b51d02782d15dd7cfa2be6b4960f210c367c",
+  "call_sha256": "24dec5336db35d0927923f2312489bffec959d81f06c36ba0e809913e99e9018",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 829,
+    "completion_tokens": 16,
+    "total_tokens": 845,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 189
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bf46223d-4648-406b-9565-31942d50fadb",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "hour",
+      "offer",
+      "price",
+      "qvc"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.03333333333333333,
+      0.0,
+      0.2222222222222222
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "gift",
+        "hour",
+        "network",
+        "offer",
+        "price",
+        "qvc",
+        "say"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "coverage",
+        "deal",
+        "friday",
+        "hour",
+        "offer",
+        "price",
+        "qvc"
+      ]
+    }
+  },
+  "raw_amr": "(o / offer-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (d / deal\n            :ARG1-of (p / price-01\n                  :ARG1-of (s / special-02)))\n      :frequency (r / rate-entity-91\n            :ARG3 (t / temporal-quantity\n                  :quant 1\n                  :unit (h / hour)))\n      :time (c2 / cover-03\n            :ARG0 c\n            :ARG1 (e / event\n                  :name (n2 / name\n                        :op1 \"Black\"\n                        :op2 \"Friday\"))))",
+  "raw_amr_sha256": "710675cab836436b4612bc0f892785e3223d2160a19236e2fd1bfb20fc87c970",
+  "normalized_amr": "(x0 / offer-01\n    :ARG0 (x1 / company\n              :name (x5 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / deal\n              :ARG1-of (p / price-01\n                          :ARG1-of (s / special-02)))\n    :frequency (x3 / rate-entity-91\n                   :ARG3 (x6 / temporal-quantity\n                             :quant 1\n                             :unit (x8 / hour)))\n    :time (x4 / cover-03\n              :ARG0 x1\n              :ARG1 (x7 / event\n                        :name (x9 / name\n                                  :op1 \"Black\"\n                                  :op2 \"Friday\"))))",
+  "normalized_amr_sha256": "6527d43784450f18fcde898f19ba9cb99292063edbb017a6ea5b7a5cffe5b06e",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V\n                          :ARG1-of (s / ADJ)))\n    :frequency (x3 / N\n                   :ARG3 (x6 / NUM\n                             :quant 1\n                             :unit (x8 / N)))\n    :time (x4 / V\n              :ARG0 x1\n              :ARG1 (x7 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (p / V\n                          :ARG1-of (s / ADJ)))\n    :frequency (x3 / N\n                   :ARG3 (x6 / NUM\n                             :quant 1\n                             :unit (x8 / N)))\n    :time (x4 / V\n              :ARG0 x1\n              :ARG1 (x7 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))))",
+  "candidate_template_amr_sha256": "c59b664f6419a57115ca5f2c5be905d72894434da14f022d7122a47bf1d260f2",
+  "score_seed": 1641421605,
+  "threshold": 0.75,
+  "score": 0.2559633945368188,
+  "accepted": false
+}

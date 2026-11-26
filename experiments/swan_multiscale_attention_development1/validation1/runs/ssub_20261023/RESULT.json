@@ -1,0 +1,163 @@
+{
+  "version": "swan-score-msa-v1",
+  "status": "exploratory_oracle_slot_evaluation",
+  "config": {
+    "n_templates": 100,
+    "hidden_dim": 16,
+    "n_heads": 2,
+    "mode": "ssub",
+    "std_floor": 0.05
+  },
+  "parameters": 2,
+  "history": [],
+  "checkpoint_sha256": "47ccbe0ca77c0813cc156c1e59401f0fb5cc8cb5d68025a056bc0325520eae7e",
+  "cache_audit_sha256": "25521a30bdcd4f5df7b7bfecc03c184d3d649e3670b16fd159e64fc5dae249fe",
+  "limitations": [
+    "Historical carrier slots use known source spans; not blind detection.",
+    "Previously inspected data are development evidence, not fresh confirmation.",
+    "Bank ordering inherited from legacy caches; no independent historical proof.",
+    "No independent human-test FPR or document-level detection result.",
+    "Candidate count/compute confounding remains; fusion does not solve it."
+  ],
+  "evaluation": {
+    "test_positive_n": 1652,
+    "test_negative_n": 1652,
+    "test_documents": 15,
+    "positive_abstain": 0,
+    "negative_abstain": 0,
+    "working_points": {
+      "0.01": {
+        "calibration": {
+          "alpha": 0.01,
+          "n": 434,
+          "n_abstain": 0,
+          "threshold": 1.4895720481872559,
+          "status": "calibrated_exploratory"
+        },
+        "calibration_fpr": 0.0069124423963133645,
+        "tpr": 0.5193704600484261,
+        "fpr": 0.0006053268765133172,
+        "tpr_ci": [
+          0.4509088261145065,
+          0.592487530200296
+        ],
+        "fpr_ci": [
+          0.0,
+          0.0021176956384152375
+        ],
+        "per_attack": {
+          "baseline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5635593220338984,
+            "fpr": 0.0
+          },
+          "comma": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.4703389830508475,
+            "fpr": 0.0
+          },
+          "merge": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5254237288135594,
+            "fpr": 0.0
+          },
+          "newline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5635593220338984,
+            "fpr": 0.0
+          },
+          "semicolon": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5084745762711864,
+            "fpr": 0.0
+          },
+          "space": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.4745762711864407,
+            "fpr": 0.0
+          },
+          "split": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.5296610169491526,
+            "fpr": 0.00423728813559322
+          }
+        }
+      },
+      "0.05": {
+        "calibration": {
+          "alpha": 0.05,
+          "n": 434,
+          "n_abstain": 0,
+          "threshold": 0.9522225856781006,
+          "status": "calibrated_exploratory"
+        },
+        "calibration_fpr": 0.03917050691244239,
+        "tpr": 0.8468523002421308,
+        "fpr": 0.0811138014527845,
+        "tpr_ci": [
+          0.7943570037306511,
+          0.8950997201233558
+        ],
+        "fpr_ci": [
+          0.026054110194608824,
+          0.14495729827200582
+        ],
+        "per_attack": {
+          "baseline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8516949152542372,
+            "fpr": 0.07203389830508475
+          },
+          "comma": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8220338983050848,
+            "fpr": 0.08050847457627118
+          },
+          "merge": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8559322033898306,
+            "fpr": 0.09322033898305085
+          },
+          "newline": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8516949152542372,
+            "fpr": 0.07203389830508475
+          },
+          "semicolon": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8686440677966102,
+            "fpr": 0.07203389830508475
+          },
+          "space": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.788135593220339,
+            "fpr": 0.08898305084745763
+          },
+          "split": {
+            "positive_n": 236,
+            "negative_n": 236,
+            "tpr": 0.8898305084745762,
+            "fpr": 0.08898305084745763
+          }
+        }
+      }
+    },
+    "ci_method": "source-document bootstrap; model and threshold held fixed",
+    "bootstrap_repetitions": 1500,
+    "independent_human_test_fpr": null,
+    "document_level_tpr_fpr": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-270",
+  "ordinal": 0,
+  "request_sha256": "afa5cb92d4a544f9d6d2e3c89b31cafd14f5a9aae6dbf9eb4a3380df4289acbe",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\n5, 6 and 7.\n\"We have been trying to do something that is unique,\" said Steve Zeltzer, the church's president at the time of this writing.\n\"Our mission statement was to help people find their place in the world and to encourage faith-based service,\" he continued.\nOne way the church has done that is by hosting what it calls an \"Open House\" every year since its founding nearly 50 years ago. This year, the church announced it would be hosting another open house on Aug. 5, 6 and 7.\n\"We don't have to sell anything, just let folks know that we're here for them,\" Zeltzer said.\nThe Open House, held in the church's hallways from 9 a.m. to noon each day, offers visitors a chance to see how much support they have received with past offerings through the church. They also get to ask questions about services offered during those months, as well as any other events happening\n\nCANDIDATE 0:\n5, 6 and 7. \"We have been trying to do something that is unique,\" said Steve Zeltzer, the church's president at the time of this writing, and \"Our mission statement was to help people find their place in the world and to encourage faith-based service,\" he continued. One way the church has done that is by hosting what it calls an \"Open House\" every year since its founding nearly 50 years ago, and this year, the church announced it would be hosting another open house on Aug. 5, 6 and 7. \"We don't have to sell anything, just let folks know that we're here for them,\" Zeltzer said. The Open House, held in the church's hallways from 9 a.m. to noon each day, offers visitors a chance to see how much support they have received with past offerings through the church, and they also get to ask questions about services offered during those months, as well as any other events happening\n\nCANDIDATE 1:\n\"We have been trying to do something that is unique,\" said Steve Zeltzer, the church's president at the time of this writing, and \"Our mission statement was to help people find their place in the world and to encourage faith-based service,\" he continued. One way the church has done that is by hosting what it calls an \"Open House\" every year since its founding nearly 50 years ago, and this year, the church announced it would be hosting another open house on Aug. 5, 6 and 7. \"We don't have to sell anything, just let folks know that we're here for them,\" Zeltzer said. The Open House, held in the church's hallways from 9 a.m. to noon each day, offers visitors a chance to see how much support they have received with past offerings through the church, and they also get to ask questions about services offered during those months, as well as any other events happening.\n\nCANDIDATE 2:\n\"We have been trying to do something that is unique,\" said Steve Zeltzer, the church's president at the time of this writing, and \"Our mission statement was to help people find their place in the world and to encourage faith-based service,\" he continued, and one way the church has done that is by hosting what it calls an \"Open House\" every year since its founding nearly 50 years ago, and this year, the church announced it would be hosting another open house on Aug. 5, 6 and 7, and \"We don't have to sell anything, just let folks know that we're here for them,\" Zeltzer said, and the Open House, held in the church's hallways from 9 a.m. to noon each day, offers visitors a chance to see how much support they have received with past offerings through the church, and they also get to ask questions about services offered during those months, as well as any other events happening.\n\nCANDIDATE 3:\n\"We have been trying to do something that is unique,\" said Steve Zeltzer, the church's president at the time of this writing, \"Our mission statement was to help people find their place in the world and to encourage faith-based service.\" One way the church has done that is by hosting what it calls an \"Open House\" every year since its founding nearly 50 years ago, and this year, the church announced it would be hosting another open house on Aug. 5, 6 and 7. \"We don't have to sell anything, just let folks know that we're here for them,\" Zeltzer said. The Open House, held in the church's hallways from 9 a.m. to noon each day, offers visitors a chance to see how much support they have received with past offerings through the church, and they also get to ask questions about services offered during those months, as well as any other events happening."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:44:25.238602+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d8e9528d-b660-449c-8dcd-4d1bdc14c851",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1086,
+      "completion_tokens": 239,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1086
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, numbers, dates, quotes, attribution, and events; only minor punctuation/coordination changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all content and meaning, but omits the leading '5, 6 and 7.' fragment from the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is preserved, but excessive 'and' coordination creates run-on structure and awkward flow without changing entities, numbers, or relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, numbers, dates, and events, but changes the second quote's attribution from 'he continued' to a standalone quote, slightly altering the attribution relation.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8858668749999197
+}

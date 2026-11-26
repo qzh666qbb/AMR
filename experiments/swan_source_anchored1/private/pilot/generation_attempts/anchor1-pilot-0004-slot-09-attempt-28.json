@@ -1,0 +1,129 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 9,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "354cf99d500cae18cd4e3dedb3cf5927029b610a2baf8ca6181d1756e7f9b178",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    18,
+    28,
+    41,
+    42,
+    1,
+    49,
+    6,
+    9,
+    7,
+    20
+  ],
+  "attempt": 28,
+  "call_id": "anchor1-pilot-0004-slot-09-attempt-28",
+  "template_index": 20,
+  "template_sha256": "9b1b17478f650df6dfc7ec073f9f5078a74978e765f78133a73288a97d06951f",
+  "user_prompt_sha256": "d92f077cc69063c5401bbdb899a2f97c791ea95bbc2b7e0444cd19f45deed1d5",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "HSN featured a \u201cGet Ready for the Holidays\u201d programming theme in early November for people seeking cooking and decorating advice.",
+  "candidate_sha256": "377c24cdd7e06da544a97c1576c45341bae2c56cd6ebb3b9528004380b8a3832",
+  "call_sha256": "7d2d38bb3a475fef7f40cb8e435a1a11c9d1ff469983f2824c7dd5a890eb9099",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 879,
+    "completion_tokens": 24,
+    "total_tokens": 903,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 239
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "e5616736-32f0-42da-ad2d-08bda2cd2f05",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 20,
+    "anchor_content_lemma_overlap": [
+      "advice",
+      "decorate",
+      "holidays",
+      "hsn",
+      "november",
+      "people",
+      "programming",
+      "theme"
+    ],
+    "prior_token_jaccard": [
+      0.03125,
+      0.03125,
+      0.06451612903225806,
+      0.02857142857142857,
+      0.03333333333333333,
+      0.02702702702702703,
+      0.029411764705882353,
+      0.1,
+      0.08823529411764706
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "advice",
+        "cooking",
+        "decorate",
+        "holidays",
+        "hsn",
+        "november",
+        "people",
+        "programming",
+        "theme",
+        "want",
+        "week"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "advice",
+        "cook",
+        "decorate",
+        "feature",
+        "holidays",
+        "hsn",
+        "november",
+        "people",
+        "programming",
+        "seek",
+        "theme"
+      ]
+    }
+  },
+  "raw_amr": "(f / feature-01\n      :ARG0 (b / broadcast-program\n            :name (n / name\n                  :op1 \"HSN\"))\n      :ARG1 (t / theme\n            :topic (p / program\n                  :name n\n                  :op1 \"Get\"\n                  :op2 \"Ready\"\n                  :op3 \"for\"\n                  :op4 \"the\"\n                  :op5 \"Holidays\"))\n      :time (e / early\n            :op1 (d / date-entity\n                  :month 11))\n      :beneficiary (p2 / person\n            :ARG0-of (s / seek-01\n                  :ARG1 (a / and\n                        :op1 (a2 / advice\n                              :topic (c / cook-01))\n                        :op2 (a3 / advice\n                              :topic (d2 / decorate-01))))))",
+  "raw_amr_sha256": "4cd28a295cc07a5053868fb85d8d3e45238faf4ee58fa854475c644c111735d4",
+  "normalized_amr": "(x0 / feature-01\n    :ARG0 (x1 / broadcast-program\n              :name (x5 / name\n                        :op1 \"HSN\"))\n    :ARG1 (x2 / theme\n              :topic (x6 / program\n                         :name x5\n                         :op1 \"Get\"\n                         :op2 \"Ready\"\n                         :op3 \"for\"\n                         :op4 \"the\"\n                         :op5 \"Holidays\"))\n    :time (x4 / early\n              :op1 (x7 / date-entity\n                       :month 11))\n    :beneficiary (x3 / person\n                     :ARG0-of (s / seek-01\n                                 :ARG1 (a / and\n                                          :op1 (a2 / advice\n                                                   :topic (c / cook-01))\n                                          :op2 (a3 / advice\n                                                   :topic (d2 / decorate-01))))))",
+  "normalized_amr_sha256": "0b3b43b810c881363b4790d6c3959d12e2f94b11773ea79214a2bf6383e5b749",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x6 / NE\n                         :name x5\n                         :op1 \"NE\"\n                         :op2 \"NE\"\n                         :op3 \"NE\"\n                         :op4 \"NE\"\n                         :op5 \"NE\"))\n    :time (x4 / N\n              :op1 (x7 / NUM\n                       :month 11))\n    :beneficiary (x3 / N\n                     :ARG0-of (s / V\n                                 :ARG1 (a / N\n                                          :op1 (a2 / N\n                                                   :topic (c / V))\n                                          :op2 (a3 / N\n                                                   :topic (d2 / V))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x5 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x6 / NE\n                         :name x5\n                         :op1 \"NE\"\n                         :op2 \"NE\"\n                         :op3 \"NE\"\n                         :op4 \"NE\"\n                         :op5 \"NE\"))\n    :time (x4 / N\n              :op1 (x7 / NUM\n                       :month 11))\n    :beneficiary (x3 / N\n                     :ARG0-of (s / V\n                                 :ARG1 (a / N\n                                          :op1 (a2 / N\n                                                   :topic (c / V))\n                                          :op2 (a3 / N\n                                                   :topic (d2 / V))))))",
+  "candidate_template_amr_sha256": "8d3feeb8ab89232251c83e69fef3eaf59d127fd26f48bef7ba21f87a55ca599a",
+  "score_seed": 1301451378,
+  "threshold": 0.75,
+  "score": 0.4444444444444444,
+  "accepted": false
+}

@@ -1,0 +1,183 @@
+{
+  "prompt_id": "c4-validation-261",
+  "pair_index": 0,
+  "source_slots": [
+    0,
+    1
+  ],
+  "manifest_sha256": "9fde56f2fca625a536d404dbdffdcd600105879dc8b37ef75c5ff0167124480c",
+  "composed_raw_amr": "(m / multi-sentence\n    :snt1 (a6 / tell-01\n        :mode imperative\n        :ARG0 (a8 / you)\n        :ARG1 (a7 / thing\n            :ARG2-of (a4 / name-01\n                :ARG1 (a1 / crash-01\n                    :ARG1 (a0 / bicycle)\n                    :location (a2 / city\n                        :name (a5 / name\n                            :op1 \"Marlborough\")))))\n        :ARG2 (a3 / man))\n    :snt2 (b0 / crash-01\n        :ARG1 (b3 / man\n            :quant 2)\n        :location (b2 / location\n            :location (b1 / city\n                :name (b4 / name\n                    :op1 \"Marlborough\")))))",
+  "composed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (a4 / V\n                                     :ARG1 (a1 / V\n                                               :ARG1 (a0 / N)\n                                               :location (a2 / NE\n                                                             :name (a5 / N\n                                                                       :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / V\n              :ARG1 (x6 / N\n                        :quant 2)\n              :location (x7 / N\n                            :location (x8 / NE\n                                          :name (x9 / N\n                                                    :op1 \"NE\")))))",
+  "reparsed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (x8 / NE\n                                                           :name (x9 / N\n                                                                     :op1 \"NE\")))))\n              :ARG2 (x5 / N))\n    :snt2 (x2 / V\n              :ARG1 (x6 / N\n                        :quant 2)\n              :location (x7 / N\n                            :location x8)))",
+  "triple_counts": {
+    "original_sum": 30,
+    "composition": 33,
+    "reparse": 29
+  },
+  "bank": {
+    "composition_scores": [
+      0.3073181907750111,
+      0.48,
+      0.25487914098466996,
+      0.18036705508313697,
+      0.38254849340723296,
+      0.4329526980270506,
+      0.18036705508313697,
+      0.3073181907750111,
+      0.2608065628680344,
+      0.3662698341133081,
+      0.21939719531727328,
+      0.4489795918367347,
+      0.22474834642257266,
+      0.3003336864392154,
+      0.24390243902439024,
+      0.4705882352941177,
+      0.46153846153846156,
+      0.267016242936321,
+      0.21939719531727328,
+      0.25487914098466996,
+      0.5384615384615384,
+      0.2,
+      0.3829787234042553,
+      0.22474834642257266,
+      0.2608065628680344,
+      0.3255813953488372,
+      0.25487914098466996,
+      0.24390243902439024,
+      0.20942459553012452,
+      0.293659604518344,
+      0.22474834642257266,
+      0.25487914098466996,
+      0.18036705508313697,
+      0.3003336864392154,
+      0.2437974392027278,
+      0.40797465775625924,
+      0.37423222181142346,
+      0.45833333333333326,
+      0.2380952380952381,
+      0.3073181907750111,
+      0.24390243902439024,
+      0.3555555555555555,
+      0.37423222181142346,
+      0.631578947368421,
+      0.33810404896278845,
+      0.46153846153846156,
+      0.21939719531727328,
+      0.2727272727272727,
+      0.40882302560266987,
+      0.42429364406650966
+    ],
+    "composition_max": 0.631578947368421,
+    "composition_green": false,
+    "saved_original_max": [
+      0.7894736842105262,
+      0.6666666666666666
+    ],
+    "saved_original_green": [
+      true,
+      true
+    ],
+    "saved_reparse_max": 0.6037735849056605,
+    "saved_reparse_green": false
+  },
+  "targets": [
+    {
+      "slot": 0,
+      "text_sha256": "e7cadd6bcbf12c825ec411a68847ea9bd92e6a5afe0a6a7f99777bdab76065f0",
+      "raw_amr_sha256": "feaa1fcbce80262a8638f88a20261529bc4ea9764a33d70304f56c46e5c076aa",
+      "amr_sha256": "37d9732b556aec69dee2724693f44cf8a91b92fe89702ef9db4213e2a33bed3d",
+      "chosen_template_sha256": "9b1b17478f650df6dfc7ec073f9f5078a74978e765f78133a73288a97d06951f",
+      "chosen_template_index": 20,
+      "accepted": true,
+      "saved_target_score": 0.7894736842105262,
+      "saved_bank_max": 0.7894736842105262,
+      "scores": {
+        "original": {
+          "observations": [
+            0.7894736842105262,
+            0.7894736842105262,
+            0.7894736842105262,
+            0.7894736842105262,
+            0.7894736842105262
+          ],
+          "median": 0.7894736842105262
+        },
+        "composition": {
+          "observations": [
+            0.5384615384615384,
+            0.5384615384615384,
+            0.5384615384615384,
+            0.5384615384615384,
+            0.5384615384615384
+          ],
+          "median": 0.5384615384615384
+        },
+        "reparse": {
+          "observations": [
+            0.5833333333333334,
+            0.5833333333333334,
+            0.5833333333333334,
+            0.5833333333333334,
+            0.5833333333333334
+          ],
+          "median": 0.5833333333333334
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "text_sha256": "800573b41c783a87d151c5e4699451ab6ff8489e330b43cebc6fb2488d3d8a41",
+      "raw_amr_sha256": "d8718ca3d4695967326196d68afdd3fca1839244995f3c385d0f52f0975eeeef",
+      "amr_sha256": "a8302d5a2b074dfe6982ff0bc2e13603fa4c0bbcaecda42363e8ed86a45762e6",
+      "chosen_template_sha256": "d9cc1d6804fb6a66ee6d7675b933ce737dcfc9dae711d2e1abfa1e9487918c07",
+      "chosen_template_index": 31,
+      "accepted": false,
+      "saved_target_score": 0.6363636363636365,
+      "saved_bank_max": 0.6666666666666666,
+      "scores": {
+        "original": {
+          "observations": [
+            0.6363636363636365,
+            0.6363636363636365,
+            0.6363636363636365,
+            0.6363636363636365,
+            0.6363636363636365
+          ],
+          "median": 0.6363636363636365
+        },
+        "composition": {
+          "observations": [
+            0.25487914098466996,
+            0.25487914098466996,
+            0.25487914098466996,
+            0.25487914098466996,
+            0.25487914098466996
+          ],
+          "median": 0.25487914098466996
+        },
+        "reparse": {
+          "observations": [
+            0.280367055083137,
+            0.280367055083137,
+            0.280367055083137,
+            0.280367055083137,
+            0.280367055083137
+          ],
+          "median": 0.280367055083137
+        }
+      }
+    }
+  ],
+  "composition_reparse_similarity": {
+    "observations": [
+      0.90625,
+      0.90625,
+      0.90625,
+      0.90625,
+      0.90625
+    ],
+    "median": 0.90625
+  },
+  "new_s2match_observations": 85,
+  "elapsed_seconds": 0.3541646250000028
+}

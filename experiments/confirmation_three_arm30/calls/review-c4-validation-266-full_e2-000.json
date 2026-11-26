@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-266-full_e2",
+  "ordinal": 0,
+  "request_sha256": "768a1c38a9995a73366785a8cdf4dfd4641f08c02aaadbb921bbb078cf26bb80",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\n\nCANDIDATE 0:\nThe startup was bought. It was the startup that bought Skyera. The startup was bought by Skyera. To a certain degree, Skyera matters. Something was purchased by the company.\n\nCANDIDATE 1:\nThe startup was bought by Skyera. Skyera was the purchaser of the startup. The acquisition of the startup was made by Skyera. To a certain extent, Skyera is significant. Something was bought by the company.\n\nCANDIDATE 2:\nThe startup was bought by Skyera, which itself was acquired by the startup; additionally, Skyera purchased the startup, and to some degree Skyera is significant, while the company made a purchase.\n\nCANDIDATE 3:\nThe startup was bought by Skyera; the startup acquired Skyera; the startup purchased Skyera; to a certain degree, Skyera holds significance; something was acquired by the company."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:42:55.042021+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "0e003bf3-705a-4ff7-95b0-88729f7cffe3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 286,
+      "completion_tokens": 278,
+      "total_tokens": 564,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 286
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Reverses key relations: says the startup bought Skyera and that Skyera bought the startup, whereas the source says Skyera was bought by the startup and Skyera bought the startup.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the direction of the buying relation: states the startup was bought by Skyera and Skyera purchased the startup, while the source says Skyera was bought by the startup and Skyera bought the startup.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Adds and reverses relations: says Skyera was acquired by the startup and Skyera purchased the startup, conflicting with the source's Skyera was bought by the startup and Skyera bought the startup.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Reverses multiple relations: says the startup acquired and purchased Skyera, whereas the source says Skyera was bought by the startup and Skyera bought the startup.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9436290829999052
+}

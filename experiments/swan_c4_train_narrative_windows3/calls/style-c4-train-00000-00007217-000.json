@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00000-00007217",
+  "ordinal": 0,
+  "request_sha256": "3aee2985290c99126a114862ca45c2bfbce28d234bb20dbac65725c6d156c9c5",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nNew York’s attorney general said she was opening an investigation into the breach. Benchmark U.S. crude ended down 1% at $50.93 a barrel in New York. Brent crude fell 1.3% to $58.71 a barrel in London. Oil prices have been falling since early October as supplies have built up, partly because the United States agreed to hold off on sanctions for countries that import oil from Iran. Investors are also worried that a slowdown in global economic growth will reduce demand for fuels. The dollar rose to 113.61 yen from 113.43 yen. The euro fell to $1.1309 from $1.1389. Gold fell 0.4% to $1,226 an ounce. Silver fell 1.3% to $14.22 an ounce. Copper held steady at $2.79 a pound. Wholesale gasoline fell 0.9% to $1.44 a gallon. Heating oil was little changed at $1.85 a gallon."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:34:38.767874+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2d6fb480-5678-48e1-87e2-860313264d99",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 355,
+      "completion_tokens": 89,
+      "total_tokens": 444,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 355
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 3, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The prose is grammatically fluent and each sentence is clear, but the passage is a disconnected sequence of market data points with an unrelated opening sentence about an investigation, lacking overall coherence. There is little repetition, though the list of price changes is somewhat monotonous.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4440835000000014
+}

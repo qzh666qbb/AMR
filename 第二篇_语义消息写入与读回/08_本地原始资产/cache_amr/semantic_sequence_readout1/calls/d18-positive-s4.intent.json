@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-24T16:28:17.738727+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA natural fictional account of building a removable backdrop for puppets. Use varied concrete details, questions and requests.\nPRECEDING TEXT\nCould Iris FairbrookS tell me whether the removable puppet backdrop should slide into the wooden frame or hang from hooks? Would the hooks bear the full weight of the jointed rods and cloth, or should I ask Bramblewick about a sliding channel instead? Does Priya FairbrookS know whether Felix has already cut the sliding channel to the length Bramblewick specified? Does anyone know which adhesive would hold the cloth tabs to the wooden frame without marking the painted surface?\nWrite sentence 5 of eight. Use a direct imperative/request, preserving who is asked to do what. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nAvailable participants and full-name constraints:\nEntity c, name node n: exactly 1 name parts, 'Hazel'. This is one person; use the full name when naming this entity.\nRealize TARGET exactly as meaning in natural English. V is a predicate, N a concept, NE a named entity, ADJ an adjective. Each X is amr-unknown, an unknown answer, not an unnamed ordinary object. Use its exact incoming role to decide what the question asks. :polarity X is a yes/no question. A question about an embedded action must remain about that action; do not replace it with a question about the main action. Preserve ARG role direction, topic/domain/purpose and nested predicates. Repeated variables refer to the same entity. A name with multiple ops belongs to one person. Use all name parts assigned above. Keep imperative and explicit politeness if specified. Do not insert 'someone asked/said' wrappers or name graph variables.\nUnknown-role contract: [].\nTARGET\n(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG2-of (p / V\n                          :ARG1 (s / N\n                                   :mod (c / NE\n                                           :name (n / N\n                                                    :op1 \"NE\")))))\n    :ARG2 (x3 / NE))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "0bb20ac1b44feb59bd0363cf9fb24deb875967a3e39238d6983cf5d86260c313"
+}

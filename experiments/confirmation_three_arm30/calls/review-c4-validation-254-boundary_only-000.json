@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-254-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "39f573f528ea6db38d1adffd7bf18c8643bd3ab45646eb9cb07dec18abfe20c7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\n\nCANDIDATE 0:\nThe question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n\nCANDIDATE 1:\nThe question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n\nCANDIDATE 2:\nThe question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n\nCANDIDATE 3:\nThe question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:21:36.183519+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d6140174-24ea-4da8-b78b-a02af4ea51c2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 293,
+      "completion_tokens": 226,
+      "total_tokens": 519,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 293
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.444234583000025
+}

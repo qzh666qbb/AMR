@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 1,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "be88fa3bb9fc04a4f2d380210eab07466c12ff5cd21eb944e7f031893350b5b9",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    43,
+    7,
+    5,
+    31,
+    23,
+    5,
+    21,
+    29,
+    4,
+    28
+  ],
+  "attempt": 16,
+  "call_id": "anchor1-pilot-0004-slot-01-attempt-16",
+  "template_index": 5,
+  "template_sha256": "8c3063d0ae2ff08a1f3ee2dd2b7f39877182304f9efaca5956e25d75da2290e3",
+  "user_prompt_sha256": "c0ae4317b65de4e8a566e63c8c641aa41b151ca86b2618ac46834dfb11968c59",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC hopes to have its own version of Black Friday this year.",
+  "candidate_sha256": "dac489798c8b7fb57e5a5bde906c044f367886797791d956cb1388b29d01c2c3",
+  "call_sha256": "27dc30c761abd7654665ab77e2d48155a5100cb8763e96ff70c9decd9f940a32",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 14,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 187
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6f3c39e6-0f83-4a6d-98a4-80bd2e638708",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 12,
+    "anchor_content_lemma_overlap": [
+      "black",
+      "friday",
+      "hope",
+      "qvc"
+    ],
+    "prior_token_jaccard": [
+      0.13043478260869565
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "friday",
+        "hope",
+        "qvc"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "friday",
+        "hope",
+        "qvc",
+        "version",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(h / hope-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (h2 / have-03\n            :ARG0 c\n            :ARG1 (v / version\n                  :mod (e / event\n                        :name (n2 / name\n                              :op1 \"Black\"\n                              :op2 \"Friday\"))\n                  :poss c)\n            :time (y / year\n                  :mod (t / this))))",
+  "raw_amr_sha256": "0f9bd2d534b8168832721ad7fc40ef592294763b2be229b1a0d83a52a25ef8e4",
+  "normalized_amr": "(x0 / hope-01\n    :ARG0 (x1 / company\n              :name (x3 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / have-03\n              :ARG0 x1\n              :ARG1 (x4 / version\n                        :mod (x6 / event\n                                 :name (x8 / name\n                                           :op1 \"Black\"\n                                           :op2 \"Friday\"))\n                        :poss x1)\n              :time (x5 / year\n                        :mod (x7 / this))))",
+  "normalized_amr_sha256": "0e78dd8df9e42015d4e92df752a17854c1b0fca47012ddce5993c119a97d0bbe",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :mod (x6 / NE\n                                 :name (x8 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                        :poss x1)\n              :time (x5 / N\n                        :mod (x7 / N))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :mod (x6 / NE\n                                 :name (x8 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                        :poss x1)\n              :time (x5 / N\n                        :mod (x7 / N))))",
+  "candidate_template_amr_sha256": "dd443caffabb503187812004a0f5b7414d8bc898662738303d887cbcd03a9a73",
+  "score_seed": 936996824,
+  "threshold": 0.75,
+  "score": 0.50564953166646,
+  "accepted": false
+}

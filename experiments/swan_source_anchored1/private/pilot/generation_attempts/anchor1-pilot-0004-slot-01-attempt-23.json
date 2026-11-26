@@ -1,0 +1,107 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 1,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "be88fa3bb9fc04a4f2d380210eab07466c12ff5cd21eb944e7f031893350b5b9",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    43,
+    7,
+    5,
+    31,
+    23,
+    5,
+    21,
+    29,
+    4,
+    28
+  ],
+  "attempt": 23,
+  "call_id": "anchor1-pilot-0004-slot-01-attempt-23",
+  "template_index": 29,
+  "template_sha256": "bc770f31c4831b266d051792a6c133e13e2ebafa5f5b35db81d44361628131ec",
+  "user_prompt_sha256": "b79cb88e9a5a64f72622cb7a3007a565d66a45d4a959c649cb3dc0cd2b0e5a1f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC hopes for its own Black Friday as it seeks holiday sales growth.",
+  "candidate_sha256": "cf369430f765849f3abb6e487cd0b00b7f8e0c646e9970b3d0257fe53fbd927c",
+  "call_sha256": "b4f8514f67400834cde534cf5a1883792e0137624e7bc2dc46bfd6202c977ce6",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 808,
+    "completion_tokens": 15,
+    "total_tokens": 823,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 168
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "c565664b-7fba-4a03-ae2e-d903c6ea687e",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "black",
+      "friday",
+      "hope",
+      "qvc"
+    ],
+    "prior_token_jaccard": [
+      0.0
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "friday",
+        "hope",
+        "qvc"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "friday",
+        "growth",
+        "holiday",
+        "hope",
+        "qvc",
+        "sale",
+        "seek"
+      ]
+    }
+  },
+  "raw_amr": "(h / hope-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (e / event\n            :name (n2 / name\n                  :op1 \"Black\"\n                  :op2 \"Friday\")\n            :poss c)\n      :time (s / seek-01\n            :ARG0 c\n            :ARG1 (g / grow-01\n                  :ARG1 (s2 / sell-01\n                        :ARG0 c\n                        :time (h2 / holiday)))))",
+  "raw_amr_sha256": "c8069de91260d67ceb695950f28c1cd981ef1af5ccf7970e3c03d5b91fc6f308",
+  "normalized_amr": "(x0 / hope-01\n    :ARG0 (x1 / company\n              :name (x4 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / event\n              :name (x5 / name\n                        :op1 \"Black\"\n                        :op2 \"Friday\")\n              :poss x1)\n    :time (x3 / seek-01\n              :ARG0 x1\n              :ARG1 (x6 / grow-01\n                        :ARG1 (x7 / sell-01\n                                  :ARG0 x1\n                                  :time (x8 / holiday)))))",
+  "normalized_amr_sha256": "293309a707540b29a88db921ed3d2ba3fccc9eb9a9c0e666209fc7be6d8f9acf",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :poss x1)\n    :time (x3 / V\n              :ARG0 x1\n              :ARG1 (x6 / V\n                        :ARG1 (x7 / V\n                                  :ARG0 x1\n                                  :time (x8 / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :poss x1)\n    :time (x3 / V\n              :ARG0 x1\n              :ARG1 (x6 / V\n                        :ARG1 (x7 / V\n                                  :ARG0 x1\n                                  :time (x8 / N)))))",
+  "candidate_template_amr_sha256": "15d8e7154be7b1f5cef4f66c15b8fe4d1c0641248a4467bb2a65f1cfed191ed8",
+  "score_seed": 2949331565,
+  "threshold": 0.75,
+  "score": 0.3775623486664422,
+  "accepted": false
+}

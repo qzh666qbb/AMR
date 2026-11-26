@@ -1,0 +1,107 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 0,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "0ff35d63486d1496cebd808d6a6861b4dbe8d088821c20bdefb3de57c7f87f56",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    49,
+    32,
+    9,
+    33,
+    12,
+    37,
+    29,
+    20,
+    28,
+    41
+  ],
+  "attempt": 7,
+  "call_id": "anchor1-pilot-0007-slot-00-attempt-07",
+  "template_index": 9,
+  "template_sha256": "75fe130a7c2ccf3ff0d84d88de2563f6053a7098ed1e7afc452e13917a42bb49",
+  "user_prompt_sha256": "79819a077545ffc278f8d0efed6b4ccb051ec98b1f282a6270012f66ee376e4b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff has waited a lifetime for the day that has now arrived.",
+  "candidate_sha256": "643c3541bcb10db146947538f91dd94463a0b6f930bb937f232daabe0108786b",
+  "call_sha256": "73367de331b120b39c1caa85d9e58d65b5d8aec455ee7e040e31ee44794df8fa",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 741,
+    "completion_tokens": 17,
+    "total_tokens": 758,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 229
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b287f9b2-2ab6-4079-9957-4b7d587f5f72",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 13,
+    "anchor_content_lemma_overlap": [
+      "arrive",
+      "day",
+      "deardorff",
+      "jeff",
+      "lifetime",
+      "wait"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "arrive",
+        "day",
+        "deardorff",
+        "jeff",
+        "lifetime",
+        "wait"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "arrive",
+        "day",
+        "deardorff",
+        "jeff",
+        "lifetime",
+        "wait"
+      ]
+    }
+  },
+  "raw_amr": "(w / wait-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :ARG2 (d / day\n            :ARG1-of (a / arrive-01\n                  :time (n2 / now)))\n      :duration (l / lifetime))",
+  "raw_amr_sha256": "2f7b306cd85ca17e825d49dc581fec2a6a7d23de9e33229e4ecf86fcd1d85abc",
+  "normalized_amr": "(x0 / wait-01\n    :ARG1 (x1 / person\n              :name (x4 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :ARG2 (x2 / day\n              :ARG1-of (a / arrive-01\n                          :time (n2 / now)))\n    :duration (x3 / lifetime))",
+  "normalized_amr_sha256": "21a9690ae27a8e345d63b1e2ebd6b5bba833faedd28bcf5f1f69a6b8fdce4946",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / N\n              :ARG1-of (a / V\n                          :time (n2 / N)))\n    :duration (x3 / N))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / N\n              :ARG1-of (a / V\n                          :time (n2 / N)))\n    :duration (x3 / N))",
+  "candidate_template_amr_sha256": "064504c82c1be1312b0c4392b751bd11cef2d9bd7656e6d3fbf8225a0df09f3e",
+  "score_seed": 2672115238,
+  "threshold": 0.75,
+  "score": 0.5936097311491545,
+  "accepted": false
+}

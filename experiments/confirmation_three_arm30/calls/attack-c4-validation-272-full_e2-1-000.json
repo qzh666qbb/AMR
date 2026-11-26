@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-272-full_e2-1",
+  "ordinal": 0,
+  "request_sha256": "29006daff76080fd02d9921f3fda7f1004dfe7d82574c5723dd553ae2d3be778",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:28:24.244475+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9a71960c-b35c-4889-a037-9451bbf99bc5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 53,
+      "total_tokens": 159,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 106
+    },
+    "content": "That Alice visited France was something I read, and it surprised me. Take care. The instructions for the painkiller are to be read. The instructions for the painkiller are to be read. The instructions concerning Alice France are to be read to Bob.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1332428750001782
+}

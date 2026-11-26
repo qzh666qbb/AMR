@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "call_id": "pilot-001-slot-00-attempt-04",
+  "request_sha256": "3ff1bea8ce1d0aad045bc341fe1f8c94ca5f6878b023eb60a7d40160f2ae5b9e",
+  "request": {
+    "backend": "local_qwen2.5-0.5b-instruct",
+    "user_text": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\")))\n    :ARG2 (x3 / NE))\n\n        Context: The FINANCIAL -- With the number of displaced people in the world at more than 60 million in 2015 \u2013 a total that counts both those living inside and outside of their.\n\n        Please output only that one sentence.",
+    "system_text": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning.",
+    "max_tokens": 50,
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "seed": 29321082,
+  "status": "complete",
+  "started_at": "2026-09-16T16:34:25.637188+00:00",
+  "response": {
+    "text": "Definition of terms used in financial markets",
+    "text_sha256": "eaa95169da8f040df574630b65a5dc3722a3375806b91fa5296684887cb1b78c",
+    "stop_reason": "eos",
+    "usage": {
+      "input_tokens": 484,
+      "output_tokens": 8
+    },
+    "response_metadata": {
+      "backend": "local_qwen2.5-0.5b-instruct",
+      "device": "mps",
+      "seed": 29321082,
+      "elapsed_seconds": 0.5061856250000005
+    },
+    "rendered_prompt_sha256": "036762d275152a8900e2714cd832edae456a7bd8c7354696b37e5727745b7f36"
+  }
+}

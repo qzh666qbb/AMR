@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1500",
+  "ordinal": 0,
+  "request_sha256": "8634118e708754b49250c2f4d13470571065e983305e3abf108a7186723137f5",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nAlberta’s government is relinquishing control of $60 billion in public sector pension fund assets under a sweeping overhaul. The bill tabled Tuesday changes how the three largest plans’ funds are controlled, not benefits or funding. If passed, it creates a joint governance structure similar to other provinces, with a sponsor board and corporation. Sponsor boards will have equal employee and employer seats, making plans, setting contribution rates, and considering retired workers’ needs. The corporation becomes administrator, setting investment policies, conducting valuations, communicating with members, and liaising with regulators."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:01.131118+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "081d3030-0525-4976-af26-4f95eb7ff651",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 63,
+      "total_tokens": 297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 234
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 5, \"nonredundancy\": 5, \"severe_problem\": false, \"reason\": \"The passage is fluent, coherent, and nonredundant, with clear connections between sentences and no repeated claims or filler.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0412932499999954
+}

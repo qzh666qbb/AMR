@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1494",
+  "ordinal": 0,
+  "request_sha256": "14533f6008afcb7d3a979dc39c0546f295ba6a3eb7e7cb6c382922b6813338b1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nThe Lancashire engineer who restored the world’s most famous steam engine – the Flying Scotsman – is booked in for a whistle-stop excursion to Clitheroe’s Grand Theatre. Colin Green, a director of Riley and Sons Locomotive Engineers near Bury, was in charge of the decade-long, £4million project to bring the iconic steam locomotive back to life. A colossus of British engineering, the Flying Scotsman was purchased by the National Railway Museum for £2.3 million in 2004. Clitheroe Civic Society chairman Steve Burke, who is co-hosting ‘The Flying Scotsman Rebuild’ with Ribble Valley Rail, said: “This will be a very rare opportunity to hear about that extensive restoration project, one of the most complex and lengthy overhauls of a steam engine ever undertaken. The Flying Scotsman returned to the main line to a huge public fanfare in February 2016, hauling a train from King’s Cross to York. Mr Burke added: “When the Flying Scotsman steamed along the East Lancashire Railway soon after her restoration, many thousands of people came to see this much-loved locomotive. “Since then The Flying Scotsman has travelled to all parts of Britain, including running over the Settle and Carlisle Line and coming through Clitheroe on excursion trains. During the major restoration, the work included an overhaul of the Scotsman’s boiler, the addition of a new smoke box and chassis. Designed by Sir Nigel Gresley, the Pacific class A1 locomotive was originally built for the London and North Eastern Railway. However, the locomotive soon became the star attraction, pulling the first train to break the 100mph barrier in 1934. Following the main Flying Scotsman feature by Colin Green, there will be a presentation by Ribble Valley Rail founder members Peter Eastwood, Marjorie Birch and David Butterworth who played a major role in restoring rail transport to the town when the passenger line from Blackburn to Clitheroe was reopened in 1994. They continue to campaign for the resumption of services from Clitheroe to Hellifield, linking the Ribble Valley line to Yorkshire. Clitheroe Civic Society and Ribble Valley Rail presents The Flying Scotsman Rebuild and the Future for Ribble Valley Rail, April 3, 2019.\n\nCANDIDATE:\nColin Green, a director of Riley and Sons Locomotive Engineers near Bury, led the decade-long, £4million restoration of the Flying Scotsman. The National Railway Museum purchased the iconic locomotive for £2.3 million in 2004, and it returned to the main line in February 2016. Clitheroe Civic Society chairman Steve Burke, co-hosting “The Flying Scotsman Rebuild” with Ribble Valley Rail, called the project one of the most complex overhauls ever undertaken. During the restoration, workers overhauled the boiler and added a new smoke box and chassis to the Pacific class A1 locomotive designed by Sir Nigel Gresley. After Colin Green’s feature, Ribble Valley Rail founders Peter Eastwood, Marjorie Birch and David Butterworth will present on restoring rail transport and campaigning for Clitheroe to Hellifield services."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:36:54.311262+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2246f32b-7f6c-4282-9b39-1623abc983c3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 807,
+      "completion_tokens": 32,
+      "total_tokens": 839,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 807
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1140616659999978
+}

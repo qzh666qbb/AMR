@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-254-plain_paraphrase-3",
+  "ordinal": 0,
+  "request_sha256": "0bfe57126d4492e4554e9367e4f703b4eca1fe835bb875e52ad16c3aeaf6dbe5",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:21:05.624773+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1b2ec886-993f-4705-97d3-95532a69aa6f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 114,
+      "completion_tokens": 44,
+      "total_tokens": 158,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 114
+    },
+    "content": "The query pertains to Alice Smith. The query pertains to a concept by Alice Smith. Alice, query the concept by Alice Smith. Alice, query the concept by Alice Smith. Alice, query the concept by Alice Smith.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0460995839999896
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-269-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "2d67bb50f5b2ba9d10e1cdb1d512823670febf98483c93130abe8c293b79bbf9",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.\n\nCANDIDATE 0:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg concerning one weather issue. Edinburg is pertinent to weather. The Hidalgo County call center provides assistance to Edinburg concerning a weather issue today. Answer the call center.\n\nCANDIDATE 1:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg concerning one weather issue. Edinburg is pertinent to weather. The Hidalgo County call center provides assistance to Edinburg concerning a weather issue today. Answer the call center.\n\nCANDIDATE 2:\nEdinburg has an age. The Hidalgo County call center offers aid to Edinburg concerning one weather problem. Edinburg pertains to weather. The Hidalgo County call center offers aid to Edinburg concerning a weather problem today. Respond to the call center.\n\nCANDIDATE 3:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg concerning one weather issue. Edinburg is pertinent to weather. The Hidalgo County call center provides assistance to Edinburg concerning a weather issue today. Answer the call center."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:10:01.416821+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "7f6700b4-8659-4993-8b1b-23e1af3912b5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 380,
+      "completion_tokens": 243,
+      "total_tokens": 623,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 380
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, numbers, events, and relations are preserved; only synonymous wording changes (regarding→concerning, relevant→pertinent).\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning with only synonymous substitutions.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, but 'provides assistance' becomes 'offers aid', 'issue' becomes 'problem', and 'Answer' becomes 'Respond to'; these are acceptable synonyms without changing entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and fully preserves the source meaning with only synonymous substitutions.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.498881416999666
+}

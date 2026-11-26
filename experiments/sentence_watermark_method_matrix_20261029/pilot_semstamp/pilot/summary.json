@@ -1,0 +1,29 @@
+{
+  "experiment": "E1_semstamp_contract_pilot",
+  "date": "2026-10-29",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "official_embedder": false,
+  "lsh_dim": 3,
+  "lambda": 0.25,
+  "device": "cuda",
+  "texts": 10,
+  "text_scale": "42-61 words (short-text stratum)",
+  "by_condition": {
+    "clean": {"n_texts": 10, "valid_z": 9, "mean_n": 4.5, "mean_hits": 0.8, "mean_z": -0.091},
+    "reorder": {"n_texts": 10, "valid_z": 9, "mean_n": 4.5, "mean_hits": 0.7, "mean_z": -0.22},
+    "merge": {"n_texts": 10, "valid_z": 9, "mean_n": 3.5, "mean_hits": 0.5, "mean_z": -0.206},
+    "split": {"n_texts": 10, "valid_z": 10, "mean_n": 5.4, "mean_hits": 1.0, "mean_z": -0.135}
+  },
+  "clean_vs_reorder": {
+    "changed": 6,
+    "equal": 3,
+    "skipped_nan": 1
+  },
+  "results_produced": "mechanism_only_no_fpr_tpr",
+  "notes": [
+    "No watermarked generation was used.",
+    "LSH scores are near the null expectation and must not be read as detection rates.",
+    "MiniLM is not the official SemStamp c4-sbert embedder.",
+    "One text had n=1, producing an undefined z (reported as skipped)."
+  ]
+}

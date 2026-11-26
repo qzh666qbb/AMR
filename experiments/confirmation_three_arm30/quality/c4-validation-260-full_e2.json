@@ -1,0 +1,202 @@
+{
+  "group_sha256": "84e996551847a4c65bfadfcd4ed451b1b1960c94a665e13c50b834e04a07e060",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "The blue parakeet must be guarded. Somewhere, Jake acts as a guard. Something is guarded by a guardian. Somewhere, Jake performs guarding. Something is guarded by Jake.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The blue parakeet must be guarded.",
+          "raw_amr": "# ::snt The blue parakeet must be guarded.\n(o / obligate-01\n      :ARG2 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :mod (x3 / ADJ))))"
+        },
+        {
+          "text": "Somewhere, Jake acts as a guard.",
+          "raw_amr": "# ::snt Somewhere, Jake acts as a guard.\n(a / act-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (g / guard-01)\n      :location (s / somewhere))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V)\n    :location (x3 / N))"
+        },
+        {
+          "text": "Something is guarded by a guardian.",
+          "raw_amr": "# ::snt Something is guarded by a guardian.\n(g / guard-01\n      :ARG0 (p / person)\n      :ARG0 p\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of x0)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Somewhere, Jake performs guarding.",
+          "raw_amr": "# ::snt Somewhere, Jake performs guarding.\n(p / perform-02\n      :ARG0 (p2 / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (g / guard-01\n            :ARG0 p2)\n      :location (s / somewhere))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1)\n    :location (x3 / N))"
+        },
+        {
+          "text": "Something is guarded by Jake.",
+          "raw_amr": "# ::snt Something is guarded by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; passive rewrites match the source meanings without changing attribution or polarity."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "The blue parakeet must be guarded. Somewhere, guarding is done by Jake. Something is guarded by a guardian. Somewhere, Jake does guarding. Something is guarded by Jake.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The blue parakeet must be guarded.",
+          "raw_amr": "# ::snt The blue parakeet must be guarded.\n(o / obligate-01\n      :ARG2 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :mod (x3 / ADJ))))"
+        },
+        {
+          "text": "Somewhere, guarding is done by Jake.",
+          "raw_amr": "# ::snt Somewhere, guarding is done by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (s / somewhere))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / N))"
+        },
+        {
+          "text": "Something is guarded by a guardian.",
+          "raw_amr": "# ::snt Something is guarded by a guardian.\n(g / guard-01\n      :ARG0 (p / person)\n      :ARG0 p\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of x0)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Somewhere, Jake does guarding.",
+          "raw_amr": "# ::snt Somewhere, Jake does guarding.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (s / somewhere))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / N))"
+        },
+        {
+          "text": "Something is guarded by Jake.",
+          "raw_amr": "# ::snt Something is guarded by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Semantic content is fully preserved; changes are stylistic and do not alter entities, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "The blue parakeet must be guarded. Guarding is done by Jake in some place. Something is guarded by a guardian. In some place, Jake performs guarding. Something is guarded by Jake.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The blue parakeet must be guarded.",
+          "raw_amr": "# ::snt The blue parakeet must be guarded.\n(o / obligate-01\n      :ARG2 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :mod (x3 / ADJ))))"
+        },
+        {
+          "text": "Guarding is done by Jake in some place.",
+          "raw_amr": "# ::snt Guarding is done by Jake in some place.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (p2 / place\n            :mod (s / some)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / N\n                  :mod (x4 / N)))"
+        },
+        {
+          "text": "Something is guarded by a guardian.",
+          "raw_amr": "# ::snt Something is guarded by a guardian.\n(g / guard-01\n      :ARG0 (p / person)\n      :ARG0 p\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of x0)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "In some place, Jake performs guarding.",
+          "raw_amr": "# ::snt In some place, Jake performs guarding.\n(p / perform-02\n      :ARG0 (p2 / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (g / guard-01\n            :ARG0 p2)\n      :location (p3 / place\n            :mod (s / some)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1)\n    :location (x3 / N\n                  :mod (x5 / N)))"
+        },
+        {
+          "text": "Something is guarded by Jake.",
+          "raw_amr": "# ::snt Something is guarded by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Meaning is preserved across all sentences; 'in some place' correctly corresponds to 'somewhere' and no relations are changed."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "The blue parakeet must be guarded. Guarding occurs somewhere, performed by Jake. Something is guarded by a guardian. Somewhere is guarded by Jake. Something is guarded by Jake.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The blue parakeet must be guarded.",
+          "raw_amr": "# ::snt The blue parakeet must be guarded.\n(o / obligate-01\n      :ARG2 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue))))",
+          "amr": "(x0 / V\n    :ARG2 (x1 / V\n              :ARG1 (x2 / N\n                        :mod (x3 / ADJ))))"
+        },
+        {
+          "text": "Guarding occurs somewhere, performed by Jake.",
+          "raw_amr": "# ::snt Guarding occurs somewhere, performed by Jake.\n(g / guard-01\n      :location (s / somewhere)\n      :ARG1-of (p / perform-02\n            :ARG0 (p2 / person\n                  :name (n / name\n                        :op1 \"Jake\"))))",
+          "amr": "(x0 / V\n    :location (x1 / N)\n    :ARG1-of (p / V\n                :ARG0 (p2 / NE\n                          :name (n / N\n                                   :op1 \"NE\"))))"
+        },
+        {
+          "text": "Something is guarded by a guardian.",
+          "raw_amr": "# ::snt Something is guarded by a guardian.\n(g / guard-01\n      :ARG0 (p / person)\n      :ARG0 p\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of x0)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Somewhere is guarded by Jake.",
+          "raw_amr": "# ::snt Somewhere is guarded by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / somewhere))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Something is guarded by Jake.",
+          "raw_amr": "# ::snt Something is guarded by Jake.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "The fourth sentence changes 'Jake guards somewhere' into 'Somewhere is guarded by Jake,' reversing the relation so that a place is guarded rather than Jake guarding somewhere."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

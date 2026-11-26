@@ -1,0 +1,111 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 6,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "6a98e9f88e64be7f29766ce61cecd521260af1388cf90ba19137a9862c4fe235",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    43,
+    24,
+    9,
+    9,
+    48,
+    49,
+    14,
+    43,
+    42,
+    31
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0007-slot-06-attempt-01",
+  "template_index": 43,
+  "template_sha256": "cfccd6280a5ea1f32a2547b5349dc12816659485ba4b8352338281699ae4ec72",
+  "user_prompt_sha256": "3d60af8f5e8349ec70b4baf220504e43a6ee40f8224d280edebabf5acb6c8ac3",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff is not engaging in guessing games about where or if he will be taken.",
+  "candidate_sha256": "536860e8b017a4c46f9ad94226d7b1775c0a2adebef2c8da1aaf839656bf8cb2",
+  "call_sha256": "6e2ca60ff0f2ac1791398f4d5f0d4e69a90c94bacc17a131e1951b3792c41029",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 850,
+    "completion_tokens": 20,
+    "total_tokens": 870,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 210
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "259c6696-10a0-4792-a8ec-1be26ae89c6e",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "deardorff",
+      "game",
+      "take"
+    ],
+    "prior_token_jaccard": [
+      0.07692307692307693,
+      0.10344827586206896,
+      0.16,
+      0.11538461538461539,
+      0.1111111111111111,
+      0.06666666666666667
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deardorff",
+        "game",
+        "get",
+        "go",
+        "guessing",
+        "take"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deardorff",
+        "engage",
+        "game",
+        "guess",
+        "jeff",
+        "take"
+      ]
+    }
+  },
+  "raw_amr": "(e / engage-01\n      :polarity -\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :ARG2 (g / game\n            :mod (g2 / guess-01\n                  :ARG0 p\n                  :ARG1 (o / or\n                        :op1 (l / location\n                              :ARG4-of (t / take-01\n                                    :ARG1 p))\n                        :op2 (t2 / take-01\n                              :ARG1 p)))))",
+  "raw_amr_sha256": "4d4adc9077b67048a4d5df53642ca83111b7ba6983b313ee5c2f8774fd54b435",
+  "normalized_amr": "(x0 / engage-01\n    :polarity -\n    :ARG1 (x1 / person\n              :name (x3 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :ARG2 (x2 / game\n              :mod (x4 / guess-01\n                       :ARG0 x1\n                       :ARG1 (x5 / or\n                                 :op1 (x6 / location\n                                          :ARG4-of (t / take-01\n                                                      :ARG1 x1))\n                                 :op2 (x7 / take-01\n                                          :ARG1 x1)))))",
+  "normalized_amr_sha256": "9e3a185f79933f240e82bc5f1a74cab0c032f22dfef432ef5d3d39c0ae42a898",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / N\n              :mod (x4 / V\n                       :ARG0 x1\n                       :ARG1 (x5 / N\n                                 :op1 (x6 / N\n                                          :ARG4-of (t / V\n                                                      :ARG1 x1))\n                                 :op2 (x7 / V\n                                          :ARG1 x1)))))",
+  "candidate_template_amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / N\n              :mod (x4 / V\n                       :ARG0 x1\n                       :ARG1 (x5 / N\n                                 :op1 (x6 / N\n                                          :ARG4-of (t / V\n                                                      :ARG1 x1))\n                                 :op2 (x7 / V\n                                          :ARG1 x1)))))",
+  "candidate_template_amr_sha256": "03314b6fd48dea8f1259347ec899192214b155f30204801a28587e9d7a006169",
+  "score_seed": 4280683617,
+  "threshold": 0.75,
+  "score": 0.5106382978723404,
+  "accepted": false
+}

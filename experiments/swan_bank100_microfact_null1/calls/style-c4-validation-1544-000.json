@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1544",
+  "ordinal": 0,
+  "request_sha256": "18d099fbd3facb898547f5c87ceecd4f61e2727c651d191c39bc15d7d283fabd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"Horsham face their toughest month of the season in February according to manager Dominic Di Paola.\",\"The Bostik League South East Division play-off race remains tight after the weekend results.\",\"The Hornets beat Ramsgate 1-0 at home in a bruising encounter.\",\"Horsham remain fourth in the table after the win over Ramsgate.\",\"Horsham have narrowed the gap on second-placed Hastings United to four points.\",\"Horsham trail third-placed Ashford United by just one point.\",\"Horsham are three points ahead of Whyteleafe in the final play-off place.\",\"Di Paola previously said February could make or break Horsham's promotion push.\",\"Horsham travel to East Grinstead on Saturday and host Hastings on Tuesday night.\",\"Horsham later visit VCD Athletic and Whitstable Town and host Three Bridges.\",\"Di Paola said February is probably Horsham's toughest month so far.\",\"Di Paola said a couple of results make a big difference in the tight race.\",\"Horsham begin February at East Court against the 13th-placed Wasps.\",\"Horsham will be without the banned Lewis Hyde against East Grinstead.\",\"Charlie Harris and Dylan Merchant both have injuries and could miss the game.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:59:53.378919+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "13749121-fca6-406c-a40b-c372ad2232dc",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 123,
+      "total_tokens": 514,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 391
+    },
+    "content": "{\"fluency\":4,\"coherence\":4,\"nonredundancy\":3,\"severe_problem\":false,\"reason\":\"The passage is generally fluent and coherent, presenting a connected set of facts about Horsham's league position and upcoming fixtures. However, there is some redundancy: the claim that February is Horsham's toughest month is stated multiple times (facts 1, 8, 11), and the upcoming fixtures are listed in a slightly repetitive manner (facts 9 and 10). The prose is not severely problematic, but the repetition lowers the nonredundancy score.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3921208750000034
+}

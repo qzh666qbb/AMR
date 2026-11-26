@@ -1,0 +1,99 @@
+{
+  "schema_version": 3,
+  "created_at": "2026-09-16T15:23:01.317065+00:00",
+  "status": "frozen_budget_estimate_remote_unauthorized",
+  "execution_contract_sha256": "6ad9cc3c1f616bae23c6f55c8bf82c06f88e1e90f3d99b8cae616f510a79e207",
+  "source_manifest_sha256": "b049d4e4ad97285959d602f978d3fff0247ae0195a99ccce1a652ac4fb8a80bd",
+  "model_id": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+  "region": "us-east-1",
+  "pricing": {
+    "retrieved_at": "2026-09-16",
+    "base_input_per_million_usd": 3.0,
+    "base_output_per_million_usd": 15.0,
+    "geographic_profile_premium": 1.1,
+    "budget_input_per_million_usd": 3.3,
+    "budget_output_per_million_usd": 16.5,
+    "sources": [
+      "https://aws.amazon.com/bedrock/pricing/",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-5.html"
+    ],
+    "interpretation": "Use the published 3/15 USD base rates plus a conservative 10 percent geographic-profile premium because the frozen model ID starts with us. Runtime reserves this bound even if the invoiced US-profile rate is lower."
+  },
+  "method": {
+    "pilot_documents": 5,
+    "slots_per_document": 16,
+    "max_trials_per_slot": 50,
+    "maximum_generation_requests": 4000,
+    "model_probe_requests": 1,
+    "maximum_total_model_calls": 4001,
+    "input_token_bound": "UTF-8 bytes of the exact request body plus 1,024 tokens",
+    "output_token_bound_per_generation": 50,
+    "template_handling": "Use the largest reserve among all 50 official templates for every slot."
+  },
+  "scenarios": {
+    "planning_4_bytes_per_prior_output_token": {
+      "prior_output_bytes_per_token": 4,
+      "generation_requests": 4000,
+      "input_token_bound": 20010150,
+      "output_token_bound": 200000,
+      "generation_cost_bound_usd": 69.333495,
+      "maximum_single_request": {
+        "pricing_basis": "US geographic-profile conservative bound",
+        "input_price_per_million_usd": 3.3,
+        "output_price_per_million_usd": 16.5,
+        "request_body_bytes": 5527,
+        "input_token_bound": 6551,
+        "output_token_bound": 50,
+        "reserved_cost_usd": 0.0224433,
+        "allocation_id": "pilot-001",
+        "slot": 15,
+        "template_index": 43
+      }
+    },
+    "conservative_8_bytes_per_prior_output_token": {
+      "prior_output_bytes_per_token": 8,
+      "generation_requests": 4000,
+      "input_token_bound": 26010150,
+      "output_token_bound": 200000,
+      "generation_cost_bound_usd": 89.133495,
+      "maximum_single_request": {
+        "pricing_basis": "US geographic-profile conservative bound",
+        "input_price_per_million_usd": 3.3,
+        "output_price_per_million_usd": 16.5,
+        "request_body_bytes": 8527,
+        "input_token_bound": 9551,
+        "output_token_bound": 50,
+        "reserved_cost_usd": 0.0323433,
+        "allocation_id": "pilot-001",
+        "slot": 15,
+        "template_index": 43
+      }
+    }
+  },
+  "probe_cost_reserve": {
+    "pricing_basis": "US geographic-profile conservative bound",
+    "input_price_per_million_usd": 3.3,
+    "output_price_per_million_usd": 16.5,
+    "request_body_bytes": 145,
+    "input_token_bound": 1169,
+    "output_token_bound": 16,
+    "reserved_cost_usd": 0.0041217
+  },
+  "conservative_total_bound_usd": 89.137617,
+  "recommended_authorization": {
+    "max_cost_usd": 115,
+    "max_model_calls": 4001,
+    "contingency": "25 percent, rounded up to the next 5 USD"
+  },
+  "runtime_enforcement": {
+    "pre_transport": "Reject a call when completed estimated cost plus the current request reserve exceeds max_cost_usd.",
+    "post_response": "Record provider input/output usage and reject evidence if actual estimated cost exceeds its pre-call reserve.",
+    "uncertain_call": "Freeze and block all continuation; never retry automatically."
+  },
+  "resource_counts": {
+    "aws_control_plane_calls": 0,
+    "model_probe_calls": 0,
+    "generation_calls": 0
+  }
+}

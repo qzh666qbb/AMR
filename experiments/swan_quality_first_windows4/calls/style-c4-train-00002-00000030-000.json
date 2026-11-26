@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000030",
+  "ordinal": 0,
+  "request_sha256": "d4eb560f2a724ce18c3592de988544a34a6bf3b790cc16381952bf3677727d96",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nAgriculture Commissioner James Comer is not eliminating Kentucky’s beekeeping program, even though he fired the state’s honeybee expert last week. State apiarist Phil Craft held his position for 12 years, under both Democratic and Republican commissioners. When Agriculture Commissioner James Comer took office, he laid off 16 of the office’s political appointees, including Craft. Comer’s office says Kentucky isn’t eliminating the state’s beekeeping program—he just wants to appoint his own people to positions. But the dismissal of an experienced, nationally recognized and admired apiarist is raising eyebrows in the agricultural community. It also has people asking why the state beekeeper is a politically-appointed position. As apiarist, Craft helped beekeepers around the state raise bees and keep them healthy. Apiculture researcher Tom Webster says Craft was great at his job. Craft himself doesn’t know why his former position is a political one. Craft estimates there are anywhere from 3,000 to 5,000 beekeepers in Kentucky. Besides producing honey, the insects are responsible for pollinating flowers and crops in the state. Phone calls to the agriculture departments of Kentucky’s neighboring states reveal that none of their honeybee programs are led by political appointees."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:43:49.552972+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "abb3634d-65e8-4cc8-b5c5-4d64fb8f6c07",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 413,
+      "completion_tokens": 79,
+      "total_tokens": 492,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 413
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 4, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The prose is fluent and generally coherent, but it repeats the same core claim about Comer not eliminating the beekeeping program and the political-appointee issue multiple times, reducing nonredundancy.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.836986167000001
+}

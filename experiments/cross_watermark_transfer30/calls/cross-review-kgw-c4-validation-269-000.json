@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-269",
+  "ordinal": 0,
+  "request_sha256": "3af464efdc8bedd78eb40d15f98d93219a5ffb7fe7c0352aa021fe7fa882900a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nResidents can ask an operator for assistance at |||PHONE_NUMBER|||  or by calling 911.\nThe call center will be operational from Monday through Thursday from 6:30 a.m. to midnight, Friday until noon, Saturday through Sunday, 7 a.m. to midnight. During this time, the call center will provide service in English and Spanish. This includes information on weather and sandbag distribution during extreme conditions.\nResidents may also call 517-425-4280 to report any unsafe or hazardous situation or emergency using the emergency number 911.\nAll residents wishing to receive updates on sandbag distribution should call 517-425-4280. An update on sandbag distribution will be posted on the call center's website. Residents who have questions about their home's sandbags or wish to report sandbag usage should contact their local sheriff’s office or state highway authority to determine how to do so\n\nCANDIDATE 0:\nResidents can ask an operator for assistance at |||PHONE_NUMBER||| or by calling 911, and the call center will be operational from Monday through Thursday from 6:30 a.m. to midnight, Friday until noon, Saturday through Sunday, 7 a.m. to midnight. During this time, the call center will provide service in English and Spanish, including information on weather and sandbag distribution during extreme conditions. Residents may also call 517-425-4280 to report any unsafe or hazardous situation or emergency using the emergency number 911, and all residents wishing to receive updates on sandbag distribution should call 517-425-4280. An update on sandbag distribution will be posted on the call center's website, and residents who have questions about their home's sandbags or wish to report sandbag usage should contact their local sheriff’s office or state highway authority to determine how to do so.\n\nCANDIDATE 1:\nResidents can ask an operator for assistance at |||PHONE_NUMBER||| or by calling 911, and the call center will be operational from Monday through Thursday from 6:30 a.m. to midnight, Friday until noon, Saturday through Sunday, 7 a.m. to midnight. During this time, the call center will provide service in English and Spanish, including information on weather and sandbag distribution during extreme conditions. Residents may also call 517-425-4280 to report any unsafe or hazardous situation or emergency using the emergency number 911, and all residents wishing to receive updates on sandbag distribution should call 517-425-4280. An update on sandbag distribution will be posted on the call center's website, and residents who have questions about their home's sandbags or wish to report sandbag usage should contact their local sheriff’s office or state highway authority to determine how to do so.\n\nCANDIDATE 2:\nResidents can ask an operator for assistance at |||PHONE_NUMBER||| or by calling 911, and the call center will be operational from Monday through Thursday from 6:30 a.m. to midnight, Friday until noon, Saturday through Sunday, 7 a.m. to midnight. During this time, the call center will provide service in English and Spanish, which includes information on weather and sandbag distribution during extreme conditions. Residents may also call 517-425-4280 to report any unsafe or hazardous situation or emergency using the emergency number 911. All residents wishing to receive updates on sandbag distribution should call 517-425-4280, and an update on sandbag distribution will be posted on the call center's website. Residents who have questions about their home's sandbags or wish to report sandbag usage should contact their local sheriff’s office or state highway authority to determine how to do so.\n\nCANDIDATE 3:\nResidents can ask an operator for assistance at |||PHONE_NUMBER||| or by calling 911, and the call center will be operational from Monday through Thursday from 6:30 a.m. to midnight, Friday until noon, Saturday through Sunday, 7 a.m. to midnight. During this time, the call center will provide service in English and Spanish, including information on weather and sandbag distribution during extreme conditions. Residents may also call 517-425-4280 to report any unsafe or hazardous situation or emergency using the emergency number 911. All residents wishing to receive updates on sandbag distribution should call 517-425-4280, and an update on sandbag distribution will be posted on the call center's website. Residents who have questions about their home's sandbags or wish to report sandbag usage should contact their local sheriff’s office or state highway authority to determine how to do so."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:37:50.302750+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4a558ded-a9f6-4a2f-9b77-b3030bc40783",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1039,
+      "completion_tokens": 209,
+      "total_tokens": 1248,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1039
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, times, services, and instructions from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is identical in meaning to the source and preserves all key details, entities, numbers, and relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all essential information and only makes minor grammatical or connective changes that do not alter meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all essential information and only makes minor grammatical or connective changes that do not alter meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5009702499999094
+}

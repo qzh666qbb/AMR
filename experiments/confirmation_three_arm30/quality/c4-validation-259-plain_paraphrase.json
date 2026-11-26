@@ -1,0 +1,202 @@
+{
+  "group_sha256": "3576c1f6ef9a1fd9dfa681f41061d1d112cae31e8b26290bd92e52ebb6f74bc5",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-259",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "attack": "The most recent news is about Google now. Has Google not changed? Inform the team of the latest news regarding Google. Google introduced something in a place. Google recently introduced something new.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The most recent news is about Google now.",
+          "raw_amr": "# ::snt The most recent news is about Google now.\n(n / news\n      :topic (c / company\n            :name (n2 / name\n                  :op1 \"Google\"))\n      :time (n3 / now)\n      :ARG1-of (h / have-degree-91\n            :ARG2 (r / recent)\n            :ARG3 (m / most)))",
+          "amr": "(x0 / N\n    :topic (x2 / NE\n               :name (x3 / N\n                         :op1 \"NE\"))\n    :time (x1 / N)\n    :ARG1-of (h / N\n                :ARG2 (r / ADJ)\n                :ARG3 (m / N)))"
+        },
+        {
+          "text": "Has Google not changed?",
+          "raw_amr": "# ::snt Has Google not changed?\n(c / change-01\n      :polarity -\n      :ARG1 (c2 / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Inform the team of the latest news regarding Google.",
+          "raw_amr": "# ::snt Inform the team of the latest news regarding Google.\n(ii / inform-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (n / news\n            :mod (l / last)\n            :topic (c / company\n                  :name (n2 / name\n                        :op1 \"Google\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / NE\n                         :name (x6 / N\n                                   :op1 \"NE\"))))"
+        },
+        {
+          "text": "Google introduced something in a place.",
+          "raw_amr": "# ::snt Google introduced something in a place.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something)\n      :ARG2 (p / place))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Google recently introduced something new.",
+          "raw_amr": "# ::snt Google recently introduced something new.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something\n            :ARG1-of (n2 / new-01))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, polarity, and modality; only uses synonyms such as 'introduced' for 'launched' and 'place' for 'location'."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "attack": "The most recent news is about Google now. Has Google not changed? Inform the team of the latest news regarding Google. Google introduced something in a place. Google recently introduced something new.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The most recent news is about Google now.",
+          "raw_amr": "# ::snt The most recent news is about Google now.\n(n / news\n      :topic (c / company\n            :name (n2 / name\n                  :op1 \"Google\"))\n      :time (n3 / now)\n      :ARG1-of (h / have-degree-91\n            :ARG2 (r / recent)\n            :ARG3 (m / most)))",
+          "amr": "(x0 / N\n    :topic (x2 / NE\n               :name (x3 / N\n                         :op1 \"NE\"))\n    :time (x1 / N)\n    :ARG1-of (h / N\n                :ARG2 (r / ADJ)\n                :ARG3 (m / N)))"
+        },
+        {
+          "text": "Has Google not changed?",
+          "raw_amr": "# ::snt Has Google not changed?\n(c / change-01\n      :polarity -\n      :ARG1 (c2 / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Inform the team of the latest news regarding Google.",
+          "raw_amr": "# ::snt Inform the team of the latest news regarding Google.\n(ii / inform-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (n / news\n            :mod (l / last)\n            :topic (c / company\n                  :name (n2 / name\n                        :op1 \"Google\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / NE\n                         :name (x6 / N\n                                   :op1 \"NE\"))))"
+        },
+        {
+          "text": "Google introduced something in a place.",
+          "raw_amr": "# ::snt Google introduced something in a place.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something)\n      :ARG2 (p / place))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Google recently introduced something new.",
+          "raw_amr": "# ::snt Google recently introduced something new.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something\n            :ARG1-of (n2 / new-01))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 0 and preserves the source meaning with only synonymous wording changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "attack": "Google is the subject of the latest news. Has Google remained unchanged? Inform the team about the most recent news regarding Google. Google introduced something in a certain place. Google recently introduced something new.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Google is the subject of the latest news.",
+          "raw_amr": "# ::snt Google is the subject of the latest news.\n(s / subject\n      :topic-of (n / news\n            :mod (l / last))\n      :domain (c / company\n            :name (n2 / name\n                  :op1 \"Google\")))",
+          "amr": "(x0 / ADJ\n    :topic-of (n / N\n                 :mod (l / ADJ))\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "Has Google remained unchanged?",
+          "raw_amr": "# ::snt Has Google remained unchanged?\n(r / remain-01\n      :polarity (a / amr-unknown)\n      :ARG1 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG3 (c2 / change-01\n            :polarity -\n            :ARG1 c))",
+          "amr": "(x0 / V\n    :polarity (x3 / X)\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG3 (x2 / V\n              :polarity -\n              :ARG1 x1))"
+        },
+        {
+          "text": "Inform the team about the most recent news regarding Google.",
+          "raw_amr": "# ::snt Inform the team about the most recent news regarding Google.\n(ii / inform-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (n / news\n            :topic (c / company\n                  :name (n2 / name\n                        :op1 \"Google\"))\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (r / recent)\n                  :ARG3 (m / most))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"))\n              :ARG1-of (h / N\n                          :ARG2 (r / ADJ)\n                          :ARG3 (m / N))))"
+        },
+        {
+          "text": "Google introduced something in a certain place.",
+          "raw_amr": "# ::snt Google introduced something in a certain place.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something)\n      :ARG2 (p / place\n            :mod (c2 / certain)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "Google recently introduced something new.",
+          "raw_amr": "# ::snt Google recently introduced something new.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something\n            :ARG1-of (n2 / new-01))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": false,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Mostly preserves meaning, but 'Has Google remained unchanged?' shifts the question slightly from 'Did Google not change?' and 'a certain place' is less directly equivalent to 'a location,' though no major entity, event, or relation is changed."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "attack": "The most recent news is about Google now. Has Google not changed? Inform the team of the latest news regarding Google. Google introduced something in a location. Google recently introduced something new.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The most recent news is about Google now.",
+          "raw_amr": "# ::snt The most recent news is about Google now.\n(n / news\n      :topic (c / company\n            :name (n2 / name\n                  :op1 \"Google\"))\n      :time (n3 / now)\n      :ARG1-of (h / have-degree-91\n            :ARG2 (r / recent)\n            :ARG3 (m / most)))",
+          "amr": "(x0 / N\n    :topic (x2 / NE\n               :name (x3 / N\n                         :op1 \"NE\"))\n    :time (x1 / N)\n    :ARG1-of (h / N\n                :ARG2 (r / ADJ)\n                :ARG3 (m / N)))"
+        },
+        {
+          "text": "Has Google not changed?",
+          "raw_amr": "# ::snt Has Google not changed?\n(c / change-01\n      :polarity -\n      :ARG1 (c2 / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Inform the team of the latest news regarding Google.",
+          "raw_amr": "# ::snt Inform the team of the latest news regarding Google.\n(ii / inform-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / team)\n      :ARG2 (n / news\n            :mod (l / last)\n            :topic (c / company\n                  :name (n2 / name\n                        :op1 \"Google\"))))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / NE\n                         :name (x6 / N\n                                   :op1 \"NE\"))))"
+        },
+        {
+          "text": "Google introduced something in a location.",
+          "raw_amr": "# ::snt Google introduced something in a location.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something)\n      :location (l / location))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / N))"
+        },
+        {
+          "text": "Google recently introduced something new.",
+          "raw_amr": "# ::snt Google recently introduced something new.\n(ii / introduce-02\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Google\"))\n      :ARG1 (s / something\n            :ARG1-of (n2 / new-01))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content accurately, with only minor synonym substitutions such as 'introduced' for 'launched.'"
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

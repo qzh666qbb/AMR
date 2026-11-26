@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-259",
+  "ordinal": 0,
+  "request_sha256": "20f19a2a0e301dead5a9e64ba528c56cfb176588d457fed994831f89f48603a1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.\n\nCANDIDATE 0:\nGoogle is back in the spotlight. Is the corporation still the same as before? Let the team know about the recent development at Google. The business unveiled a new product in a specific market. Google has just introduced a brand-new offering.\n\nCANDIDATE 1:\nGoogle is once again in the spotlight. Is it still the same company it used to be? Tell the team about the recent development at Google. The company has unveiled a new product in a specific market. Google has just introduced a brand-new offering.\n\nCANDIDATE 2:\nGoogle is in the news once more. Has the company remained unchanged? Tell the team about the recent development at Google. The company has unveiled a new product in a particular location. Google has just introduced a brand-new offering.\n\nCANDIDATE 3:\nGoogle is back in the spotlight. What has actually changed at the company? Let the team know about the latest development at Google. The firm has unveiled a brand-new item in a particular market. Google has just introduced a new product."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:01:49.580158+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "cad256f7-14df-4da4-a80b-50eb3eddf926",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 318,
+      "completion_tokens": 293,
+      "total_tokens": 611,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 318
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main meaning, including Google being in the news, asking whether it changed, telling the team, launching something new in a location, and a recent launch. Minor wording shifts such as 'corporation,' 'business,' and 'specific market' do not change core entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves all source meaning with only synonymous phrasing. No entities, numbers, polarity, modality, attribution, events, or relations are materially changed.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves the source meaning. 'Location' is retained as 'particular location,' and other changes are only stylistic or synonymous.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Mostly preserves the news and launch content, but changes the source question 'Did Google not change?' into 'What has actually changed at the company?', shifting the polarity/presupposition from asking whether Google remained unchanged to assuming something changed.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 3.022158625000003
+}

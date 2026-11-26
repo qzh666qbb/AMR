@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1539",
+  "ordinal": 0,
+  "request_sha256": "a0f5e0452933285746e98c507a9b6af455a8deca6cbd8235043dcf0e13566786",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nMissed the spring planting season? It's not too late to plant. The Chicago Botanic Garden staff continues to plant all summer long — there is not enough time to get all the planting done only in the spring and fall. I have been doing a lot of traveling and missed the spring planting season and am wondering if it is OK to still do some planting. There is some very hot weather in the forecast, and I worry about how the new plants will fare. Some gardeners have the opinion that one should only plant in the spring and fall. There is no reason to stop planting during the summer, in my opinion, and I have always gotten good results doing so. The Chicago Botanic Garden staff continues to plant all summer long — there is not enough time to get all the planting done only in the spring and fall. The garden centers that I have been shopping at recently all still have a great selection of plants grown in containers and balled and burlapped trees and shrubs. The balled and burlapped trees and shrubs are typically dug in late winter/early spring while dormant and held above ground in the garden centers. Production nurseries are limited in which plants can be dug during the summer season. Bare-root plant material (no soil around the roots) is generally planted in very early spring before growth has begun. Bare-root plants can be held by suppliers in coolers to extend the planting window, but summer is not a good time for installing bare root plants. Proper watering of plants before and after planting is much more critical during the hot summer season. Plants can be quickly damaged during hot and dry spells if they are not watered enough and can quickly dry out while sitting above ground before installation. It is important to keep plants moist before planting to minimize stress on the new plant material. Plants in containers can sometimes be difficult to remoisten if they are planted in your beds when dry. It is best to water them before planting if the pots have dried out. Plants that are grown in containers have a lighter growing medium that will generally dry more quickly than your garden soil, so they will need more frequent, light watering until their roots grow out into the surrounding garden soil. This may mean watering a couple times a week during very hot periods for the first few weeks of establishment. Newly installed balled and burlapped plants need about 1 inch of water a week — be sure the root ball is getting water. Evergreen trees, when watered with a sprinkler, can shed water away from the root ball. The garden bed will then be moist while the root ball of the tree is dry; in time, the roots will grow out into the bed, but you need to focus on moistening the root ball throughout the summer. The amount and frequency of watering will vary depending on the soil conditions in your garden and weather conditions. Sandy, very well-drained soils will dry out more quickly than heavier clay loam soils. Go ahead and plant this summer. Then mulch the new plants to improve the appearance, prevent weeds and help conserve soil moisture.\n\nCANDIDATE:\nIt is not too late to plant if you missed the spring planting season, and Chicago Botanic Garden staff continue planting all summer because there is not enough time to finish in spring and fall alone. Some gardeners believe planting should only occur in spring and fall, but the author sees no reason to stop in summer and reports always getting good results. Garden centers recently shopped at still offer a great selection of container-grown plants plus balled and burlapped trees and shrubs dug in late winter or early spring while dormant. Bare-root material is generally planted in very early spring before growth begins, and although suppliers can hold it in coolers, summer is not a good time for installing bare-root plants. Proper watering before and after planting is much more critical in hot summer weather, since plants can dry out quickly and container-grown plants need more frequent, light watering until roots grow outward."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:38:04.376302+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ff3fb8a2-d641-4c09-b5ed-5b76a22bb42b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 940,
+      "completion_tokens": 32,
+      "total_tokens": 972,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 940
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2593344999999943
+}

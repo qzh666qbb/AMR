@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-272-full_e2",
+  "ordinal": 0,
+  "request_sha256": "215916c8f9c12e2b6df194a4d8c14beadb9deefbc1ca6b9a09ca3cc00ecfe968",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 0:\nThat Alice had visited France was something that surprised me. Exercise caution. The instructions for the painkiller are to be read. The painkiller instructions are to be read. The instructions concerning Alice France are to be read to Bob.\n\nCANDIDATE 1:\nThat Alice visited France was something I read, and it surprised me. Take care. The instructions for the painkiller are to be read. The instructions for the painkiller are to be read. The instructions concerning Alice France are to be read to Bob.\n\nCANDIDATE 2:\nThat Alice had visited France was a surprise to me. Exercise caution. The instructions for the painkiller are to be read. The painkiller instructions must be read. Bob is to read the instructions concerning Alice France.\n\nCANDIDATE 3:\nThat Alice visited France was something I read, and it surprised me. Take care. The painkiller instructions are to be read. The painkiller instructions are to be read. The instructions about Alice France are to be read to Bob."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:29:51.182332+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d379111c-126c-42c2-b729-d83ca785d0fe",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 324,
+      "completion_tokens": 223,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 324
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; the passive rewrites retain the same meaning as the source.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Adds that the speaker read that Alice visited France, changing the event/relation from being surprised by the fact to reading it.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, though 'must be read' slightly strengthens modality compared with the source's instruction-like imperative.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Adds that the speaker read that Alice visited France, changing the event/relation from being surprised by the fact to reading it.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2099415409993526
+}

@@ -1,0 +1,113 @@
+{
+  "allocation_id": "anchor1-pilot-0005",
+  "slot": 0,
+  "source_sha256": "e739a24c9af89f2e36ba7755a414283321ebbeb2096cb2d0c98614bc5623b942",
+  "context_sha256": "0f691aaabd7a368565edf2d03e26a7e70318298a127aa2f4a7f08b0473aafc0a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    34,
+    10,
+    47,
+    12,
+    13,
+    44,
+    45,
+    5,
+    47,
+    27
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0005-slot-00-attempt-01",
+  "template_index": 34,
+  "template_sha256": "ac4e5456c2179cc5c261efa79c23250b463aabcdb3f8bd1a87732a65ae99e29c",
+  "user_prompt_sha256": "0ec3d247ea4a49560de814efbd0725aed4d7b2b5c58310eaeb15b9338bcab3ee",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Most people experience an episode of diarrhea at least once or twice a year that disappears in a couple of days.",
+  "candidate_sha256": "f45c6b25cda4de0eb8f24555c0236253a984f86a8a0a394488fe4bf4862af2e9",
+  "call_sha256": "e9fe40746c3e69318a28d8fc21ae8c6dd56438303fb1adf583d662bb281cf37a",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 728,
+    "completion_tokens": 22,
+    "total_tokens": 750,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 216
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "c32dc605-5cf7-470e-87c3-106b9aca17ab",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 21,
+    "anchor_content_lemma_overlap": [
+      "couple",
+      "day",
+      "diarrhea",
+      "disappear",
+      "episode",
+      "experience",
+      "people",
+      "year"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "couple",
+        "day",
+        "diarrhea",
+        "disappear",
+        "episode",
+        "experience",
+        "people",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "couple",
+        "day",
+        "diarrhea",
+        "disappear",
+        "episode",
+        "experience",
+        "people",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(e / experience-01\n      :ARG0 (p / person\n            :mod (m / most))\n      :ARG1 (e2 / episode\n            :mod (d / diarrhea)\n            :ARG1-of (d2 / disappear-01\n                  :time (a / after\n                        :quant (c / couple\n                              :op1 (t / temporal-quantity\n                                    :quant 1\n                                    :unit (d3 / day)))))\n            :frequency (r / rate-entity-91\n                  :ARG1 (a2 / at-least\n                        :op1 (o / or\n                              :op1 1\n                              :op2 2))\n                  :ARG2 t\n                  :quant 1\n                  :unit (y / year))))",
+  "raw_amr_sha256": "a09e65b4db29dc5d2f94042274fab49e188ed56173c3105e7bbdd379933f10f7",
+  "normalized_amr": "(x0 / experience-01\n    :ARG0 (x1 / person\n              :mod (x3 / most))\n    :ARG1 (x2 / episode\n              :mod (x5 / diarrhea)\n              :ARG1-of (d2 / disappear-01\n                           :time (a / after\n                                    :quant (c / couple\n                                              :op1 (x7 / temporal-quantity\n                                                       :quant 1\n                                                       :unit (x10 / day)))))\n              :frequency (x4 / rate-entity-91\n                             :ARG1 (x6 / at-least\n                                       :op1 (x9 / or\n                                                :op1 1\n                                                :op2 2))\n                             :ARG2 x7\n                             :quant 1\n                             :unit (x8 / year))))",
+  "normalized_amr_sha256": "55893e5f3202fb067cb28257ba9b9a0b1ab45af7921a008de60ce81df50b59f0",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / N\n              :mod (x5 / NE)\n              :ARG1-of (d2 / V\n                           :time (a / N\n                                    :quant (c / N\n                                              :op1 (x7 / NUM\n                                                       :quant 1\n                                                       :unit (x10 / N)))))\n              :frequency (x4 / N\n                             :ARG1 (x6 / N\n                                       :op1 (x9 / N\n                                                :op1 1\n                                                :op2 2))\n                             :ARG2 x7\n                             :quant 1\n                             :unit (x8 / N))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / N\n              :mod (x5 / NE)\n              :ARG1-of (d2 / V\n                           :time (a / N\n                                    :quant (c / N\n                                              :op1 (x7 / NUM\n                                                       :quant 1\n                                                       :unit (x10 / N)))))\n              :frequency (x4 / N\n                             :ARG1 (x6 / N\n                                       :op1 (x9 / N\n                                                :op1 1\n                                                :op2 2))\n                             :ARG2 x7\n                             :quant 1\n                             :unit (x8 / N))))",
+  "candidate_template_amr_sha256": "435748ea17de7f7914d4d6d7a440fee229965a0386eedb98fa2d1994820d5c28",
+  "score_seed": 1548558,
+  "threshold": 0.75,
+  "score": 0.24921516007389952,
+  "accepted": false
+}

@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 1,
+  "attempt": 78,
+  "call_id": "dsconf-pilot-004-slot-01-attempt-78",
+  "template_index": 30,
+  "template": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :age (x1 / X))",
+  "template_sha256": "5fad54c2433e824406a4b77b67f54859fae5ea1d54aa6c4fc3c5d478172191ec",
+  "user_prompt_sha256": "90f1a1e5390a1e9e2342335d036aa106c5f1570c125e62bbef9a5e656a971d22",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "4f0d76210a3925c503ac654119976f82d7e32ab75046755764cc7aa1754ac7b5",
+  "candidate": "The Supreme Court should consider the case of Alice, age unknown, regarding the mandatory union fees that affect millions of teachers and other public employees.",
+  "candidate_sha256": "b057b9c3547bf5985fa1cb53c9a3c59389b906353aebc34ee4c02a8f3126bf2e",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 28,
+    "total_tokens": 473,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 189
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b2db6fcd-ebd9-4aca-8031-dd7878965be4",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(r / recommend-01\n      :ARG1 (c / consider-02\n            :ARG0 (g / government-organization\n                  :name (n / name\n                        :op1 \"Supreme\"\n                        :op2 \"Court\"))\n            :ARG1 (c2 / case-03\n                  :ARG2 (p / person\n                        :name (n2 / name\n                              :op1 \"Alice\")\n                        :age (t / temporal-quantity\n                              :ARG1-of (k / know-01\n                                    :polarity -)))\n                  :topic (f / fee\n                        :mod (u / union)\n                        :ARG1-of (m / mandate-01)\n                        :ARG0-of (a / affect-01\n                              :ARG1 (a2 / and\n                                    :op1 (p2 / person\n                                          :ARG0-of (t2 / teach-01))\n                                    :op2 (p3 / person\n                                          :ARG1-of (e / employ-01\n                                                :ARG0 (p4 / public))\n                                          :mod (o / other))\n                                    :quant (m2 / multiple\n                                          :op1 1000000)))))))",
+  "raw_amr_sha256": "a79735a50ae2438b1efecb5dd9117d069f861653919a2716a992b9b131f2b159",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / N\n                        :ARG2 (x5 / NE\n                                  :name (x8 / N\n                                            :op1 \"NE\")\n                                  :age (x7 / NUM\n                                           :ARG1-of (k / V\n                                                       :polarity -)))\n                        :topic (x6 / N\n                                   :mod (x9 / N)\n                                   :ARG1-of (m / V)\n                                   :ARG0-of (a / V\n                                               :ARG1 (a2 / N\n                                                         :op1 (p2 / N\n                                                                  :ARG0-of (t2 / V))\n                                                         :op2 (p3 / N\n                                                                  :ARG1-of (e / V\n                                                                              :ARG0 (p4 / N))\n                                                                  :mod (o / ADJ))\n                                                         :quant (m2 / N\n                                                                    :op1 1000000)))))))",
+  "candidate_template_amr_sha256": "76d8f858451ec943d1f7ddb133da6883a1eff1bdf580e738e38cfeabd0299bce",
+  "score_seed": 164021032,
+  "threshold": 0.75,
+  "score": 0.17064226302454588,
+  "accepted": false
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "protocol_date": "2026-09-16",
+  "paper_track": "swan_specific_segmentation_audit",
+  "primary_claims": [
+    {
+      "id": "H1_count_neutral_segmentation_dependence",
+      "claim": "SWAN detection depends on sentence boundaries beyond the reduction in unit count.",
+      "conditions": [
+        "C0",
+        "C2"
+      ],
+      "endpoint": "paired_detection_status_at_condition_specific_1pct_fpr",
+      "statistical_rule": {
+        "test": "one_sided_exact_mcnemar",
+        "direction": "C0_detected_C2_missed_exceeds_C0_missed_C2_detected",
+        "alpha": 0.025
+      },
+      "practical_rule": {
+        "minimum_net_tpr_drop": 0.2,
+        "minimum_median_green_rate_drop": 0.1
+      },
+      "failure_action": "remove_beyond_unit_count_claim_and_route_to_branch_b_or_c"
+    },
+    {
+      "id": "H2_exact_boundary_restoration",
+      "claim": "Restoring the original detector spans reverses a practically meaningful part of strict-merge loss.",
+      "conditions": [
+        "C4d",
+        "C5"
+      ],
+      "endpoint": "paired_detection_status_at_condition_specific_1pct_fpr",
+      "statistical_rule": {
+        "test": "one_sided_exact_mcnemar",
+        "direction": "C4d_missed_C5_detected_exceeds_C4d_detected_C5_missed",
+        "alpha": 0.025
+      },
+      "practical_rule": {
+        "minimum_net_tpr_gain": 0.2,
+        "minimum_median_z_loss_recovered_fraction": 0.5
+      },
+      "failure_action": "remove_reversibility_claim_and_route_to_branch_b_or_c"
+    }
+  ],
+  "mechanism_claims": [
+    {
+      "id": "M1_deterministic_composition_loss",
+      "claim": "Deterministic AMR composition reduces target-template F1 without neural reparsing.",
+      "endpoint": "document_median_composition_minus_original_target_f1",
+      "test": "one_sided_exact_sign",
+      "direction": "negative",
+      "multiplicity": "holm_family_of_three_at_0.05",
+      "failure_action": "remove_matching_normalization_mechanism_claim"
+    },
+    {
+      "id": "M2_precision_exceeds_recall_loss",
+      "claim": "The deterministic-composition loss is larger for S2Match precision than recall.",
+      "endpoint": "document_median_precision_change_minus_recall_change",
+      "test": "one_sided_exact_sign",
+      "direction": "negative",
+      "multiplicity": "holm_family_of_three_at_0.05",
+      "failure_action": "describe_score_components_without_dominance_language"
+    },
+    {
+      "id": "M3_composition_green_evidence_loss",
+      "claim": "Deterministic composition alone causes a practically relevant loss of green evidence.",
+      "endpoint": "paired_document_green_rate_original_vs_composition",
+      "test": "one_sided_exact_sign",
+      "direction": "composition_lower",
+      "multiplicity": "holm_family_of_three_at_0.05",
+      "practical_rule": {
+        "minimum_median_green_rate_drop": 0.1
+      },
+      "failure_action": "remove_parser_not_necessary_claim"
+    }
+  ],
+  "supporting_claims": [
+    {
+      "id": "S1_practical_valid_attack",
+      "claim": "Boundary-only transformations reduce SWAN detection while passing blinded quality review.",
+      "required_outputs": [
+        "all_assignment_denominator",
+        "quality_valid_denominator",
+        "public_threshold_tpr",
+        "condition_specific_1pct_fpr_tpr",
+        "valid_asr",
+        "95pct_intervals"
+      ],
+      "failure_action": "report_detector_score_change_without_valid_attack_claim"
+    },
+    {
+      "id": "S2_parser_reparse_secondary",
+      "claim": "Neural reparsing is not required for deterministic-composition loss.",
+      "basis": "M1_and_M3_success_not_nonsignificant_reparse_difference",
+      "reparse_endpoint": "document_median_reparse_minus_composition_target_f1",
+      "status": "bounded_descriptive_secondary",
+      "failure_action": "state_parser_and_scoring_may_both_contribute"
+    }
+  ],
+  "excluded_claims": [
+    "first_sentence_boundary_attack",
+    "first_zero_lexical_resegmentation_attack",
+    "first_unit_count_effect_on_sentence_level_z_test",
+    "generic_best_watermark_attack",
+    "universal_text_watermark_removal",
+    "effective_segmentation_invariant_defense",
+    "paper_equivalent_swan_generation_reproduction",
+    "paper_equivalent_sira_reproduction",
+    "paper_equivalent_dipper_reproduction",
+    "strong_cross_watermark_specificity"
+  ],
+  "branch_rules": {
+    "A": {
+      "requires": [
+        "gate_a_at_least_104_eligible_baselines",
+        "original_tpr_at_1pct_fpr_at_least_0.80",
+        "H1_count_neutral_segmentation_dependence",
+        "H2_exact_boundary_restoration",
+        "M1_deterministic_composition_loss",
+        "M2_precision_exceeds_recall_loss",
+        "M3_composition_green_evidence_loss"
+      ],
+      "paper": "full_attack_mechanism"
+    },
+    "B": {
+      "requires": [
+        "gate_a_at_least_104_eligible_baselines",
+        "original_tpr_at_1pct_fpr_at_least_0.80",
+        "count_reducing_attack_effective",
+        "one_or_more_swan_specific_primary_or_mechanism_gates_failed"
+      ],
+      "paper": "system_audit_short"
+    },
+    "C": {
+      "trigger_any": [
+        "gate_a_failed",
+        "original_tpr_at_1pct_fpr_below_0.80",
+        "normal_length_effect_unstable",
+        "post_hoc_filtering_required",
+        "nonreproducible_local_behavior_required"
+      ],
+      "paper": "stop_submission_track"
+    }
+  }
+}

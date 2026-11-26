@@ -1,0 +1,149 @@
+{
+  "audit_date": "2026-10-29",
+  "scope": "sentence_watermark_method_matrix: SemStamp, PMark, SAMark, SWAN, SwordStamp, AliMark",
+  "overall_verdict": "no_go_full_matrix_conditional_go_swordstamp_contract",
+  "local_runtime": {
+    "os": "macos",
+    "cuda": false,
+    "mps": true,
+    "python": {
+      "venv": "3.9",
+      "system": "3.12",
+      "swordstamp_requires": ">=3.11,<3.12"
+    },
+    "torch": "2.4.1"
+  },
+  "models": {
+    "hf_cache": [
+      "facebook/bart-large",
+      "Qwen/Qwen2.5-0.5B-Instruct"
+    ],
+    "local": [
+      "opt-2.7b",
+      "qwen2.5-0.5b-instruct",
+      "model_parse_xfm_bart_large-v0_1_0",
+      "bart-large-tokenizer"
+    ],
+    "missing": [
+      "MPNet/LSH SemStamp assets",
+      "bge/provider encoders",
+      "Qwen2.5-3B generation model",
+      "spacy en_core_web_md"
+    ]
+  },
+  "methods": {
+    "SemStamp": {
+      "code": "public_not_fetched",
+      "repo": "https://github.com/bohanhou14/SemStamp",
+      "required_revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "verdict": "blocked",
+      "blockers": [
+        "official repo not fetched",
+        "no CUDA",
+        "MPNet/LSH assets missing"
+      ],
+      "contract_pilot": true
+    },
+    "PMark": {
+      "code": "empty_submodule_public_fork_available",
+      "path": "third_party/SwordStamp/external/pmark",
+      "repo": "https://github.com/D-Diaa/PMark",
+      "verdict": "blocked",
+      "blockers": [
+        "submodule not initialized",
+        "generation model missing"
+      ],
+      "contract_pilot": true
+    },
+    "SAMark": {
+      "code": "empty_submodule_public_fork_available",
+      "path": "third_party/SwordStamp/external/SAMark",
+      "repo": "https://github.com/D-Diaa/SAMark",
+      "verdict": "blocked",
+      "blockers": [
+        "submodule not initialized",
+        "generation model missing"
+      ],
+      "contract_pilot": true
+    },
+    "AliMark": {
+      "code": "public_not_fetched",
+      "repo": "https://github.com/imethanlee/AliMark",
+      "verdict": "blocked",
+      "blockers": [
+        "official repo not fetched",
+        "generation model missing"
+      ],
+      "contract_pilot": true
+    },
+    "SwordStamp": {
+      "code": "complete",
+      "path": "third_party/SwordStamp",
+      "verdict": "conditional",
+      "blockers": [
+        "python 3.11 missing",
+        "encoder missing",
+        "spacy md missing"
+      ]
+    },
+    "SWAN": {
+      "code": "complete",
+      "path": "third_party/SWAN",
+      "verdict": "detection_reanalysis_only",
+      "blockers": [
+        "new generation requires LLM"
+      ]
+    },
+    "SimMark": {
+      "code": "frozen_scores_only",
+      "verdict": "blocked_for_new_runs",
+      "blockers": [
+        "encoder and generation code missing"
+      ]
+    }
+  },
+  "experiments": [
+    {
+      "id": "E0",
+      "name": "pipeline_lock",
+      "verdict": "partial"
+    },
+    {
+      "id": "E1",
+      "name": "semstamp_boundary_and_reorder",
+      "verdict": "blocked"
+    },
+    {
+      "id": "E2",
+      "name": "pmark_online_offline",
+      "verdict": "blocked"
+    },
+    {
+      "id": "E3",
+      "name": "samark_reorder_and_aggregation",
+      "verdict": "blocked"
+    },
+    {
+      "id": "E4",
+      "name": "swordstamp_context_fixed_semspan",
+      "verdict": "contract_pilot_done",
+      "report": "pilot_swordstamp/REPORT.md"
+    },
+    {
+      "id": "E5",
+      "name": "alimark_no_rs_vs_rs",
+      "verdict": "blocked"
+    },
+    {
+      "id": "E6",
+      "name": "swan_simmark_supplement",
+      "verdict": "reanalysis_only"
+    }
+  ],
+  "results_produced": "mechanism_only_no_fpr_tpr",
+  "notes": [
+    "No FPR/TPR or robustness numbers are produced by this audit.",
+    "Network is available; code and model acquisition would change the environment.",
+    "Do not substitute small models or MPS runs for paper-faithful CUDA results."
+  ]
+}

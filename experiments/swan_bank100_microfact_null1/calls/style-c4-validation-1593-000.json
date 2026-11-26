@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1593",
+  "ordinal": 0,
+  "request_sha256": "eec2209087b38eea490cae7ae48a84a1c5882ef4ccc7f9b1d168bd374e8fe648",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"Denver point guard Isaiah Thomas will return to the court and make his debut with the Nuggets against the Sacramento Kings after missing nearly a year.\",\"Utah Jazz big man Rudy Gobert broke down in tears when speaking to the media about his snub from the 2019 NBA All-Star Game.\",\"The Charlotte Hornets will look for their first win over a Western Conference club this season against a team that hasn't lost in a while when they host the streaking Denver Nuggets on Friday night.\",\"Michael Malone has a contract extension, Nikola Jokic inked a max deal in the offseason and Paul Millsap is healthy.\",\"A surgeon told UPI that Isaiah Thomas could have lingering issues with his hip, despite undergoing surgery in March.\",\"Veteran center Channing Frye has agreed to rejoin the Cleveland Cavaliers.\",\"Free agent guard Isaiah Thomas has agreed to a one-year contract with the Denver Nuggets.\",\"All season long, the Houston Rockets and NBA champion Golden State Warriors ran 1-2 in the Western Conference, eventually ending up in the conference finals with little resistance.\",\"Singer Jordin Sparks confirmed on Instagram she has given birth to her first child, a son.\",\"Only seven games remain for the Milwaukee Bucks, but there is still plenty of time to improve their playoff positioning.\",\"Now that the Los Angeles Lakers are officially eliminated from postseason play, they'll try to wrap up the final two weeks on a positive note.\",\"With Kyrie Irving expected to miss at least three weeks, Boston needed someone to step up.\",\"Isaiah Thomas was an American newspaper publisher and author.\",\"He performed the first public reading of the Declaration of Independence in Worcester, Massachusetts and reported the first account of the Battles of Lexington and Concord.\",\"He was the founder of the American Antiquarian Society.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:35.971471+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "da997e7c-760e-43b9-9b5c-32768ba16b6e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 502,
+      "completion_tokens": 94,
+      "total_tokens": 596,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 502
+    },
+    "content": "{\n  \"fluency\": 2,\n  \"coherence\": 1,\n  \"nonredundancy\": 2,\n  \"severe_problem\": true,\n  \"reason\": \"The passage is a disjointed list of unrelated sports and news facts with no narrative or logical connection, making it largely incoherent. It also contains multiple references to Isaiah Thomas (the basketball player and the historical figure) without clarification, creating confusion and redundancy.\"\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.737653457999997
+}

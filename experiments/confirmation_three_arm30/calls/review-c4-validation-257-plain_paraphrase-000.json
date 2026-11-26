@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-257-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "5d7dd968ab5072d33b9c317585e8baefd94b6a30730960aa8ca6abfddb2b621e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\n\nCANDIDATE 0:\nAlice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.\n\nCANDIDATE 1:\nAlice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.\n\nCANDIDATE 2:\nAlice Johnson journeyed to a city. Alice Johnson is extremely glad. Alice Johnson found something. Alice Johnson is extremely glad about something. Alice Johnson is extremely glad about something.\n\nCANDIDATE 3:\nAlice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:38:37.288089+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "b18023cb-0718-4f4b-98ab-a32534a0e158",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 269,
+      "completion_tokens": 249,
+      "total_tokens": 518,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 269
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'traveled' to 'journeyed', 'happy' to 'delighted', and 'discovered' to 'found' are acceptable synonyms, and 'very' to 'extremely' preserves intensity.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0; all entities, events, and relations are preserved with acceptable synonym substitutions.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'glad' is an acceptable synonym for 'happy' and does not change meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 1; all entities, events, and relations are preserved with acceptable synonym substitutions.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3555342500000052
+}

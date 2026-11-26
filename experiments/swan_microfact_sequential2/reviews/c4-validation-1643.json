@@ -1,0 +1,58 @@
+{
+  "prompt_id": "c4-validation-1643",
+  "source_sha256": "6eb6c9f5620bcf0b7dd0adcfc8b7d2c26fc0dd96664e20f593ddceee0d4a0e91",
+  "passage_sha256": "6ccda9d2b585cd00de88a793155becbdfac54211af4817b582ea08f5c6f2800c",
+  "runtime_sha256": "4a1abb4022e5b25ca184fdf27652a4b533eb68e0476e4bd28aa8f3d30b22fab7",
+  "style_request_sha256": "e6c05496bb074f940d4bec482a888536246b94d4a05212020af9b82afaa4cd5b",
+  "grounding_request_sha256": "1467e8288d7a9390f81b95a257df9b9ec29ac774021cca3953c23381bf1657d6",
+  "style_response": {
+    "id": "8ae89794-ee74-4e21-bb67-fcb3c8067e98",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 107,
+      "total_tokens": 449,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 342
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, with several sentences repeated verbatim or near-verbatim (e.g., Qualcomm seeking an import ban, pursuing 40+ cases, and being the dominant player appear multiple times), which severely undermines nonredundancy and makes the prose feel like a disconnected, filler-heavy sequence despite generally fluent sentence construction.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "cdf36704-e810-437c-a8aa-daf917b1450d",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1488,
+      "completion_tokens": 96,
+      "total_tokens": 1584,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1488
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [\n    [4, 7],\n    [5, 9],\n    [6, 10],\n    [6, 11],\n    [10, 11]\n  ],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 3,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage is largely repetitive, with several sentences repeated verbatim or near-verbatim (e.g., Qualcomm seeking an import ban, pursuing 40+ cases, and being the dominant player appear multiple times), which severely undermines nonredundancy and makes the prose feel like a disconnected, filler-heavy sequence despite generally fluent sentence construction."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  },
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Novelty and execution-feasibility audit for a proposed watermark unitization project.",
+  "decision": {
+    "generic_unitization_project": "no_go",
+    "multi_segmentation_defense": "no_go",
+    "certified_resegmentation_robustness": "conditional_go"
+  },
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "llm_judge_calls": 0,
+    "watermark_detector_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "external_gpu_jobs": 0
+  },
+  "local_environment": {
+    "os": "macos",
+    "torch": "2.4.1",
+    "cuda_available": false,
+    "mps_available": true
+  },
+  "local_repositories": {
+    "swan": {
+      "path": "third_party/SWAN_official_2ca0c207_clean",
+      "revision": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a"
+    },
+    "swordstamp": {
+      "path": "third_party/SwordStamp",
+      "revision": "b7925dc76d56403ee94f80c9b7737c6d10306088",
+      "worktree_clean": true,
+      "compiled_result_bundle_present": false
+    },
+    "kgw": {
+      "path": "third_party/lm-watermarking",
+      "revision": "82922516930c02f8aa322765defdb5863d07a00e"
+    },
+    "synthid_text": {
+      "path": "third_party/synthid-text",
+      "revision": "addb4a158143c7c6851a1308f78b89fceed59683"
+    },
+    "pmark_swordstamp_pin": {
+      "path": "third_party/SwordStamp/external/pmark",
+      "revision": "5a8ad3008fdc2c58e607de2f60941c2d1911deb9",
+      "submodule_initialized": false
+    },
+    "samark_swordstamp_pin": {
+      "path": "third_party/SwordStamp/external/SAMark",
+      "revision": "9160b8025fda05be9a36e02abf0450c1249693cc",
+      "submodule_initialized": false
+    }
+  },
+  "remote_repository_heads_observed_on_2026_09_22": {
+    "alimark": {
+      "url": "https://github.com/imethanlee/AliMark",
+      "revision": "975039c390078e17b913dc88f5e873a3f62fdf37"
+    },
+    "semstamp": {
+      "url": "https://github.com/bohanhou14/SemStamp",
+      "revision": "97db73d11fd80f376a02b0a604d500627622f7e6"
+    },
+    "simmark": {
+      "url": "https://github.com/DabiriAghdam/SimMark",
+      "revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a"
+    },
+    "seqmark": {
+      "url": "https://github.com/nle18/seqmark",
+      "revision": "3c1ae8f9988e025e3d564839817a15a85bdcf0ff"
+    },
+    "pmark_default": {
+      "url": "https://github.com/PMark-repo/PMark",
+      "revision": "75140fe7142f88c51ba50984d9eb07f44f5961b3"
+    },
+    "samark_default": {
+      "url": "https://github.com/Z1zs/SAMark",
+      "revision": "e098bd347ba936c3e9335db6f24632fd0c319141"
+    }
+  },
+  "paper_sources": [
+    {
+      "id": "arXiv:2605.04305",
+      "title": "SWAN: Semantic Watermarking with Abstract Meaning Representation",
+      "url": "https://arxiv.org/abs/2605.04305"
+    },
+    {
+      "id": "arXiv:2605.29434",
+      "title": "AliMark: Enhancing Robustness of Sentence-Level Watermarking Against Text Paraphrasing",
+      "url": "https://arxiv.org/abs/2605.29434"
+    },
+    {
+      "id": "arXiv:2608.27666",
+      "title": "Semantic Watermarking with Order-Robust Detection over Sub-sentence Units",
+      "url": "https://arxiv.org/abs/2608.27666"
+    },
+    {
+      "id": "NAACL-2024-long.226",
+      "title": "SemStamp: A Semantic Watermark with Paraphrastic Robustness for Text Generation",
+      "url": "https://aclanthology.org/2024.naacl-long.226"
+    },
+    {
+      "id": "arXiv:2402.11399",
+      "title": "k-SemStamp: A Clustering-Based Semantic Watermark for Detection of Machine-Generated Text",
+      "url": "https://arxiv.org/abs/2402.11399"
+    },
+    {
+      "id": "arXiv:2502.02787",
+      "title": "SimMark: A Robust Sentence-Level Similarity-Based Watermarking Algorithm for Large Language Models",
+      "url": "https://arxiv.org/abs/2502.02787"
+    },
+    {
+      "id": "arXiv:2509.21057",
+      "title": "PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints",
+      "url": "https://arxiv.org/abs/2509.21057"
+    },
+    {
+      "id": "arXiv:2605.10977",
+      "title": "PASA: A Principled Embedding-Space Watermarking Approach for LLM-Generated Text under Semantic-Invariant Attacks",
+      "url": "https://arxiv.org/abs/2605.10977"
+    },
+    {
+      "id": "arXiv:2605.12456",
+      "title": "TextSeal: A Localized LLM Watermark for Provenance and Distillation Protection",
+      "url": "https://arxiv.org/abs/2605.12456"
+    },
+    {
+      "id": "arXiv:2409.05112",
+      "title": "WaterSeeker: Efficient Detection of Watermarked Segments in Large Documents",
+      "url": "https://arxiv.org/abs/2409.05112"
+    },
+    {
+      "id": "arXiv:2410.03600",
+      "title": "Efficiently Identifying Watermarked Segments in Mixed-Source Texts",
+      "url": "https://arxiv.org/abs/2410.03600"
+    },
+    {
+      "id": "arXiv:2511.06645",
+      "title": "Adaptive Testing for Segmenting Watermarked Texts From Language Models",
+      "url": "https://arxiv.org/abs/2511.06645"
+    },
+    {
+      "id": "arXiv:2509.20924",
+      "title": "RLCracker: Exposing the Vulnerability of LLM Watermarks with Adaptive RL Attacks",
+      "url": "https://arxiv.org/abs/2509.20924"
+    },
+    {
+      "id": "arXiv:2307.16630",
+      "title": "Text-CRS: A Generalized Certified Robustness Framework against Textual Adversarial Attacks",
+      "url": "https://arxiv.org/abs/2307.16630"
+    }
+  ],
+  "input_artifacts": {
+    "experiments/literature_novelty_audit1/BRANCH_C_UPDATE.md": "319d7e86a6b2da5f311852d257344617fb9d79cb281e0ebc166d217c6cf826fe",
+    "experiments/literature_novelty_audit1/report.md": "f20a36b77357a7754dc7b541377e0672a6b9dfa016264a624238afda7d297c3b",
+    "experiments/swan_source_anchored_single_preflight2/CONCLUSION.md": "6dc7ad90798bfc9831fbbfd1ca4c98c32b05c846ae4e9dc04578ed6a52d47bd5"
+  },
+  "output_artifacts": {
+    "experiments/unitization_go_no_go1/UNITIZATION_GO_NO_GO.md": "46331be161e6975423818d862559bcdb3fd2ec22194fa4641ff0d2a91dbfd05a"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-003",
+  "slot": 1,
+  "attempt": 81,
+  "call_id": "dsconf-pilot-003-slot-01-attempt-81",
+  "template_index": 24,
+  "template": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / X))",
+  "template_sha256": "08e052bba48617e7abdfa1752886ef3c5ca0fb0b0968b577f8eb463e454728c0",
+  "user_prompt_sha256": "5a3e0fa9968120b45a41ed012b674eaa0bc46c472fa6b5f7e70acaa40efdfe0b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "c356e244cc3b6a530798f0f27633df4f64c89e407e5eec3529fe397edbf042f2",
+  "candidate": "A Chinese national was found dead in his room in Kakab commune in Por Sen Chey district in the capital, prompting an investigation into the matter.",
+  "candidate_sha256": "2e47e2d3023a27a6cf2a348662111e06eff960560e3b59cb01465cb6073402f7",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 30,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 195
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "4e05a075-b701-4255-a398-681d7cc49b7e",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(f / find-01\n      :ARG1 (p / person\n            :mod (n / nation)\n            :mod (c / country\n                  :name (n2 / name\n                        :op1 \"China\")))\n      :ARG2 (d / die-01\n            :ARG1 p)\n      :location (r / room\n            :poss p\n            :location (c2 / commune\n                  :name (n3 / name\n                        :op1 \"Kakab\")\n                  :location (d2 / district\n                        :name (n4 / name\n                              :op1 \"Por\"\n                              :op2 \"Sen\"\n                              :op3 \"Chey\")\n                        :location (c3 / city\n                              :ARG0-of (h / have-org-role-91\n                                    :ARG2 (c4 / capital))))))\n      :ARG0-of (p2 / prompt-01\n            :ARG1 (ii / investigate-01\n                  :ARG1 (m / matter))))",
+  "raw_amr_sha256": "bc993dd3a2c2e09bec8500ac955a04162fdfcdccc234652631d8464891fa13ee",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :mod (x4 / N)\n              :mod (x5 / NE\n                       :name (x7 / N\n                                 :op1 \"NE\")))\n    :ARG2 (x2 / V\n              :ARG1 x1)\n    :location (x3 / N\n                  :poss x1\n                  :location (x6 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\")\n                                :location (x8 / NE\n                                              :name (x11 / N\n                                                         :op1 \"NE\"\n                                                         :op2 \"NE\"\n                                                         :op3 \"NE\")\n                                              :location (x10 / LOC\n                                                             :ARG0-of (h / V\n                                                                         :ARG2 (c4 / N))))))\n    :ARG0-of (p2 / V\n                 :ARG1 (ii / V\n                           :ARG1 (m / N))))",
+  "candidate_template_amr_sha256": "21a3fb0b0539869e2cc9f0f8acfc0367c8259180d9bf8ff02815f23764c3a139",
+  "score_seed": 3674308712,
+  "threshold": 0.75,
+  "score": 0.2,
+  "accepted": false
+}

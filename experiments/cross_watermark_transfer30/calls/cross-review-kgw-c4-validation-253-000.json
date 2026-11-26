@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-253",
+  "ordinal": 0,
+  "request_sha256": "dd35a7acea4a963d7ad300145986906de01e1ead74905ef4c026d6c43103d21c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nMy family is of Chinese descent and my father was an immigrant who worked at the Minto Cement Company for a long time.\n\nThe university I attended, Manila Christian College (MCC), was in Manila. When I graduated there in 1980 with a BA in English Language and Literature, I decided to go back to Quezon City so that I could better understand and study Quezonese literature and culture. This meant studying in Quezon University College (QUC) which is now a part of Quezon State University College (QSUC).\n\nIn Quezon, the academic year started in August and ended in June. This required me to stay away from home three months out of every year, as I had to complete studies abroad and then return home after completing my degree.\n\nDuring my studies at QUC, I participated in various activities like the Quezon Literary Society, the Quezon Writers Guild, the Quezon Writers’ Club, the Quezon Writers’ Club's Poetry Contest, the\n\nCANDIDATE 0:\nMy family is of Chinese descent and my father was an immigrant who worked at the Minto Cement Company for a long time. The university I attended, Manila Christian College (MCC), was in Manila, and when I graduated there in 1980 with a BA in English Language and Literature, I decided to go back to Quezon City so that I could better understand and study Quezonese literature and culture, which meant studying in Quezon University College (QUC), which is now a part of Quezon State University College (QSUC). In Quezon, the academic year started in August and ended in June, and this required me to stay away from home three months out of every year, as I had to complete studies abroad and then return home after completing my degree. During my studies at QUC, I participated in various activities like the Quezon Literary Society, the Quezon Writers Guild, the Quezon Writers’ Club, the Quezon Writers’ Club's Poetry Contest, the\n\nCANDIDATE 1:\nMy family is of Chinese descent and my father was an immigrant who worked at the Minto Cement Company for a long time. The university I attended, Manila Christian College (MCC), was in Manila, and when I graduated there in 1980 with a BA in English Language and Literature, I decided to go back to Quezon City so that I could better understand and study Quezonese literature and culture, which meant studying in Quezon University College (QUC), which is now a part of Quezon State University College (QSUC). In Quezon, the academic year started in August and ended in June, and this required me to stay away from home three months out of every year, as I had to complete studies abroad and then return home after completing my degree. During my studies at QUC, I participated in various activities like the Quezon Literary Society, the Quezon Writers Guild, the Quezon Writers’ Club, the Quezon Writers’ Club's Poetry Contest, the\n\nCANDIDATE 2:\nMy family is of Chinese descent, and my father was an immigrant who worked at the Minto Cement Company for a long time. The university I attended, Manila Christian College (MCC), was in Manila, and when I graduated there in 1980 with a BA in English Language and Literature, I decided to go back to Quezon City so that I could better understand and study Quezonese literature and culture, which meant studying in Quezon University College (QUC), which is now a part of Quezon State University College (QSUC). In Quezon, the academic year started in August and ended in June, and this required me to stay away from home three months out of every year, as I had to complete studies abroad and then return home after completing my degree. During my studies at QUC, I participated in various activities like the Quezon Literary Society, the Quezon Writers Guild, the Quezon Writers’ Club, the Quezon Writers’ Club's Poetry Contest, the\n\nCANDIDATE 3:\nMy family is of Chinese descent and my father was an immigrant who worked at the Minto Cement Company for a long time. The university I attended, Manila Christian College (MCC), was in Manila, and when I graduated there in 1980 with a BA in English Language and Literature, I decided to go back to Quezon City so that I could better understand and study Quezonese literature and culture, which meant studying in Quezon University College (QUC), which is now a part of Quezon State University College (QSUC). In Quezon, the academic year started in August and ended in June, and this required me to stay away from home three months out of every year, as I had to complete studies abroad and then return home after completing my degree. During my studies at QUC, I participated in various activities like the Quezon Literary Society, the Quezon Writers Guild, the Quezon Writers’ Club, the Quezon Writers’ Club's Poetry Contest, the"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:31:32.764753+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4d3df9e5-1133-40e0-877e-f6b1964069f7",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1103,
+      "completion_tokens": 243,
+      "total_tokens": 1346,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1103
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, dates, locations, institutions, relationships, and events from the source without changing meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is identical in meaning to the source and preserves all key details, entities, numbers, and relations.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite only adds a comma after 'descent' and otherwise preserves all semantic content, entities, numbers, and relations.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, dates, locations, institutions, relationships, and events from the source without changing meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4821526670000367
+}

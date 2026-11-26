@@ -1,0 +1,85 @@
+{
+  "manifest_sha256": "47499dc4334332e42105ef2dcc3543cd3470ea05fa6d8a1814cb94a59001736f",
+  "slot": 4,
+  "attempt": 11,
+  "call_id": "coherent-slot-04-attempt-11",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: Alice Morgan is preparing a concise internal briefing about a United Nations policy report concerning New York.\nSLOT 5/10 PURPOSE: Ask for an explanation of the policy process or what changed.\nRECENT ACCEPTED SENTENCES:\n- Alice Morgan received the report.\n- Keep the briefing concise.\n- Summarize for Alice Morgan the section about New York.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "8b7810c544a2b034f456a5953cbe72cb89498a871b6647b4dad871852893052e",
+  "prior_selected_sha256": [
+    "35f10be8e7eed961607da981b4e0d19634d0abd0db584a3948b90b22d39b1077",
+    "9d89a50e6701aa0db79b14facaa1600c131417b3faa44da9f0283fe6133b3911",
+    "60ba0efd541b112ca2757b033f8742f0e73f27c5f07e456e0418ca52a7e2b291",
+    "17761bc91f6e52952ec0ffa3c23ca34a48b5a976aae486670d2cf391e0cdcf9f"
+  ],
+  "slot_purpose": "Ask for an explanation of the policy process or what changed.",
+  "template_index": 14,
+  "template": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))",
+  "template_sha256": "d5952a15f6c49600b677c8247a058d257f70b7fe9383ea466face066ec2053d4",
+  "user_prompt_sha256": "a03100862dc0a5400bd09f66fcfef0606833a28dd00d3770392876e006f50dda",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "7c6a6b8435af096b68273d21ba21007be1d5d28a868944726c5c37d61ae7173c",
+  "candidate": "Explain how the policy process works.",
+  "candidate_sha256": "03aa6aca68194066159159883796289c32a3599b36e61256227de159b9785730",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 7,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "093b03c4-76f6-4294-abc4-643e0bface7b",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 6,
+    "theme_overlap": [
+      "explain",
+      "policy",
+      "process"
+    ],
+    "prior_token_jaccard": [
+      0.09090909090909091,
+      0.1,
+      0.1111111111111111,
+      0.07142857142857142
+    ]
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(e / explain-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / thing\n            :manner-of (w / work-09\n                  :ARG1 (p / process-02\n                        :ARG1 (p2 / policy-01)))))",
+  "raw_amr_sha256": "019b34d7b1ee27d50e29a17d1ea0a1459eda094670d7253dffc8c035e315ed5b",
+  "normalized_amr": "(x0 / explain-01\n    :mode imperative\n    :ARG0 (x1 / you)\n    :ARG1 (x2 / thing\n              :manner-of (w / work-09\n                            :ARG1 (p / process-02\n                                     :ARG1 (p2 / policy-01)))))",
+  "normalized_amr_sha256": "eb807255ee3d2b4739977a812ab5e6510d81f149d9772f3a31f26ab505c4bac2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :manner-of (w / V\n                            :ARG1 (p / V\n                                     :ARG1 (p2 / N)))))",
+  "candidate_template_before_final_normalization_sha256": "0cc5fdf00f800d5238642e389cf005087da73d5218ab59dd94b2910925b417de",
+  "candidate_template_amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :manner-of (w / V\n                            :ARG1 (p / V\n                                     :ARG1 (p2 / N)))))",
+  "candidate_template_amr_sha256": "0cc5fdf00f800d5238642e389cf005087da73d5218ab59dd94b2910925b417de",
+  "score_seed": 2421618015,
+  "threshold": 0.75,
+  "score": 0.6,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

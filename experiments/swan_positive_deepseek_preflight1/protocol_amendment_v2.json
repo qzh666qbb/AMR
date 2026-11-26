@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-09-17T07:33:47.305022+00:00",
+  "status": "credential_rotation_gate_superseded_for_this_preflight",
+  "base_manifest_sha256": "349a5177b2de986e1f5b576dc0f6c3bb169ba291be3befd0c221254b9a63b9d1",
+  "base_budget_estimate_sha256": "3e1d24e3e8dd8bb3b31ac13c1cae501ced761ca7c8d66e4ae2817012de8b28a7",
+  "base_runner_sha256": "bcc67355425673710871c7ed4960ba5926e69cbe86179a8834ca70d4485e1317",
+  "override_runner_sha256": "fc6d294744e4084ecf2fa6db3da126875620ea12cb3dee202b9c1280c6e8efbc",
+  "superseded_requirement": "credential_rotated == true",
+  "replacement_requirement": "credential_rotated == true OR an explicit post-warning user instruction is frozen as credential_risk_acknowledged == true",
+  "unchanged_constraints": {
+    "max_cost_usd": 0.08,
+    "max_model_calls": 51,
+    "model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "sources": 5,
+    "slots_per_source": 1,
+    "max_trials_per_slot": 10,
+    "continue_gate": "at least 3 of 5 slots accepted",
+    "generation_finish_reasons": [
+      "stop",
+      "length"
+    ],
+    "probe_content": "exactly OK"
+  },
+  "scientific_effect": "Credential handling plus explicit acceptance of a provider length finish as a generated candidate; no generation parameters, parsing, matching, threshold, retry, source, or decision rule changes."
+}

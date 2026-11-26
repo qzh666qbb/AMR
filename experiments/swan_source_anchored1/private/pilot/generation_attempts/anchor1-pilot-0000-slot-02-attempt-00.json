@@ -1,0 +1,127 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 2,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "282af780925f73f7e72182860abfa20512da7b8bcc14bf0d592cac0b0ab93bae",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    26,
+    25,
+    34,
+    29,
+    38,
+    14,
+    30,
+    48,
+    4,
+    9
+  ],
+  "attempt": 0,
+  "call_id": "anchor1-pilot-0000-slot-02-attempt-00",
+  "template_index": 26,
+  "template_sha256": "4f0590b85cf8d4c0f8808c02c884b0a3f700f97748320887c9c7e0eb6b787a3a",
+  "user_prompt_sha256": "e39285bc4bd4e702d57a9768d5760146ee2c293c3ba2e86ecf826e22b7b5b434",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agency PR departments promote agency activities, such as tourism or attracting new businesses to the area.",
+  "candidate_sha256": "4d12f6e8b501ce731166bea05ca671c299fe945e4ea796b81963cc474e733a13",
+  "call_sha256": "98c61d6ebc264b98e49bf5a17a58f431fe87c25e3a83c6368c0911c27a53e21f",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 19,
+    "total_tokens": 838,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 563
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "69a17b2a-2090-4a0d-a7ea-a14663650125",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "activity",
+      "agency",
+      "area",
+      "business",
+      "department",
+      "government",
+      "pr",
+      "promote",
+      "tourism"
+    ],
+    "prior_token_jaccard": [
+      0.029411764705882353,
+      0.06896551724137931
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "area",
+        "business",
+        "conference",
+        "department",
+        "encourage",
+        "government",
+        "hold",
+        "news",
+        "pr",
+        "press",
+        "produce",
+        "promote",
+        "release",
+        "tourism"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "activity",
+        "agency",
+        "area",
+        "attract",
+        "business",
+        "department",
+        "government",
+        "pr",
+        "promote",
+        "tourism"
+      ]
+    }
+  },
+  "raw_amr": "(p / promote-02\n      :ARG0 (d / department\n            :topic (r / relation-03\n                  :ARG2 (g / government-organization\n                        :ARG0-of (g2 / govern-01)))\n            :mod (p2 / public)\n            :mod (a / agency))\n      :ARG1 (a2 / activity-06\n            :ARG0 a\n            :example (o / or\n                  :op1 (t / tourism)\n                  :op2 (a3 / attract-01\n                        :ARG1 (b / business\n                              :ARG1-of (n / new-01))\n                        :ARG2 (a4 / area)))))",
+  "raw_amr_sha256": "fcefff419ce392c02164630500aa1bb863c04a2a33d81ca758621d7f59765d8b",
+  "normalized_amr": "(x0 / promote-02\n    :ARG0 (x1 / department\n              :topic (x5 / relation-03\n                         :ARG2 (x7 / government-organization\n                                   :ARG0-of (g2 / govern-01)))\n              :mod (x4 / public)\n              :mod (x3 / agency))\n    :ARG1 (x2 / activity-06\n              :ARG0 x3\n              :example (x6 / or\n                           :op1 (x8 / tourism)\n                           :op2 (x9 / attract-01\n                                    :ARG1 (x10 / business\n                                               :ARG1-of (n / new-01))\n                                    :ARG2 (x11 / area)))))",
+  "normalized_amr_sha256": "6d6a83fcf3121a648b1dece575f3417a18c26e3f95e09002fb43cf65f9c11d84",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :topic (x5 / N\n                         :ARG2 (x7 / N\n                                   :ARG0-of (g2 / V)))\n              :mod (x4 / N)\n              :mod (x3 / N))\n    :ARG1 (x2 / N\n              :ARG0 x3\n              :example (x6 / N\n                           :op1 (x8 / N)\n                           :op2 (x9 / V\n                                    :ARG1 (x10 / N\n                                               :ARG1-of (n / ADJ))\n                                    :ARG2 (x11 / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :topic (x5 / N\n                         :ARG2 (x7 / N\n                                   :ARG0-of (g2 / V)))\n              :mod (x4 / N)\n              :mod (x3 / N))\n    :ARG1 (x2 / N\n              :ARG0 x3\n              :example (x6 / N\n                           :op1 (x8 / N)\n                           :op2 (x9 / V\n                                    :ARG1 (x10 / N\n                                               :ARG1-of (n / ADJ))\n                                    :ARG2 (x11 / N)))))",
+  "candidate_template_amr_sha256": "5cd1e8a663a4f2726a2c09c88e04a4bd7d7e45a20c295d835553e626d6a3a401",
+  "score_seed": 2594122268,
+  "threshold": 0.75,
+  "score": 0.23627390264937126,
+  "accepted": false
+}

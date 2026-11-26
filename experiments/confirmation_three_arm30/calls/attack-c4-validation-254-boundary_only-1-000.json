@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-254-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "62791b3c1e627c59e389cb77302e89c0c88fc5514a4b0af30d5cd7f40e0d22c7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:21:00.526775+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "b3df1249-ff05-443b-8137-016dfaf2a191",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 39,
+      "total_tokens": 176,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 137
+    },
+    "content": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1382009159999598
+}

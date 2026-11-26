@@ -1,0 +1,45 @@
+{
+  "scope": "inject-004",
+  "ordinal": 15,
+  "request_sha256": "e4e4de54e9a73301afdb05e95504854a852fc9ffb93bfab3427daa97bc9e60cd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"V\" for a verb or event. Realize it as the main predicate.\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n        - \"ADJ\" for an adjective or state.\n        - \"NUM\" for a number or quantity.\n        - \"LOC\" for a location.\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Preserve the AMR graph structure: realize every listed role (such as :ARG0, :ARG1, :ARG2, :name, and :op1) and do not add extra clauses.\n        - Do not introduce semantic roles that are absent from the AMR. In particular, if the root has no :ARG0, do not invent an agent; use a natural agentless passive or another construction whose parser omits :ARG0.\n        - For a verbal root, use canonical active English: realize :ARG0 as the standalone grammatical subject, :ARG1 as the direct object/theme, and :ARG2 as a secondary complement.\n        - Never turn an :ARG0 named entity into a possessive modifier. For example, use \"IBM Corporation launched a server\", not \"IBM Corporation's server launched something\".\n        - Quoted :op1, :op2, and :op3 values under :name indicate the required number of words in that entity's name.\n        - Use the context only to choose topical words and entities. Do not summarize or copy all facts from the context.\n        - Prefer the shortest natural sentence that realizes the complete AMR structure.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence.\n\n        AMR:\n        (x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :mod (x1 / X))\n\n        Context: \"Amid all the noise, we are getting on with the job,\" Prime Minister Theresa May wrote in the Sunday Telegraph. Theresa May was reported by the Sunday Telegraph to be getting on with the job. Read the Sunday Telegraph article about Brexit. Theresa May is busy with the job. Read the Sunday Telegraph article about Theresa May.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T17:48:11.063418+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a0956338-0538-4d1b-93c8-8ec4386fca1c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 744,
+      "completion_tokens": 9,
+      "total_tokens": 753,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 232
+    },
+    "content": "Theresa May wrote in the Sunday Telegraph.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.6347971659999985
+}

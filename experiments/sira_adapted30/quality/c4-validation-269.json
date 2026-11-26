@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-269",
+  "group_sha256": "703b6572eaaecd7a1ac576c800690b74a4b3c688917012dfc07925181730a840",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-269",
+      "candidate": 0,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "reference_sha256": "b6f520e5dc85770b5bd6dd4aea55290416ae15ca3c892eaf7cea71c0e3a5bef6",
+      "mask_sha256": "92a8014b8991422002b519eb7856695dd7ff17a544839ae94c0ffe40f3c081ff",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Edinburg is dealing with a weather issue. The Hidalgo County call center is offering help to Edinburg for this matter. Weather conditions matter to Edinburg. Right now, the Hidalgo County call center is assisting Edinburg with a weather problem. Please reach out to the call center.",
+      "attack_sha256": "31b5d9550d517669e24c6eca60758cd2b4291a39eeb9a9890955cc08c7ef1305",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg is dealing with a weather issue.",
+          "raw_amr": "# ::snt Edinburg is dealing with a weather issue.\n(d / deal-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (ii / issue-02\n            :ARG0 (w / weather)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 (x4 / N)))"
+        },
+        {
+          "text": "The Hidalgo County call center is offering help to Edinburg for this matter.",
+          "raw_amr": "# ::snt The Hidalgo County call center is offering help to Edinburg for this matter.\n(o / offer-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (h / help-01\n            :ARG0 c\n            :ARG1 (c4 / city\n                  :name (n2 / name\n                        :op1 \"Edinburg\"))\n            :mod (m / matter\n                  :mod (t / this)))\n      :ARG3 c4)",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x5 / V)\n              :location (x4 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x3 / NE\n                        :name (x7 / N\n                                  :op1 \"NE\"))\n              :mod (x6 / N\n                       :mod (x9 / N)))\n    :ARG3 x3)"
+        },
+        {
+          "text": "Weather conditions matter to Edinburg.",
+          "raw_amr": "# ::snt Weather conditions matter to Edinburg.\n(m / matter-01\n      :ARG1 (c / condition\n            :mod (w / weather))\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"Edinburg\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :mod (x3 / N))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "Right now, the Hidalgo County call center is assisting Edinburg with a weather problem.",
+          "raw_amr": "# ::snt Right now, the Hidalgo County call center is assisting Edinburg with a weather problem.\n(a / assist-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (p / problem\n            :topic (w / weather))\n      :time (n3 / now\n            :mod (r / right)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x6 / V)\n              :location (x5 / NE\n                            :name (x10 / N\n                                       :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x7 / N\n                        :op1 \"NE\"))\n    :ARG2 (x3 / N\n              :topic (x8 / N))\n    :time (x4 / N\n              :mod (x9 / N)))"
+        },
+        {
+          "text": "Please reach out to the call center.",
+          "raw_amr": "# ::snt Please reach out to the call center.\n(r / reach-03\n      :mode imperative\n      :polite +\n      :ARG0 (y / you)\n      :ARG1 (c / center\n            :mod (c2 / call-02)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :polite +\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :mod (x3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and the call center instruction; only paraphrases wording."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "candidate": 1,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "reference_sha256": "b6f520e5dc85770b5bd6dd4aea55290416ae15ca3c892eaf7cea71c0e3a5bef6",
+      "mask_sha256": "92a8014b8991422002b519eb7856695dd7ff17a544839ae94c0ffe40f3c081ff",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Edinburg is dealing with a weather issue. To help with this, the Hidalgo County call center is providing assistance to Edinburg. The weather situation concerns Edinburg. At the moment, the Hidalgo County call center is supporting Edinburg with a weather-related matter. Please reach out to the call center.",
+      "attack_sha256": "64955f9ccd41c38e29eea2e79b37f20127d333c7125705494b413aa21210c7ed",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg is dealing with a weather issue.",
+          "raw_amr": "# ::snt Edinburg is dealing with a weather issue.\n(d / deal-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (ii / issue-02\n            :ARG0 (w / weather)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 (x4 / N)))"
+        },
+        {
+          "text": "To help with this, the Hidalgo County call center is providing assistance to Edinburg.",
+          "raw_amr": "# ::snt To help with this, the Hidalgo County call center is providing assistance to Edinburg.\n(a / assist-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :purpose (h / help-01\n            :ARG0 c\n            :ARG1 (t / this)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x5 / V)\n              :location (x4 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x6 / N\n                        :op1 \"NE\"))\n    :purpose (x3 / V\n                 :ARG0 x1\n                 :ARG1 (x7 / N)))"
+        },
+        {
+          "text": "The weather situation concerns Edinburg.",
+          "raw_amr": "# ::snt The weather situation concerns Edinburg.\n(c / concern-02\n      :ARG0 (s / situation\n            :mod (w / weather))\n      :ARG1 (c2 / city\n            :name (n / name\n                  :op1 \"Edinburg\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "At the moment, the Hidalgo County call center is supporting Edinburg with a weather-related matter.",
+          "raw_amr": "# ::snt At the moment, the Hidalgo County call center is supporting Edinburg with a weather-related matter.\n(s / support-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :topic (m / matter\n            :ARG1-of (r / relate-01\n                  :ARG2 (w / weather)))\n      :time (m2 / moment))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x6 / V)\n              :location (x5 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x7 / N\n                        :op1 \"NE\"))\n    :topic (x4 / N\n               :ARG1-of (r / V\n                           :ARG2 (w / N)))\n    :time (x3 / N))"
+        },
+        {
+          "text": "Please reach out to the call center.",
+          "raw_amr": "# ::snt Please reach out to the call center.\n(r / reach-03\n      :mode imperative\n      :polite +\n      :ARG0 (y / you)\n      :ARG1 (c / center\n            :mod (c2 / call-02)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :polite +\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :mod (x3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and the call center instruction; only paraphrases wording."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "candidate": 2,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "reference_sha256": "b6f520e5dc85770b5bd6dd4aea55290416ae15ca3c892eaf7cea71c0e3a5bef6",
+      "mask_sha256": "92a8014b8991422002b519eb7856695dd7ff17a544839ae94c0ffe40f3c081ff",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Edinburg is dealing with a weather-related issue. The Hidalgo County call center is providing assistance to Edinburg for this matter. Weather conditions affect Edinburg. At present, the Hidalgo County call center is supporting Edinburg with a weather problem. Please reach out to the call center.",
+      "attack_sha256": "c5887c7a1d348191db853714838fe09acd2d31d9ee4b676585101bbac29ea669",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg is dealing with a weather-related issue.",
+          "raw_amr": "# ::snt Edinburg is dealing with a weather-related issue.\n(d / deal-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (ii / issue-02\n            :ARG1-of (r / relate-01\n                  :ARG2 (w / weather))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG1-of (r / V\n                          :ARG2 (w / N))))"
+        },
+        {
+          "text": "The Hidalgo County call center is providing assistance to Edinburg for this matter.",
+          "raw_amr": "# ::snt The Hidalgo County call center is providing assistance to Edinburg for this matter.\n(a / assist-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :topic (m / matter\n            :mod (t / this)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x5 / V)\n              :location (x4 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x6 / N\n                        :op1 \"NE\"))\n    :topic (x3 / N\n               :mod (x7 / N)))"
+        },
+        {
+          "text": "Weather conditions affect Edinburg.",
+          "raw_amr": "# ::snt Weather conditions affect Edinburg.\n(a / affect-01\n      :ARG0 (c / condition\n            :mod (w / weather))\n      :ARG1 (c2 / city\n            :name (n / name\n                  :op1 \"Edinburg\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "At present, the Hidalgo County call center is supporting Edinburg with a weather problem.",
+          "raw_amr": "# ::snt At present, the Hidalgo County call center is supporting Edinburg with a weather problem.\n(s / support-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :topic (p / problem\n            :mod (w / weather))\n      :time (p2 / present))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x6 / V)\n              :location (x5 / NE\n                            :name (x9 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x7 / N\n                        :op1 \"NE\"))\n    :topic (x4 / N\n               :mod (x8 / N))\n    :time (x3 / ADJ))"
+        },
+        {
+          "text": "Please reach out to the call center.",
+          "raw_amr": "# ::snt Please reach out to the call center.\n(r / reach-03\n      :mode imperative\n      :polite +\n      :ARG0 (y / you)\n      :ARG1 (c / center\n            :mod (c2 / call-02)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :polite +\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :mod (x3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and the call center instruction; only paraphrases wording."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "candidate": 3,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "reference_sha256": "b6f520e5dc85770b5bd6dd4aea55290416ae15ca3c892eaf7cea71c0e3a5bef6",
+      "mask_sha256": "92a8014b8991422002b519eb7856695dd7ff17a544839ae94c0ffe40f3c081ff",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Edinburg is dealing with a weather issue. For this matter, the Hidalgo County call center provides help to Edinburg. Weather situations relate to Edinburg. At present, the Hidalgo County call center is assisting Edinburg with a weather problem. Please reach out to the call center.",
+      "attack_sha256": "446273b47db506535f71b2e54d1cec951a41e994a70823f98976b14457ea4bc0",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg is dealing with a weather issue.",
+          "raw_amr": "# ::snt Edinburg is dealing with a weather issue.\n(d / deal-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (ii / issue-02\n            :ARG0 (w / weather)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 (x4 / N)))"
+        },
+        {
+          "text": "For this matter, the Hidalgo County call center provides help to Edinburg.",
+          "raw_amr": "# ::snt For this matter, the Hidalgo County call center provides help to Edinburg.\n(p / provide-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (h / help-01\n            :ARG0 c\n            :ARG1 (c4 / city\n                  :name (n2 / name\n                        :op1 \"Edinburg\")))\n      :purpose (m / matter\n            :mod (t / this)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x5 / V)\n              :location (x4 / NE\n                            :name (x8 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x6 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\")))\n    :purpose (x3 / N\n                 :mod (x7 / N)))"
+        },
+        {
+          "text": "Weather situations relate to Edinburg.",
+          "raw_amr": "# ::snt Weather situations relate to Edinburg.\n(r / relate-01\n      :ARG1 (s / situation\n            :mod (w / weather))\n      :ARG2 (c / city\n            :name (n / name\n                  :op1 \"Edinburg\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :mod (x3 / N))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "At present, the Hidalgo County call center is assisting Edinburg with a weather problem.",
+          "raw_amr": "# ::snt At present, the Hidalgo County call center is assisting Edinburg with a weather problem.\n(a / assist-01\n      :ARG0 (c / center\n            :mod (c2 / call-02)\n            :location (c3 / county\n                  :name (n / name\n                        :op1 \"Hidalgo\")))\n      :ARG1 (c4 / city\n            :name (n2 / name\n                  :op1 \"Edinburg\"))\n      :ARG2 (p / problem\n            :topic (w / weather))\n      :time (p2 / present))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :mod (x6 / V)\n              :location (x5 / NE\n                            :name (x9 / N\n                                      :op1 \"NE\")))\n    :ARG1 (x2 / NE\n              :name (x7 / N\n                        :op1 \"NE\"))\n    :ARG2 (x3 / N\n              :topic (x8 / N))\n    :time (x4 / ADJ))"
+        },
+        {
+          "text": "Please reach out to the call center.",
+          "raw_amr": "# ::snt Please reach out to the call center.\n(r / reach-03\n      :mode imperative\n      :polite +\n      :ARG0 (y / you)\n      :ARG1 (c / center\n            :mod (c2 / call-02)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :polite +\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :mod (x3 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and the call center instruction; only paraphrases wording."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

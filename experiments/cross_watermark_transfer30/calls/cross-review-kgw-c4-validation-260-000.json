@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-260",
+  "ordinal": 0,
+  "request_sha256": "5dd2a9a8a44cc35c078ac8670333cfbe14a2bf711b0977ec4fe5717e2850998f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nWe love how she has such an adorable personality, so we chose her to be part of our new family.\nShe was born at about 5 pounds, just like the ones in this group, so she's very healthy. She looks perfect! She is also a good listener and has excellent eye contact with people. Her head is always in motion, as she likes to play around when we're feeding or taking care of her.\nAs she gets older, she will get taller and will have more feathers on her legs and wings. Her plumage color will gradually change from her current black to white. Her beak will begin to grow out, becoming colorful from yellow to brown and then finally to white. Her feet should be white. She will also become fatter, so make sure you feed her with quality food.\nAs she grows up, she'll probably start making noise that is louder than her other feathered friends. This can come from her loud chirping, but it may also come from\n\nCANDIDATE 0:\nWe love how she has such an adorable personality, so we chose her to be part of our new family, and she was born at about 5 pounds, just like the ones in this group, so she's very healthy. She looks perfect! She is also a good listener and has excellent eye contact with people, and her head is always in motion, as she likes to play around when we're feeding or taking care of her. As she gets older, she will get taller and will have more feathers on her legs and wings, and her plumage color will gradually change from her current black to white. Her beak will begin to grow out, becoming colorful from yellow to brown and then finally to white, and her feet should be white. She will also become fatter, so make sure you feed her with quality food. As she grows up, she'll probably start making noise that is louder than her other feathered friends, and this can come from her loud chirping, but it may also come from\n\nCANDIDATE 1:\nWe love how she has such an adorable personality, so we chose her to be part of our new family, and she was born at about 5 pounds, just like the ones in this group, so she's very healthy. She looks perfect! She is also a good listener and has excellent eye contact with people, and her head is always in motion, as she likes to play around when we're feeding or taking care of her. As she gets older, she will get taller and will have more feathers on her legs and wings, and her plumage color will gradually change from her current black to white. Her beak will begin to grow out, becoming colorful from yellow to brown and then finally to white, and her feet should be white. She will also become fatter, so make sure you feed her with quality food. As she grows up, she'll probably start making noise that is louder than her other feathered friends, and this can come from her loud chirping, but it may also come from\n\nCANDIDATE 2:\nWe love how she has such an adorable personality, so we chose her to be part of our new family, and she was born at about 5 pounds, just like the ones in this group, so she's very healthy. She looks perfect! She is also a good listener and has excellent eye contact with people, and her head is always in motion, as she likes to play around when we're feeding or taking care of her. As she gets older, she will get taller and will have more feathers on her legs and wings, and her plumage color will gradually change from her current black to white. Her beak will begin to grow out, becoming colorful from yellow to brown and then finally to white, and her feet should be white. She will also become fatter, so make sure you feed her with quality food. As she grows up, she'll probably start making noise that is louder than her other feathered friends, and this can come from her loud chirping, but it may also come from\n\nCANDIDATE 3:\nWe love how she has such an adorable personality, so we chose her to be part of our new family, and she was born at about 5 pounds, just like the ones in this group, so she's very healthy. She looks perfect! She is also a good listener and has excellent eye contact with people, and her head is always in motion, as she likes to play around when we're feeding or taking care of her. As she gets older, she will get taller and will have more feathers on her legs and wings, and her plumage color will gradually change from her current black to white. Her beak will begin to grow out, becoming colorful from yellow to brown and then finally to white. Her feet should be white. She will also become fatter, so make sure you feed her with quality food. As she grows up, she'll probably start making noise that is louder than her other feathered friends, and this can come from her loud chirping, but it may also come from"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T15:30:56.071112+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "acb52b82-29da-4131-8f06-0eed9915b218",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1108,
+      "completion_tokens": 273,
+      "total_tokens": 1381,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1108
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all semantic content from the source, including entities, numbers, attributes, events, and relations. The only changes are minor punctuation and conjunction adjustments that do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and the source in meaning. All details, including the 5 pounds, color progression, and behavioral traits, are preserved without any semantic alteration.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Same as candidates 0 and 1. The rewrite maintains full semantic equivalence with the source, with no changes to entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite is semantically identical to the source. The only difference is the removal of a conjunction before 'Her feet should be white,' which does not affect the meaning or any factual detail.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.854692666000119
+}

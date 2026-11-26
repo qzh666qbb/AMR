@@ -1,0 +1,90 @@
+{
+  "manifest_sha256": "7c590f52670cc205bfe462f9e2befe7ffaa6d768d8606ca0cb3ba8ae17906f8a",
+  "slot": 5,
+  "attempt": 14,
+  "call_id": "coherent-slot-05-attempt-14",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen turn it into a concise internal briefing.\nSLOT 6/10 PURPOSE: State that David Chen explained the process.\nRECENT ACCEPTED SENTENCES:\n- David Chen reviewed the findings.\n- Maria Lopez examined the policy.\n- The United Nations proposed changes.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "53beac010bbc2dc9c0581eaa9ec3d3533c7fa37bddc13abfab5dba53d24a80c4",
+  "prior_selected_sha256": [
+    "e62f24e8579de2936b8fc8c8b2be164e8e0ae8064218d698a7a7f6581cc5e103",
+    "cda508943f57bb2a4223d5e76b04b8115129b9a340245213ad1a69ca352f38f8",
+    "bfdb2c27787b10a8ed021f6bb66bd34f6fdfe8c9ecc9c5dbd595625cc4518f04",
+    "bbf70ecf6b57be772f865cbce495385e3c5bb062c8a32bc4c499120bf1aef098",
+    "62649a419494b372bd1da9c221d991c6897dba6068942082deed2b69ea1de298"
+  ],
+  "slot_purpose": "State that David Chen explained the process.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "8ec41f77be5028fd99dff3afd1fd3ad2af4c436f94ea4682ef6504227cc3d21f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "36137f888c0e5a4e866abffbeb500a70c7219f165130038ea8d6128b4893bd91",
+  "candidate": "David Chen explained how Maria Lopez summarized the report.",
+  "candidate_sha256": "12eae6b132ba1bb881739add8a4e3bd91b297be9f4590b5e9773db607992d2b5",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 10,
+    "total_tokens": 565,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "7f8e4592-af18-41e3-807d-3c8cd12bd586",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 9,
+    "theme_overlap": [
+      "chen",
+      "david",
+      "explained",
+      "lopez",
+      "maria",
+      "report"
+    ],
+    "prior_token_jaccard": [
+      0.14285714285714285,
+      0.4,
+      0.2727272727272727,
+      0.2727272727272727,
+      0.07692307692307693
+    ]
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(e / explain-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"David\"\n                  :op2 \"Chen\"))\n      :ARG1 (t / thing\n            :manner-of (s / summarize-01\n                  :ARG0 (p2 / person\n                        :name (n2 / name\n                              :op1 \"Maria\"\n                              :op2 \"Lopez\"))\n                  :ARG1 (r / report))))",
+  "raw_amr_sha256": "ac97eeaf8714b50a0fd180e5ac194780b1b71c34e25663053f36a1186ba3269c",
+  "normalized_amr": "(x0 / explain-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"David\"\n                        :op2 \"Chen\"))\n    :ARG1 (x2 / thing\n              :manner-of (s / summarize-01\n                            :ARG0 (p2 / person\n                                      :name (n2 / name\n                                                :op1 \"Maria\"\n                                                :op2 \"Lopez\"))\n                            :ARG1 (r / report))))",
+  "normalized_amr_sha256": "00e5d9fe266e0029b6923ffde3c45c3599151cb8e20e702f637cd11c1fcb90d7",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :manner-of (s / V\n                            :ARG0 (p2 / NE\n                                      :name (n2 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\"))\n                            :ARG1 (r / V))))",
+  "candidate_template_before_final_normalization_sha256": "7ca63f54b3c88fae3aca6872ec25bad7cf6bc1ce1ad59a1fc6b7b76f71bc2102",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :manner-of (s / V\n                            :ARG0 (p2 / NE\n                                      :name (n2 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\"))\n                            :ARG1 (r / V))))",
+  "candidate_template_amr_sha256": "7ca63f54b3c88fae3aca6872ec25bad7cf6bc1ce1ad59a1fc6b7b76f71bc2102",
+  "score_seed": 1734510060,
+  "threshold": 0.75,
+  "score": 0.6,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1528",
+  "ordinal": 0,
+  "request_sha256": "288cbba4007623da7fdb61fb7b41f0b792dab28f2703ef8a57cc026ea92c822e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nTo Help During Shutdown, Man Mows Lawn Around Lincoln Memorial : The Two-Way Chris Cox said he was not making a political statement. \"At the end of the day, we are the stewards of these buildings that are memorials,\" Cox said. Chris Cox of Mount Pleasant, S.C., pushes a cart near the Lincoln Memorial in Washington, on Wednesday. Because of the partial government shutdown, most of the monumental core in Washington, D.C. is not being maintained. That means that icons like the Lincoln Memorial and its Reflecting Pool look a little less majestic. But, today, a South Carolina man, took matters into his own hands and made news by doing what the government won't do. As The Washington Post reports, Chris Cox, 45, bought an old lawn mower and a leaf blower and got to work, making sure the lawn was nice and kempt and some fallen tree limbs were moved out of the way. \"These are our memorials. Do they think that we're just going to let them go to hell? No,\" Cox told All-News 99.1. \"If they shut down our memorials, we're still going to take the trash out, we're going to clean the windows, we're going to cut the grass, we're going to pull the weeds, we're going to do the tree work.\" Cox told the Post that he was not taking a political position by keeping up public lands. \"The building behind me serves as a moral compass, not only for our country but for the world. And over my dead body are we going to find trash pouring out of these trash cans,\" he said. \"At the end of the day, we are the stewards of these buildings that are memorials.\" The Post reports that U.S. Park Police told him to stop mowing the lawn.\n\nCANDIDATE:\nChris Cox, a 45-year-old from Mount Pleasant, South Carolina, bought an old lawn mower and a leaf blower to maintain the lawn around the Lincoln Memorial during the partial government shutdown. According to The Washington Post, Cox made sure the lawn was kempt and moved fallen tree limbs out of the way because most of the monumental core in Washington, D.C., was not being maintained. Cox told All-News 99.1 that he was not making a political statement, saying these are our memorials and they would still cut grass and pull weeds. He told the Post that the building behind him serves as a moral compass for the country and the world, and he would not let trash pour out of trash cans. The Post also reports that U.S. Park Police told Cox to stop mowing the lawn."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:47.589729+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6459f700-ec81-41a8-bd76-ec9f179c9bbf",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 692,
+      "completion_tokens": 32,
+      "total_tokens": 724,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 692
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.920079874999999
+}

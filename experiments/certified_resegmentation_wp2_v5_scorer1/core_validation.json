@@ -1,0 +1,49 @@
+{
+  "audit_mode": "wp2_v5_external_table_core_validation",
+  "contains_raw_text": false,
+  "created_on": "2026-09-22",
+  "execution_attestation": {
+    "detector_score_reads": 0,
+    "model_loads": 0,
+    "provider_api_calls": 0,
+    "tokenizer_loads": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "external_table_mode": {
+    "linux_tests": 7,
+    "macos_tests": 7,
+    "negative_cases": [
+      "missing_key",
+      "duplicate_key",
+      "nan_value",
+      "infinite_value",
+      "out_of_bounds_key",
+      "unused_key"
+    ],
+    "python_reference_match": true,
+    "status": "pass"
+  },
+  "legacy_mode_regression": {
+    "adapter_cases": 5000,
+    "dp_cases": 10000,
+    "histogram_match": true,
+    "max_score_error": 0.0,
+    "stdout_sha256": "d28a9e3164fa77bc1979fb792c122907f690314e1efa17efd6ef5566d547937f",
+    "threat_size_match": true,
+    "v3_instrumentation_match": true,
+    "witness_match": true
+  },
+  "linux": {
+    "binary_sha256": "bc419c3b7cc64de10e43df9a8f392e59c345cd0dd2acaa92c389429ce22aacbe",
+    "compiler": "g++ -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Werror"
+  },
+  "macos": {
+    "binary_sha256": "26ebccc81e33c7f53d887b90f42fc464e073ae2a06a31e00769a559af5d0fb64",
+    "compiler": "Apple clang 21.0.0, -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Werror"
+  },
+  "schema_version": 1,
+  "source_sha256": "73c73dc0c88a3c8047baea8d69907e75d8a83fdecbf59e4afd813b06ead9991f",
+  "status": "pass",
+  "v4_sealed_source_sha256": "903d3abf24b4e536e5d7142c52df2fe3fb645efaa732fe76f436d13de7581f6f"
+}

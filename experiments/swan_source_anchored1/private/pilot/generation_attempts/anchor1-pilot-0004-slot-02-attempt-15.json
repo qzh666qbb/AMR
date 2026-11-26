@@ -1,0 +1,113 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 2,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "19a6e1d84cac0e8f26727552268de7324d8b53ffd4cb84705db9ea7ab980d65b",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    24,
+    15,
+    40,
+    19,
+    1,
+    15,
+    42,
+    41,
+    45,
+    2
+  ],
+  "attempt": 15,
+  "call_id": "anchor1-pilot-0004-slot-02-attempt-15",
+  "template_index": 15,
+  "template_sha256": "3f8e0fe1fb8906e01a974b2ced848e327944d164c7abf306f5492c06e3dbaa50",
+  "user_prompt_sha256": "04ca1064552ddbdfeedb5535a073da1435b088330ace677796f936723250b66f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC's fourth quarter revenue in 2008 was down 8 percent from the previous year due to the recession.",
+  "candidate_sha256": "181ec199f067f8dd74e9f84e3cb4ecfe358cbb68a3cbe5ac673e2b9c7fd3f3ad",
+  "call_sha256": "1fb1679c17ffad1c959d32275a7ca9a3a5402604c4ef741a34e0402004af068f",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 24,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 235
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "e729ba9b-1489-408f-bf6b-0aabe679c757",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "percent",
+      "quarter",
+      "qvc",
+      "recession",
+      "revenue",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.10714285714285714,
+      0.06896551724137931
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "affect",
+        "hurt",
+        "percent",
+        "quarter",
+        "qvc",
+        "recession",
+        "retailer",
+        "revenue",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "percent",
+        "quarter",
+        "qvc",
+        "recession",
+        "revenue",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(d / down-03\n      :ARG1 (r / revenue\n            :poss (c / company\n                  :name (n / name\n                        :op1 \"QVC\"))\n            :time (d2 / date-entity\n                  :year 2008\n                  :quarter 4))\n      :ARG2 (p / percentage-entity\n            :value 8)\n      :ARG3 (y / year\n            :mod (p2 / previous))\n      :ARG1-of (c2 / cause-01\n            :ARG0 (r2 / recession-02)))",
+  "raw_amr_sha256": "6b4db56c6fae9ca28bcdbb24b5a50fbdf7372077b42d7f7451582a6b149b314e",
+  "normalized_amr": "(x0 / down-03\n    :ARG1 (x1 / revenue\n              :poss (x4 / company\n                        :name (x7 / name\n                                  :op1 \"QVC\"))\n              :time (x5 / date-entity\n                        :year 2008\n                        :quarter 4))\n    :ARG2 (x2 / percentage-entity\n              :value 8)\n    :ARG3 (x3 / year\n              :mod (x6 / previous))\n    :ARG1-of (c2 / cause-01\n                 :ARG0 (r2 / recession-02)))",
+  "normalized_amr_sha256": "3860c8ea5f64dbc434b0fb6785a52efa43cd0fe41b47300e1b47c34df1eef1e8",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N\n              :poss (x4 / NE\n                        :name (x7 / N\n                                  :op1 \"NE\"))\n              :time (x5 / NUM\n                        :year 2008\n                        :quarter 4))\n    :ARG2 (x2 / N\n              :value 8)\n    :ARG3 (x3 / N\n              :mod (x6 / ADJ))\n    :ARG1-of (c2 / V\n                 :ARG0 (r2 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :poss (x4 / NE\n                        :name (x7 / N\n                                  :op1 \"NE\"))\n              :time (x5 / NUM\n                        :year 2008\n                        :quarter 4))\n    :ARG2 (x2 / N\n              :value 8)\n    :ARG3 (x3 / N\n              :mod (x6 / ADJ))\n    :ARG1-of (c2 / V\n                 :ARG0 (r2 / N)))",
+  "candidate_template_amr_sha256": "22ecc6fe113905d41f04142bb6ceb21372ceabc14e68eb2e2d6829486f75f55f",
+  "score_seed": 1407887050,
+  "threshold": 0.75,
+  "score": 0.468650785446963,
+  "accepted": false
+}

@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 8,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "e82430a5c525aa11f476bf8e0244e753dabe7d1220d4affd09c62d7db1bbbf91",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    35,
+    1,
+    17,
+    9,
+    22,
+    30,
+    1,
+    25,
+    43,
+    21
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0001-slot-08-attempt-01",
+  "template_index": 35,
+  "template_sha256": "7dbe3150b9bd154adb65322a28c9917f2fac6555700cb4ce75c6c69ea6c8a687",
+  "user_prompt_sha256": "7e4d26c1f0ffe67581dcb1129ecea09e0a59756a3653ce6ce44294f4c323d674",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Red meat quantity does matter, and less is better than more, though not ideal.",
+  "candidate_sha256": "074b89ac1d59aae7231d020d443b2fe6dea2bc7b1339e5e0b550320dee3db602",
+  "call_sha256": "49d93f872087a410b00280ee0550962b1ee540a357543f5f98e54c4a2ee26029",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 871,
+    "completion_tokens": 17,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 231
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "91e6b58d-611b-4d66-b8fb-a92effd00e5b",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "matter",
+      "quantity"
+    ],
+    "prior_token_jaccard": [
+      0.07407407407407407,
+      0.06666666666666667,
+      0.19047619047619047,
+      0.0,
+      0.19230769230769232,
+      0.08695652173913043,
+      0.07142857142857142,
+      0.08695652173913043
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "matter",
+        "quantity"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "matter",
+        "meat",
+        "quantity"
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (m / matter-01\n            :ARG1 (q / quantity\n                  :quant-of (m2 / meat\n                        :ARG1-of (r / red-02))))\n      :op2 (h / have-concession-91\n            :ARG1 (g / good-02\n                  :ARG1 (l / less)\n                  :ARG2-of (h2 / have-degree-91\n                        :ARG1 l\n                        :ARG3 (m3 / more)))\n            :ARG2 (ii / ideal\n                  :polarity -)))",
+  "raw_amr_sha256": "7703f1cbb5eaee3a66c1ac0e9e477531291503aca4b77dc30429bac3e64a5b6e",
+  "normalized_amr": "(x0 / and\n    :op1 (x1 / matter-01\n             :ARG1 (x3 / quantity\n                       :quant-of (m2 / meat\n                                     :ARG1-of (r / red-02))))\n    :op2 (x2 / have-concession-91\n             :ARG1 (x4 / good-02\n                       :ARG1 (x6 / less)\n                       :ARG2-of (h2 / have-degree-91\n                                    :ARG1 x6\n                                    :ARG3 (m3 / more)))\n             :ARG2 (x5 / ideal\n                       :polarity -)))",
+  "normalized_amr_sha256": "fdcb4304a18467dac078d1caa73618a03595975b5d3b4bcbf803a838bd1f0a60",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / N\n                       :quant-of (m2 / N\n                                     :ARG1-of (r / ADJ))))\n    :op2 (x2 / N\n             :ARG1 (x4 / ADJ\n                       :ARG1 (x6 / N)\n                       :ARG2-of (h2 / N\n                                    :ARG1 x6\n                                    :ARG3 (m3 / N)))\n             :ARG2 (x5 / ADJ\n                       :polarity -)))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / N\n                       :quant-of (m2 / N\n                                     :ARG1-of (r / ADJ))))\n    :op2 (x2 / N\n             :ARG1 (x4 / ADJ\n                       :ARG1 (x6 / N)\n                       :ARG2-of (h2 / N\n                                    :ARG1 x6\n                                    :ARG3 (m3 / N)))\n             :ARG2 (x5 / ADJ\n                       :polarity -)))",
+  "candidate_template_amr_sha256": "acf013d2c760a69c35b89b930480f3a22353d9de4f5f560b2069b44ae779d3df",
+  "score_seed": 2610229606,
+  "threshold": 0.75,
+  "score": 0.42857142857142855,
+  "accepted": false
+}

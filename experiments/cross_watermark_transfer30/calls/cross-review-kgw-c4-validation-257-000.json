@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-257",
+  "ordinal": 0,
+  "request_sha256": "cb23a91e97faa627463c833d3140ecc5ab9fa4c297246f4486f62c32cb68dfb4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nIf you don’t have enough to pay your rent, the rent goes up, so there’s no money for paying staff.\nAs much as I like to think that the U.S. economy is doing great right now, the unemployment rate has been climbing in recent years. This has to do with what people find good and bad jobs. When things are hard for them, they’ll go into industries that offer more job security. They’re less willing to go back to jobs where they might get laid off if something changes. We see it all over the place, whether it’s construction workers who move to agriculture instead, or doctors who move to nursing homes, or teachers who move to special education schools, or farmers who move to farms.\nWhen we look at all of this economic stuff, how are most of our teachers leaving? It’s not because there isn’t enough work for them. There are plenty of opportunities everywhere. Teachers aren’t just being fired; they’re being laid off. They’re being\n\nCANDIDATE 0:\nIf you don’t have enough to pay your rent, the rent goes up, so there’s no money for paying staff. As much as I like to think that the U.S. economy is doing great right now, the unemployment rate has been climbing in recent years, and this has to do with what people find good and bad jobs: when things are hard for them, they’ll go into industries that offer more job security, and they’re less willing to go back to jobs where they might get laid off if something changes. We see it all over the place, whether it’s construction workers who move to agriculture instead, or doctors who move to nursing homes, or teachers who move to special education schools, or farmers who move to farms. When we look at all of this economic stuff, how are most of our teachers leaving? It’s not because there isn’t enough work for them; there are plenty of opportunities everywhere. Teachers aren’t just being fired; they’re being laid off. They’re being\n\nCANDIDATE 1:\nIf you don’t have enough to pay your rent, the rent goes up, so there’s no money for paying staff. As much as I like to think that the U.S. economy is doing great right now, the unemployment rate has been climbing in recent years, and this has to do with what people find good and bad jobs. When things are hard for them, they’ll go into industries that offer more job security, and they’re less willing to go back to jobs where they might get laid off if something changes. We see it all over the place, whether it’s construction workers who move to agriculture instead, or doctors who move to nursing homes, or teachers who move to special education schools, or farmers who move to farms. When we look at all of this economic stuff, how are most of our teachers leaving? It’s not because there isn’t enough work for them, and there are plenty of opportunities everywhere. Teachers aren’t just being fired; they’re being laid off. They’re being\n\nCANDIDATE 2:\nIf you don’t have enough to pay your rent, the rent goes up, so there’s no money for paying staff. As much as I like to think that the U.S. economy is doing great right now, the unemployment rate has been climbing in recent years, and this has to do with what people find good and bad jobs: when things are hard for them, they’ll go into industries that offer more job security, and they’re less willing to go back to jobs where they might get laid off if something changes. We see it all over the place, whether it’s construction workers who move to agriculture instead, or doctors who move to nursing homes, or teachers who move to special education schools, or farmers who move to farms. When we look at all of this economic stuff, how are most of our teachers leaving? It’s not because there isn’t enough work for them, and there are plenty of opportunities everywhere. Teachers aren’t just being fired; they’re being laid off. They’re being\n\nCANDIDATE 3:\nIf you don’t have enough to pay your rent, the rent goes up, so there’s no money for paying staff. As much as I like to think that the U.S. economy is doing great right now, the unemployment rate has been climbing in recent years, and this has to do with what people find good and bad jobs. When things are hard for them, they’ll go into industries that offer more job security; they’re less willing to go back to jobs where they might get laid off if something changes. We see it all over the place, whether it’s construction workers who move to agriculture instead, or doctors who move to nursing homes, or teachers who move to special education schools, or farmers who move to farms. When we look at all of this economic stuff, how are most of our teachers leaving? It’s not because there isn’t enough work for them, and there are plenty of opportunities everywhere. Teachers aren’t just being fired; they’re being laid off. They’re being"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T16:10:19.045092+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "cf5c4151-f660-4f95-a860-b5a98e7d47b4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1159,
+      "completion_tokens": 365,
+      "total_tokens": 1524,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1159
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. Changes are only punctuation and minor conjunction adjustments that do not alter meaning.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves the main content but changes the relation between 'there isn't enough work' and 'there are plenty of opportunities' by replacing the semicolon with 'and,' slightly shifting the logical connection. No entities, numbers, polarity, modality, attribution, events, or relations are substantially changed.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves the main content but changes the relation between 'there isn't enough work' and 'there are plenty of opportunities' by replacing the semicolon with 'and,' slightly shifting the logical connection. No entities, numbers, polarity, modality, attribution, events, or relations are substantially changed.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves the main content but changes the relation between 'there isn't enough work' and 'there are plenty of opportunities' by replacing the semicolon with 'and,' slightly shifting the logical connection. No entities, numbers, polarity, modality, attribution, events, or relations are substantially changed.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.543657916999564
+}

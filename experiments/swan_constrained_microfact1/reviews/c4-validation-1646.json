@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1646",
+  "source_sha256": "34059ab3f501d005f0796a6e07ea730025d1d1127e05e5cb469741902492fda1",
+  "passage_sha256": "fee4b5cb5ee41f92246a871c950d3e78d11745e92cd0d4fcfa547c0252d1cd81",
+  "runtime_sha256": "0c52c4fc7c514640f396fd5cd64fac7ebecca4c4e39bf2caf8cf389788e7d263",
+  "style_request_sha256": "a826bf1dd729e3ba385e5dec4fbe67f6e9d66942caca769720d958b2abff745c",
+  "grounding_request_sha256": "a40ad157f6e2d61b781ce241bc838bbd3d0556109cf06200583e6529482bd711",
+  "style_response": {
+    "id": "fae9e791-0757-4971-8452-ffb28370fc46",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 323,
+      "completion_tokens": 80,
+      "total_tokens": 403,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 323
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, with the same sentence repeated many times, and contains numerous incomplete, nonsensical fragments such as 'May is the month when the nation.' It lacks coherent development and is severely repetitive.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "37947574-6868-4b88-92c7-c71d87650a86",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 912,
+      "completion_tokens": 133,
+      "total_tokens": 1045,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 912
+    },
+    "content": "{\"faithfulness\": 1, \"atomicity\": 1, \"self_containment\": 1, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": true, \"issues\": [\"Most candidate facts are truncated or incomplete\", \"Repeated near-duplicate facts\", \"Unsupported claim 'On May Day'\", \"Referents unresolved in several facts\"], \"reason\": \"Only the first candidate is fully supported by the source; most others are incomplete, repeated, or introduce the unsupported 'May Day' claim, so overall faithfulness, atomicity, and self-containment are very low.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage is largely repetitive, with the same sentence repeated many times, and contains numerous incomplete, nonsensical fragments such as 'May is the month when the nation.' It lacks coherent development and is severely repetitive."
+  },
+  "grounding": {
+    "faithfulness": 1,
+    "atomicity": 1,
+    "self_containment": 1,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": true,
+    "issues": [
+      "Most candidate facts are truncated or incomplete",
+      "Repeated near-duplicate facts",
+      "Unsupported claim 'On May Day'",
+      "Referents unresolved in several facts"
+    ],
+    "reason": "Only the first candidate is fully supported by the source; most others are incomplete, repeated, or introduce the unsupported 'May Day' claim, so overall faithfulness, atomicity, and self-containment are very low."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

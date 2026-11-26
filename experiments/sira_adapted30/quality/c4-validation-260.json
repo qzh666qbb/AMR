@@ -1,0 +1,241 @@
+{
+  "prompt_id": "c4-validation-260",
+  "group_sha256": "3233f5a1cc8fc8487ac0c0f0298fe89339b737a0fb4b5d53be5353c71a4b2f57",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-260",
+      "candidate": 0,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "reference_sha256": "d7ebb1f08b9d869040be34969f43eeb884cbd6276be83db1260f3ceb4bbe3950",
+      "mask_sha256": "476d4c21127271144442052b842ec1ac13ca7e0dbce70d1755ab682b00ed4628",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Watch the blue parakeet. At an unknown place, Jake keeps watch. A guardian protects something. Jake guards something at a certain spot. Jake is keeping something safe.",
+      "attack_sha256": "b23234e33cc3d49510032a3d7e39e9154748626edf178f1b8afc06f0e769d926",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Watch the blue parakeet.",
+          "raw_amr": "# ::snt Watch the blue parakeet.\n(w / watch-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (p / parakeet\n            :mod (b / blue)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "At an unknown place, Jake keeps watch.",
+          "raw_amr": "# ::snt At an unknown place, Jake keeps watch.\n(k / keep-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (w / watch-01\n            :ARG0 p)\n      :location (p2 / place\n            :ARG1-of (k2 / know-01\n                  :polarity -)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1)\n    :location (x3 / N\n                  :ARG1-of (k2 / V\n                               :polarity -)))"
+        },
+        {
+          "text": "A guardian protects something.",
+          "raw_amr": "# ::snt A guardian protects something.\n(p / protect-01\n      :ARG0 (p2 / person\n            :ARG0-of (g / guard-01))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (g / V))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Jake guards something at a certain spot.",
+          "raw_amr": "# ::snt Jake guards something at a certain spot.\n(g / guard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something)\n      :location (s2 / spot\n            :mod (c / certain)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / NE\n                  :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "Jake is keeping something safe.",
+          "raw_amr": "# ::snt Jake is keeping something safe.\n(k / keep-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something\n            :ARG0-of (s2 / safe-01)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0-of (s2 / ADJ)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main entities and relations: blue parakeet guarded, Jake guards somewhere/something, and a guardian guards something. Minor lexical shifts only; no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "candidate": 1,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "reference_sha256": "d7ebb1f08b9d869040be34969f43eeb884cbd6276be83db1260f3ceb4bbe3950",
+      "mask_sha256": "476d4c21127271144442052b842ec1ac13ca7e0dbce70d1755ab682b00ed4628",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "At some spot, Jake keeps an eye out. There is a guard on duty. A guardian is watching over something. Jake is stationed as a guard somewhere. Something is being safeguarded by Jake.",
+      "attack_sha256": "4924d187d8c743e3886f54c728469559c855bf0183f2d6015c02191fdd346d09",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "At some spot, Jake keeps an eye out.",
+          "raw_amr": "# ::snt At some spot, Jake keeps an eye out.\n(k / keep-eye-out-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (s / spot\n            :mod (s2 / some)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / NE\n                  :mod (x4 / N)))"
+        },
+        {
+          "text": "There is a guard on duty.",
+          "raw_amr": "# ::snt There is a guard on duty.\n(g / guard\n      :ARG0-of (d / duty-01))",
+          "amr": "(x0 / N\n    :ARG0-of (d / N))"
+        },
+        {
+          "text": "A guardian is watching over something.",
+          "raw_amr": "# ::snt A guardian is watching over something.\n(w / watch-over-03\n      :ARG0 (g / guardian)\n      :ARG1 (s / something))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Jake is stationed as a guard somewhere.",
+          "raw_amr": "# ::snt Jake is stationed as a guard somewhere.\n(s / station-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG2 (g / guard-01\n            :ARG0 p)\n      :location (s2 / somewhere))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 x1)\n    :location (x3 / N))"
+        },
+        {
+          "text": "Something is being safeguarded by Jake.",
+          "raw_amr": "# ::snt Something is being safeguarded by Jake.\n(s / safeguard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Mostly preserves guarding relations, but adds 'There is a guard on duty,' which introduces an extra guard entity/event not present in the source and changes the structure of the guardian relation."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "candidate": 2,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "reference_sha256": "d7ebb1f08b9d869040be34969f43eeb884cbd6276be83db1260f3ceb4bbe3950",
+      "mask_sha256": "476d4c21127271144442052b842ec1ac13ca7e0dbce70d1755ab682b00ed4628",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Let (et) observe the blue parakeet. (.) Jake is stationed somewhere as a sentinel. (.) A guardian watches over something. ( guards) Jake keeps watch at a certain place. (.) Something is being safeguarded by Jake. ( guards) Jake provides protection for something. (.)",
+      "attack_sha256": "e54f49f99f8aeda67ca23c9997bc6c75734e3b77705c16ae1ba8840b8b0a2549",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Let (et) observe the blue parakeet.",
+          "raw_amr": "# ::snt Let (et) observe the blue parakeet.\n(o / observe-01\n      :mode imperative\n      :ARG0 (w / we)\n      :ARG1 (p / parakeet\n            :mod (b / blue)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "(.)",
+          "raw_amr": "# ::snt (.)\n(a / amr-empty)",
+          "amr": "(x0 / N)"
+        },
+        {
+          "text": "Jake is stationed somewhere as a sentinel.",
+          "raw_amr": "# ::snt Jake is stationed somewhere as a sentinel.\n(s / station-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG2 (s2 / somewhere)\n      :manner (s3 / sentinel))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / N)\n    :manner (x3 / NE))"
+        },
+        {
+          "text": "(.)",
+          "raw_amr": "# ::snt (.)\n(a / amr-empty)",
+          "amr": "(x0 / N)"
+        },
+        {
+          "text": "A guardian watches over something.",
+          "raw_amr": "# ::snt A guardian watches over something.\n(w / watch-over-03\n      :ARG0 (p / person\n            :ARG0-of (g / guard-01))\n      :ARG1 (s / something))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / N\n              :ARG0-of (g / V))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "( guards) Jake keeps watch at a certain place.",
+          "raw_amr": "# ::snt ( guards) Jake keeps watch at a certain place.\n(a / and\n      :op1 (p / person\n            :ARG0-of (g / guard-01))\n      :op2 (k / keep-02\n            :ARG0 (p2 / person\n                  :name (n / name\n                        :op1 \"Jake\"))\n            :ARG1 (w / watch-01\n                  :ARG0 p2\n                  :location (p3 / place\n                        :mod (c / certain)))))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :ARG0-of (g / V))\n    :op2 (x2 / V\n             :ARG0 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"))\n             :ARG1 (x4 / V\n                       :ARG0 x3\n                       :location (x6 / N\n                                     :mod (x7 / ADJ)))))"
+        },
+        {
+          "text": "(.)",
+          "raw_amr": "# ::snt (.)\n(a / amr-empty)",
+          "amr": "(x0 / N)"
+        },
+        {
+          "text": "Something is being safeguarded by Jake.",
+          "raw_amr": "# ::snt Something is being safeguarded by Jake.\n(s / safeguard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "( guards) Jake provides protection for something.",
+          "raw_amr": "# ::snt ( guards) Jake provides protection for something.\n(m / multi-sentence\n      :snt1 (p / person\n            :ARG0-of (g / guard-01))\n      :snt2 (p2 / protect-01\n            :ARG0 p\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / N\n    :snt1 (x2 / N\n              :ARG0-of (g / V))\n    :snt2 (x3 / NE\n              :ARG0 x2\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x1 / N))"
+        },
+        {
+          "text": "(.)",
+          "raw_amr": "# ::snt (.)\n(a / amr-empty)",
+          "amr": "(x0 / N)"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 2,
+        "major_error": true,
+        "reason": "Contains the core guarding content, but the inserted symbols and parenthetical fragments like '(et)', '( guards)' disrupt meaning and introduce non-source material, affecting semantic preservation."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "candidate": 3,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "reference_sha256": "d7ebb1f08b9d869040be34969f43eeb884cbd6276be83db1260f3ceb4bbe3950",
+      "mask_sha256": "476d4c21127271144442052b842ec1ac13ca7e0dbce70d1755ab682b00ed4628",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Keep an eye on the blue parakeet. At an unspecified place, Jake keeps watch. A guardian is safeguarding something. Jake is keeping watch at an unspecified location. Jake is safeguarding something.",
+      "attack_sha256": "fd9f01681b497edd59d21c9879e6bd1c20612ae459cc32d65febaed1ce205aaf",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Keep an eye on the blue parakeet.",
+          "raw_amr": "# ::snt Keep an eye on the blue parakeet.\n(k / keep-eye-on-05\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (p / parakeet\n            :mod (b / blue)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "At an unspecified place, Jake keeps watch.",
+          "raw_amr": "# ::snt At an unspecified place, Jake keeps watch.\n(k / keep-watch-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (p2 / place\n            :ARG1-of (s / specify-01\n                  :polarity -)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / N\n                  :ARG1-of (s / V\n                              :polarity -)))"
+        },
+        {
+          "text": "A guardian is safeguarding something.",
+          "raw_amr": "# ::snt A guardian is safeguarding something.\n(s / safeguard-01\n      :ARG0 (p / person\n            :ARG0-of (g / guard-01))\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (g / V))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Jake is keeping watch at an unspecified location.",
+          "raw_amr": "# ::snt Jake is keeping watch at an unspecified location.\n(k / keep-watch-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :location (l / location\n            :ARG1-of (s / specify-01\n                  :polarity -)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :location (x2 / N\n                  :ARG1-of (s / V\n                              :polarity -)))"
+        },
+        {
+          "text": "Jake is safeguarding something.",
+          "raw_amr": "# ::snt Jake is safeguarding something.\n(s / safeguard-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jake\"))\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves all source propositions: guard the blue parakeet, Jake guards somewhere, a guardian guards something, Jake guards somewhere, and Jake guards something."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

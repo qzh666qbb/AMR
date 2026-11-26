@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 8,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "1f34acf917c266757eb5792b335fef8e966faceeef1218876ad0af282c0df344",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    37,
+    39,
+    15,
+    34,
+    20,
+    22,
+    43,
+    37,
+    34,
+    19
+  ],
+  "attempt": 13,
+  "call_id": "anchor1-pilot-0006-slot-08-attempt-13",
+  "template_index": 20,
+  "template_sha256": "9b1b17478f650df6dfc7ec073f9f5078a74978e765f78133a73288a97d06951f",
+  "user_prompt_sha256": "cbab052088766635ba78984408d30444ae8c2c4b1468867149130d63112c9148",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "After the race, a roughly 90-minute inspection determines whether the winner is officially declared.",
+  "candidate_sha256": "2361a999eeef1b631a79534e9490c01d38e94f4b5a5e9e06f956041d94bfcefc",
+  "call_sha256": "298b294f9278c54af69a243b09d351e7f582e3677b7bab464d197538c7c54a49",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 18,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 185
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "5009c319-7ce8-4456-835b-73c35d6c5ed7",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 14,
+    "anchor_content_lemma_overlap": [
+      "inspection",
+      "minute",
+      "race",
+      "winner"
+    ],
+    "prior_token_jaccard": [
+      0.038461538461538464,
+      0.0,
+      0.043478260869565216,
+      0.09090909090909091,
+      0.037037037037037035,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "anchor_syntax": {
+      "complete": false,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "complete",
+        "deem",
+        "inspection",
+        "minute",
+        "process",
+        "race",
+        "winner"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "declare",
+        "determine",
+        "inspection",
+        "minute",
+        "race",
+        "winner"
+      ]
+    }
+  },
+  "raw_amr": "(d / determine-01\n      :ARG0 (ii / inspect-01\n            :duration (r / roughly\n                  :op1 (t / temporal-quantity\n                        :quant 90\n                        :unit (m / minute))))\n      :ARG1 (t2 / truth-value\n            :polarity-of (d2 / declare-01\n                  :ARG2 (p / person\n                        :ARG0-of (w / win-01))\n                  :mod (o / official)))\n      :time (a / after\n            :op1 (r2 / race-02)))",
+  "raw_amr_sha256": "6d538abd3070b1ef9ba6e7b7ea782c538986a6729529cf1f003149f8bc1000d8",
+  "normalized_amr": "(x0 / determine-01\n    :ARG0 (x1 / inspect-01\n              :duration (x4 / roughly\n                            :op1 (x6 / temporal-quantity\n                                     :quant 90\n                                     :unit (x7 / minute))))\n    :ARG1 (x2 / truth-value\n              :polarity-of (d2 / declare-01\n                               :ARG2 (p / person\n                                        :ARG0-of (w / win-01))\n                               :mod (o / official)))\n    :time (x3 / after\n              :op1 (x5 / race-02)))",
+  "normalized_amr_sha256": "20501f0235136e36ff4e2ca4a1432082d991d9b8821fe50c5862aef20b4e0712",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / V\n              :duration (x4 / N\n                            :op1 (x6 / NUM\n                                     :quant 90\n                                     :unit (x7 / N))))\n    :ARG1 (x2 / N\n              :polarity-of (d2 / V\n                               :ARG2 (p / N\n                                        :ARG0-of (w / V))\n                               :mod (o / N)))\n    :time (x3 / N\n              :op1 (x5 / V)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / V\n              :duration (x4 / N\n                            :op1 (x6 / NUM\n                                     :quant 90\n                                     :unit (x7 / N))))\n    :ARG1 (x2 / N\n              :polarity-of (d2 / V\n                               :ARG2 (p / N\n                                        :ARG0-of (w / V))\n                               :mod (o / N)))\n    :time (x3 / N\n              :op1 (x5 / V)))",
+  "candidate_template_amr_sha256": "ec8783f8d274fe6efc7300f816705206a51c5fe1756d88776120f34b373192ed",
+  "score_seed": 2541963929,
+  "threshold": 0.75,
+  "score": 0.37209302325581395,
+  "accepted": false
+}

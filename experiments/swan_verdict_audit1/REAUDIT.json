@@ -1,0 +1,254 @@
+{
+  "version": "swan-verdict-reaudit:v1",
+  "method": "clopper_pearson_exact (scipy-free, lgamma log-space + bisection)",
+  "decision_rule": {
+    "fpr": "FAIL if lower95>0.01; PASS_STRICT if oneSidedUpper95<=0.01; PASS_RELAXED if oneSidedUpper95<=0.015; else INCONCLUSIVE",
+    "tpr": "PASS if lower95>=0.80; FAIL if upper95<0.80; else INCONCLUSIVE"
+  },
+  "items": [
+    {
+      "id": "E1",
+      "label": "v1 正式独立 FPR",
+      "kind": "fpr",
+      "k": 6,
+      "n": 1000,
+      "gate": 0.01,
+      "old_rule": "点估计 <= 1%",
+      "old_verdict": "接受(complete)",
+      "src": "experiments/swan_elastic_formal_null1/results/RESULT.json#independent_test_fpr",
+      "observed_rate": 0.006,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.0022049824851437015,
+        "upper": 0.013013423270974631,
+        "one_sided_upper_95": 0.011807823003840767
+      },
+      "new_verdict": "PASS_RELAXED"
+    },
+    {
+      "id": "E2",
+      "label": "v1 短文本干净 FPR",
+      "kind": "fpr",
+      "k": 10,
+      "n": 1000,
+      "gate": 0.01,
+      "old_rule": "单侧上界 <= 1%",
+      "old_verdict": "No-Go",
+      "src": "experiments/swan_elastic_length_boundary_audited2/results/RESULT.json#summary.clean_short_fpr",
+      "observed_rate": 0.01,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.0048055106910434835,
+        "upper": 0.018313243055111485,
+        "one_sided_upper_95": 0.016903175120561525
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E3",
+      "label": "v1 旧校准短文本 FPR(未校准)",
+      "kind": "fpr",
+      "k": 168,
+      "n": 1000,
+      "gate": 0.01,
+      "old_rule": "诊断",
+      "old_verdict": "诊断(过门失败)",
+      "src": "experiments/swan_elastic_length_boundary_audited2/results/RESULT.json:730",
+      "observed_rate": 0.168,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.14533224927465382,
+        "upper": 0.19264105541450322,
+        "one_sided_upper_95": 0.18866709852088148
+      },
+      "new_verdict": "FAIL_OVER_BUDGET"
+    },
+    {
+      "id": "E4",
+      "label": "v4 P2 压力 FPR",
+      "kind": "fpr",
+      "k": 51,
+      "n": 5000,
+      "gate": 0.01,
+      "old_rule": "点估计 <= 1%",
+      "old_verdict": "No-Go",
+      "src": "experiments/swan_elastic_v4_p2_formal/RESULT.json#summary.independent_null_punctuation_stress",
+      "observed_rate": 0.0102,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.007603735661497767,
+        "upper": 0.01338955419068183,
+        "one_sided_upper_95": 0.01286310199456217
+      },
+      "new_verdict": "PASS_RELAXED"
+    },
+    {
+      "id": "E5",
+      "label": "v3 baseline 检出率",
+      "kind": "tpr",
+      "k": 20,
+      "n": 30,
+      "gate": 0.8,
+      "old_rule": "点估计 >= 80%",
+      "old_verdict": "No-Go",
+      "src": "experiments/swan_elastic_v3_development1/RESULT.json#summary.baseline_detection",
+      "observed_rate": 0.6666666666666666,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.4718799552101095,
+        "upper": 0.8271257784739605,
+        "one_sided_upper_95": 0.8066915788794067
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E6",
+      "label": "v4 开发 baseline 检出率",
+      "kind": "tpr",
+      "k": 25,
+      "n": 30,
+      "gate": 0.8,
+      "old_rule": "点估计 >= 80%",
+      "old_verdict": "Go",
+      "src": "experiments/swan_elastic_v4_development1/RESULT.json#summary.baseline_detection",
+      "observed_rate": 0.8333333333333334,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.652788301165848,
+        "upper": 0.9435783035319285,
+        "one_sided_upper_95": 0.9319444264196155
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E7",
+      "label": "v3 五变体全存活",
+      "kind": "tpr",
+      "k": 18,
+      "n": 20,
+      "gate": 0.8,
+      "old_rule": "点估计 >= 80%",
+      "old_verdict": "通过",
+      "src": "experiments/swan_elastic_v3_development1/RESULT.json#summary.survival_all_five_variants",
+      "observed_rate": 0.9,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.6830172859809185,
+        "upper": 0.9876514728297052,
+        "one_sided_upper_95": 0.9819347969145813
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E8",
+      "label": "v4 开发五变体全存活",
+      "kind": "tpr",
+      "k": 20,
+      "n": 25,
+      "gate": 0.8,
+      "old_rule": "点估计 >= 80%",
+      "old_verdict": "Go",
+      "src": "experiments/swan_elastic_v4_development1/RESULT.json#summary.survival_all_five_variants",
+      "observed_rate": 0.8,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.5929625677213077,
+        "upper": 0.9316885359875158,
+        "one_sided_upper_95": 0.9177091001387534
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E9",
+      "label": "v1 正例 baseline 检出",
+      "kind": "tpr",
+      "k": 28,
+      "n": 30,
+      "gate": 0.8,
+      "old_rule": "探索性",
+      "old_verdict": "接受(探索)",
+      "src": "experiments/swan_elastic_positive_attack1/results/RESULT.json#summary.cohorts.confirmation_baseline_positive",
+      "observed_rate": 0.9333333333333333,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.7792645984770299,
+        "upper": 0.9918218655393436,
+        "one_sided_upper_95": 0.9880241990347909
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    },
+    {
+      "id": "E10",
+      "label": "v1 句界攻击检出",
+      "kind": "tpr",
+      "k": 27,
+      "n": 30,
+      "gate": 0.8,
+      "old_rule": "探索性",
+      "old_verdict": "接受(探索)",
+      "src": "experiments/swan_elastic_positive_attack1/results/RESULT.json#summary.cohorts.confirmation_boundary_attack",
+      "observed_rate": 0.9,
+      "ci": {
+        "method": "clopper_pearson_exact",
+        "confidence_level": 0.95,
+        "lower": 0.734711549525785,
+        "upper": 0.9788828629702773,
+        "one_sided_upper_95": 0.9721844502602501
+      },
+      "new_verdict": "INCONCLUSIVE_UNDERPOWERED"
+    }
+  ],
+  "cross_validation": [
+    {
+      "id": "E1",
+      "k": 6,
+      "n": 1000,
+      "computed_lower": 0.002205,
+      "computed_one_sided_upper_95": 0.011808,
+      "stored_lower": 0.002205,
+      "stored_one_sided_upper_95": 0.011808,
+      "match": true
+    },
+    {
+      "id": "E4",
+      "k": 51,
+      "n": 5000,
+      "computed_lower": 0.007604,
+      "computed_one_sided_upper_95": 0.012863
+    },
+    {
+      "id": "E5",
+      "k": 20,
+      "n": 30,
+      "computed_lower": 0.47188,
+      "computed_one_sided_upper_95": 0.806692
+    },
+    {
+      "id": "E6",
+      "k": 25,
+      "n": 30,
+      "computed_lower": 0.652788,
+      "computed_one_sided_upper_95": 0.931944
+    }
+  ],
+  "power_analysis": {
+    "fpr_1_vs_1.5pct_n": 2830,
+    "fpr_1_vs_2pct_n": 793,
+    "tpr_80_vs_66.7pct_n": 70,
+    "tpr_80_vs_93.3pct_n": 43,
+    "n_to_demonstrate_fpr_upper_le_1pct_if_true_0.5pct": 538.4031461749787,
+    "n_to_demonstrate_fpr_upper_le_1pct_if_true_0.8pct": 5367.798201061095,
+    "n_to_demonstrate_fpr_upper_le_1pct_if_true_1.0pct": "inf",
+    "n_to_demonstrate_tpr_lower_ge_80pct_if_true_85pct": 368,
+    "n_to_demonstrate_tpr_lower_ge_80pct_if_true_90pct": 83
+  }
+}

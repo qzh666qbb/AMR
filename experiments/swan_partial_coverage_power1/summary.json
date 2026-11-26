@@ -1,0 +1,616 @@
+{
+  "status": "complete_offline_power_audit",
+  "inputs": {
+    "quality_documents": [
+      {
+        "prompt_id": "c4-train-00002-00000014",
+        "short_slots": 4
+      },
+      {
+        "prompt_id": "c4-train-00002-00000017",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000035",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000047",
+        "short_slots": 0
+      },
+      {
+        "prompt_id": "c4-train-00002-00000064",
+        "short_slots": 5
+      },
+      {
+        "prompt_id": "c4-train-00002-00000071",
+        "short_slots": 6
+      },
+      {
+        "prompt_id": "c4-train-00002-00000075",
+        "short_slots": 1
+      },
+      {
+        "prompt_id": "c4-train-00002-00000088",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000092",
+        "short_slots": 1
+      },
+      {
+        "prompt_id": "c4-train-00002-00000110",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000116",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000136",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000150",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000176",
+        "short_slots": 1
+      }
+    ],
+    "quality_document_count": 14,
+    "quality_manifest_sha256": "f2d1ea804d595d4db9e1208638864d9acc2e8c7016ccbb8e318c5b353848aaf8",
+    "oracle_original_units": 150,
+    "oracle_original_green": 147,
+    "oracle_target_green_rate": 0.98,
+    "calibrated_lambda": 0.10655737704918032,
+    "calibrated_threshold": 2.1265867503525167,
+    "calibration_human_test_fpr": 0.03,
+    "calibration_machine_quality_documents": 13,
+    "calibration_machine_quality_gate": 18
+  },
+  "rules": {
+    "fixed_primary": {
+      "name": "fixed_bank50_primary",
+      "lambda": 0.25,
+      "threshold": 2.33,
+      "denominator": 12,
+      "minimum_total_green": 7,
+      "null_binomial_tail": 0.014252781867980957,
+      "slot_sensitivity": [
+        {
+          "candidate_slots": 0,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 7,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.014252781867980957,
+            "target_p_0.90": 0.014252781867980957,
+            "historical_bank50_147_of_150": 0.014252781867980957,
+            "target_p_1.00": 0.014252781867980957
+          }
+        },
+        {
+          "candidate_slots": 1,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 6,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.028974246978759766,
+            "target_p_0.90": 0.031650876998901366,
+            "historical_bank50_147_of_150": 0.03379218101501465,
+            "target_p_1.00": 0.03432750701904297
+          }
+        },
+        {
+          "candidate_slots": 2,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 5,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.056454315185546874,
+            "target_p_0.90": 0.06686883926391601,
+            "historical_bank50_147_of_150": 0.07580781021118163,
+            "target_p_1.00": 0.07812690734863281
+          }
+        },
+        {
+          "candidate_slots": 3,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 4,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.10460986328125002,
+            "target_p_0.90": 0.13297457122802736,
+            "historical_bank50_147_of_150": 0.15881086199951172,
+            "target_p_1.00": 0.1657257080078125
+          }
+        },
+        {
+          "candidate_slots": 4,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 3,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.18258928222656257,
+            "target_p_0.90": 0.2454383575439453,
+            "historical_bank50_147_of_150": 0.30513443574707033,
+            "target_p_1.00": 0.3214569091796875
+          }
+        },
+        {
+          "candidate_slots": 5,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 2,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.2967729882812501,
+            "target_p_0.90": 0.41291229370117183,
+            "historical_bank50_147_of_150": 0.5244592992777344,
+            "target_p_1.00": 0.5550537109375
+          }
+        },
+        {
+          "candidate_slots": 6,
+          "required_total_green": 7,
+          "required_background_green_if_all_targets_green": 1,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.4435436250000001,
+            "target_p_0.90": 0.6192083891601563,
+            "historical_bank50_147_of_150": 0.779679064526906,
+            "target_p_1.00": 0.822021484375
+          }
+        }
+      ],
+      "quality_cohort": {
+        "documents": [
+          {
+            "prompt_id": "c4-train-00002-00000014",
+            "short_slots": 4,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.18258928222656257,
+              "target_p_0.90": 0.2454383575439453,
+              "historical_bank50_147_of_150": 0.30513443574707033,
+              "target_p_1.00": 0.3214569091796875
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000017",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.10460986328125002,
+              "target_p_0.90": 0.13297457122802736,
+              "historical_bank50_147_of_150": 0.15881086199951172,
+              "target_p_1.00": 0.1657257080078125
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000035",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.10460986328125002,
+              "target_p_0.90": 0.13297457122802736,
+              "historical_bank50_147_of_150": 0.15881086199951172,
+              "target_p_1.00": 0.1657257080078125
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000047",
+            "short_slots": 0,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.014252781867980957,
+              "target_p_0.90": 0.014252781867980957,
+              "historical_bank50_147_of_150": 0.014252781867980957,
+              "target_p_1.00": 0.014252781867980957
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000064",
+            "short_slots": 5,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.2967729882812501,
+              "target_p_0.90": 0.41291229370117183,
+              "historical_bank50_147_of_150": 0.5244592992777344,
+              "target_p_1.00": 0.5550537109375
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000071",
+            "short_slots": 6,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.4435436250000001,
+              "target_p_0.90": 0.6192083891601563,
+              "historical_bank50_147_of_150": 0.779679064526906,
+              "target_p_1.00": 0.822021484375
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000075",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.028974246978759766,
+              "target_p_0.90": 0.031650876998901366,
+              "historical_bank50_147_of_150": 0.03379218101501465,
+              "target_p_1.00": 0.03432750701904297
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000088",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.056454315185546874,
+              "target_p_0.90": 0.06686883926391601,
+              "historical_bank50_147_of_150": 0.07580781021118163,
+              "target_p_1.00": 0.07812690734863281
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000092",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.028974246978759766,
+              "target_p_0.90": 0.031650876998901366,
+              "historical_bank50_147_of_150": 0.03379218101501465,
+              "target_p_1.00": 0.03432750701904297
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000110",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.056454315185546874,
+              "target_p_0.90": 0.06686883926391601,
+              "historical_bank50_147_of_150": 0.07580781021118163,
+              "target_p_1.00": 0.07812690734863281
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000116",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.10460986328125002,
+              "target_p_0.90": 0.13297457122802736,
+              "historical_bank50_147_of_150": 0.15881086199951172,
+              "target_p_1.00": 0.1657257080078125
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000136",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.056454315185546874,
+              "target_p_0.90": 0.06686883926391601,
+              "historical_bank50_147_of_150": 0.07580781021118163,
+              "target_p_1.00": 0.07812690734863281
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000150",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.056454315185546874,
+              "target_p_0.90": 0.06686883926391601,
+              "historical_bank50_147_of_150": 0.07580781021118163,
+              "target_p_1.00": 0.07812690734863281
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000176",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.028974246978759766,
+              "target_p_0.90": 0.031650876998901366,
+              "historical_bank50_147_of_150": 0.03379218101501465,
+              "target_p_1.00": 0.03432750701904297
+            }
+          }
+        ],
+        "guaranteed_detectable_documents": 0,
+        "minimum_required_documents": 3,
+        "guaranteed_gate_pass": false,
+        "modeled_expected_detected_documents": {
+          "target_p_0.80": 1.56372826889801,
+          "target_p_0.90": 2.053163524009705,
+          "historical_bank50_147_of_150": 2.5045659513079963,
+          "target_p_1.00": 2.625452160835266
+        }
+      }
+    },
+    "calibrated_sensitivity": {
+      "name": "bank100_calibrated_sensitivity",
+      "lambda": 0.10655737704918032,
+      "threshold": 2.1265867503525167,
+      "denominator": 12,
+      "minimum_total_green": 4,
+      "null_binomial_tail": 0.03161850045900207,
+      "slot_sensitivity": [
+        {
+          "candidate_slots": 0,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 4,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.03161850045900207,
+            "target_p_0.90": 0.03161850045900207,
+            "historical_bank50_147_of_150": 0.03161850045900207,
+            "target_p_1.00": 0.03161850045900207
+          }
+        },
+        {
+          "candidate_slots": 1,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 3,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.08782394403060205,
+            "target_p_0.90": 0.09592922076314953,
+            "historical_bank50_147_of_150": 0.10241344214918754,
+            "target_p_1.00": 0.10403449749569707
+          }
+        },
+        {
+          "candidate_slots": 2,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 2,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.21205791505027358,
+            "target_p_0.90": 0.24930370784560266,
+            "historical_bank50_147_of_150": 0.28113753659428903,
+            "target_p_1.00": 0.2893789374637417
+          }
+        },
+        {
+          "candidate_slots": 3,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 1,
+          "all_targets_green_zero_background_detected": false,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.42751312714502143,
+            "target_p_0.90": 0.5264849002697377,
+            "historical_bank50_147_of_150": 0.614137942166114,
+            "target_p_1.00": 0.6372561940191483
+          }
+        },
+        {
+          "candidate_slots": 4,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 0,
+          "all_targets_green_zero_background_detected": true,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.6857946753217375,
+            "target_p_0.90": 0.8395119704268523,
+            "historical_bank50_147_of_150": 0.9675707278595299,
+            "target_p_1.00": 1.0
+          }
+        },
+        {
+          "candidate_slots": 5,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 0,
+          "all_targets_green_zero_background_detected": true,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.8577173567156173,
+            "target_p_0.90": 0.9596719017082226,
+            "historical_bank50_147_of_150": 0.9982243506858356,
+            "target_p_1.00": 0.9999999999999999
+          }
+        },
+        {
+          "candidate_slots": 6,
+          "required_total_green": 4,
+          "required_background_green_if_all_targets_green": 0,
+          "all_targets_green_zero_background_detected": true,
+          "modeled_detection_probability": {
+            "target_p_0.80": 0.9433591839937441,
+            "target_p_0.90": 0.9914700203937616,
+            "historical_bank50_147_of_150": 0.9999213755569034,
+            "target_p_1.00": 0.9999999999999998
+          }
+        }
+      ],
+      "quality_cohort": {
+        "documents": [
+          {
+            "prompt_id": "c4-train-00002-00000014",
+            "short_slots": 4,
+            "all_targets_green_zero_background_detected": true,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.6857946753217375,
+              "target_p_0.90": 0.8395119704268523,
+              "historical_bank50_147_of_150": 0.9675707278595299,
+              "target_p_1.00": 1.0
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000017",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.42751312714502143,
+              "target_p_0.90": 0.5264849002697377,
+              "historical_bank50_147_of_150": 0.614137942166114,
+              "target_p_1.00": 0.6372561940191483
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000035",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.42751312714502143,
+              "target_p_0.90": 0.5264849002697377,
+              "historical_bank50_147_of_150": 0.614137942166114,
+              "target_p_1.00": 0.6372561940191483
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000047",
+            "short_slots": 0,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.03161850045900207,
+              "target_p_0.90": 0.03161850045900207,
+              "historical_bank50_147_of_150": 0.03161850045900207,
+              "target_p_1.00": 0.03161850045900207
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000064",
+            "short_slots": 5,
+            "all_targets_green_zero_background_detected": true,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.8577173567156173,
+              "target_p_0.90": 0.9596719017082226,
+              "historical_bank50_147_of_150": 0.9982243506858356,
+              "target_p_1.00": 0.9999999999999999
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000071",
+            "short_slots": 6,
+            "all_targets_green_zero_background_detected": true,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.9433591839937441,
+              "target_p_0.90": 0.9914700203937616,
+              "historical_bank50_147_of_150": 0.9999213755569034,
+              "target_p_1.00": 0.9999999999999998
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000075",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.08782394403060205,
+              "target_p_0.90": 0.09592922076314953,
+              "historical_bank50_147_of_150": 0.10241344214918754,
+              "target_p_1.00": 0.10403449749569707
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000088",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.21205791505027358,
+              "target_p_0.90": 0.24930370784560266,
+              "historical_bank50_147_of_150": 0.28113753659428903,
+              "target_p_1.00": 0.2893789374637417
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000092",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.08782394403060205,
+              "target_p_0.90": 0.09592922076314953,
+              "historical_bank50_147_of_150": 0.10241344214918754,
+              "target_p_1.00": 0.10403449749569707
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000110",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.21205791505027358,
+              "target_p_0.90": 0.24930370784560266,
+              "historical_bank50_147_of_150": 0.28113753659428903,
+              "target_p_1.00": 0.2893789374637417
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000116",
+            "short_slots": 3,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.42751312714502143,
+              "target_p_0.90": 0.5264849002697377,
+              "historical_bank50_147_of_150": 0.614137942166114,
+              "target_p_1.00": 0.6372561940191483
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000136",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.21205791505027358,
+              "target_p_0.90": 0.24930370784560266,
+              "historical_bank50_147_of_150": 0.28113753659428903,
+              "target_p_1.00": 0.2893789374637417
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000150",
+            "short_slots": 2,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.21205791505027358,
+              "target_p_0.90": 0.24930370784560266,
+              "historical_bank50_147_of_150": 0.28113753659428903,
+              "target_p_1.00": 0.2893789374637417
+            }
+          },
+          {
+            "prompt_id": "c4-train-00002-00000176",
+            "short_slots": 1,
+            "all_targets_green_zero_background_detected": false,
+            "modeled_detection_probability": {
+              "target_p_0.80": 0.08782394403060205,
+              "target_p_0.90": 0.09592922076314953,
+              "historical_bank50_147_of_150": 0.10241344214918754,
+              "target_p_1.00": 0.10403449749569707
+            }
+          }
+        ],
+        "guaranteed_detectable_documents": 3,
+        "minimum_required_documents": 3,
+        "guaranteed_gate_pass": true,
+        "modeled_expected_detected_documents": {
+          "target_p_0.80": 4.912732590218066,
+          "target_p_0.90": 5.686729587468912,
+          "historical_bank50_147_of_150": 6.271539253884332,
+          "target_p_1.00": 6.413006324858505
+        }
+      }
+    }
+  },
+  "decisions": {
+    "fixed_primary": "stop_fixed_partial_coverage_route",
+    "calibrated_sensitivity": "requires_new_bank100_null_validation",
+    "overall": "stop_fixed_partial_coverage_route;requires_new_bank100_null_validation"
+  },
+  "resource_counts": {
+    "new_api_calls": 0,
+    "new_neural_parser_calls": 0,
+    "new_s2match_calls": 0,
+    "new_injection_detection_or_attack_calls": 0
+  },
+  "limitations": [
+    "Exact binomial sensitivities assume independent sentence units.",
+    "The 147/150 target rate comes from low-quality bank50 assets.",
+    "No bank100 targeted-green rate is available.",
+    "The calibrated bank100 machine-quality continuation gate failed.",
+    "No modeled probability is an empirical TPR estimate."
+  ],
+  "manifest_sha256": "d39bd984fdbd6aafbf7bb17f6e5cfd12eb7f6cb122fc499ba9a7167195bf3d1e"
+}

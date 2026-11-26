@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-268-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "3de08927ab2fd43bcca4cc4cd3e8a9807f44a6a8c29ecba78b2be86c4146cfe4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:55:30.286597+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e1c19449-71fa-4589-8707-29258279c589",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 41,
+      "total_tokens": 174,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 133
+    },
+    "content": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0623497920000773
+}

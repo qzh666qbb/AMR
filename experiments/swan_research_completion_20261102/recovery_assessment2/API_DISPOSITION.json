@@ -1,0 +1,48 @@
+{
+  "schema": "unknown-provider-request-budget-disposition/v1",
+  "status": "CONSERVATIVE_RESERVATION_ADOPTED_PROVIDER_CHARGE_UNKNOWN",
+  "decision_basis": "User delegated review and disposition on 2026-11-03; preserve evidence and use the existing frozen reservation in full.",
+  "budget_disposition_complete": true,
+  "provider_reconciliation_complete": false,
+  "provider_dashboard_observation": {
+    "requested_url": "https://platform.deepseek.com/usage",
+    "observed_url": "https://platform.deepseek.com/sign_in",
+    "authenticated_session_available": false,
+    "login_or_sms_attempted": false
+  },
+  "cases": [
+    {
+      "experiment": "W05_LLM_Null",
+      "call_id_sha256": "f7cf608ab16c5d9f5a1f7ab6c02978baf7a41dcdcd21b1242caa327170ff9440",
+      "journal_sha256": "f5c1e2fb1107f7ba640540efb29601fa31e17a764570d62f57d03e5915a738fe",
+      "confirmed_response_cost_nanodollars": 45954900,
+      "unknown_request_retained_reserve_nanodollars": 544200,
+      "budget_exposure_nanodollars": 46499100,
+      "phase_cap_nanodollars": 15000000000,
+      "unknown_request_replay_allowed": false
+    },
+    {
+      "experiment": "W04_confirmation",
+      "call_id_sha256": "7dce02ab20d2b2f49f96031b2327717e1740d43598de9685b458dba196d0a5dd",
+      "journal_sha256": "86aed4e1e9ebc3c77dbf28572103e566c8b8903062f5493f8e3198cc0476fc6c",
+      "confirmed_response_cost_nanodollars": 286228200,
+      "unknown_request_retained_reserve_nanodollars": 1080300,
+      "budget_exposure_nanodollars": 287308500,
+      "phase_cap_nanodollars": 25000000000,
+      "unknown_request_replay_allowed": false
+    }
+  ],
+  "combined_unknown_reservation_nanodollars": 1624500,
+  "combined_unknown_reservation_usd": "0.0016245",
+  "accounting_interpretation": "A conservative research-budget reservation under the frozen tariff, not proof of the provider's actual charge. It was already included in exposure; do not add it twice.",
+  "generated_response_or_token_usage_inferred": false,
+  "old_journal_or_halt_modified": false,
+  "same_manifest_restart_allowed": false,
+  "future_successor_requirements": [
+    "Retain the original journal and this separate disposition by SHA.",
+    "Keep both uncertain call identifiers permanently non-replayable.",
+    "Carry the existing exposure forward once without increasing the phase caps.",
+    "Do not treat missing responses as successful generation or remove the source denominator.",
+    "Freeze and verify a new missing-response policy before any successor dispatch."
+  ]
+}

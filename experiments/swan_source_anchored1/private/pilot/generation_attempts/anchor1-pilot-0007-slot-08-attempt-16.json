@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 8,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "b537bbe3bf582fa0c45b34bafc7eb0bec4aed77292209a06bb3f3a116a59c794",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    1,
+    20,
+    40,
+    45,
+    38,
+    38,
+    12,
+    18,
+    49,
+    19
+  ],
+  "attempt": 16,
+  "call_id": "anchor1-pilot-0007-slot-08-attempt-16",
+  "template_index": 38,
+  "template_sha256": "bef73be925fbc0b8d1a1e7f17191140fe86fc34f117422d2ff6e433132af504e",
+  "user_prompt_sha256": "2c6489abdf82e3b67f75287d3b1cfb712b89b27aedd0401f0de5b153f42dee34",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Jeff Deardorff said he does not want to say anything in case it does not happen.",
+  "candidate_sha256": "3ff4ce808e89786af3b9aa7c7b3c7575a2134cfcdc158ea1186897a3cd200e57",
+  "call_sha256": "146723e205386344bf10c7ef59d8216d7efbb446fc4ca3cc37d989acfa121f22",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 756,
+    "completion_tokens": 20,
+    "total_tokens": 776,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 244
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bfed03a6-4bf1-4153-a785-6786e5de0881",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "case",
+      "happen",
+      "say",
+      "want"
+    ],
+    "prior_token_jaccard": [
+      0.08333333333333333,
+      0.07142857142857142,
+      0.125,
+      0.08,
+      0.07692307692307693,
+      0.07142857142857142,
+      0.16666666666666666,
+      0.18181818181818182
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "case",
+        "happen",
+        "lot",
+        "people",
+        "say",
+        "thing",
+        "want"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "case",
+        "deardorff",
+        "happen",
+        "jeff",
+        "say",
+        "want"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :ARG1 (w / want-01\n            :polarity -\n            :ARG0 p\n            :ARG1 (s2 / say-01\n                  :ARG0 p\n                  :ARG1 (a / anything))\n            :condition (ii / it\n                  :polarity -)))",
+  "raw_amr_sha256": "21c54af1a53b255ef0590d6adc77f1a68af32f8f0680cc409f49638998548417",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :ARG1 (x2 / want-01\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / say-01\n                        :ARG0 x1\n                        :ARG1 (x6 / anything))\n              :condition (x5 / it\n                             :polarity -)))",
+  "normalized_amr_sha256": "b57fd31c442e8dc912ca8f05efe181302efdd859026658780629e5c659f875bc",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / V\n                        :ARG0 x1\n                        :ARG1 (x6 / N))\n              :condition (x5 / N\n                             :polarity -)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :polarity -\n              :ARG0 x1\n              :ARG1 (x4 / V\n                        :ARG0 x1\n                        :ARG1 (x6 / N))\n              :condition (x5 / N\n                             :polarity -)))",
+  "candidate_template_amr_sha256": "4c95e19819f651410b23feb6788e9996cbe4815044215ee279d652e232e4a34c",
+  "score_seed": 2424408009,
+  "threshold": 0.75,
+  "score": 0.35714285714285715,
+  "accepted": false
+}

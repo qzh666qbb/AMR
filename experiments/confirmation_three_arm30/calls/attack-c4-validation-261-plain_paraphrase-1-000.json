@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-261-plain_paraphrase-1",
+  "ordinal": 0,
+  "request_sha256": "24f27a3cf8bbbec22ac4b873ca08aa0363357ab1ef2be12f55529da6559029a4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nTell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T04:44:18.091219+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1bc2210f-6869-4a3a-9ea7-bc7772d32c0b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 50,
+      "total_tokens": 169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 119
+    },
+    "content": "Inform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash a name. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.739428917000005
+}

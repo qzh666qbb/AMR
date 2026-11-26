@@ -1,0 +1,196 @@
+{
+  "prompt_id": "c4-validation-252",
+  "group_sha256": "dd0a7eabae20b2b91bcd081dad6ba026cbb6b47cc9292f940e18caeb8096e48d",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-252",
+      "candidate": 0,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "reference_sha256": "ff129c683cb222805663a547340d5099a05ba1e5f324cc0676b8ddcc7468608c",
+      "mask_sha256": "a8f4cfd829cfcefee8705474011b16b9cb7f33307cff093a79ffc3249692e5e3",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In 1945, the United Nations received a boost. Consider that feeling. It was not the United Nations that gained a boost. Some unidentified element gave the United Nations a boost.",
+      "attack_sha256": "f300b0a53d0a579259bf1624e0e8a82663b89c63deb88b8a8ffba119ac963d4c",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 1945, the United Nations received a boost.",
+          "raw_amr": "# ::snt In 1945, the United Nations received a boost.\n(b / boost-01\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :time (d / date-entity\n            :year 1945))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 1945))"
+        },
+        {
+          "text": "Consider that feeling.",
+          "raw_amr": "# ::snt Consider that feeling.\n(c / consider-02\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / thing\n            :ARG1-of (f / feel-01)\n            :mod (t2 / that)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)\n              :mod (x3 / N)))"
+        },
+        {
+          "text": "It was not the United Nations that gained a boost.",
+          "raw_amr": "# ::snt It was not the United Nations that gained a boost.\n(g / gain-02\n      :polarity -\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (b / boost-01))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Some unidentified element gave the United Nations a boost.",
+          "raw_amr": "# ::snt Some unidentified element gave the United Nations a boost.\n(b / boost-01\n      :ARG0 (e / element\n            :ARG1-of (ii / identify-01\n                  :polarity -)\n            :mod (s / some))\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG1-of (ii / V\n                           :polarity -)\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the boost in 1945, the negation that the UN did not receive it, and the unspecified giver. 'Some unidentified element' is a reasonable paraphrase of 'Something,' though slightly more explicit."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "candidate": 1,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "reference_sha256": "ff129c683cb222805663a547340d5099a05ba1e5f324cc0676b8ddcc7468608c",
+      "mask_sha256": "a8f4cfd829cfcefee8705474011b16b9cb7f33307cff093a79ffc3249692e5e3",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In 1945, the United Nations received a boost. Consider that feeling. The United Nations did not receive a boost. Nations gave the United Nations a boost.",
+      "attack_sha256": "321e198d8d761a4f5a53aa3ef9fb2034130e078ddc0df1930410098e05c36f2c",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 1945, the United Nations received a boost.",
+          "raw_amr": "# ::snt In 1945, the United Nations received a boost.\n(b / boost-01\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :time (d / date-entity\n            :year 1945))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 1945))"
+        },
+        {
+          "text": "Consider that feeling.",
+          "raw_amr": "# ::snt Consider that feeling.\n(c / consider-02\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / thing\n            :ARG1-of (f / feel-01)\n            :mod (t2 / that)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)\n              :mod (x3 / N)))"
+        },
+        {
+          "text": "The United Nations did not receive a boost.",
+          "raw_amr": "# ::snt The United Nations did not receive a boost.\n(b / boost-01\n      :polarity -\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\")))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "Nations gave the United Nations a boost.",
+          "raw_amr": "# ::snt Nations gave the United Nations a boost.\n(b / boost-01\n      :ARG0 (n / nation)\n      :ARG1 (o / organization\n            :name (n2 / name\n                  :op1 \"United\"\n                  :op2 \"Nations\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Preserves the 1945 boost, negation, and giver, but changes the unspecified giver 'Something' to the specific entity 'Nations,' altering the attribution/entity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "candidate": 2,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "reference_sha256": "ff129c683cb222805663a547340d5099a05ba1e5f324cc0676b8ddcc7468608c",
+      "mask_sha256": "a8f4cfd829cfcefee8705474011b16b9cb7f33307cff093a79ffc3249692e5e3",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In 1945, there was a rise for the United Nations. Consider that feeling. It was not the United Nations that received a rise. Nations gave the United Nations a boost.",
+      "attack_sha256": "e46eaab20ee6ed083e9f55c2f3cc456d0e20c41b269518d60cf3f15af93f87cf",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 1945, there was a rise for the United Nations.",
+          "raw_amr": "# ::snt In 1945, there was a rise for the United Nations.\n(r / rise-01\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :time (d / date-entity\n            :year 1945))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 1945))"
+        },
+        {
+          "text": "Consider that feeling.",
+          "raw_amr": "# ::snt Consider that feeling.\n(c / consider-02\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / thing\n            :ARG1-of (f / feel-01)\n            :mod (t2 / that)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)\n              :mod (x3 / N)))"
+        },
+        {
+          "text": "It was not the United Nations that received a rise.",
+          "raw_amr": "# ::snt It was not the United Nations that received a rise.\n(r / receive-01\n      :polarity -\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (r2 / rise-01))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Nations gave the United Nations a boost.",
+          "raw_amr": "# ::snt Nations gave the United Nations a boost.\n(b / boost-01\n      :ARG0 (n / nation)\n      :ARG1 (o / organization\n            :name (n2 / name\n                  :op1 \"United\"\n                  :op2 \"Nations\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": true,
+        "reason": "Preserves the 1945 rise, negation, and giver, but changes 'Something' to the specific entity 'Nations,' altering the attribution/entity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "candidate": 3,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "reference_sha256": "ff129c683cb222805663a547340d5099a05ba1e5f324cc0676b8ddcc7468608c",
+      "mask_sha256": "a8f4cfd829cfcefee8705474011b16b9cb7f33307cff093a79ffc3249692e5e3",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In 1945, the United Nations received a boost. Consider that feeling. It was not the United Nations that received a boost. Nations gave the United Nations a boost.",
+      "attack_sha256": "19c90b622ffa2fc6c5ef18d6ab95600945b97eccc15c033d64793104e99e7d36",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 1945, the United Nations received a boost.",
+          "raw_amr": "# ::snt In 1945, the United Nations received a boost.\n(b / boost-01\n      :ARG1 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :time (d / date-entity\n            :year 1945))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x2 / NUM\n              :year 1945))"
+        },
+        {
+          "text": "Consider that feeling.",
+          "raw_amr": "# ::snt Consider that feeling.\n(c / consider-02\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (t / thing\n            :ARG1-of (f / feel-01)\n            :mod (t2 / that)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)\n              :mod (x3 / N)))"
+        },
+        {
+          "text": "It was not the United Nations that received a boost.",
+          "raw_amr": "# ::snt It was not the United Nations that received a boost.\n(r / receive-01\n      :polarity -\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (b / boost-01))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Nations gave the United Nations a boost.",
+          "raw_amr": "# ::snt Nations gave the United Nations a boost.\n(b / boost-01\n      :ARG0 (n / nation)\n      :ARG1 (o / organization\n            :name (n2 / name\n                  :op1 \"United\"\n                  :op2 \"Nations\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Preserves the 1945 boost and negation, but changes the unspecified giver 'Something' to the specific entity 'Nations,' altering the attribution/entity."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

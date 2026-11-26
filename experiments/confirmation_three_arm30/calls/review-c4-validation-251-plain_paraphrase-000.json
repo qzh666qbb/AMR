@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-251-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "3e0a8038660dc66ccbd25f6d7101c0447c02c8d38da0b344603f57b50e25d5c7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nStart a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 0:\nStart a little farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 1:\nBegin a small farm! Alice Johnson cultivates in a small area. A small farm of a notion. Begin your small farm on the notion of Alice Johnson. Alice Johnson was not begun.\n\nCANDIDATE 2:\nStart a little farm! Alice Johnson farms in a small region. A small farm of a notion. Start your little farm on the notion of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 3:\nBegin a small farm! Alice Johnson cultivates in a small area. A small farm of a notion. Begin your small farm on the notion of Alice Johnson. Alice Johnson was not begun."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:11:30.112783+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "28b06310-ce57-489d-a704-129f3d980ea4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 282,
+      "completion_tokens": 270,
+      "total_tokens": 552,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 282
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Only 'small' is changed to 'little' in the first sentence; all entities, events, polarity, and relations are preserved.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Several lexical substitutions occur, and 'Alice Johnson was not started' becomes 'Alice Johnson was not begun,' changing the event/predicate from 'started' to 'begun' for Alice Johnson.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, with minor lexical changes ('small area' to 'small region,' 'small farm' to 'little farm,' 'idea' to 'notion'); no entity, number, polarity, or event change.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Lexical substitutions include changing 'Alice Johnson was not started' to 'Alice Johnson was not begun,' altering the predicate/event wording for Alice Johnson.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.513934000000006
+}

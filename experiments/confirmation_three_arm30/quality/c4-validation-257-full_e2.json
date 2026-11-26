@@ -1,0 +1,187 @@
+{
+  "group_sha256": "3adbf285d3b54ece2fa16fc839d456faab7be9fd5b713c6f9786562ffda03539",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "To a city, a journey was made by Alice Johnson. A state of great happiness is hers. Something was discovered by Alice Johnson. About something, she is very happy. It is about something that Alice Johnson is very happy.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To a city, a journey was made by Alice Johnson.",
+          "raw_amr": "# ::snt To a city, a journey was made by Alice Johnson.\n(j / journey-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :destination (c / city))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :destination (x2 / LOC))"
+        },
+        {
+          "text": "A state of great happiness is hers.",
+          "raw_amr": "# ::snt A state of great happiness is hers.\n(h / have-03\n      :ARG0 (s / she)\n      :ARG1 (s2 / state\n            :mod (h2 / happy\n                  :degree (g / great))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / LOC\n              :mod (x3 / ADJ\n                       :degree (x4 / ADJ))))"
+        },
+        {
+          "text": "Something was discovered by Alice Johnson.",
+          "raw_amr": "# ::snt Something was discovered by Alice Johnson.\n(d / discover-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "About something, she is very happy.",
+          "raw_amr": "# ::snt About something, she is very happy.\n(h / happy-01\n      :ARG1 (s / she)\n      :degree (v / very)\n      :topic (s2 / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N)\n    :degree (x2 / N)\n    :topic (x3 / N))"
+        },
+        {
+          "text": "It is about something that Alice Johnson is very happy.",
+          "raw_amr": "# ::snt It is about something that Alice Johnson is very happy.\n(c / concern-02\n      :ARG0 (ii / it)\n      :ARG1 (s / something\n            :ARG2-of (h / happy-01\n                  :ARG1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))\n                  :degree (v / very))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG2-of (h / ADJ\n                          :ARG1 (p / NE\n                                   :name (n / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                          :degree (v / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; slight wording changes like 'journey' for 'traveled' and 'state of great happiness' for 'very happy' do not alter meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "A trip to a city was made by Alice Johnson, who is very happy. Something was discovered by Alice Johnson, and she is very happy about it; indeed, she is very happy about it.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A trip to a city was made by Alice Johnson, who is very happy.",
+          "raw_amr": "# ::snt A trip to a city was made by Alice Johnson, who is very happy.\n(t / trip-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\")\n            :ARG1-of (h / happy-01\n                  :degree (v / very)))\n      :ARG1 (c / city))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG1-of (h / ADJ\n                          :degree (v / N)))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "Something was discovered by Alice Johnson, and she is very happy about it; indeed, she is very happy about it.",
+          "raw_amr": "# ::snt Something was discovered by Alice Johnson, and she is very happy about it; indeed, she is very happy about it.\n(a / and\n      :op1 (d / discover-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG1 (s / something))\n      :op2 (h / happy-01\n            :ARG0 d\n            :ARG1 p\n            :degree (v / very))\n      :op3 (h2 / happy-01\n            :ARG0 d\n            :ARG1 p\n            :degree (v2 / very)\n            :mod (ii / indeed)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x5 / N))\n    :op2 (x2 / ADJ\n             :ARG0 x1\n             :ARG1 x4\n             :degree (x6 / N))\n    :op3 (x3 / ADJ\n             :ARG0 x1\n             :ARG1 x4\n             :degree (x7 / N)\n             :mod (x8 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all core meaning and entities; 'trip' for 'traveled' and combining repeated happiness statements are acceptable, though the exact repetition is condensed."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson made a trip to a city. A state of great happiness is possessed by Alice Johnson. Something came to be discovered by Alice Johnson. Great happiness regarding something is experienced by Alice Johnson. Regarding something, Alice Johnson experiences great happiness.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson made a trip to a city.",
+          "raw_amr": "# ::snt Alice Johnson made a trip to a city.\n(t / trip-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (c / city))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "A state of great happiness is possessed by Alice Johnson.",
+          "raw_amr": "# ::snt A state of great happiness is possessed by Alice Johnson.\n(p / possess-01\n      :ARG0 (p2 / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / state\n            :mod (h / happy\n                  :degree (g / great))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC\n              :mod (x4 / ADJ\n                       :degree (x5 / ADJ))))"
+        },
+        {
+          "text": "Something came to be discovered by Alice Johnson.",
+          "raw_amr": "# ::snt Something came to be discovered by Alice Johnson.\n(c / come-04\n      :ARG1 (s / something)\n      :ARG2 (d / discover-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG1 s))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / V\n              :ARG0 (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 x1))"
+        },
+        {
+          "text": "Great happiness regarding something is experienced by Alice Johnson.",
+          "raw_amr": "# ::snt Great happiness regarding something is experienced by Alice Johnson.\n(e / experience-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / happiness\n            :mod (g / great)\n            :topic (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / N)))"
+        },
+        {
+          "text": "Regarding something, Alice Johnson experiences great happiness.",
+          "raw_amr": "# ::snt Regarding something, Alice Johnson experiences great happiness.\n(e / experience-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / happy-01\n            :degree (g / great))\n      :topic (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / ADJ\n              :degree (x5 / ADJ))\n    :topic (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'discovered' to 'came to be discovered,' altering the event relation from Alice discovering something to something becoming discovered, which shifts agency/event structure."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "To a city, a trip was made by Alice Johnson. Great happiness is felt by Alice Johnson. Something was discovered by Alice Johnson. Great happiness about something is felt by Alice Johnson. Great happiness about something is felt by Alice Johnson.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To a city, a trip was made by Alice Johnson.",
+          "raw_amr": "# ::snt To a city, a trip was made by Alice Johnson.\n(t / trip-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :destination (c / city))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :destination (x2 / LOC))"
+        },
+        {
+          "text": "Great happiness is felt by Alice Johnson.",
+          "raw_amr": "# ::snt Great happiness is felt by Alice Johnson.\n(f / feel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / happiness\n            :mod (g / great)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "Something was discovered by Alice Johnson.",
+          "raw_amr": "# ::snt Something was discovered by Alice Johnson.\n(d / discover-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Great happiness about something is felt by Alice Johnson.",
+          "raw_amr": "# ::snt Great happiness about something is felt by Alice Johnson.\n(f / feel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / happiness\n            :mod (g / great)\n            :topic (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / N)))"
+        },
+        {
+          "text": "Great happiness about something is felt by Alice Johnson.",
+          "raw_amr": "# ::snt Great happiness about something is felt by Alice Johnson.\n(f / feel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (h / happiness\n            :mod (g / great)\n            :topic (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :mod (x4 / ADJ)\n              :topic (x5 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; 'trip' for 'traveled' and 'felt' for 'is happy' are acceptable paraphrases without changing meaning."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

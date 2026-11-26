@@ -1,0 +1,82 @@
+{
+  "manifest_sha256": "7c590f52670cc205bfe462f9e2befe7ffaa6d768d8606ca0cb3ba8ae17906f8a",
+  "slot": 2,
+  "attempt": 0,
+  "call_id": "coherent-slot-02-attempt-00",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen turn it into a concise internal briefing.\nSLOT 3/10 PURPOSE: State that David Chen reviewed the findings.\nRECENT ACCEPTED SENTENCES:\n- The United Nations released a housing report.\n- Maria Lopez received the report.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "87d6ba045218fcb261f0e2b14f7904ab084365ea58d86482100cc4ee4760c877",
+  "prior_selected_sha256": [
+    "e62f24e8579de2936b8fc8c8b2be164e8e0ae8064218d698a7a7f6581cc5e103",
+    "cda508943f57bb2a4223d5e76b04b8115129b9a340245213ad1a69ca352f38f8"
+  ],
+  "slot_purpose": "State that David Chen reviewed the findings.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "c81b520534c9c4a5fe7723cd5dc0f89d1b31f5b3b01c5fb9d8993628f6e97401",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "2ccab7de8ca00c44ff85ccf1af5e7a8a5e0ee769593470b1cfdf80edf2e9b05a",
+  "candidate": "David Chen reviewed the findings.",
+  "candidate_sha256": "bfdb2c27787b10a8ed021f6bb66bd34f6fdfe8c9ecc9c5dbd595625cc4518f04",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 6,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 294
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "064387a5-355c-42a1-85f5-f36568090cd4",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 5,
+    "theme_overlap": [
+      "chen",
+      "david",
+      "findings",
+      "reviewed"
+    ],
+    "prior_token_jaccard": [
+      0.09090909090909091,
+      0.1111111111111111
+    ]
+  },
+  "score_computed": true,
+  "selected": true,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(r / review-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"David\"\n                  :op2 \"Chen\"))\n      :ARG1 (t / thing\n            :ARG1-of (f / find-01)))",
+  "raw_amr_sha256": "ff0ac7145dcd3e7bfffecbe9060a3d50d404f30ffd9435881c01ad7f691fd70c",
+  "normalized_amr": "(x0 / review-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"David\"\n                        :op2 \"Chen\"))\n    :ARG1 (x2 / thing\n              :ARG1-of (f / find-01)))",
+  "normalized_amr_sha256": "8ee92f5370e4a6609c62ed2e7f1ce8141840428850ff7fba59e403b4c2c33b7b",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)))",
+  "candidate_template_before_final_normalization_sha256": "203853aa563a2fe39923b37b848c34c1dde67efc25496cf6f96d45b4ec01bbe7",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (f / V)))",
+  "candidate_template_amr_sha256": "203853aa563a2fe39923b37b848c34c1dde67efc25496cf6f96d45b4ec01bbe7",
+  "score_seed": 2010310423,
+  "threshold": 0.75,
+  "score": 0.8181818181818182,
+  "official_score_accepted": true,
+  "status": "accepted"
+}

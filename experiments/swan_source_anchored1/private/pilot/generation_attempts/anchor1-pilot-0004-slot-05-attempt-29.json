@@ -1,0 +1,119 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 5,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "36fe46e1c155b9b07341271ec9901349ed83db17b95b0ad136695a391a73f7bb",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    19,
+    4,
+    33,
+    26,
+    16,
+    16,
+    8,
+    0,
+    9,
+    31
+  ],
+  "attempt": 29,
+  "call_id": "anchor1-pilot-0004-slot-05-attempt-29",
+  "template_index": 31,
+  "template_sha256": "d9cc1d6804fb6a66ee6d7675b933ce737dcfc9dae711d2e1abfa1e9487918c07",
+  "user_prompt_sha256": "a00033fc923894cb0722ee05eb6243631450868bb444404398e049f92e7bf0bc",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC's \u201cBlack Friday\u201d coverage begins at 8 p.m. EST on Thanksgiving and features three special value items.",
+  "candidate_sha256": "1273afd9c9d61b8aad68b864976952662ecf18014650d13b6745c0a685925064",
+  "call_sha256": "1297cd2bd9ea55f8a54bb4812e106523973945fa3969e6c0bba328130f3c68f7",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 25,
+    "total_tokens": 855,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 190
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "8c272b06-24a3-47cd-aa60-153b9d9f0769",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "black",
+      "coverage",
+      "est",
+      "friday",
+      "p.m.",
+      "thanksgiving"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.06666666666666667,
+      0.03225806451612903,
+      0.09375,
+      0.07142857142857142
+    ],
+    "anchor_syntax": {
+      "complete": false,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "black",
+        "coverage",
+        "est",
+        "friday",
+        "p.m.",
+        "start",
+        "thanksgiving"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "begin",
+        "black",
+        "coverage",
+        "est",
+        "feature",
+        "friday",
+        "item",
+        "p.m.",
+        "qvc",
+        "thanksgiving",
+        "value"
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (b / begin-01\n            :ARG1 (c / cover-03\n                  :ARG0 (c2 / company\n                        :name (n / name\n                              :op1 \"QVC\"))\n                  :ARG1 (e / event\n                        :name (n2 / name\n                              :op1 \"Black\"\n                              :op2 \"Friday\")))\n            :time (d / date-entity\n                  :time \"22:00\"\n                  :timezone \"EST\"\n                  :weekday (f / festival\n                        :name (n3 / name\n                              :op1 \"Thanksgiving\"))))\n      :op2 (f2 / feature-01\n            :ARG0 c\n            :ARG1 (ii / item\n                  :quant 3\n                  :ARG1-of (v / value-01\n                        :ARG1-of (s / special-02)))))",
+  "raw_amr_sha256": "ed99fd01530335276217040661c6f2e8d1723240353ab8335f12705e7d0e5445",
+  "normalized_amr": "(x0 / and\n    :op1 (x1 / begin-01\n             :ARG1 (x3 / cover-03\n                       :ARG0 (x6 / company\n                                 :name (x9 / name\n                                           :op1 \"QVC\"))\n                       :ARG1 (x7 / event\n                                 :name (x10 / name\n                                            :op1 \"Black\"\n                                            :op2 \"Friday\")))\n             :time (x4 / date-entity\n                       :time \"22:00\"\n                       :timezone \"EST\"\n                       :weekday (x8 / festival\n                                    :name (x11 / name\n                                               :op1 \"Thanksgiving\"))))\n    :op2 (x2 / feature-01\n             :ARG0 x3\n             :ARG1 (x5 / item\n                       :quant 3\n                       :ARG1-of (v / value-01\n                                   :ARG1-of (s / special-02)))))",
+  "normalized_amr_sha256": "b1f5da09ecb703d451d413467652a10221dc5e81b8dcfd250f9b87c8b5a24559",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG0 (x6 / NE\n                                 :name (x9 / N\n                                           :op1 \"NE\"))\n                       :ARG1 (x7 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\")))\n             :time (x4 / NUM\n                       :time \"NE\"\n                       :timezone \"NE\"\n                       :weekday (x8 / NE\n                                    :name (x11 / N\n                                               :op1 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / N\n                       :quant 3\n                       :ARG1-of (v / V\n                                   :ARG1-of (s / ADJ)))))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG0 (x6 / NE\n                                 :name (x9 / N\n                                           :op1 \"NE\"))\n                       :ARG1 (x7 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\")))\n             :time (x4 / NUM\n                       :time \"NE\"\n                       :timezone \"NE\"\n                       :weekday (x8 / NE\n                                    :name (x11 / N\n                                               :op1 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / N\n                       :quant 3\n                       :ARG1-of (v / V\n                                   :ARG1-of (s / ADJ)))))",
+  "candidate_template_amr_sha256": "ed90444a7e3642aa591ccd99db30b830230dbde955eca6335e1fcea918319f83",
+  "score_seed": 3963221952,
+  "threshold": 0.75,
+  "score": 0.2608695652173913,
+  "accepted": false
+}

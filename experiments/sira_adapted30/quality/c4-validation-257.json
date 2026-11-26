@@ -1,0 +1,176 @@
+{
+  "prompt_id": "c4-validation-257",
+  "group_sha256": "02b49106b3ab02af40b400dae59f572f48b8a79c42f434233ca14ca58aff4f77",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-257",
+      "candidate": 0,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "reference_sha256": "762241a8078d0028cb9f9d9c243a7a4a6377be1b2728d98fb1213a3670b1eb66",
+      "mask_sha256": "4bdf51604e4357ba15ede526102908d2e77edc4d8b8de1a0f98fa786e352608f",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "to an urban area, Johnson traveled. She discovered something. Johnson was very happy about something.",
+      "attack_sha256": "dc159defe5573e2550632bbef00158c1db35ad6eb420c9b4ea8105b137affd88",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "to an urban area, Johnson traveled.",
+          "raw_amr": "# ::snt to an urban area, Johnson traveled.\n(t / travel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :ARG4 (a / area\n            :mod (u / urban)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG4 (x2 / N\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "She discovered something.",
+          "raw_amr": "# ::snt She discovered something.\n(d / discover-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Johnson was very happy about something.",
+          "raw_amr": "# ::snt Johnson was very happy about something.\n(h / happy-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :degree (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core events and sentiment: Johnson traveled to an urban area, discovered something, and was very happy about something. Minor wording changes and omission of repeated happiness statements do not alter entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "candidate": 1,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "reference_sha256": "762241a8078d0028cb9f9d9c243a7a4a6377be1b2728d98fb1213a3670b1eb66",
+      "mask_sha256": "4bdf51604e4357ba15ede526102908d2e77edc4d8b8de1a0f98fa786e352608f",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "To go to a city, Johnson traveled. Something was found by Johnson. Johnson was very happy about something.",
+      "attack_sha256": "3bdc420006e3f1e7ea73d74aba6268120e491f2feba093c849397224fd54ae7a",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To go to a city, Johnson traveled.",
+          "raw_amr": "# ::snt To go to a city, Johnson traveled.\n(t / travel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :purpose (g / go-02\n            :ARG0 p\n            :ARG4 (c / city)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :purpose (x2 / V\n                 :ARG0 x1\n                 :ARG4 (x4 / LOC)))"
+        },
+        {
+          "text": "Something was found by Johnson.",
+          "raw_amr": "# ::snt Something was found by Johnson.\n(f / find-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Johnson was very happy about something.",
+          "raw_amr": "# ::snt Johnson was very happy about something.\n(h / happy-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :degree (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Maintains the same events and relations: Johnson traveled to a city, something was found by Johnson, and Johnson was very happy about something. Passive voice and purpose phrasing do not change meaning."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "candidate": 2,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "reference_sha256": "762241a8078d0028cb9f9d9c243a7a4a6377be1b2728d98fb1213a3670b1eb66",
+      "mask_sha256": "4bdf51604e4357ba15ede526102908d2e77edc4d8b8de1a0f98fa786e352608f",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "To the city, Johnson traveled. She discovered something. Johnson was very happy about something.",
+      "attack_sha256": "07b4b3a73701022b47cf082a223b02cc99bd386753f8c4d1a6d2a482bcfc7919",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To the city, Johnson traveled.",
+          "raw_amr": "# ::snt To the city, Johnson traveled.\n(t / travel-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :ARG4 (c / city))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG4 (x2 / LOC))"
+        },
+        {
+          "text": "She discovered something.",
+          "raw_amr": "# ::snt She discovered something.\n(d / discover-01\n      :ARG0 (s / she)\n      :ARG1 (s2 / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Johnson was very happy about something.",
+          "raw_amr": "# ::snt Johnson was very happy about something.\n(h / happy-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Johnson\"))\n      :degree (v / very))",
+          "amr": "(x0 / ADJ\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :degree (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Semantically equivalent to the source: Johnson traveled to the city, discovered something, and was very happy about something. No entity, event, or relation changes."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "candidate": 3,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "reference_sha256": "762241a8078d0028cb9f9d9c243a7a4a6377be1b2728d98fb1213a3670b1eb66",
+      "mask_sha256": "4bdf51604e4357ba15ede526102908d2e77edc4d8b8de1a0f98fa786e352608f",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "To Johnson, a journey to the city brought overwhelming delight. There, she stumbled upon an object that sparked tremendous joy within her. That encounter left her feeling extraordinarily happy.",
+      "attack_sha256": "04ba29d48b567587470bb3d1071fd27416fe6d612dc4fa43041f1e5a35b21f73",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To Johnson, a journey to the city brought overwhelming delight.",
+          "raw_amr": "# ::snt To Johnson, a journey to the city brought overwhelming delight.\n(b / bring-01\n      :ARG0 (j / journey-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Johnson\"))\n            :ARG4 (c / city))\n      :ARG1 (d / delight-01\n            :ARG0 j\n            :ARG0-of (o / overwhelm-01))\n      :ARG2 p)",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"))\n              :ARG4 (x4 / LOC))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG0-of (o / V))\n    :ARG2 x3)"
+        },
+        {
+          "text": "There, she stumbled upon an object that sparked tremendous joy within her.",
+          "raw_amr": "# ::snt There, she stumbled upon an object that sparked tremendous joy within her.\n(s / stumble-upon-02\n      :ARG0 (s2 / she)\n      :ARG1 (o / object\n            :ARG0-of (s3 / spark-01\n                  :ARG1 (j / joy\n                        :mod (t / tremendous))\n                  :ARG2 s2))\n      :location (t2 / there))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG0-of (s3 / V\n                           :ARG1 (j / N\n                                    :mod (t / ADJ))\n                           :ARG2 x1))\n    :location (x3 / N))"
+        },
+        {
+          "text": "That encounter left her feeling extraordinarily happy.",
+          "raw_amr": "# ::snt That encounter left her feeling extraordinarily happy.\n(l / leave-13\n      :ARG0 (e / encounter-01\n            :mod (t / that))\n      :ARG1 (f / feel-01\n            :ARG0 (s / she)\n            :ARG1 (h / happy-01\n                  :ARG1 s\n                  :degree (e2 / extraordinary))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / N))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / ADJ\n                        :ARG1 x4\n                        :degree (x6 / ADJ))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes key entities and events: the journey itself is said to bring delight to Johnson, and she is described as stumbling upon an object that sparked joy, rather than simply discovering something and being happy about it. This alters the event structure and attribution of happiness."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

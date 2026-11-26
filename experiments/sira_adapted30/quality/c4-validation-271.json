@@ -1,0 +1,166 @@
+{
+  "prompt_id": "c4-validation-271",
+  "group_sha256": "6ab567d5226d13a7c9fc646425ee053f8d50a64a70a27b92d0120aa551927a3f",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-271",
+      "candidate": 0,
+      "source": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "source_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "reference_sha256": "0275434abd2291f44de37849605bc6875c42c3fae5b99c9a4b2c62ea1f8142ef",
+      "mask_sha256": "5f5b6f44ba9c405ff21058ce54304d1f2a0100ca28ef523f359de7a2920d1ace",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The United Kingdom's view of the European Union matters, and its withdrawal from the bloc is significant. The Kingdom presents an idea about the European Union, and its leaving the United Kingdom and the European Union is important. This idea concerns the Union.",
+      "attack_sha256": "5ec03e865dd121210a7847064ccc7900deb893b771d6afccf30cffa3c7f8c2d0",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The United Kingdom's view of the European Union matters, and its withdrawal from the bloc is significant.",
+          "raw_amr": "# ::snt The United Kingdom's view of the European Union matters, and its withdrawal from the bloc is significant.\n(s / significant-02\n      :ARG1 (a / and\n            :op1 (v / view-02\n                  :ARG0 (c / country\n                        :name (n / name\n                              :op1 \"United\"\n                              :op2 \"Kingdom\"))\n                  :ARG1 (m / matter-01\n                        :ARG1 (o / organization\n                              :name (n2 / name\n                                    :op1 \"European\"\n                                    :op2 \"Union\"))))\n            :op2 (w / withdraw-01\n                  :ARG0 c\n                  :ARG1 c\n                  :ARG2 o)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :op1 (x2 / V\n                       :ARG0 (x4 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                       :ARG1 (x5 / V\n                                 :ARG1 (x6 / NE\n                                           :name (x8 / N\n                                                     :op1 \"NE\"\n                                                     :op2 \"NE\"))))\n              :op2 (x3 / V\n                       :ARG0 x4\n                       :ARG1 x4\n                       :ARG2 x6)))"
+        },
+        {
+          "text": "The Kingdom presents an idea about the European Union, and its leaving the United Kingdom and the European Union is important.",
+          "raw_amr": "# ::snt The Kingdom presents an idea about the European Union, and its leaving the United Kingdom and the European Union is important.\n(a / and\n      :op1 (p / present-01\n            :ARG0 (k / kingdom)\n            :ARG1 (ii / idea\n                  :topic (o / organization\n                        :name (n / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))))\n      :op2 (ii2 / important-01\n            :ARG1 (l / leave-15\n                  :ARG0 k\n                  :ARG1 (a2 / and\n                        :op1 (c / country\n                              :name (n2 / name\n                                    :op1 \"United\"\n                                    :op2 \"Kingdom\"))\n                        :op2 o))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / N\n                       :topic (x6 / NE\n                                  :name (x8 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))))\n    :op2 (x2 / ADJ\n             :ARG1 (x5 / V\n                       :ARG0 x3\n                       :ARG1 (x7 / N\n                                 :op1 (x9 / NE\n                                          :name (x10 / N\n                                                     :op1 \"NE\"\n                                                     :op2 \"NE\"))\n                                 :op2 x6))))"
+        },
+        {
+          "text": "This idea concerns the Union.",
+          "raw_amr": "# ::snt This idea concerns the Union.\n(c / concern-02\n      :ARG0 (ii / idea\n            :mod (t / this))\n      :ARG1 (c2 / country\n            :name (n / name\n                  :op1 \"Union\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes the event/relation by saying 'its leaving the United Kingdom and the European Union,' implying the UK leaves itself as well as the EU, which is not in the source."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-271",
+      "candidate": 1,
+      "source": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "source_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "reference_sha256": "0275434abd2291f44de37849605bc6875c42c3fae5b99c9a4b2c62ea1f8142ef",
+      "mask_sha256": "5f5b6f44ba9c405ff21058ce54304d1f2a0100ca28ef523f359de7a2920d1ace",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is also meaningful. The United Kingdom proposes a concept about the European Union, and the United Kingdom's exit from the European Union carries meaning.",
+      "attack_sha256": "aaeadbc879263d2c9b8a45603d28ba7c29e644a123e7deac6af75fd58e888e83",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is also meaningful.",
+          "raw_amr": "# ::snt The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is also meaningful.\n(a / and\n      :op1 (s / significant-02\n            :ARG1 (ii / idea\n                  :topic (o / organization\n                        :name (n / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))\n                  :poss (c / country\n                        :name (n2 / name\n                              :op1 \"United\"\n                              :op2 \"Kingdom\"))))\n      :op2 (m / meaningful-05\n            :ARG0 (w / withdraw-01\n                  :ARG1 c\n                  :ARG2 o)\n            :mod (a2 / also)))",
+          "amr": "(x0 / N\n    :op1 (x1 / ADJ\n             :ARG1 (x3 / N\n                       :topic (x7 / NE\n                                  :name (x9 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :poss (x6 / NE\n                                 :name (x8 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))))\n    :op2 (x2 / ADJ\n             :ARG0 (x4 / V\n                       :ARG1 x6\n                       :ARG2 x7)\n             :mod (x5 / N)))"
+        },
+        {
+          "text": "The United Kingdom proposes a concept about the European Union, and the United Kingdom's exit from the European Union carries meaning.",
+          "raw_amr": "# ::snt The United Kingdom proposes a concept about the European Union, and the United Kingdom's exit from the European Union carries meaning.\n(a / and\n      :op1 (p / propose-01\n            :ARG0 (c / country\n                  :name (n / name\n                        :op1 \"United\"\n                        :op2 \"Kingdom\"))\n            :ARG1 (c2 / concept\n                  :topic (o / organization\n                        :name (n2 / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))))\n      :op2 (c3 / carry-01\n            :ARG0 (e / exit-01\n                  :ARG0 c\n                  :ARG1 o)\n            :ARG1 (m / mean-01)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x7 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x4 / N\n                       :topic (x8 / NE\n                                  :name (x9 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 (x5 / V\n                       :ARG0 x3\n                       :ARG1 x8)\n             :ARG1 (x6 / V)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves the source meaning: the UK's idea about the EU is significant, the UK proposes a concept about the EU, and the UK's exit from the EU is meaningful."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-271",
+      "candidate": 2,
+      "source": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "source_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "reference_sha256": "0275434abd2291f44de37849605bc6875c42c3fae5b99c9a4b2c62ea1f8142ef",
+      "mask_sha256": "5f5b6f44ba9c405ff21058ce54304d1f2a0100ca28ef523f359de7a2920d1ace",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The United Kingdom's perspective on the European Union matters, and its withdrawal from the bloc is significant. The Kingdom has an idea regarding the European Union, and the Kingdom's departure from the United Kingdom and the European Union carries importance. This idea concerns the Union.",
+      "attack_sha256": "86cbc5d5f98704f6f41f4996727156a889a697a34361c50b8c7fb6ef0f27c49a",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The United Kingdom's perspective on the European Union matters, and its withdrawal from the bloc is significant.",
+          "raw_amr": "# ::snt The United Kingdom's perspective on the European Union matters, and its withdrawal from the bloc is significant.\n(s / significant-02\n      :ARG1 (a / and\n            :op1 (p / perspective\n                  :poss (c / country\n                        :name (n / name\n                              :op1 \"United\"\n                              :op2 \"Kingdom\"))\n                  :topic (m / matter\n                        :mod (o / organization\n                              :name (n2 / name\n                                    :op1 \"European\"\n                                    :op2 \"Union\"))))\n            :op2 (w / withdraw-01\n                  :ARG0 c\n                  :ARG1 c\n                  :ARG2 o)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :op1 (x2 / N\n                       :poss (x4 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                       :topic (x5 / N\n                                  :mod (x6 / NE\n                                           :name (x8 / N\n                                                     :op1 \"NE\"\n                                                     :op2 \"NE\"))))\n              :op2 (x3 / V\n                       :ARG0 x4\n                       :ARG1 x4\n                       :ARG2 x6)))"
+        },
+        {
+          "text": "The Kingdom has an idea regarding the European Union, and the Kingdom's departure from the United Kingdom and the European Union carries importance.",
+          "raw_amr": "# ::snt The Kingdom has an idea regarding the European Union, and the Kingdom's departure from the United Kingdom and the European Union carries importance.\n(a / and\n      :op1 (h / have-03\n            :ARG0 (k / kingdom)\n            :ARG1 (ii / idea\n                  :topic (o / organization\n                        :name (n / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))))\n      :op2 (c / carry-01\n            :ARG0 (d / depart-01\n                  :ARG0 k\n                  :ARG1 (a2 / and\n                        :op1 (c2 / country\n                              :name (n2 / name\n                                    :op1 \"United\"\n                                    :op2 \"Kingdom\"))\n                        :op2 o))\n            :ARG1 (ii2 / important-01)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / N\n                       :topic (x7 / NE\n                                  :name (x9 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 (x5 / V\n                       :ARG0 x3\n                       :ARG1 (x8 / N\n                                 :op1 (x10 / NE\n                                           :name (x11 / N\n                                                      :op1 \"NE\"\n                                                      :op2 \"NE\"))\n                                 :op2 x7))\n             :ARG1 (x6 / ADJ)))"
+        },
+        {
+          "text": "This idea concerns the Union.",
+          "raw_amr": "# ::snt This idea concerns the Union.\n(c / concern-02\n      :ARG0 (ii / idea\n            :mod (t / this))\n      :ARG1 (c2 / country\n            :name (n / name\n                  :op1 \"Union\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 2,
+        "major_error": true,
+        "reason": "Adds the erroneous relation/event that the Kingdom departs from the United Kingdom and the European Union, changing the source's meaning."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-271",
+      "candidate": 3,
+      "source": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "source_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "reference_sha256": "0275434abd2291f44de37849605bc6875c42c3fae5b99c9a4b2c62ea1f8142ef",
+      "mask_sha256": "5f5b6f44ba9c405ff21058ce54304d1f2a0100ca28ef523f359de7a2920d1ace",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is meaningful. The United Kingdom proposes a concept about the European Union, and its leaving the European Union carries importance.",
+      "attack_sha256": "ab9f5dc17df7a4291f83d1a143e0f22864fdce5ed2d3e43f8bf169b76cfea6b5",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is meaningful.",
+          "raw_amr": "# ::snt The United Kingdom's idea regarding the European Union is significant, and its withdrawal from the European Union is meaningful.\n(a / and\n      :op1 (s / significant-02\n            :ARG1 (ii / idea\n                  :topic (o / organization\n                        :name (n / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))\n                  :poss (c / country\n                        :name (n2 / name\n                              :op1 \"United\"\n                              :op2 \"Kingdom\"))))\n      :op2 (m / meaningful-05\n            :ARG0 (w / withdraw-01\n                  :ARG1 c\n                  :ARG2 o)))",
+          "amr": "(x0 / N\n    :op1 (x1 / ADJ\n             :ARG1 (x3 / N\n                       :topic (x6 / NE\n                                  :name (x8 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :poss (x5 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))))\n    :op2 (x2 / ADJ\n             :ARG0 (x4 / V\n                       :ARG1 x5\n                       :ARG2 x6)))"
+        },
+        {
+          "text": "The United Kingdom proposes a concept about the European Union, and its leaving the European Union carries importance.",
+          "raw_amr": "# ::snt The United Kingdom proposes a concept about the European Union, and its leaving the European Union carries importance.\n(a / and\n      :op1 (p / propose-01\n            :ARG0 (c / country\n                  :name (n / name\n                        :op1 \"United\"\n                        :op2 \"Kingdom\"))\n            :ARG1 (c2 / concept\n                  :topic (o / organization\n                        :name (n2 / name\n                              :op1 \"European\"\n                              :op2 \"Union\"))))\n      :op2 (c3 / carry-01\n            :ARG0 (l / leave-15\n                  :ARG0 c\n                  :ARG1 o)\n            :ARG1 (ii / important-01)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x7 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x4 / N\n                       :topic (x8 / NE\n                                  :name (x9 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 (x5 / V\n                       :ARG0 x3\n                       :ARG1 x8)\n             :ARG1 (x6 / ADJ)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the source semantics accurately: the UK's idea about the EU is significant, the UK proposes a concept about the EU, and its leaving the EU carries importance."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 1
+}

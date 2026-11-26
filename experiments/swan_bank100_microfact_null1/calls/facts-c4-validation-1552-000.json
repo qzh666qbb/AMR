@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1552",
+  "ordinal": 0,
+  "request_sha256": "c86833b6a06f30c4a50e29172698f40b10f16cf4bc0a4b41d515336a4dcf3c24",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"IT\\u2019S not very often these pages are graced by a 335-year-old house, but then, Glencastle House, Co Waterford, is no ordinary property. Built in 1676 during the restoration of King Charles 11, its construction date is confirmed by a plaque on the wall, along with the name of its owner, Ian Francis Everett. Little is known of Everett other than he took possession of a fine chunk of rich farmland along the Suir as a reward for crushing a rebellion in the north. And this within 25 years of Cromwell\\u2019s campaign in Ireland. The Lord Protector may even have marched along this part of the river on the way to take Carrick on Suir. The house Everett built, while in the Dutch style, is a simple, well-to-do farmer\\u2019s dwelling rather than an aristocratic status symbol and in that sense, it\\u2019s pretty rare. Set on the bank of the Suir, with valuable fishing rights, you could almost fish out of the windows. With the river running fast nearby, you would imagine that as a result of this, along with its age, Glencastle would be a reeking damp house. Not a bit of it \\u2014 there are some areas that need attention, in particular two of its five bedrooms, but this is a house that gleams with care and tender custody, a house that\\u2019s moved with the times, but retains it\\u2019s cannon-proof walls, it\\u2019s 20\\u2019 high ceilings and a sense of possession of its landscape. Now its being sold for the first time since the 1950s and along with its 276 acres of land has an asking price of \\u20ac3.25 million. The farmhouse is quaint and sheltered by a boundary of trees and a high wall, which separates it from the farmyard. The setting is vaguely reminiscent of a Dutch landscape with its canal-like waterway and flat, fertile fields. Only the majesty of Sliabh na mBan puts paid to the conceit as it rises from the plains across the Suir. This symbol of Tipperary towers over the Waterford/south Tipperary border, but Glencastle House, however is officially in Co Waterford. Just up the road is Gurteen de la Paor, a neo-Gothic castle owned by Gottfried Helnwein, a prolific and renowned Austrian artist who hosted the wedding of Dita Von Teese and Marilyn Manson, a hand-fasting that lasted all of a year. The photographer, painter, installation and performance artist has a worldwide reputation and has lived in this part of Tipperary for so long, he took out Irish citizenship. The house comes with a modern shaker kitchen and wood burning stove, a glowing and burnished dining room. An impressive drawing room has windows on three sides is the perfect rectangular shape for entertaining and relaxing and has a fine, white marble fireplace at its centre. Overhead, there are three bedrooms off a wide landing, all of which are double rooms and the final two bedrooms are over the kitchen and will need renovation. Glencastle House goes to auction on March 31 with a guide price of \\u20ac3.25 million through joint agents Shelley Purcell and Collins O\\u2019Meara.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"Glencastle House in County Waterford is a 335 year old property.\\\",\\\"A wall plaque confirms Glencastle House was built in 1676.\\\",\\\"The plaque names Ian Francis Everett as the owner of Glencastle House.\\\",\\\"Ian Francis Everett received rich farmland along the Suir as a reward.\\\",\\\"Everett received the farmland for crushing a rebellion in the north.\\\",\\\"The house was built within 25 years of Cromwell's Irish campaign.\\\",\\\"The Lord Protector may have marched along this part of the river.\\\",\\\"Glencastle House is built in the Dutch style rather than aristocratic style.\\\",\\\"Glencastle House sits on the bank of the Suir with fishing rights.\\\",\\\"Glencastle House retains cannon proof walls and 20 foot high ceilings.\\\",\\\"Glencastle House is being sold for the first time since the 1950s.\\\",\\\"Glencastle House has 276 acres of land and costs 3.25 million euro.\\\",\\\"The farmhouse is sheltered by trees and a high boundary wall.\\\",\\\"Glencastle House goes to auction on March 31 with a guide price.\\\",\\\"Joint agents Shelley Purcell and Collins O'Meara handle the auction.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:59:59.885550+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "58669794-87a8-48a3-8d7e-d6a42bfee61a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1175,
+      "completion_tokens": 59,
+      "total_tokens": 1234,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1175
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8632166249999926
+}

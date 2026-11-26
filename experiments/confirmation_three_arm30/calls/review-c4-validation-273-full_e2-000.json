@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-273-full_e2",
+  "ordinal": 0,
+  "request_sha256": "5c67a3f1f8dd60fe4272a2df03f71f1aeca00beeb8023ee44d380c333163dbdd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDoes Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.\n\nCANDIDATE 0:\nTo someone, Deerfield Beach is meaningful. The beach is to be considered. The beach is to be considered. The name “Deerfield Beach” was given to the beach by someone. Does Deerfield Beach not exist?\n\nCANDIDATE 1:\nTo someone, Deerfield Beach is meaningful. Think about the beach; think about the beach. The name Deerfield Beach was given to the beach by someone. So does Deerfield Beach not exist?\n\nCANDIDATE 2:\nTo someone, Deerfield Beach carries meaning. The beach is worthy of consideration; the beach is worthy of consideration. The name Deerfield Beach was given to the beach by someone. Or is it the case that Deerfield Beach does not exist?\n\nCANDIDATE 3:\nTo someone, Deerfield Beach is meaningful. The beach is to be considered. The beach is to be considered. The name “Deerfield Beach” was given to the beach by someone. Does Deerfield Beach not exist?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:33:26.488180+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "84bf9a7b-b7f3-4040-bc9e-6a53290995c3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 307,
+      "completion_tokens": 225,
+      "total_tokens": 532,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 307
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, relations, and the question about existence; reorders clauses without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves meaning and entities, but changes the final rhetorical question into a 'So does...' construction, slightly altering the discourse relation.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves entities and core meaning, but changes the final question to 'Or is it the case that...', slightly shifting the rhetorical force.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, relations, and the existence question; only minor reordering and wording changes.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.714509999999791
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1492",
+  "ordinal": 0,
+  "request_sha256": "aafe0ce72e3a4477103e280bd8c29fd390973ed833cedc6c14835a2b2fdf481e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nA tree that shielded two targets of a drive-by shooting just before midnight Wednesday didn't protect a Jacksonville man sitting nearby visiting friends. Frank H. Harrity, 32, was killed when he was hit by gunfire from a shooter in a car who fired at two men walking by on Blue Street in Northwest Jacksonville. Harrity was with two friends on a small side porch drinking a beer when the gun battle broke out, one of the friends said. The friend said the two men walking down the street returned fire and tried to dodge behind a tree at the edge of the sidewalk. The friend, who is not being named by the Times-Union because no arrests have been reported, said he heard a dozen or more shots exchanged between the car and the intended victims. Harrity and his friends dove for the ground, the witness said. When the shooting ended, the dark car sped off and the two men ran down West 10th Street from the intersection with Blue. \"We started calling Frank's name and he didn't get up,\" the friend said. He and the other man were unharmed, and no bullet holes were found in the house, but Harrity somehow got hit. The friends did not know who was in the car or the two intended victims. They have not been identified by police. \"We do not know who they are,\" Lt. Rob Schoonover of the Jacksonville Sheriff's Office said, asking anyone with information to call police. Harrity's friend said he had known the landscape worker for about a year and said he was the kind of man who tried to avoid trouble. Before the shooting, the friend said the dark car started to pass by Blue on West Ninth Street then stopped and backed up to turn north where the two men were walking. Times-Union writer Nicole Hernandez contributed to this report.\n\nCANDIDATE:\nA Jacksonville man was killed by gunfire from a shooter in a car that fired at two men walking on Blue Street, though a tree shielded those targets. Frank H. Harrity, 32, was visiting friends on a small side porch and drinking a beer when the shooting began, according to one friend. That friend, unnamed because no arrests were reported, said the two men returned fire and tried to dodge behind the tree at the sidewalk's edge. The friend heard a dozen or more shots exchanged, and Harrity and his friends dove for the ground during the gunfire. After the dark car sped off and the two men ran, Harrity's friends called his name but he did not get up."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:36:51.810668+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ae241b23-5d7b-4e8e-b6c6-7c203e316277",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 668,
+      "completion_tokens": 32,
+      "total_tokens": 700,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 668
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9236786670000043
+}

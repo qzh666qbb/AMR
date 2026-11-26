@@ -1,0 +1,267 @@
+{
+  "audit_mode": "offline_local_readiness_only",
+  "blocking_gates": [
+    "target_model_snapshots_cached",
+    "semstamp_exact_dependency_lock_available",
+    "simmark_exact_dependency_lock_available",
+    "cuda_available_for_semstamp_official_path",
+    "semstamp_code_data_and_model_license_resolved",
+    "simmark_dataset_use_basis_resolved",
+    "payload_schema_row_and_overlap_audit_complete",
+    "direct_unit_list_adapter_implemented_and_k0_verified",
+    "certificate_calibration_and_test_cohorts_materialized",
+    "explicit_payload_download_authorization_present",
+    "explicit_detector_execution_authorization_present"
+  ],
+  "created_on": "2026-09-22",
+  "execution_attestation": {
+    "amr_parser_calls": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "llm_judge_calls": 0,
+    "model_payload_downloads": 0,
+    "provider_api_calls": 0,
+    "s2match_calls": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "gates": {
+    "certificate_calibration_and_test_cohorts_materialized": false,
+    "cuda_available_for_semstamp_official_path": false,
+    "direct_unit_list_adapter_implemented_and_k0_verified": false,
+    "explicit_detector_execution_authorization_present": false,
+    "explicit_payload_download_authorization_present": false,
+    "payload_schema_row_and_overlap_audit_complete": false,
+    "protocol_frozen": true,
+    "semstamp_code_data_and_model_license_resolved": false,
+    "semstamp_exact_dependency_lock_available": false,
+    "simmark_dataset_use_basis_resolved": false,
+    "simmark_exact_dependency_lock_available": false,
+    "storage_reserve_available": true,
+    "target_model_snapshots_cached": false
+  },
+  "local_host": {
+    "disk_free_bytes": 222820876288,
+    "disk_total_bytes": 494384795648,
+    "disk_used_bytes": 271563919360,
+    "interpreters": {
+      "system_python": {
+        "cuda_available": false,
+        "exists": true,
+        "mps_available": false,
+        "packages": {
+          "datasets": null,
+          "nltk": null,
+          "numpy": null,
+          "pyarrow": null,
+          "scikit-learn": null,
+          "sentence-transformers": null,
+          "torch": null,
+          "transformers": null
+        },
+        "path": "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "probe_ok": true,
+        "python": "3.9.6"
+      },
+      "venv": {
+        "cuda_available": false,
+        "exists": true,
+        "mps_available": true,
+        "packages": {
+          "datasets": null,
+          "nltk": "3.9.1",
+          "numpy": "2.0.2",
+          "pyarrow": null,
+          "scikit-learn": null,
+          "sentence-transformers": null,
+          "torch": "2.4.1",
+          "transformers": "4.45.2"
+        },
+        "path": "/Users/bytedance/AMR/.venv/bin/python",
+        "probe_ok": true,
+        "python": "3.9.6"
+      },
+      "venv_swan_positive": {
+        "cuda_available": false,
+        "exists": true,
+        "mps_available": true,
+        "packages": {
+          "datasets": "3.0.1",
+          "nltk": "3.9.1",
+          "numpy": "2.0.2",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.5.2",
+          "sentence-transformers": null,
+          "torch": "2.4.1",
+          "transformers": "4.45.2"
+        },
+        "path": "/Users/bytedance/AMR/.venv-swan-positive/bin/python",
+        "probe_ok": true,
+        "python": "3.9.6"
+      }
+    },
+    "machine": "arm64",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "python": "3.9.6",
+    "target_model_cache": {
+      "semstamp": {
+        "exists": false,
+        "path": "/Users/bytedance/.cache/huggingface/hub/models--AbeHou--SemStamp-c4-sbert/snapshots/a77dce8530e100ac1101981e4be390546c1cb282"
+      },
+      "simmark": {
+        "exists": false,
+        "path": "/Users/bytedance/.cache/huggingface/hub/models--hkunlp--instructor-large/snapshots/54e5ffb8d484de506e59443b07dc819fb15c7233"
+      }
+    }
+  },
+  "network_access_by_script": false,
+  "pinned_metadata": {
+    "code_repositories": {
+      "semstamp": {
+        "detection_py_git_blob_sha1": "bb811886d76084e562e2eb9acbbd1ec9bb7c04b9",
+        "detection_utils_py_git_blob_sha1": "ab6977fc558260c38a56f87bda3096835da00a42",
+        "license": null,
+        "repository": "bohanhou14/SemStamp",
+        "revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+        "sampling_lsh_utils_py_git_blob_sha1": "86e1eff66f46f33d6fd6da8dd34ac0dfca12aadf"
+      },
+      "simmark": {
+        "detection_py_git_blob_sha1": "ae68070189a7184ca02e14ef8ef14fb58b233bf4",
+        "license": "MIT",
+        "repository": "DabiriAghdam/SimMark",
+        "revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a"
+      }
+    },
+    "data_releases": {
+      "semstamp": {
+        "all_arrow_bytes": 59889432,
+        "all_arrow_files": 30,
+        "repository": "abehou/semstamp-data",
+        "repository_license": null,
+        "revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+        "selected_assets": [
+          {
+            "bytes": 2226368,
+            "git_blob_sha1": "3fb779d1dd78ba284db119054e42e8258b49027a",
+            "path": "c4-semstamp-pegasus-parrot/semstamp-pegasus-bigram=False/data-00000-of-00001.arrow",
+            "role": "positive"
+          },
+          {
+            "bytes": 2532336,
+            "git_blob_sha1": "64afe98aa9694f54837badae0cad3fede5ef5510",
+            "path": "original-c4-texts/data-00000-of-00001.arrow",
+            "role": "null"
+          }
+        ],
+        "selected_load_from_disk_bytes": 4759718
+      },
+      "simmark": {
+        "all_arrow_bytes": 87365416,
+        "all_arrow_files": 45,
+        "dataset_metadata_license_field": "",
+        "repository": "DabiriAghdam/SimMark",
+        "repository_license": "MIT",
+        "revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+        "selected_assets": [
+          {
+            "bytes": 1051856,
+            "git_blob_sha1": "bc8d8f2fa75773b46ca48380ef1ee8bf2077e518",
+            "path": "watermarked/c4/c4-cosine/data-00000-of-00001.arrow",
+            "role": "positive"
+          },
+          {
+            "bytes": 2606472,
+            "git_blob_sha1": "263ef71411062841c43abfb7cf552599ef831d32",
+            "path": "human/c4/data-00000-of-00001.arrow",
+            "role": "null"
+          }
+        ],
+        "selected_load_from_disk_bytes": 3659152
+      }
+    },
+    "metadata_source": "Pinned GitHub recursive-tree and Hugging Face model API responses observed on 2026-09-22; no payload content fetched.",
+    "model_snapshots": {
+      "semstamp": {
+        "files": 8,
+        "license": null,
+        "main_weight": {
+          "bytes": 438014769,
+          "lfs_sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee",
+          "path": "pytorch_model.bin"
+        },
+        "repository": "AbeHou/SemStamp-c4-sbert",
+        "revision": "a77dce8530e100ac1101981e4be390546c1cb282",
+        "snapshot_bytes": 438964159,
+        "used_storage_bytes": 875990784
+      },
+      "simmark": {
+        "dense_weight": {
+          "bytes": 3146603,
+          "lfs_sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc",
+          "path": "2_Dense/pytorch_model.bin"
+        },
+        "files": 14,
+        "license": "apache-2.0",
+        "main_weight": {
+          "bytes": 1339823867,
+          "lfs_sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+          "path": "pytorch_model.bin"
+        },
+        "repository": "hkunlp/instructor-large",
+        "revision": "54e5ffb8d484de506e59443b07dc819fb15c7233",
+        "snapshot_bytes": 1346259440,
+        "used_storage_bytes": 6712370802
+      }
+    },
+    "official_package_locks": {
+      "semstamp": {
+        "datasets": "2.19.1",
+        "nltk": "3.8.1",
+        "numpy": "1.26.4",
+        "pyarrow": "16.1.0",
+        "scikit-learn": "1.5.0",
+        "sentence-transformers": "3.0.1",
+        "torch": "2.3.0",
+        "transformers": "4.35.2"
+      },
+      "simmark": {
+        "datasets": "3.1.0",
+        "nltk": "3.9.1",
+        "numpy": "1.24.4",
+        "pyarrow": "17.0.0",
+        "scikit-learn": "1.2.2",
+        "sentence-transformers": "3.2.1",
+        "torch": "2.4.1",
+        "transformers": "4.46.3"
+      }
+    }
+  },
+  "resource_arithmetic": {
+    "all_published_arrow_bytes": 147254848,
+    "broad_model_plus_all_arrow_bytes": 1932478447,
+    "huggingface_used_storage_bytes_not_transfer_budget": 7588361586,
+    "minimum_selected_payload_bytes": 1793642469,
+    "model_snapshot_bytes": 1785223599,
+    "note": "Content-byte lower bounds exclude Git/HTTP overhead, package wheels, runtime caches, and derived detector caches.",
+    "selected_dataset_load_from_disk_bytes": 8418870,
+    "storage_reserve_rule_bytes": 25339793374
+  },
+  "schema_version": 1,
+  "scope": {
+    "detector_execution": "not_authorized",
+    "generation": "forbidden",
+    "model_or_dataset_payload_download": "not_authorized",
+    "systems": [
+      "SemStamp LSH on published C4 Pegasus clean positives",
+      "SimMark cosine on published C4 clean positives"
+    ]
+  },
+  "system_decisions": {
+    "overall_certified_resegmentation_project": "conditional_go",
+    "semstamp_current_host": "no_go",
+    "simmark_current_host": "no_go",
+    "storage_capacity": "pass",
+    "wp2_authorized": false,
+    "wp2_current_host": "no_go"
+  }
+}

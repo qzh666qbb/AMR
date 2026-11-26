@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "call_id": "pilot-003-slot-00-attempt-01",
+  "request_sha256": "cda4af8aa84a8b2cd372a3a7796257e308aa55fedcc5db50b26ff16d1f51d369",
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / ADJ\n    :ARG1 (x1 / N\n              :mod (x3 / NE\n                       :name (x4 / N\n                                 :op1 \"NE\")))\n    :ARG2 (x2 / X))\n\n        Context: Business confidence and expectations for revenue and exports are down in several major economies that have China as a major trading partner.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "cost": {
+    "completed_before_call_usd": 0.003357,
+    "reserve": {
+      "request_body_bytes": 2081,
+      "input_token_bound": 3105,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0009915
+    },
+    "actual": {
+      "prompt_tokens": 447,
+      "cached_prompt_tokens": 256,
+      "uncached_prompt_tokens": 191,
+      "completion_tokens": 7,
+      "conservative_peak_cost_usd": 0.0001425
+    }
+  },
+  "started_at": "2026-09-17T07:49:43.237783+00:00",
+  "response": {
+    "id": "e8693918-2097-4dd0-ab13-8264993cc892",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 447,
+      "completion_tokens": 7,
+      "total_tokens": 454,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 191
+    },
+    "text": "Business confidence in China is declining.",
+    "stop_reason": "stop",
+    "response_metadata": {
+      "provider": "deepseek",
+      "response_id": "e8693918-2097-4dd0-ab13-8264993cc892",
+      "model": "deepseek-flash"
+    },
+    "text_sha256": "f8149cb67d93e34bf12405a427229366d5c2b25962a6a74f1ce6e4ed3e821a4a"
+  }
+}

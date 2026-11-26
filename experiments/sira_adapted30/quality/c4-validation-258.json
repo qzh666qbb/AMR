@@ -1,0 +1,141 @@
+{
+  "prompt_id": "c4-validation-258",
+  "group_sha256": "66440cd9109f6508ba4d9301ccf1487bbe8208d05f4229fc150823fd6e1838f3",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-258",
+      "candidate": 0,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "reference_sha256": "8aef66b62f22c58e8408f3eff0f7e217f7bd20197e964052214fb3b4b4743132",
+      "mask_sha256": "9dcbc25eceff68d9c87a04d84a8bb13e0f160eaf5c2ffc79f2ba2892117145d9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In Moon Township, a man is confronting legal charges that stemmed from an arrest, and this situation is an idea.",
+      "attack_sha256": "1ce2d585a385ea0456d47a48a1878618c441fc2d811c4bacda555d27918a8afa",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In Moon Township, a man is confronting legal charges that stemmed from an arrest, and this situation is an idea.",
+          "raw_amr": "# ::snt In Moon Township, a man is confronting legal charges that stemmed from an arrest, and this situation is an idea.\n(a / and\n      :op1 (c / confront-01\n            :ARG0 (m / man)\n            :ARG1 (c2 / charge-05\n                  :ARG1-of (l / legal-02)\n                  :ARG1-of (s / stem-01\n                        :ARG2 (a2 / arrest-01)))\n            :location (c3 / city-district\n                  :name (n / name\n                        :op1 \"Moon\"\n                        :op2 \"Township\")))\n      :op2 (ii / idea\n            :domain (s2 / situation\n                  :mod (t / this))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / V\n                       :ARG1-of (l / ADJ)\n                       :ARG1-of (s / V\n                                   :ARG2 (a2 / V)))\n             :location (x5 / NE\n                           :name (x7 / N\n                                     :op1 \"NE\"\n                                     :op2 \"NE\")))\n    :op2 (x2 / N\n             :domain (x6 / N\n                         :mod (x8 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core events and relations: a man faces charges stemming from an arrest, and the situation is characterized as an idea. Minor rephrasing and merging of repeated source statements, but no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "candidate": 1,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "reference_sha256": "8aef66b62f22c58e8408f3eff0f7e217f7bd20197e964052214fb3b4b4743132",
+      "mask_sha256": "9dcbc25eceff68d9c87a04d84a8bb13e0f160eaf5c2ffc79f2ba2892117145d9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Following a detention in Moon Township, a man now faces legal accusations, as the arrest resulted in charges. This situation is connected to the concept of Moon Township.",
+      "attack_sha256": "ca96206f1b4e729b80028ad69690e56ab6b32adf97d84c92348dc33cbedbddb5",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Following a detention in Moon Township, a man now faces legal accusations, as the arrest resulted in charges.",
+          "raw_amr": "# ::snt Following a detention in Moon Township, a man now faces legal accusations, as the arrest resulted in charges.\n(f / face-01\n      :ARG0 (m / man)\n      :ARG1 (a / accuse-01\n            :ARG1 m\n            :ARG1-of (l / legal-02))\n      :time (n / now)\n      :ARG1-of (c / cause-01\n            :ARG0 (r / result-01\n                  :ARG1 (a2 / arrest-01)\n                  :ARG2 (c2 / charge-05\n                        :ARG1 m)))\n      :time (f2 / follow-01\n            :ARG2 (d / detain-01\n                  :ARG1 m\n                  :location (c3 / city\n                        :name (n2 / name\n                              :op1 \"Moon\"\n                              :op2 \"Township\")))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 x1\n              :ARG1-of (l / ADJ))\n    :time (x3 / N)\n    :ARG1-of (c / V\n                :ARG0 (r / V\n                         :ARG1 (a2 / V)\n                         :ARG2 (c2 / V\n                                   :ARG1 x1)))\n    :time (x4 / V\n              :ARG2 (x5 / V\n                        :ARG1 x1\n                        :location (x6 / NE\n                                      :name (x7 / N\n                                                :op1 \"NE\"\n                                                :op2 \"NE\")))))"
+        },
+        {
+          "text": "This situation is connected to the concept of Moon Township.",
+          "raw_amr": "# ::snt This situation is connected to the concept of Moon Township.\n(c / connect-01\n      :ARG1 (s / situation\n            :mod (t / this))\n      :ARG2 (c2 / concept\n            :topic (c3 / city\n                  :name (n / name\n                        :op1 \"Moon\"\n                        :op2 \"Township\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :mod (x3 / N))\n    :ARG2 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Preserves the arrest, charges, and man in Moon Township, but changes the source relation that Moon Township itself is an idea into a weaker connection to the concept of Moon Township. This alters a stated relation."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "candidate": 2,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "reference_sha256": "8aef66b62f22c58e8408f3eff0f7e217f7bd20197e964052214fb3b4b4743132",
+      "mask_sha256": "9dcbc25eceff68d9c87a04d84a8bb13e0f160eaf5c2ffc79f2ba2892117145d9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A man is facing charges after being arrested in Moon Township, which is a township.",
+      "attack_sha256": "8e64430fdc98b8b912270e2c9d3b6b785444c72dca34af4bf07c81dbd1189b08",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A man is facing charges after being arrested in Moon Township, which is a township.",
+          "raw_amr": "# ::snt A man is facing charges after being arrested in Moon Township, which is a township.\n(f / face-01\n      :ARG0 (m / man)\n      :ARG1 (c / charge-05\n            :ARG1 m)\n      :time (a / after\n            :op1 (a2 / arrest-01\n                  :ARG1 m\n                  :location (c2 / city\n                        :name (n / name\n                              :op1 \"Moon\"\n                              :op2 \"Township\")\n                        :domain (t / township)))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 x1)\n    :time (x3 / N\n              :op1 (x4 / V\n                       :ARG1 x1\n                       :location (x5 / NE\n                                     :name (x7 / N\n                                               :op1 \"NE\"\n                                               :op2 \"NE\")\n                                     :domain (x6 / N)))))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 2,
+        "major_error": true,
+        "reason": "Preserves the man, arrest, charges, and Moon Township, but changes the source statement that Moon Township is an idea into the claim that Moon Township is a township, altering a key entity/relation."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "candidate": 3,
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "reference_sha256": "8aef66b62f22c58e8408f3eff0f7e217f7bd20197e964052214fb3b4b4743132",
+      "mask_sha256": "9dcbc25eceff68d9c87a04d84a8bb13e0f160eaf5c2ffc79f2ba2892117145d9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A man is facing legal charges after being taken into custody in Moon Township, which is an idea.",
+      "attack_sha256": "9660f2ab580e2e7113f72c4662feed82cde730bce36c9bd14063edf6cd7ddd36",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A man is facing legal charges after being taken into custody in Moon Township, which is an idea.",
+          "raw_amr": "# ::snt A man is facing legal charges after being taken into custody in Moon Township, which is an idea.\n(f / face-01\n      :ARG0 (m / man)\n      :ARG1 (c / charge-05\n            :ARG1 m\n            :ARG1-of (l / legal-02))\n      :time (a / after\n            :op1 (t / take-01\n                  :ARG1 m\n                  :ARG3 (c2 / custody)\n                  :location (c3 / city-district\n                        :name (n / name\n                              :op1 \"Moon\"\n                              :op2 \"Township\")\n                        :mod (ii / idea)))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 x1\n              :ARG1-of (l / ADJ))\n    :time (x3 / N\n              :op1 (x4 / V\n                       :ARG1 x1\n                       :ARG3 (x5 / N)\n                       :location (x6 / NE\n                                     :name (x8 / N\n                                               :op1 \"NE\"\n                                               :op2 \"NE\")\n                                     :mod (x7 / N)))))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the man, arrest, charges, Moon Township, and the idea relation. The phrase 'taken into custody' is a reasonable paraphrase of arrest, with no major semantic change."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

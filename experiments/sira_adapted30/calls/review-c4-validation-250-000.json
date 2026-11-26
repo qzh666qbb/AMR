@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-250",
+  "ordinal": 0,
+  "request_sha256": "2ba155dff4017012eae64bac02a0dd2095dbe9f7138c3daffe64fab286ff9d1a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nFacebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.\n\nCANDIDATE 0:\nThose who remember their oxen dying while crossing a river are among the people on Facebook. Facebook is the platform. Alice Johnson toured a museum. A museum was visited by a person named Alice Johnson. Be careful.\n\nCANDIDATE 1:\nThose on Facebook include people who remember their oxen dying while crossing a river. Facebook is the platform. A museum was visited by Alice Johnson. Alice Johnson went to a museum. Be careful.\n\nCANDIDATE 2:\nThose who remember their oxen dying while crossing a river are among the users of Facebook. The platform in question is Facebook. A museum was visited by Alice Johnson. Alice Johnson is the name of a person who visited a museum. Be careful.\n\nCANDIDATE 3:\nThose who remember their oxen dying while crossing a river are among the users of Facebook. Facebook is the platform. A museum was visited by Alice Johnson. Alice Johnson is the person who went to a museum. Be careful."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T18:56:59.158251+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "b603b063-57a6-4d33-ab70-245a3ea68e60",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 260,
+      "total_tokens": 574,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, events, and relations, including the ambiguity between Alice Johnson visiting a museum and someone named Alice Johnson visiting a museum. Minor wording changes do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the second Alice Johnson sentence: 'Someone visited a museum named Alice Johnson' becomes 'Alice Johnson went to a museum,' collapsing the distinct relation and losing the ambiguity.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the key entities and both museum-visit relations, including the person named Alice Johnson visiting a museum. Minor rewording does not change core meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the second Alice Johnson sentence by making Alice Johnson the definite person who went to a museum, losing the original relation that someone visited a museum named Alice Johnson.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7625768749999988
+}

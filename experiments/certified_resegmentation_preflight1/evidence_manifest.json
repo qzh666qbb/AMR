@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Zero-cost WP0/WP1 correctness preflight for exact fixed-count resegmentation certificates.",
+  "decision": {
+    "independent_additive_exact_dp": "pass",
+    "overall_certified_resegmentation_project": "conditional_go",
+    "wp2_authorized": false,
+    "edge_state_dp_authorized": false
+  },
+  "frozen_scope": {
+    "tokens": "caller-supplied immutable token sequence",
+    "unit_count": "fixed_to_original",
+    "boundary_radius": "number_of_one_for_one_relocated_internal_boundaries",
+    "legal_boundaries": "fixed_before_scores",
+    "unit_length_bounds": true,
+    "detector_class": "independent_span_scores_with_fixed_bias_and_mean_aggregation",
+    "decision_rule": "strictly_greater_than_fixed_threshold"
+  },
+  "excluded_scope": [
+    "variable unit count",
+    "boundary insertion or deletion",
+    "surface punctuation rendering",
+    "tokenizer or sentence segmenter equivalence",
+    "adjacent-unit detector dependence",
+    "global detector dependence",
+    "real watermark data",
+    "document-level FPR calibration"
+  ],
+  "verification": {
+    "unit_test_command": "cd scripts && python3 test_certified_resegmentation.py -q",
+    "unit_tests_run": 12,
+    "unit_tests_status": "pass",
+    "audit_command": "cd scripts && python3 audit_certified_resegmentation.py",
+    "systematic_dp_oracle_comparisons": 5691,
+    "systematic_oracle_threat_members": 31060,
+    "random_dp_oracle_comparisons": 2000,
+    "random_oracle_threat_members": 5764,
+    "synthetic_token_counts": [
+      100,
+      200,
+      300
+    ],
+    "largest_synthetic_threat_set": 14606509,
+    "largest_synthetic_configuration": {
+      "token_count": 300,
+      "unit_count": 15,
+      "max_boundary_moves": 3
+    },
+    "py_compile": "pass",
+    "git_diff_check": "pass"
+  },
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "llm_judge_calls": 0,
+    "watermark_detector_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_downloads": 0,
+    "external_gpu_jobs": 0
+  },
+  "local_environment": {
+    "os": "macos",
+    "python": "3.9.6"
+  },
+  "reference_artifacts": {
+    "experiments/unitization_go_no_go1/UNITIZATION_GO_NO_GO.md": "46331be161e6975423818d862559bcdb3fd2ec22194fa4641ff0d2a91dbfd05a",
+    "third_party/SwordStamp/attacks/simple/structural.py": "3fb55b95fc5e5d8f208cb34556b9b40533a6648a9871f83a3100084964f63798"
+  },
+  "reference_revisions": {
+    "third_party/SwordStamp": "b7925dc76d56403ee94f80c9b7737c6d10306088"
+  },
+  "output_artifacts": {
+    "scripts/certified_resegmentation.py": "5a910669af701156cfd0f85a73f99e29eb79744db080c6384fd91a4dc27881bd",
+    "scripts/test_certified_resegmentation.py": "fd9b9ab5ce72c1dd5626704d9d25410b7708c375925515f50b54600e2c79c7c0",
+    "scripts/audit_certified_resegmentation.py": "13b3b27aac2f06210251a2f7231278ac6df861daa3d65a840989a419424d4322",
+    "experiments/certified_resegmentation_preflight1/PROTOCOL.md": "eefe9b72f1d571c092a432e156d9cbe212eda7ecd3513bd938089d5ad88124f7",
+    "experiments/certified_resegmentation_preflight1/CONCLUSION.md": "938c4136173c08f4457b715c314206567b1c16c37c0b2b98732621355faedf1d",
+    "experiments/certified_resegmentation_preflight1/audit_results.json": "9d7ced86619d91df93789b221ebeb2945419e66f5b77ed02beee13bb4e004f64",
+    "\u4efb\u52a1\u6e05\u5355.md": "ca415fc12aea0bb2dac3db725f93dc1691c46977bfd40ca7e89e672913f26863"
+  }
+}

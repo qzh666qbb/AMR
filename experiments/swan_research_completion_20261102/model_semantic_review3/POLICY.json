@@ -1,0 +1,30 @@
+{
+  "schema": "model-semantic-adjudication/v3",
+  "authorization": "User explicitly requested the assistant to perform semantic review instead of waiting for humans.",
+  "reviewer": "GPT-6 assistant",
+  "human_review": false,
+  "independent_humans": 0,
+  "scope": "Reassess all 145 previously unresolved descriptor rules against source text and event representations, retain attributed prior decisions elsewhere, and replay the full 23229-pair universe.",
+  "review_unit": "Source-specific event description plus exact root predicate sense; evidence patterns expand decisions to candidate occurrences.",
+  "not_individual_manual_pairwise_review": true,
+  "prior_exposure": "This assistant has seen earlier aggregate A0/A1 and assisted-review results. This is post hoc model adjudication, not an independent blinded review.",
+  "true_means": "The candidate supports the represented event at the textual proposition-mention level, including correctly represented questions or directives.",
+  "false_means": "A required semantic relation is absent or contradicted; false does not necessarily mean a contradiction.",
+  "null_means": "The text or predicate ontology remains genuinely ambiguous after model review. Null is retained, not silently converted to false.",
+  "context_policy": "Row context may resolve a unique name alias but cannot supply a predicate, participant or modifier absent from the candidate.",
+  "changes_from_v2": [
+    "Resolve explicit noun/action, scope and role errors using semantic judgment.",
+    "Allow a documented unique name alias within the same row.",
+    "Keep ontology uncertainty when the predicate sense/role definition has not been independently established.",
+    "Separate root predicate senses previously collapsed by description."
+  ],
+  "score_access_order": "Freeze new decisions and expanded labels before the new score replay.",
+  "outputs": "A2_model_v3 and model-conditional matching-cardinality intervals; not human A2 and not formal FPR/TPR.",
+  "no_new_sampling": true,
+  "no_provider_calls": true,
+  "no_frozen_experiment_changes": true,
+  "source_review_sha256": "963136cbc4ac1904adeea91a1ae2856ae0ae10b4d29153e03ba167bb69c4a91c",
+  "freeze_sha256": "3bf00933100034b0f7f846e46ec8980c1fa589b4de0fbd33853d4443acf9b07b",
+  "prediction_seal_sha256": "1ae8f99eb36dd3a89ea84e0ed578d322d6dab1d1e7f6d435edda41ef43ba5f01",
+  "blind_inputs_sha256": "9034be4203aa17f6c5f9a7b3be33f9c0e6112f69b65db3a008c429d797d9eb7a"
+}

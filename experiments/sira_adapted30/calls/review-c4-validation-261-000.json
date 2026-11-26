@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-261",
+  "ordinal": 0,
+  "request_sha256": "28618d504a6ccc7da0d03023814e205f5de1138f6b39a70d0570752d5e5cb1f7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nTell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.\n\nCANDIDATE 0:\nIn the borough of Marlborough, a collision between two male cyclists occurred, which was given a particular name at that time.\n\nCANDIDATE 1:\nIn the Marlborough area, a collision between two male cyclists occurred, which was given a particular name back then.\n\nCANDIDATE 2:\nA specific name was given to a bicycle crash that occurred in Marlborough and involved two men.\n\nCANDIDATE 3:\nIn the town of Marlborough, a collision between two men on bicycles occurred, and at that time, people named it with a particular name."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:02:56.940255+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d921e1c6-5a99-40c8-8ab9-ca7a68ecccdd",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 238,
+      "completion_tokens": 250,
+      "total_tokens": 488,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 238
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core event: two male cyclists crashed in Marlborough and the crash was given a name at that time. 'Borough' is a minor geographic specification, not a changed entity.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core event and timing. 'Area' is a minor geographic generalization, not a changed entity.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the crash, location, two men, and naming. It omits the explicit 'at that time' detail but does not introduce a contradiction.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes attribution: the source says the men named the crash, while this candidate says 'people named it,' shifting the agent from the two men to unspecified people.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1810643750000054
+}

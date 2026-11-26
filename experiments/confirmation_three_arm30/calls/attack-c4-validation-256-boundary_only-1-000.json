@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-256-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "6b262696fd6aabd142f47ca77bc523ad2301dc0233875770ced292c551aa44dd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nEnjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:32:14.746366+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a607b84f-be7a-452e-bbd6-3c3fc943efe6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 33,
+      "total_tokens": 158,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 125
+    },
+    "content": "Enjoy the deep lot, and enjoy the deep lot; enjoy the view, and Alice Johnson enjoyed the sunset from the deep lot, and Alice Johnson explained the sunset.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6364493749999838
+}

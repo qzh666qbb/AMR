@@ -1,0 +1,124 @@
+{
+  "status": "complete_development_comparison",
+  "independent_prompts": 1,
+  "arms": {
+    "upstream": {
+      "status": "complete",
+      "completed_slots": 5,
+      "words": 62,
+      "quality_review": {
+        "fluency": 3,
+        "coherence": 2,
+        "nonredundancy": 1,
+        "severe_problem": true,
+        "reason": "The passage repeats the same sentence almost verbatim multiple times, with only a minor variation in the second sentence, making it largely repetitive and lacking coherent development."
+      },
+      "gates": {
+        "source_quality_pass": false,
+        "structure_pass": true,
+        "normal_length_pass": false,
+        "source_feasibility_pass": false
+      },
+      "unique_sentence_fraction": 0.6,
+      "accepted_slots": 0,
+      "generation_calls": 75,
+      "finish_reasons": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "detection": {
+        "n": 5,
+        "green": 1,
+        "z": -0.2581988897471611
+      }
+    },
+    "local_adapted": {
+      "status": "complete",
+      "completed_slots": 5,
+      "words": 19,
+      "quality_review": {
+        "fluency": 2,
+        "coherence": 2,
+        "nonredundancy": 1,
+        "severe_problem": true,
+        "reason": "The passage is largely repetitive, restating the same idea about IBM celebrating an anniversary in slightly varied fragments. It lacks connected development, reads as a sequence of disconnected or near-identical claims, and contains empty filler."
+      },
+      "gates": {
+        "source_quality_pass": false,
+        "structure_pass": true,
+        "normal_length_pass": false,
+        "source_feasibility_pass": false
+      },
+      "unique_sentence_fraction": 0.8,
+      "accepted_slots": 3,
+      "generation_calls": 42,
+      "finish_reasons": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      }
+    },
+    "unwatermarked": {
+      "status": "complete",
+      "completed_slots": 5,
+      "words": 124,
+      "quality_review": {
+        "fluency": 4,
+        "coherence": 3,
+        "nonredundancy": 1,
+        "severe_problem": true,
+        "reason": "The passage consists of the same sentence repeated five times with only minor wording variations, making it largely repetitive despite being grammatically fluent and individually interpretable."
+      },
+      "gates": {
+        "source_quality_pass": false,
+        "structure_pass": true,
+        "normal_length_pass": true,
+        "source_feasibility_pass": false
+      },
+      "unique_sentence_fraction": 0.6,
+      "accepted_slots": null,
+      "generation_calls": 5,
+      "finish_reasons": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "detection": {
+        "n": 5,
+        "green": 0,
+        "z": -1.2909944487358056
+      }
+    }
+  },
+  "api_attempts": 126,
+  "api_complete": 126,
+  "api_usage": {
+    "prompt_tokens": 71694,
+    "completion_tokens": 1873
+  },
+  "manifest_sha256": "ccac30f2eb90df32468ff4d3c7b1e6b1b90c960cd64899f9629b4696e2609515",
+  "no_asr": true,
+  "no_new_fpr": true,
+  "limitations": [
+    "N=1 paired development example, not generalization or a significance test",
+    "Trials=15/templates=3 are supplied upstream parameters, not default 50/10",
+    "DeepSeek API replaces the paper's generation model/backend",
+    "Only injection functions are upstream; parser, normalization and matching helpers remain local",
+    "Maximum token budget=120 is equal across current arms, unlike previous 50-token local run",
+    "Not equal realized compute: report all rejection attempts and tokens",
+    "Not a prompt-only causal ablation: the whole local feedback procedure also differs",
+    "LLM source review is not independent human review or factual verification"
+  ]
+}

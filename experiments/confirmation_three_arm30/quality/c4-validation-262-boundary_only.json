@@ -1,0 +1,137 @@
+{
+  "group_sha256": "436b8107b56cedf7683e2e409d476eb00ce39b4b4ad0bf3c21501d692c913006",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-262",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "attack": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently; tell us about the new Apple device.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently; tell us about the new Apple device.",
+          "raw_amr": "# ::snt Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently; tell us about the new Apple device.\n(a / and\n      :op1 (a2 / and\n            :op1 (u / unveil-01\n                  :ARG0 (c / company\n                        :name (n / name\n                              :op1 \"Apple\"))\n                  :ARG1 (d / device\n                        :ARG1-of (n2 / new-01)\n                        :poss c)\n                  :time (r / recent))\n            :op2 (u2 / unveil-01\n                  :ARG0 c\n                  :ARG1 d\n                  :time r))\n      :op2 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 d\n            :ARG2 (w / we))\n      :op3 (u3 / unveil-01\n            :ARG1 c\n            :time r))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x4 / V\n                      :ARG0 (x9 / NE\n                                :name (x11 / N\n                                           :op1 \"NE\"))\n                      :ARG1 (x7 / N\n                                :ARG1-of (n2 / ADJ)\n                                :poss x9)\n                      :time (x10 / ADJ))\n             :op2 (x5 / V\n                      :ARG0 x9\n                      :ARG1 x7\n                      :time x10))\n    :op2 (x2 / V\n             :mode imperative\n             :ARG0 (x6 / N)\n             :ARG1 x7\n             :ARG2 (x8 / N))\n    :op3 (x3 / V\n             :ARG1 x9\n             :time x10))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations, including the passive 'Apple was unveiled recently' and repeated instructions, with only punctuation/coordination changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "attack": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently. Tell us about the new Apple device.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently.",
+          "raw_amr": "# ::snt Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device, and Apple was unveiled recently.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (u / unveil-01\n                  :ARG0 (c / company\n                        :name (n / name\n                              :op1 \"Apple\"))\n                  :ARG1 (d / device\n                        :ARG1-of (n2 / new-01))\n                  :time (r / recent))\n            :op2 (u2 / unveil-01\n                  :ARG0 c\n                  :ARG1 d))\n      :snt2 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (a2 / and\n                  :op1 u\n                  :op2 u2)\n            :ARG2 (w / we)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x8 / NE\n                                 :name (x11 / N\n                                            :op1 \"NE\"))\n                       :ARG1 (x9 / N\n                                 :ARG1-of (n2 / ADJ))\n                       :time (x10 / ADJ))\n              :op2 (x4 / V\n                       :ARG0 x8\n                       :ARG1 x9))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :op1 x3\n                        :op2 x4)\n              :ARG2 (x7 / N)))"
+        },
+        {
+          "text": "Tell us about the new Apple device.",
+          "raw_amr": "# ::snt Tell us about the new Apple device.\n(t / tell-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (d / device\n            :ARG1-of (n / new-01)\n            :mod (c / company\n                  :name (n2 / name\n                        :op1 \"Apple\")))\n      :ARG2 (w / we))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG1-of (n / ADJ)\n              :mod (x4 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\")))\n    :ARG2 (x3 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; punctuation changes do not alter entities, events, attribution, or meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "attack": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device. Apple was unveiled recently; tell us about the new Apple device.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device.",
+          "raw_amr": "# ::snt Apple unveiled a new device recently, and Apple unveiled a new device; tell us about the new Apple device.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (u / unveil-01\n                  :ARG0 (c / company\n                        :name (n / name\n                              :op1 \"Apple\"))\n                  :ARG1 (d / device\n                        :ARG1-of (n2 / new-01))\n                  :time (r / recent))\n            :op2 (u2 / unveil-01\n                  :ARG0 c\n                  :ARG1 (d2 / device\n                        :ARG1-of (n3 / new-01))))\n      :snt2 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t2 / thing\n                  :topic (d3 / device\n                        :mod c\n                        :ARG1-of (n4 / new-01)))\n            :ARG2 (w / we)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x8 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\"))\n                       :ARG1 (x9 / N\n                                 :ARG1-of (n2 / ADJ))\n                       :time (x10 / ADJ))\n              :op2 (x4 / V\n                       :ARG0 x8\n                       :ARG1 (x11 / N\n                                  :ARG1-of (n3 / ADJ))))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :topic (x12 / N\n                                    :mod x8\n                                    :ARG1-of (n4 / ADJ)))\n              :ARG2 (x7 / N)))"
+        },
+        {
+          "text": "Apple was unveiled recently; tell us about the new Apple device.",
+          "raw_amr": "# ::snt Apple was unveiled recently; tell us about the new Apple device.\n(m / multi-sentence\n      :snt1 (u / unveil-01\n            :ARG1 (c / company\n                  :name (n / name\n                        :op1 \"Apple\"))\n            :time (r / recent))\n      :snt2 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n2 / new-01)\n                  :mod c)\n            :ARG2 (w / we)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG1 (x3 / NE\n                        :name (x8 / N\n                                  :op1 \"NE\"))\n              :time (x4 / ADJ))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :ARG1-of (n2 / ADJ)\n                        :mod x3)\n              :ARG2 (x7 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; sentence boundary changes do not alter meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "attack": "Apple unveiled a new device recently, and Apple unveiled a new device. Tell us about the new Apple device; Apple was unveiled recently, and tell us about the new Apple device.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Apple unveiled a new device recently, and Apple unveiled a new device.",
+          "raw_amr": "# ::snt Apple unveiled a new device recently, and Apple unveiled a new device.\n(a / and\n      :op1 (u / unveil-01\n            :ARG0 (c / company\n                  :name (n / name\n                        :op1 \"Apple\"))\n            :ARG1 (d / device\n                  :ARG1-of (n2 / new-01))\n            :time (r / recent))\n      :op2 (u2 / unveil-01\n            :ARG0 c\n            :ARG1 d))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x6 / N\n                                 :op1 \"NE\"))\n             :ARG1 (x4 / N\n                       :ARG1-of (n2 / ADJ))\n             :time (x5 / ADJ))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        },
+        {
+          "text": "Tell us about the new Apple device; Apple was unveiled recently, and tell us about the new Apple device.",
+          "raw_amr": "# ::snt Tell us about the new Apple device; Apple was unveiled recently, and tell us about the new Apple device.\n(a / and\n      :op1 (t / tell-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n / new-01)\n                  :mod (c / company\n                        :name (n2 / name\n                              :op1 \"Apple\")))\n            :ARG2 (w / we))\n      :op2 (u / unveil-01\n            :ARG1 c\n            :time (r / recent)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :mode imperative\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / N\n                       :ARG1-of (n / ADJ)\n                       :mod (x6 / NE\n                                :name (x8 / N\n                                          :op1 \"NE\")))\n             :ARG2 (x5 / N))\n    :op2 (x2 / V\n             :ARG1 x6\n             :time (x7 / ADJ)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; punctuation and coordination changes do not alter meaning."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

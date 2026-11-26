@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "status": "estimated_remote_unauthorized",
+  "manifest_sha256": "e4a15f77db2f1af3134d14402e936bb4a3fe2e8b02bc2128fa944ab75af48cda",
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "retrieved_at": "2026-09-17",
+    "model": "deepseek-flash",
+    "peak_cache_miss_input_usd_per_million": 0.3,
+    "peak_output_usd_per_million": 1.2,
+    "assumption": "Peak pricing; all prompt tokens billed as cache misses."
+  },
+  "method": {
+    "input_token_bound": "Serialized request UTF-8 bytes plus 1,024 tokens and a 750-token maximum prior-slot context reserve.",
+    "output_token_bound": "Full requested max_tokens",
+    "early_document_failure_can_only_reduce_use": true
+  },
+  "phases": {
+    "pilot": {
+      "phase": "pilot",
+      "sources": [
+        {
+          "allocation_id": "dsconf-pilot-000",
+          "request_body_bytes": 2636,
+          "input_token_bound": 4410,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001383,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-pilot-001",
+          "request_body_bytes": 2488,
+          "input_token_bound": 4262,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013386,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-pilot-002",
+          "request_body_bytes": 2606,
+          "input_token_bound": 4380,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001374,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-pilot-003",
+          "request_body_bytes": 2559,
+          "input_token_bound": 4333,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013599,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-pilot-004",
+          "request_body_bytes": 2602,
+          "input_token_bound": 4376,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013728,
+          "calls_reserved": 2048
+        }
+      ],
+      "probe_reserve": {
+        "request_body_bytes": 177,
+        "input_token_bound": 1201,
+        "output_token_bound": 16,
+        "peak_all_cache_miss_cost_usd": 0.0003795
+      },
+      "maximum_model_calls": 10241,
+      "conservative_total_bound_usd": 13.984738,
+      "recommended_authorization": {
+        "max_cost_usd": 17.49,
+        "max_model_calls": 10241,
+        "contingency": "25 percent, rounded up to one cent"
+      }
+    },
+    "main": {
+      "phase": "main",
+      "sources": [
+        {
+          "allocation_id": "dsconf-main-000",
+          "request_body_bytes": 2538,
+          "input_token_bound": 4312,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013536,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-001",
+          "request_body_bytes": 2513,
+          "input_token_bound": 4287,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013461,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-002",
+          "request_body_bytes": 2476,
+          "input_token_bound": 4250,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001335,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-003",
+          "request_body_bytes": 2614,
+          "input_token_bound": 4388,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013764,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-004",
+          "request_body_bytes": 2486,
+          "input_token_bound": 4260,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001338,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-005",
+          "request_body_bytes": 2518,
+          "input_token_bound": 4292,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013476,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-006",
+          "request_body_bytes": 2616,
+          "input_token_bound": 4390,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001377,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-007",
+          "request_body_bytes": 2603,
+          "input_token_bound": 4377,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013731,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-008",
+          "request_body_bytes": 2556,
+          "input_token_bound": 4330,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001359,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-009",
+          "request_body_bytes": 2619,
+          "input_token_bound": 4393,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013779,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-010",
+          "request_body_bytes": 2611,
+          "input_token_bound": 4385,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013755,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-011",
+          "request_body_bytes": 2495,
+          "input_token_bound": 4269,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013407,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-012",
+          "request_body_bytes": 2612,
+          "input_token_bound": 4386,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013758,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-013",
+          "request_body_bytes": 2617,
+          "input_token_bound": 4391,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013773,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-014",
+          "request_body_bytes": 2529,
+          "input_token_bound": 4303,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013509,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-015",
+          "request_body_bytes": 2612,
+          "input_token_bound": 4386,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013758,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-016",
+          "request_body_bytes": 2614,
+          "input_token_bound": 4388,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013764,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-017",
+          "request_body_bytes": 2544,
+          "input_token_bound": 4318,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013554,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-018",
+          "request_body_bytes": 2619,
+          "input_token_bound": 4393,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013779,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-019",
+          "request_body_bytes": 2471,
+          "input_token_bound": 4245,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013335,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-020",
+          "request_body_bytes": 2488,
+          "input_token_bound": 4262,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013386,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-021",
+          "request_body_bytes": 2502,
+          "input_token_bound": 4276,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013428,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-022",
+          "request_body_bytes": 2552,
+          "input_token_bound": 4326,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013578,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-023",
+          "request_body_bytes": 2499,
+          "input_token_bound": 4273,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013419,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-024",
+          "request_body_bytes": 2547,
+          "input_token_bound": 4321,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013563,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-025",
+          "request_body_bytes": 2607,
+          "input_token_bound": 4381,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013743,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-026",
+          "request_body_bytes": 2609,
+          "input_token_bound": 4383,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013749,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-027",
+          "request_body_bytes": 2512,
+          "input_token_bound": 4286,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013458,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-028",
+          "request_body_bytes": 2596,
+          "input_token_bound": 4370,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001371,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dsconf-main-029",
+          "request_body_bytes": 2614,
+          "input_token_bound": 4388,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013764,
+          "calls_reserved": 2048
+        }
+      ],
+      "probe_reserve": null,
+      "maximum_model_calls": 61440,
+      "conservative_total_bound_usd": 83.56393,
+      "recommended_authorization": {
+        "max_cost_usd": 104.46,
+        "max_model_calls": 61440,
+        "contingency": "25 percent, rounded up to one cent"
+      }
+    }
+  },
+  "combined_maximum_model_calls": 71681,
+  "combined_conservative_bound_usd": 97.548668
+}

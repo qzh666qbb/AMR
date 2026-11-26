@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1537",
+  "ordinal": 0,
+  "request_sha256": "1793242ae7e40f9e0daf8e35a810b40e171d4a7f5930f5ee9bb937fd2b258e2e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nTitan infielder Brody Rich makes a break for first base as the Roadrunners first baseman Luke Rappe catches a pass during Friday's Lane versus Linn-Benton match-up at PK Park on April 1. Rich, a 5' 10” sophomore from West Weber, Utah, had four times at bat, one hit, and one RBI in the first game. The Lane Titans would go on to win with a one score shutout in the bottom of the fifth against the Linn-Benton Roadrunners 1-0. Titan pitcher Cooper Webster winds up and fires a pitch during Friday’s Lane versus Linn-Benton match-up at PK Park on April 1. Webster, a 5′ 11” freshman from Milwaukie, Oregon, had five innings pitched, two strikeouts, and one walk in the second game. The Lane Titans would go on to win by one point in the bottom of the sixth against the Linn-Benton Roadrunners 2-1. Titan outfielder Skyelor Ishikawa anxiously waits in the bullpen for his turn at bat during Friday’s Lane versus Linn-Benton match-up at PK Park on April 1. Ishikawa, a 5′ 9” freshman from Maui, Hawaii, had only one time at bat in the second game. The Lane Titans would go on to win by one point in the bottom of the 6th against the Linn-Benton Roadrunners 2-1. Titan shortstop Cam Russ swings and ultimately misses the ball during Friday’s Lane versus Linn-Benton match-up at PK Park on April 1. Russ, a 5′ 9” freshman from Portland, Oregon, had three times at bat, two hits, and two runs in the second game. The Lane Titans would go on to win by one point in the bottom of the 6th against the Linn-Benton Roadrunners 2-1. Titan pitcher Kyle Keith winds up for the pitch in the first game against Linn-Benton at PK Park on April 1. Keith, a 6’ 1” sophomore from Casper, Wyoming, pitched for seven innings with six strikeouts and was the winning pitcher. The Lane Titans would go on to win with a one score shutout in the bottom of the fifth against the Linn-Benton Roadrunners 1-0. As of April 2, the Lane Titans are on a 2 game losing streak with a total 12-6 record in the current regular season and will play against LinField JV in McMinnville. Titan infielder Brody Rich makes a break for first base as the Roadrunners first baseman Luke Rappe catches a pass during Friday’s Lane versus Linn-Benton match-up at PK Park on April 1. Rich, a 5′ 10” sophomore from West Weber, Utah, had four times at bat, one hit, and one RBI in the first game. The Lane Titans would go on to win with a one score shutout in the bottom of the fifth against the Linn-Benton Roadrunners 1-0.\n\nCANDIDATE:\nBrody Rich, a 5'10\" sophomore infielder from West Weber, Utah, had four at-bats, one hit, and one RBI in the first game against Linn-Benton at PK Park on April 1. Kyle Keith, a 6'1\" sophomore pitcher from Casper, Wyoming, pitched seven innings with six strikeouts and was the winning pitcher in that first game. Cooper Webster, a 5'11\" freshman pitcher from Milwaukie, Oregon, had five innings pitched, two strikeouts, and one walk in the second game. Skyelor Ishikawa, a 5'9\" freshman outfielder from Maui, Hawaii, had only one at-bat, while Cam Russ, a 5'9\" freshman shortstop from Portland, Oregon, had three at-bats, two hits, and two runs. As of April 2, the Lane Titans are on a two-game losing streak with a 12-6 record and will play LinField JV in McMinnville."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:38:00.801540+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a044263c-21d1-4c02-8dae-a98e0f90959b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 994,
+      "completion_tokens": 32,
+      "total_tokens": 1026,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 994
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1861725420000084
+}

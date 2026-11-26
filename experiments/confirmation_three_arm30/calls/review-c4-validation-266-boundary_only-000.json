@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-266-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "75bee4cc9575cd289275510cc8fe4a5c5971414fdc85439455c46b4137c1aa22",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\n\nCANDIDATE 0:\nBuy the startup; Skyera was bought by the startup, and Skyera bought the startup. Skyera is significant to an extent, and the company bought something.\n\nCANDIDATE 1:\nBuy the startup; Skyera was bought by the startup, and Skyera bought the startup, and Skyera is significant to an extent, and the company bought something.\n\nCANDIDATE 2:\nSkyera was bought by the startup, and Skyera bought the startup, and Skyera is significant to an extent, and the company bought something.\n\nCANDIDATE 3:\nBuy the startup, and Skyera was bought by the startup; Skyera bought the startup, and Skyera is significant to an extent, and the company bought something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:42:34.168885+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2c0a5a48-2924-42d7-816c-70b3d35a9c56",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 257,
+      "completion_tokens": 184,
+      "total_tokens": 441,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 257
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations; only punctuation and conjunction changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations; only conjunction structure changes.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Omits the imperative 'Buy the startup,' but retains all other propositions and relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations; only punctuation and conjunction changes.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1373882499999581
+}

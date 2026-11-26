@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "56d9b0c41558ae8abcdacdaffe291d0e06c977c8eb9dfed6c521fe88b03fff2e",
+  "prompt_id": "c4-validation-254",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+            "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))",
+            "bank_scores": [
+              0.36120007845785324,
+              0.3954233214995981,
+              0.2973838601211545,
+              0.1516122068025066,
+              0.34218954801270307,
+              0.35721911486863606,
+              0.1516122068025066,
+              0.3056445229022977,
+              0.3056445229022977,
+              0.3750800706120679,
+              0.31437722355664904,
+              0.42857142857142855,
+              0.2648000830730211,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.38643642782915266,
+              0.37784895165517146,
+              0.20009150927093483,
+              0.20009150927093483,
+              0.35143791417520853,
+              0.4888888888888889,
+              0.1818181818181818,
+              0.4250800706120679,
+              0.20597655366125642,
+              0.25008896734674213,
+              0.2222222222222222,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.2973838601211545,
+              0.3948211269600715,
+              0.2648000830730211,
+              0.4054919682292626,
+              0.1516122068025066,
+              0.4054919682292626,
+              0.33341545703801834,
+              0.42229339609961586,
+              0.38469750832006966,
+              0.3902439024390244,
+              0.14294865212807764,
+              0.36120007845785324,
+              0.17647058823529413,
+              0.21052631578947367,
+              0.435979559602121,
+              0.48,
+              0.34218954801270307,
+              0.37784895165517146,
+              0.14294865212807764,
+              0.43243243243243246,
+              0.3750800706120679,
+              0.3954233214995981
+            ],
+            "score": 0.4888888888888889
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+            "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))",
+            "bank_scores": [
+              0.36120007845785324,
+              0.3489116935926213,
+              0.2973838601211545,
+              0.1516122068025066,
+              0.34218954801270307,
+              0.35721911486863606,
+              0.1516122068025066,
+              0.3056445229022977,
+              0.3056445229022977,
+              0.3750800706120679,
+              0.31437722355664904,
+              0.42857142857142855,
+              0.2648000830730211,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.38643642782915266,
+              0.37784895165517146,
+              0.20009150927093483,
+              0.20009150927093483,
+              0.35143791417520853,
+              0.4888888888888889,
+              0.1818181818181818,
+              0.4250800706120679,
+              0.20597655366125642,
+              0.25008896734674213,
+              0.2222222222222222,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.2973838601211545,
+              0.3948211269600715,
+              0.2648000830730211,
+              0.4054919682292626,
+              0.1516122068025066,
+              0.4054919682292626,
+              0.33341545703801834,
+              0.42229339609961586,
+              0.38469750832006966,
+              0.3902439024390244,
+              0.14294865212807764,
+              0.36120007845785324,
+              0.17647058823529413,
+              0.21052631578947367,
+              0.435979559602121,
+              0.48,
+              0.34218954801270307,
+              0.37784895165517146,
+              0.14294865212807764,
+              0.43243243243243246,
+              0.3750800706120679,
+              0.3954233214995981
+            ],
+            "score": 0.4888888888888889
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+            "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))",
+            "bank_scores": [
+              0.36120007845785324,
+              0.3954233214995981,
+              0.2973838601211545,
+              0.1516122068025066,
+              0.34218954801270307,
+              0.35721911486863606,
+              0.1516122068025066,
+              0.3056445229022977,
+              0.3056445229022977,
+              0.3750800706120679,
+              0.31437722355664904,
+              0.42857142857142855,
+              0.2648000830730211,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.38643642782915266,
+              0.37784895165517146,
+              0.20009150927093483,
+              0.20009150927093483,
+              0.35143791417520853,
+              0.4888888888888889,
+              0.1818181818181818,
+              0.4250800706120679,
+              0.20597655366125642,
+              0.25008896734674213,
+              0.2222222222222222,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.2973838601211545,
+              0.3948211269600715,
+              0.2648000830730211,
+              0.4054919682292626,
+              0.1516122068025066,
+              0.4054919682292626,
+              0.33341545703801834,
+              0.42229339609961586,
+              0.38469750832006966,
+              0.3902439024390244,
+              0.14294865212807764,
+              0.36120007845785324,
+              0.17647058823529413,
+              0.21052631578947367,
+              0.435979559602121,
+              0.48,
+              0.34218954801270307,
+              0.37784895165517146,
+              0.14294865212807764,
+              0.43243243243243246,
+              0.3750800706120679,
+              0.3954233214995981
+            ],
+            "score": 0.4888888888888889
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "attack": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+          "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, relations, and repeated content from the source, only adding a conjunction that does not change meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.",
+            "raw_amr": "# ::snt The question concerns Alice Smith and a concept by Alice Smith; Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith, Alice, question the concept by Alice Smith.\n(a / and\n      :op1 (c / concern-02\n            :ARG0 (q / question-01)\n            :ARG1 (a2 / and\n                  :op1 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Smith\"))\n                  :op2 (c2 / concept\n                        :source p)))\n      :op2 (a3 / and\n            :op1 (q2 / question-01\n                  :ARG0 p\n                  :ARG1 c2)\n            :op2 (q3 / question-01\n                  :ARG0 p\n                  :ARG1 c2)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / V)\n             :ARG1 (x4 / N\n                       :op1 (x7 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\"\n                                          :op2 \"NE\"))\n                       :op2 (x8 / N\n                                :source x7)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG0 x7\n                      :ARG1 x8)\n             :op2 (x6 / V\n                      :ARG0 x7\n                      :ARG1 x8)))",
+            "bank_scores": [
+              0.36120007845785324,
+              0.3954233214995981,
+              0.2973838601211545,
+              0.12121212121212122,
+              0.34218954801270307,
+              0.35721911486863606,
+              0.1516122068025066,
+              0.3056445229022977,
+              0.3056445229022977,
+              0.3750800706120679,
+              0.31437722355664904,
+              0.42857142857142855,
+              0.2648000830730211,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.38643642782915266,
+              0.37784895165517146,
+              0.20009150927093483,
+              0.20009150927093483,
+              0.35143791417520853,
+              0.4888888888888889,
+              0.1818181818181818,
+              0.4250800706120679,
+              0.20597655366125642,
+              0.25008896734674213,
+              0.2222222222222222,
+              0.35143791417520853,
+              0.17647058823529413,
+              0.2973838601211545,
+              0.3948211269600715,
+              0.2648000830730211,
+              0.4054919682292626,
+              0.1516122068025066,
+              0.4054919682292626,
+              0.33341545703801834,
+              0.42229339609961586,
+              0.38469750832006966,
+              0.3902439024390244,
+              0.14294865212807764,
+              0.36120007845785324,
+              0.17647058823529413,
+              0.21052631578947367,
+              0.435979559602121,
+              0.48,
+              0.34218954801270307,
+              0.37784895165517146,
+              0.14294865212807764,
+              0.43243243243243246,
+              0.3750800706120679,
+              0.3954233214995981
+            ],
+            "score": 0.4888888888888889
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

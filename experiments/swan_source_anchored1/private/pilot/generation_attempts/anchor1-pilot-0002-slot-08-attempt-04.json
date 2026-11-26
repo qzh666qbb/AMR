@@ -1,0 +1,120 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 8,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "19d2fddadf210570684b463de3630a67db8f9db7129a3913591fded99ce23792",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    27,
+    2,
+    27,
+    0,
+    25,
+    42,
+    28,
+    5,
+    2
+  ],
+  "attempt": 4,
+  "call_id": "anchor1-pilot-0002-slot-08-attempt-04",
+  "template_index": 27,
+  "template_sha256": "34c29f73b9ddc0d3295711cb3abccdbfb99212aa1783be2e84310a5dfa3ce506",
+  "user_prompt_sha256": "e13fbb52a427f8e743ddbeb21f912893b994db89e2fc6b75765f8b18a7f78534",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The speaker immediately raised the issue that they are writing the true history of South Africa.",
+  "candidate_sha256": "15f85e592444850f306c5f3dc2cc9d513f63843d564a402fda904e3757d577fe",
+  "call_sha256": "498d5e857d87800587c8a6bf9e39ee19cf6e3f7002f353af56fa38908ba7c609",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 741,
+    "completion_tokens": 17,
+    "total_tokens": 758,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 229
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "2416b9fd-bae4-4898-b7d6-a2c35a69dae8",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "africa",
+      "history",
+      "issue",
+      "raise",
+      "south",
+      "write"
+    ],
+    "prior_token_jaccard": [
+      0.13636363636363635,
+      0.0,
+      0.0,
+      0.0,
+      0.034482758620689655,
+      0.037037037037037035,
+      0.42105263157894735,
+      0.034482758620689655
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "africa",
+        "colonialist",
+        "history",
+        "issue",
+        "people",
+        "raise",
+        "south",
+        "voice",
+        "write"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "africa",
+        "history",
+        "issue",
+        "raise",
+        "south",
+        "speaker",
+        "write"
+      ]
+    }
+  },
+  "raw_amr": "(r / raise-01\n      :ARG0 (p / person\n            :ARG0-of (s / speak-01))\n      :ARG1 (ii / issue-02\n            :ARG0 (w / write-01\n                  :ARG0 (t / they)\n                  :ARG1 (h / history\n                        :ARG1-of (t2 / true-01)\n                        :topic (c / country\n                              :name (n / name\n                                    :op1 \"South\"\n                                    :op2 \"Africa\")))))\n      :time (ii2 / immediate))",
+  "raw_amr_sha256": "8431d11dd435fd507b6997c2f1cc435dc9af25c28b1b10d87d139a12c6d8a92b",
+  "normalized_amr": "(x0 / raise-01\n    :ARG0 (x1 / person\n              :ARG0-of (s / speak-01))\n    :ARG1 (x2 / issue-02\n              :ARG0 (x4 / write-01\n                        :ARG0 (x5 / they)\n                        :ARG1 (x6 / history\n                                  :ARG1-of (t2 / true-01)\n                                  :topic (x7 / country\n                                             :name (x8 / name\n                                                       :op1 \"South\"\n                                                       :op2 \"Africa\")))))\n    :time (x3 / immediate))",
+  "normalized_amr_sha256": "88e81fe1f84d5683bbb0bdbbc5a2c2f170a8bc7e2248425bc097f0ed94b48044",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (s / V))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / V\n                        :ARG0 (x5 / N)\n                        :ARG1 (x6 / N\n                                  :ARG1-of (t2 / ADJ)\n                                  :topic (x7 / NE\n                                             :name (x8 / N\n                                                       :op1 \"NE\"\n                                                       :op2 \"NE\")))))\n    :time (x3 / ADJ))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (s / V))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / V\n                        :ARG0 (x5 / N)\n                        :ARG1 (x6 / N\n                                  :ARG1-of (t2 / ADJ)\n                                  :topic (x7 / NE\n                                             :name (x8 / N\n                                                       :op1 \"NE\"\n                                                       :op2 \"NE\")))))\n    :time (x3 / ADJ))",
+  "candidate_template_amr_sha256": "1fbc6657b1da6f2a78bef9704e3aacc5bdea4dcb0664d9d5d4bc1e0e02dccb13",
+  "score_seed": 3373336861,
+  "threshold": 0.75,
+  "score": 0.25806451612903225,
+  "accepted": false
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1500",
+  "ordinal": 0,
+  "request_sha256": "06b96cb650cd306d8ad5ab7701f3949e0b28696171cd7de648677a927845fcb1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nA sweeping overhaul of Alberta’s public sector pensions has the government relinquishing control of $60 billion in fund assets. Changes to Alberta’s three largest public plans currently must be approved by cabinet. “The legislation we introduced today takes the politics out of pensions,” Ceci said at a Tuesday afternoon news conference. Tuesday’s bill doesn’t change benefits or how plans are funded, merely how those funds are controlled. It’s the biggest governance and regulatory overhaul of Alberta’s major public sector plans since pension reforms in 1992. It affects around 351,000 current and retired public sector workers under the local authorities, public service and special forces pension plans — employees of Alberta Health Services, school boards, post-secondary institutions, cities, the provincial government, firefighters and police, for example. If passed, the changes tabled by Ceci Tuesday will create a joint governance structure similar to those in other provinces. It separates duties and creates a model where plans have a sponsor board and corporation working hand-in-hand to look after pension funds. Sponsor boards will have an equal number of seats for employee and employer groups, with representatives selected by those groups. The sponsor board will make or amend plans, set contribution rates and funding policy, review the budget and establish a process for recruiting directors. It’s written into legislation that the sponsor board must also take into account the needs of workers who have already retired. The corporation becomes the administrator or fund holder, and will be in charge of setting investment policies, conducting actuarial valuations, communicating with plan members and liaising with regulators. Essentially, the sponsor board sets the pension deal, and the plan corporation delivers on that deal. Ceci said Tuesday the change comes after years of prodding by public sector workers. It follows a raft of surveys, written submissions and in-person meetings over the summer. Former auditor general Merwan Saher slammed successive governments’ management of pension plans in a 2014 report. At the time, then-finance minister Doug Horner rejected the report’s suggestion that leadership was an issue. Later that year, the Progressive Conservative government forged ahead with reforms via the Public Sector Pension Plans Amendment Act, despite objections from union groups.\n\nCANDIDATE:\nAlberta’s government is relinquishing control of $60 billion in public sector pension fund assets under a sweeping overhaul. The bill tabled Tuesday changes how the three largest plans’ funds are controlled, not benefits or funding. If passed, it creates a joint governance structure similar to other provinces, with a sponsor board and corporation. Sponsor boards will have equal employee and employer seats, making plans, setting contribution rates, and considering retired workers’ needs. The corporation becomes administrator, setting investment policies, conducting valuations, communicating with members, and liaising with regulators."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:02.177024+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "48be31e5-0fef-47f9-aa91-0e1308fbc3e0",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 703,
+      "completion_tokens": 32,
+      "total_tokens": 735,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 703
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0446641669999934
+}

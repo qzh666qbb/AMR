@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 0,
+  "attempt": 40,
+  "call_id": "dsconf-pilot-004-slot-00-attempt-40",
+  "template_index": 26,
+  "template": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x2 / X))",
+  "template_sha256": "4f0590b85cf8d4c0f8808c02c884b0a3f700f97748320887c9c7e0eb6b787a3a",
+  "user_prompt_sha256": "09edad9fea1fe18bf170eddbe4381b7e0479f5f3acad3287e8e578c5e57e7791",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "deeaff88a14f15b2af018d34851a9ada08239c5f29a0cb5e137576f29a77ea20",
+  "candidate": "The Supreme Court will not consider striking down the mandatory fees that support the unions representing millions of teachers and other public employees.",
+  "candidate_sha256": "5420f8a4ea88d92c325f0487a5c51643a62a3863f2f6f8f96fd77f25bfc56764",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 454,
+    "completion_tokens": 24,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 198
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "14cee984-c39d-4f91-b300-7c517fbd8ffb",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(c / consider-02\n      :polarity -\n      :ARG0 (g / government-organization\n            :name (n / name\n                  :op1 \"Supreme\"\n                  :op2 \"Court\"))\n      :ARG1 (s / strike-down-08\n            :ARG0 g\n            :ARG1 (f / fee\n                  :ARG1-of (m / mandate-01)\n                  :ARG0-of (s2 / support-01\n                        :ARG1 (u / union\n                              :ARG0-of (r / represent-01\n                                    :ARG1 (a / and\n                                          :op1 (p / person\n                                                :ARG0-of (t / teach-01))\n                                          :op2 (p2 / person\n                                                :ARG1-of (e / employ-01\n                                                      :ARG0 (p3 / public)\n                                                      :mod (o / other)))\n                                          :quant (m2 / multiple\n                                                :op1 1000000))))))))",
+  "raw_amr_sha256": "1eed91239804ef17dd9a221485cfd729b520ff29cf70fc88dc349c781363ef78",
+  "candidate_template_amr": "(x0 / V\n    :polarity -\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG1-of (m / V)\n                        :ARG0-of (s2 / V\n                                     :ARG1 (u / N\n                                              :ARG0-of (r / V\n                                                          :ARG1 (a / N\n                                                                   :op1 (p / N\n                                                                           :ARG0-of (t / V))\n                                                                   :op2 (p2 / N\n                                                                            :ARG1-of (e / V\n                                                                                        :ARG0 (p3 / N)\n                                                                                        :mod (o / ADJ)))\n                                                                   :quant (m2 / N\n                                                                              :op1 1000000))))))))",
+  "candidate_template_amr_sha256": "19faa0244e863fc98ec14f3d4452c7d64919d4aa08c18b5233620860174c6aa3",
+  "score_seed": 1415713626,
+  "threshold": 0.75,
+  "score": 0.3105037184352139,
+  "accepted": false
+}

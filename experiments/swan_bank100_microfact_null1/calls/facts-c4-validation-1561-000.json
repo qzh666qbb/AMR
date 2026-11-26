@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1561",
+  "ordinal": 0,
+  "request_sha256": "6e5f67e477da0aebf1001f851d4df0c7def50962dac5eb1bb7f5ea2fe4d8fc28",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Buying advertising can be expensive and creating the ads can also be a time-consuming and difficult process. While there's no doubt that advertising and other traditional marketing efforts can be helpful in growing your client base, knowing what options are available and which are the most effective can often be the biggest challenge to a small business owner. 1. Effectiveness. A recent study by the Direct Marketing Association notes that every dollar spent on e-mail marketing has a return of $45 to $51. You'll still be competing with other businesses for your customers' attention, but the study shows that open rates for e-mail marketing pieces are 10 times higher than conventional direct mail. 2. Ease. Anyone with basic computer skills can build an e-mail list and compose an e-mail to send out to customers. However, business owners should take care to not send out poorly developed, poorly designed or irrelevant messages which can cause your customers to turn away from your business. If you need help, consider services that offer e-mail marketing software services to help you get started. Providers, such as Easy Contact (www.easycontact.com), offer services that will help you create an e-mail newsletter, simplify the process of sending marketing e-mails and help you track customer responses. 3. Affordability. With the help of easy-to-use, affordable tools, e-mail marketing is more cost effective than almost any other marketing or advertising alternative. 4. Speed. There are few ways to get your message out faster than through e-mail marketing. If you send out an e-mail coupon in the morning, you could see customers using it at your business by the afternoon. 5. Personalization. By offering exclusive information or personalized specials to your customers, you'll build a relationship with them and gain their loyalty. E-mail messaging also offers an easy platform for your customers to share your message with their friends. It also allows them to share the message with their friends via social media. 6. Measurable results. If you have the right software, you can track how many people opened your e-mail, clicked on website links in the message or forwarded it to others, among other things. E-mail marketing provides a platform to reach your customers without expending a ton of time and energy or spending all of your available marketing budget. A simple, affordable program that allows you to create, send and track your e-mail campaigns quickly and easily. For more information and tips on e-mail marketing, visit www.easycontact.com.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"Buying advertising can be expensive and creating the ads can also be time-consuming.\\\",\\\"A recent study by the Direct Marketing Association notes that every dollar spent on e-mail marketing has a return of $45 to $51.\\\",\\\"The study shows that open rates for e-mail marketing pieces are 10 times higher than conventional direct mail.\\\",\\\"Anyone with basic computer skills can build an e-mail list and compose an e-mail to send out to customers.\\\",\\\"Business owners should take care to not send out poorly developed, poorly designed or irrelevant messages.\\\",\\\"Poorly developed, poorly designed or irrelevant messages can cause your customers to turn away from your business.\\\",\\\"Providers, such as Easy Contact, offer services that will help you create an e-mail newsletter.\\\",\\\"Easy Contact services simplify the process of sending marketing e-mails and help you track customer responses.\\\",\\\"With the help of easy-to-use, affordable tools, e-mail marketing is more cost effective than almost any other marketing or advertising alternative.\\\",\\\"There are few ways to get your message out faster than through e-mail marketing.\\\",\\\"If you send out an e-mail coupon in the morning, you could see customers using it at your business by the afternoon.\\\",\\\"By offering exclusive information or personalized specials to your customers, you'll build a relationship with them and gain their loyalty.\\\",\\\"E-mail messaging also offers an easy platform for your customers to share your message with their friends.\\\",\\\"If you have the right software, you can track how many people opened your e-mail.\\\",\\\"E-mail marketing provides a platform to reach your customers without expending a ton of time and energy or spending all of your available marketing budget.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:07.620364+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "12446ca8-5082-4b01-910c-64c3bb34cbd2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1068,
+      "completion_tokens": 59,
+      "total_tokens": 1127,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1068
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.000956292000012
+}

@@ -1,0 +1,124 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 9,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "91c9b114248273719c81e5e1d67ba6dd94f2c058e44ee2e65ebcecfe90e614a8",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    44,
+    36,
+    46,
+    45,
+    16,
+    49,
+    19,
+    42,
+    28,
+    39
+  ],
+  "attempt": 10,
+  "call_id": "anchor1-pilot-0007-slot-09-attempt-10",
+  "template_index": 45,
+  "template_sha256": "71dff130a6ac08ea2dc3521312e340d2aed5af0c16a32ce72aa2d57ac6906189",
+  "user_prompt_sha256": "3ca4879cbc140e4af18e49a7b057d0c248c206bfa3a71f7dea337e3c12e61448",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Mike Crawford thinks Jeff Deardorff will achieve his long-time goal.",
+  "candidate_sha256": "42982bd6c567c4e4fd3796a1aad99ffc901349270cc965f9fda9e53f200ecedb",
+  "call_sha256": "81d7da70d80d1b9347aa46a51470f053a0becc3b2576101f77f25e8badfada72",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 809,
+    "completion_tokens": 15,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 169
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6e4c2d4b-a54b-4e19-974e-ed9269776107",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 10,
+    "anchor_content_lemma_overlap": [
+      "crawford",
+      "deardorff",
+      "goal",
+      "mike",
+      "think",
+      "time"
+    ],
+    "prior_token_jaccard": [
+      0.1,
+      0.08333333333333333,
+      0.09523809523809523,
+      0.09523809523809523,
+      0.09090909090909091,
+      0.08333333333333333,
+      0.14285714285714285,
+      0.1,
+      0.09090909090909091
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "baseball",
+        "coach",
+        "crawford",
+        "deardorff",
+        "goal",
+        "lake",
+        "mike",
+        "reach",
+        "south",
+        "think",
+        "time"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "achieve",
+        "crawford",
+        "deardorff",
+        "goal",
+        "jeff",
+        "mike",
+        "think",
+        "time"
+      ]
+    }
+  },
+  "raw_amr": "(t / think-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Mike\"\n                  :op2 \"Crawford\"))\n      :ARG1 (a / achieve-01\n            :ARG0 (p2 / person\n                  :name (n2 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n            :ARG1 (g / goal\n                  :poss p2\n                  :ARG1-of (l / long-03))))",
+  "raw_amr_sha256": "83ef870fc500c15c579bf60ef1f1d2f88c0070f11e387ce2f71e2ebc020cbda8",
+  "normalized_amr": "(x0 / think-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Mike\"\n                        :op2 \"Crawford\"))\n    :ARG1 (x2 / achieve-01\n              :ARG0 (x4 / person\n                        :name (x6 / name\n                                  :op1 \"Jeff\"\n                                  :op2 \"Deardorff\"))\n              :ARG1 (x5 / goal\n                        :poss x4\n                        :ARG1-of (l / long-03))))",
+  "normalized_amr_sha256": "841f68cfa28b06bad4ee4844074674ad3d9d74bb40055246bcfa6e40ca446eaa",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x5 / N\n                        :poss x4\n                        :ARG1-of (l / V))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x5 / N\n                        :poss x4\n                        :ARG1-of (l / V))))",
+  "candidate_template_amr_sha256": "621c3a45bec02c9ff99d55767fea4c6082293c6a759d70b40ea1b1884580e7ae",
+  "score_seed": 557524641,
+  "threshold": 0.75,
+  "score": 0.641107764730326,
+  "accepted": false
+}

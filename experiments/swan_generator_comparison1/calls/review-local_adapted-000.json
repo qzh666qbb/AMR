@@ -1,0 +1,40 @@
+{
+  "scope": "review-local_adapted",
+  "ordinal": 0,
+  "request_sha256": "e40d6c68ad206f44308ff2aedda1f5ce8852a9cb24b8cb61c64d075869deb0f4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nCelebrate the anniversary. IBM Corporation celebrated somewhere. IBM Corporation celebrated an anniversary. Celebrate the anniversary. IBM Corporation's anniversary celebration."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T02:25:17.267551+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ff99c849-1e73-4347-b4ce-e00292cf2ca0",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 80,
+      "total_tokens": 228,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 148
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 2, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage is largely repetitive, restating the same idea about IBM celebrating an anniversary in slightly varied fragments. It lacks connected development, reads as a sequence of disconnected or near-identical claims, and contains empty filler.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3661432910000144
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-295-swan_grounded",
+  "ordinal": 0,
+  "request_sha256": "4ada8fc6c105e6739ad1538c044069665200d3be2f5494edef0ec68cb9c2999f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nHaitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. Port-au-Prince, Haiti (CNN) -- Haiti's capital seemed to spring back to life Wednesday, more than a week after a 7.0-magnitude earthquake flattened many parts of the city and killed tens of thousands. Electrical power was still out most places, but traffic lights were functioning and chaotic traffic clogged many streets. Aid trucks, some guarded by blue-helmeted United Nations peacekeepers, were seen leaving the airport. Water trucks also were spotted in parts of Port-au-Prince. \"There's energy in the air,\" said Haitian-born J.B. Diederich, who lives in Miami but returned to Haiti for a few days after the earthquake. More U.N. convoys were seen moving through the city than in previous days, and so could vehicles for large nongovernmental organizations. Haitian police seemed to take a more active role, directing traffic and getting out of their vehicles to deal with some problem or other. For several days after the earthquake, heavily armed police officers were often seen speeding by in their trucks but did not seem to stop or do much. There also seemed to be more street vendors Wednesday. Some banks and wire-transfer companies plan to open Thursday, as do some stores, Diederich said. To be certain, Port-au-Prince still has a ways to go. But on Wednesday, the city seemed ready to leave the tragedy behind. Any U.S. citizen who wants to leave Haiti on a U.S. military transport aircraft can do so simply by going to the airport and applying for voluntary departure at a State Department office placed on the tarmac. About 5,000 people have left in the past week, an official said. The service is available to U.S. citizens or anyone escorting a U.S. citizen who is a minor. Although the flights are initially free, the U.S. will try to recoup costs from individual passengers. The cargo planes would return to the United States empty if they weren't transporting citizens. A handful of Cuban citizens stood in a line next to the U.S. State Department tent at the airport while about 100 U.S. citizens were processed for a flight Wednesday afternoon. The Cubans wanted out, too, but there were no waiting planes. There weren't even any indications that a Cuban plane would arrive at all. \"Here everyone resolves their problems, and we don't even have a way to get home,\" said a woman who did not want to give her name. None of the three people interviewed by a CNN reporter would give their names. They laughed nervously when first asked and then said it would be too dangerous for them to comment openly.\n\nCANDIDATE:\nHaitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. Haitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. More than a week after a 7.0-magnitude earthquake flattened many parts of Haiti's capital and killed tens of thousands, Port-au-Prince seemed to spring back to life Wednesday as traffic lights functioned, aid trucks left the airport, and Haitian police took a more active role directing traffic. More than a week after the earthquake, traffic lights were functioning and chaotic traffic clogged many streets, while aid trucks, some guarded by blue-helmeted United Nations peacekeepers, were seen leaving the airport. Five days after a 7.0-magnitude earthquake killed tens of thousands and flattened much of Port-au-Prince, the Haitian capital showed signs of renewed life Wednesday as functioning traffic lights, aid trucks leaving the airport, and police directing traffic returned to streets where electrical power remained out in most places."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T03:21:47.449734+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "84f6a0d7-54ab-4c61-a5a3-ba17e6548991",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 921,
+      "completion_tokens": 32,
+      "total_tokens": 953,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 409
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9833029579999675
+}

@@ -1,0 +1,68 @@
+{
+  "prompt_id": "c4-validation-1644",
+  "source_sha256": "37e0997dbc4c170916b3bff8d10b7c285f320dbf96aa5cb6232583b5281a3bf4",
+  "passage_sha256": "e0e62eac61523a14f5fde449cd85feabb291c126063aa4d8cbe8b449c4cdf45f",
+  "runtime_sha256": "6c5c4629860b281e41f5cfd76d19a75bed4c21a2d9eb0547ffb365400d0e8c1d",
+  "style_request_sha256": "bece2899dc77f7029ced0c2b09612003800fdaf986d1b6e4c0279850aa973675",
+  "grounding_request_sha256": "00d1ce642a4b4cc1f0e977e6b621afd1c71c4996883cd04c5f5e41705a3aebb7",
+  "style_response": {
+    "id": "a15055a5-ffe9-40bb-b747-23eff308e2d2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 190,
+      "completion_tokens": 109,
+      "total_tokens": 299,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 190
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 2, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"Sentences are individually grammatical and fluent, but the passage lacks connective tissue: it jumps between unrelated topics (recent years, Kansas City colors, Tamara Day, Facebook live videos) with no interpretable through-line. No significant repetition or filler, so nonredundancy is fine, but coherence is weak due to the disjointed sequence of claims.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "41d2f880-8b23-4d5f-a2b8-6ea6a96d5ad5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 994,
+      "completion_tokens": 113,
+      "total_tokens": 1107,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 994
+    },
+    "content": "{\"faithfulness\": 5, \"atomicity\": 5, \"self_containment\": 4, \"unsupported_claim\": false, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Some facts lack explicit first-person attribution present in source\"], \"reason\": \"All four candidate facts are directly supported by the source text. Each is a single proposition, though some are quoted without the surrounding first-person framing, slightly reducing self-containment. No unsupported claims, contradictions, or duplicates were found.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 2,
+    "nonredundancy": 4,
+    "severe_problem": false,
+    "reason": "Sentences are individually grammatical and fluent, but the passage lacks connective tissue: it jumps between unrelated topics (recent years, Kansas City colors, Tamara Day, Facebook live videos) with no interpretable through-line. No significant repetition or filler, so nonredundancy is fine, but coherence is weak due to the disjointed sequence of claims."
+  },
+  "grounding": {
+    "faithfulness": 5,
+    "atomicity": 5,
+    "self_containment": 4,
+    "unsupported_claim": false,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Some facts lack explicit first-person attribution present in source"
+    ],
+    "reason": "All four candidate facts are directly supported by the source text. Each is a single proposition, though some are quoted without the surrounding first-person framing, slightly reducing self-containment. No unsupported claims, contradictions, or duplicates were found."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

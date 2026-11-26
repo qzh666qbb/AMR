@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "074a367a8a044c786a66a12851680231875a629f38736969ccca97db164fa6e5",
+  "prompt_id": "c4-validation-270",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+          "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+            "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))",
+            "bank_scores": [
+              0.2811634511345847,
+              0.46693855932084216,
+              0.3169725459026142,
+              0.16397005007557908,
+              0.32653061224489793,
+              0.40027702270425436,
+              0.16397005007557908,
+              0.32371664262394634,
+              0.2811634511345847,
+              0.2983271020259898,
+              0.2437974392027278,
+              0.3773584905660377,
+              0.2047707156294551,
+              0.35863921256928083,
+              0.13333333333333333,
+              0.49481240369682694,
+              0.5216907536308122,
+              0.1568409174635974,
+              0.1568409174635974,
+              0.3169725459026142,
+              0.3928571428571429,
+              0.13636363636363635,
+              0.3375427883004996,
+              0.16032627118501064,
+              0.2811634511345847,
+              0.12765957446808512,
+              0.3169725459026142,
+              0.13333333333333333,
+              0.2753058792359475,
+              0.35132004496582614,
+              0.2047707156294551,
+              0.2753058792359475,
+              0.13636363636363635,
+              0.3169725459026142,
+              0.30429364406650955,
+              0.3928571428571429,
+              0.36,
+              0.34615384615384615,
+              0.1568409174635974,
+              0.2811634511345847,
+              0.13333333333333333,
+              0.2040816326530612,
+              0.3442936440665096,
+              0.5573770491803278,
+              0.31050371843521385,
+              0.4502621822022407,
+              0.2003191783331626,
+              0.2753058792359475,
+              0.2983271020259898,
+              0.4299015222838051
+            ],
+            "score": 0.5573770491803278
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.",
+          "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.",
+            "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))",
+            "bank_scores": [
+              0.2811634511345847,
+              0.46693855932084216,
+              0.3169725459026142,
+              0.16397005007557908,
+              0.32653061224489793,
+              0.40027702270425436,
+              0.16397005007557908,
+              0.32371664262394634,
+              0.2811634511345847,
+              0.2983271020259898,
+              0.2437974392027278,
+              0.3773584905660377,
+              0.2047707156294551,
+              0.35863921256928083,
+              0.13333333333333333,
+              0.49481240369682694,
+              0.5216907536308122,
+              0.1568409174635974,
+              0.1568409174635974,
+              0.3169725459026142,
+              0.35714285714285715,
+              0.13636363636363635,
+              0.3375427883004996,
+              0.16032627118501064,
+              0.2811634511345847,
+              0.12765957446808512,
+              0.3169725459026142,
+              0.13333333333333333,
+              0.2753058792359475,
+              0.35132004496582614,
+              0.2047707156294551,
+              0.2753058792359475,
+              0.13636363636363635,
+              0.3169725459026142,
+              0.30429364406650955,
+              0.3928571428571429,
+              0.36,
+              0.34615384615384615,
+              0.1568409174635974,
+              0.2811634511345847,
+              0.13333333333333333,
+              0.16326530612244897,
+              0.3442936440665096,
+              0.5573770491803278,
+              0.31050371843521385,
+              0.4502621822022407,
+              0.2003191783331626,
+              0.2753058792359475,
+              0.2983271020259898,
+              0.4299015222838051
+            ],
+            "score": 0.5573770491803278
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+          "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+            "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))",
+            "bank_scores": [
+              0.2811634511345847,
+              0.46693855932084216,
+              0.3169725459026142,
+              0.16397005007557908,
+              0.32653061224489793,
+              0.40027702270425436,
+              0.16397005007557908,
+              0.32371664262394634,
+              0.2811634511345847,
+              0.2983271020259898,
+              0.2437974392027278,
+              0.3773584905660377,
+              0.2047707156294551,
+              0.35863921256928083,
+              0.13333333333333333,
+              0.49481240369682694,
+              0.5216907536308122,
+              0.1568409174635974,
+              0.1568409174635974,
+              0.3169725459026142,
+              0.35714285714285715,
+              0.13636363636363635,
+              0.3375427883004996,
+              0.16032627118501064,
+              0.2811634511345847,
+              0.12765957446808512,
+              0.3169725459026142,
+              0.13333333333333333,
+              0.2753058792359475,
+              0.35132004496582614,
+              0.2047707156294551,
+              0.2753058792359475,
+              0.13636363636363635,
+              0.3169725459026142,
+              0.30429364406650955,
+              0.3928571428571429,
+              0.36,
+              0.34615384615384615,
+              0.1568409174635974,
+              0.2811634511345847,
+              0.13333333333333333,
+              0.2040816326530612,
+              0.3442936440665096,
+              0.5573770491803278,
+              0.31050371843521385,
+              0.4502621822022407,
+              0.2003191783331626,
+              0.2753058792359475,
+              0.2983271020259898,
+              0.4299015222838051
+            ],
+            "score": 0.5573770491803278
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "attack": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+          "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.",
+            "raw_amr": "# ::snt Seymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n(a / and\n      :op1 (m / mean-01\n            :ARG1 (n / newspaper\n                  :name (n2 / name\n                        :op1 \"Seymour\"\n                        :op2 \"VFW\"\n                        :op3 \"Post\"))\n            :ARG2 (s / something))\n      :op2 (m2 / mean-01\n            :ARG1 n\n            :ARG2 s)\n      :ARG0-of (c / cause-01\n            :ARG1 (a2 / and\n                  :op1 (h / hold-04\n                        :ARG1 (e / event\n                              :ARG1-of (s2 / special-02\n                                    :ARG1 (e2 / event\n                                          :topic n))))\n                  :op2 (h2 / hold-04\n                        :ARG1 e2\n                        :beneficiary (o / organization\n                              :name (n3 / name\n                                    :op1 \"VFW\"))))))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"\n                                 :op3 \"NE\"))\n             :ARG2 (x4 / N))\n    :op2 (x2 / V\n             :ARG1 x3\n             :ARG2 x4)\n    :ARG0-of (c / V\n                :ARG1 (a2 / N\n                          :op1 (h / V\n                                  :ARG1 (e / N\n                                           :ARG1-of (s2 / ADJ\n                                                        :ARG1 (e2 / N\n                                                                  :topic x3))))\n                          :op2 (h2 / V\n                                   :ARG1 e2\n                                   :beneficiary (o / NE\n                                                   :name (n3 / N\n                                                             :op1 \"NE\"))))))",
+            "bank_scores": [
+              0.2811634511345847,
+              0.46693855932084216,
+              0.3169725459026142,
+              0.16397005007557908,
+              0.32653061224489793,
+              0.40027702270425436,
+              0.16397005007557908,
+              0.32371664262394634,
+              0.2811634511345847,
+              0.2983271020259898,
+              0.2437974392027278,
+              0.3773584905660377,
+              0.2047707156294551,
+              0.35863921256928083,
+              0.13333333333333333,
+              0.49481240369682694,
+              0.5216907536308122,
+              0.1568409174635974,
+              0.1568409174635974,
+              0.3169725459026142,
+              0.35714285714285715,
+              0.13636363636363635,
+              0.3375427883004996,
+              0.16032627118501064,
+              0.2811634511345847,
+              0.12765957446808512,
+              0.3169725459026142,
+              0.13333333333333333,
+              0.2753058792359475,
+              0.35132004496582614,
+              0.2047707156294551,
+              0.2753058792359475,
+              0.13636363636363635,
+              0.3169725459026142,
+              0.30429364406650955,
+              0.3928571428571429,
+              0.36,
+              0.34615384615384615,
+              0.1568409174635974,
+              0.2811634511345847,
+              0.13333333333333333,
+              0.2040816326530612,
+              0.3442936440665096,
+              0.5573770491803278,
+              0.31050371843521385,
+              0.4502621822022407,
+              0.2003191783331626,
+              0.2753058792359475,
+              0.2983271020259898,
+              0.4299015222838051
+            ],
+            "score": 0.5573770491803278
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-257-full_e2",
+  "ordinal": 0,
+  "request_sha256": "d8414ddf65a03517d3601023a2288bb72907fd9af2df5a8a83f7c368d2829478",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\n\nCANDIDATE 0:\nTo a city, a journey was made by Alice Johnson. A state of great happiness is hers. Something was discovered by Alice Johnson. About something, she is very happy. It is about something that Alice Johnson is very happy.\n\nCANDIDATE 1:\nA trip to a city was made by Alice Johnson, who is very happy. Something was discovered by Alice Johnson, and she is very happy about it; indeed, she is very happy about it.\n\nCANDIDATE 2:\nAlice Johnson made a trip to a city. A state of great happiness is possessed by Alice Johnson. Something came to be discovered by Alice Johnson. Great happiness regarding something is experienced by Alice Johnson. Regarding something, Alice Johnson experiences great happiness.\n\nCANDIDATE 3:\nTo a city, a trip was made by Alice Johnson. Great happiness is felt by Alice Johnson. Something was discovered by Alice Johnson. Great happiness about something is felt by Alice Johnson. Great happiness about something is felt by Alice Johnson."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:39:17.620221+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5bc36bd1-0691-445f-b139-98a68da17be6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 310,
+      "completion_tokens": 267,
+      "total_tokens": 577,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 310
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, and relations; slight wording changes like 'journey' for 'traveled' and 'state of great happiness' for 'very happy' do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all core meaning and entities; 'trip' for 'traveled' and combining repeated happiness statements are acceptable, though the exact repetition is condensed.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'discovered' to 'came to be discovered,' altering the event relation from Alice discovering something to something becoming discovered, which shifts agency/event structure.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, and relations; 'trip' for 'traveled' and 'felt' for 'is happy' are acceptable paraphrases without changing meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.4528155829999605
+}

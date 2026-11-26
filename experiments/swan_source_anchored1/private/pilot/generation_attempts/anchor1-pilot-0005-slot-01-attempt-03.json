@@ -1,0 +1,110 @@
+{
+  "allocation_id": "anchor1-pilot-0005",
+  "slot": 1,
+  "source_sha256": "e739a24c9af89f2e36ba7755a414283321ebbeb2096cb2d0c98614bc5623b942",
+  "context_sha256": "75677a34d22f56ed41e991fef54869bd360a030957e1a658a70a6b75c58cc0e3",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    8,
+    21,
+    35,
+    20,
+    17,
+    17,
+    37,
+    31,
+    16,
+    20
+  ],
+  "attempt": 3,
+  "call_id": "anchor1-pilot-0005-slot-01-attempt-03",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "44da7546b5480dc35d4bfb2fb96f0ab8ceee9c685ef8bac2ea77c27241cfd67a",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Many foods can help a person reduce the symptoms of diarrhea.",
+  "candidate_sha256": "df2e3630031ea7401500c7c00bd28669e9147d95c26de4da0b07545142e3718b",
+  "call_sha256": "d15f72bf9ce95078cd019011159e544f65067635b7c2cd83f146085cde91a4ba",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 706,
+    "completion_tokens": 12,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 450
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "43c56c48-7dbc-4c72-8a31-edb3a0e52d2b",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "diarrhea",
+      "food",
+      "help",
+      "person",
+      "reduce",
+      "symptom"
+    ],
+    "prior_token_jaccard": [
+      0.13636363636363635
+    ],
+    "anchor_syntax": {
+      "complete": false,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "diarrhea",
+        "eat",
+        "food",
+        "help",
+        "person",
+        "reduce",
+        "symptom"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "diarrhea",
+        "food",
+        "help",
+        "person",
+        "reduce",
+        "symptom"
+      ]
+    }
+  },
+  "raw_amr": "(p / possible-01\n      :ARG1 (h / help-01\n            :ARG0 (f / food\n                  :quant (m / many))\n            :ARG1 (r / reduce-01\n                  :ARG0 (p2 / person)\n                  :ARG1 (s / symptom\n                        :mod (d / diarrhea)))\n            :ARG2 p2))",
+  "raw_amr_sha256": "382760b0ea2b6e586e60437c43d7d75fc1fb31b38a51e72f8c7c11616bd64550",
+  "normalized_amr": "(x0 / possible-01\n    :ARG1 (x1 / help-01\n              :ARG0 (x2 / food\n                        :quant (x5 / many))\n              :ARG1 (x3 / reduce-01\n                        :ARG0 (x4 / person)\n                        :ARG1 (x6 / symptom\n                                  :mod (x7 / diarrhea)))\n              :ARG2 x4))",
+  "normalized_amr_sha256": "1d94d1dfca6494144dbb5bd96d9d4bfc8d57f42cdc804f7e4fb2f5f7d41c68a3",
+  "candidate_template_before_final_normalization": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x2 / N\n                        :quant (x5 / ADJ))\n              :ARG1 (x3 / V\n                        :ARG0 (x4 / N)\n                        :ARG1 (x6 / N\n                                  :mod (x7 / NE)))\n              :ARG2 x4))",
+  "candidate_template_amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x2 / N\n                        :quant (x5 / ADJ))\n              :ARG1 (x3 / V\n                        :ARG0 (x4 / N)\n                        :ARG1 (x6 / N\n                                  :mod (x7 / NE)))\n              :ARG2 x4))",
+  "candidate_template_amr_sha256": "8ea47573606d1500a294138168bc8c7e076aed19a36fc4315794314791cc9175",
+  "score_seed": 981034128,
+  "threshold": 0.75,
+  "score": 0.2608695652173913,
+  "accepted": false
+}

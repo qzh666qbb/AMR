@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-274-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "7fbb154adc4c4bd345678c62fb7880368b1b7bc2217fd36beda85ed16f2d8c64",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.\n\nCANDIDATE 0:\nDustin Dewayne Anders died, and Dustin Dewayne Anders is the name of something, so tell Dustin Dewayne Anders about the topic; Dustin Dewayne Anders discussed something, and Dustin Dewayne Anders discussed something.\n\nCANDIDATE 1:\nDustin Dewayne Anders died, and tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something; Dustin Dewayne Anders discussed something, and Dustin Dewayne Anders discussed something.\n\nCANDIDATE 2:\nDustin Dewayne Anders died, and tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something, and Dustin Dewayne Anders discussed something, and Dustin Dewayne Anders discussed something.\n\nCANDIDATE 3:\nDustin Dewayne Anders died, and Dustin Dewayne Anders is the name of something; tell Dustin Dewayne Anders about the topic, and Dustin Dewayne Anders discussed something, and Dustin Dewayne Anders discussed something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:38:18.947192+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "131a32b7-d158-4ad6-895b-636d4706289c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 326,
+      "completion_tokens": 218,
+      "total_tokens": 544,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 326
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All source propositions are preserved with the same entities, events, and relations; only punctuation and connective wording are changed.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All source propositions are preserved with the same entities, events, and relations; only punctuation and connective wording are changed.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All source propositions are preserved with the same entities, events, and relations; only punctuation and connective wording are changed.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All source propositions are preserved with the same entities, events, and relations; only punctuation and connective wording are changed.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.692171290999795
+}

@@ -1,0 +1,55 @@
+{
+  "alphabet": "transfer-direction-status:v2-explicit-narration",
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "authorization": "User 2026-10-26 explicitly instructed: execute carrier v2 repair, new 96 originals plus 96 paraphrases, model development assessment; fact-layer diagnosis after carrier verification.",
+  "budget": {
+    "concurrency": 3,
+    "input_peak_usd_per_million": 0.3,
+    "max_calls": 192,
+    "max_input_tokens_bound": 4096,
+    "max_reserved_usd": 0.35,
+    "max_wall_seconds": 7200,
+    "output_peak_usd_per_million": 1.2
+  },
+  "code_sha256": {
+    "scripts/run_semantic_fact_carrier_pilot.py": "d7bfb9c0363cba5df804d89908aecf2e4b6ff2a10e2c4bc02a8f9b77af6c478a",
+    "scripts/run_semantic_fact_carrier_pilot2.py": "8a3fa4a2a5498610d0c35e85e47056595a1c2c171861ce982475da5ffb368134",
+    "scripts/test_semantic_fact_carrier_pilot2.py": "889badccd8a4d31a54ca931fb96d903b9281f77d50c0a649a8fe7f9767b652f5",
+    "src/core/semantic_fact_carrier.py": "8be7e04adca060f5f7cea90ad61737deaf3be6e61237d59e0422880cbe89e078",
+    "src/core/semantic_fact_carrier_v2.py": "ef28fced404f8b29b233d585dc4b5c223ec46ac3cd1e9ee14643bbc13b28db7b"
+  },
+  "created_at": "2026-10-26T06:40:39.096521+00:00",
+  "formal_human_gate_required": true,
+  "gates": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261026,
+    "cluster_bootstrap_lower_min": 0.8,
+    "paraphrase_preserved_min": 0.9,
+    "unit": "24 paired scenes",
+    "writing_min": 0.9
+  },
+  "historical_runs_resumed": false,
+  "model_diagnostic_is_not_formal_human_gate": true,
+  "parameters": {
+    "frequency_penalty": 0,
+    "max_tokens": 320,
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.7,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "private_plan_sha256": "fb6e63a2622bd1fbe5eec387407a9037ca473d38cc1f1e7f8d24d4b1525e3583",
+  "public_sha256": {
+    "ALPHABET.json": "9b0dfe2f0650a13d8b92d77bf7f69e4eada3d5010036530977905e248d0a1767",
+    "PLAN_METADATA.json": "6432477669546d35e5ad7eb749cd9e870a6b3e9b1043036c9bcb8ca5faa6c5fe",
+    "PRICE_SOURCE.json": "9fc615eb58d2cadd8e536b459a975561af1e46e41be7a1a242cfe3d2083b5169",
+    "PROTOCOL.md": "6a095f28bbbdf11e0c532b55f3624d70d177fbcd0b4ea360c6f0a8984d1cbf28",
+    "TEST_RESULT.json": "c949b1efe248dc947eacbf38c5d3fa4b6cdeeb6a7d7b5113c369bd611691cac4"
+  },
+  "version": "semantic_fact_carrier_pilot2"
+}

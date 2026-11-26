@@ -1,0 +1,26 @@
+{
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA fictional account of comparing echo patterns using cardboard tubes in a fictional workshop. Participants: Celia Clifford and Clifford Celia Marlow. Names may be used in full or shortened when the required structure calls for fewer name parts. Invent concrete details. Natural statements, direct questions and requests are all allowed; no uniform tense or narrator framing is imposed.\n\nPRECEDING TEXT\nCelia Clifford, compare the echo patterns you recorded from the cardboard tubes with Clifford Celia Marlow. Celia Clifford, does the second tube’s echo pattern match Clifford Marlow’s recorded pattern? Does the third cardboard tube’s echo pattern match Clifford Celia Marlow’s pattern? Then describe for Celia the echo pattern from the fourth tube. Celia Clifford, which specific echo feature of the second tube should Clifford Marlow compare against the recorded pattern? Does the second tube’s echo pattern match Clifford Celia Marlow’s recorded pattern, Celia Clifford? Is the third tube’s echo pattern longer than Celia’s?\n\nWrite sentence 8 of eight. Continue the account naturally. Use a genuine information-seeking question; do not answer its unknown information. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nRealize the following normalized AMR structure. V is a predicate, N a concept, NE a named entity, and ADJ an adjective. X specifically means amr-unknown: an unknown answer in a question, never just an unspecified ordinary object. Its role determines what is unknown. A :polarity X node asks whether the proposition is true; it is not :polarity -. Preserve role direction, embedded events, topic/domain/purpose distinctions and repeated-variable coreference. A :name node with op1/op2/op3 belongs to ONE entity with that many name parts. Keep :mode imperative and :polite + when present. Do not convert questions or requests into past-tense assertions. Do not wrap the target in 'someone asked/said' or print graph variables.\nRequired name-part counts: [1].\nTARGET\n(x0 / N\n    :ARG1 (x1 / N\n              :part-of (f / NE\n                          :name (n / N\n                                   :op1 \"NE\")))\n    :ARG2 (x2 / X))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "e91dab11167a6fc265c95fa3d83a0b6c483d22e8b09fd4bbe64473a63db137c4"
+}

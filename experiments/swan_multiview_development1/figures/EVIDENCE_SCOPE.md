@@ -1,0 +1,7 @@
+# 图表证据范围
+
+当前技术审计稿的主图为final_completion1/development_summary与development_conditions。
+独立确认图仅在确认评分完整完成时存在，且必须结合校准可用性、弃权和冻结门阅读。
+本目录fig1–fig3来自旧作用域/域不匹配实验，含已撤回的机制或优越性解释。
+fig4_window_sweep属于已知槽位oracle诊断，S12使用步长6；不能作为全文盲测主图。
+旧图保留历史文件，不进入当前主张登记。

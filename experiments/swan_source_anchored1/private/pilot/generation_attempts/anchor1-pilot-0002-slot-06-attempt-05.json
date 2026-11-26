@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 6,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "4da8b14e8203407922ea942e9f80a40ece87caccc8f57f501d830a77b27d5472",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    35,
+    31,
+    21,
+    18,
+    11,
+    0,
+    43,
+    6,
+    2,
+    26
+  ],
+  "attempt": 5,
+  "call_id": "anchor1-pilot-0002-slot-06-attempt-05",
+  "template_index": 31,
+  "template_sha256": "d9cc1d6804fb6a66ee6d7675b933ce737dcfc9dae711d2e1abfa1e9487918c07",
+  "user_prompt_sha256": "9f4090d88c592d7c1971354f11d6a541295e032d7421cbd00bed3551d16f7ea6",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The speaker will tackle the first things on the department's agenda.",
+  "candidate_sha256": "ee07c3665c50e2c86929505b87837eaa317e3253a3958146d25b05553a87342c",
+  "call_sha256": "1c8efa6162354760d987a7bce61a236b43aa5cadf9cb74075acee60027e66067",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 737,
+    "completion_tokens": 13,
+    "total_tokens": 750,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 225
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "4fa1457c-b3a3-401d-9f68-f3df031978fd",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "tackle",
+      "thing"
+    ],
+    "prior_token_jaccard": [
+      0.05263157894736842,
+      0.0,
+      0.10526315789473684,
+      0.05555555555555555,
+      0.041666666666666664,
+      0.045454545454545456
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "tackle",
+        "thing"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agenda",
+        "department",
+        "speaker",
+        "tackle",
+        "thing"
+      ]
+    }
+  },
+  "raw_amr": "(t / tackle-01\n      :ARG0 (p / person\n            :ARG0-of (h / have-org-role-91\n                  :ARG2 (s / speaker)))\n      :ARG1 (t2 / thing\n            :ord (o / ordinal-entity\n                  :value 1)\n            :ARG1-of (ii / include-91\n                  :ARG2 (a / agenda\n                        :poss (d / department)))))",
+  "raw_amr_sha256": "9722f0894bddf0cc720d4e7e01e754f270e824312f42d152457968ed7e1b9da4",
+  "normalized_amr": "(x0 / tackle-01\n    :ARG0 (x1 / person\n              :ARG0-of (h / have-org-role-91\n                          :ARG2 (s / speaker)))\n    :ARG1 (x2 / thing\n              :ord (x3 / ordinal-entity\n                       :value 1)\n              :ARG1-of (ii / include-91\n                           :ARG2 (a / agenda\n                                    :poss (d / department)))))",
+  "normalized_amr_sha256": "d8efec058f6a9a9d16bca6e431f003af5b790c88f9b1792b6dc191edac025267",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (s / N)))\n    :ARG1 (x2 / N\n              :ord (x3 / ADJ\n                       :value 1)\n              :ARG1-of (ii / V\n                           :ARG2 (a / N\n                                    :poss (d / NE)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (h / V\n                          :ARG2 (s / N)))\n    :ARG1 (x2 / N\n              :ord (x3 / ADJ\n                       :value 1)\n              :ARG1-of (ii / V\n                           :ARG2 (a / N\n                                    :poss (d / NE)))))",
+  "candidate_template_amr_sha256": "0309fa35a87e8ea93b70e10230691cffa7ce434aa38a9977188d75dd348b4be4",
+  "score_seed": 1034120915,
+  "threshold": 0.75,
+  "score": 0.3177476621836372,
+  "accepted": false
+}

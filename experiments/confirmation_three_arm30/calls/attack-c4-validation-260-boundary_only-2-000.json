@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-260-boundary_only-2",
+  "ordinal": 0,
+  "request_sha256": "650cc23132ac4a597d72dccba7d8b054ba79bc95fffacadb332cdb4746bb9cc3",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T07:57:14.439836+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "0b896686-1a1d-4596-9626-fdfb9847171c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 26,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 119
+    },
+    "content": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere, while Jake guards something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0362619160000008
+}

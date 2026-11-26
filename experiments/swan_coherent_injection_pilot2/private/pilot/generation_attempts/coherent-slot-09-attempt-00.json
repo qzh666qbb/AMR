@@ -1,0 +1,96 @@
+{
+  "manifest_sha256": "7c590f52670cc205bfe462f9e2befe7ffaa6d768d8606ca0cb3ba8ae17906f8a",
+  "slot": 9,
+  "attempt": 0,
+  "call_id": "coherent-slot-09-attempt-00",
+  "context": "Write the next sentence of a cohesive ten-sentence editorial task brief.\nFIXED TOPIC: The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen turn it into a concise internal briefing.\nSLOT 10/10 PURPOSE: State that Maria Lopez approved the recommendations.\nRECENT ACCEPTED SENTENCES:\n- Maria Lopez requested further details.\n- The United Nations revised the report.\n- David Chen prepared the briefing.\nThe target AMR is mandatory. Use the fixed topic and slot purpose only where compatible with that graph. Continue the same assignment, avoid repetition, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "f0d6d5d40bb038c3ddf633ed6d46df4b0c175322abdfea188ebdb191c2559be7",
+  "prior_selected_sha256": [
+    "e62f24e8579de2936b8fc8c8b2be164e8e0ae8064218d698a7a7f6581cc5e103",
+    "cda508943f57bb2a4223d5e76b04b8115129b9a340245213ad1a69ca352f38f8",
+    "bfdb2c27787b10a8ed021f6bb66bd34f6fdfe8c9ecc9c5dbd595625cc4518f04",
+    "bbf70ecf6b57be772f865cbce495385e3c5bb062c8a32bc4c499120bf1aef098",
+    "62649a419494b372bd1da9c221d991c6897dba6068942082deed2b69ea1de298",
+    "e7fa560a30b29bc1d0c6b7ff4c21e309c5112544561ba23818a527f6ec6adfff",
+    "318cd62fb29808cfbb54e67880e83584462936f1828acc1f211e03215a489dc2",
+    "da27fa1bbc3a199d837e6adfe1ad9a76e166096b9617b88be8f3b58a9b278fc1",
+    "d09c5a60e7160ce1ed5a87c9aa151d918bdf5c3f8b0b1371b0b40e5461088f3f"
+  ],
+  "slot_purpose": "State that Maria Lopez approved the recommendations.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "6cb5eaabffd5337df8d77a1652e1dc26b64248b749e8b9a6a6bd57db52572620",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "5e1df8a737fc9e6791a1dfee08adba8e000c350451a949a9076cf45a1c598b3e",
+  "candidate": "Maria Lopez approved the recommendations.",
+  "candidate_sha256": "63b3004cd0c96774ff5c16ef4c80453668cb889d67647582ea578a5d33e78417",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 6,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 300
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "1353ef32-bf01-457c-8a73-c00c6a3f1b62",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 5,
+    "theme_overlap": [
+      "approved",
+      "lopez",
+      "maria",
+      "recommendations"
+    ],
+    "prior_token_jaccard": [
+      0.09090909090909091,
+      0.42857142857142855,
+      0.1111111111111111,
+      0.42857142857142855,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.25,
+      0.1111111111111111,
+      0.1111111111111111
+    ]
+  },
+  "score_computed": true,
+  "selected": true,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(a / approve-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Maria\"\n                  :op2 \"Lopez\"))\n      :ARG1 (r / recommend-01))",
+  "raw_amr_sha256": "17a716ea3129e3729fdf6e001372124f49bc4cdba3ef57015e61ff72d53db0eb",
+  "normalized_amr": "(x0 / approve-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Maria\"\n                        :op2 \"Lopez\"))\n    :ARG1 (x2 / recommend-01))",
+  "normalized_amr_sha256": "213c0341daef8e7e50e12013a0286e03560ee7827b5bc8c874daf71628f693a9",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))",
+  "candidate_template_before_final_normalization_sha256": "943d37028847bb05a812e3a64fef0b2706fb2d6c7bd5ddd9242ba8cb58b5ad25",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))",
+  "candidate_template_amr_sha256": "943d37028847bb05a812e3a64fef0b2706fb2d6c7bd5ddd9242ba8cb58b5ad25",
+  "score_seed": 2148386085,
+  "threshold": 0.75,
+  "score": 0.9501601412241358,
+  "official_score_accepted": true,
+  "status": "accepted"
+}

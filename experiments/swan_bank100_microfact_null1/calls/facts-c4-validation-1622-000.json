@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1622",
+  "ordinal": 0,
+  "request_sha256": "723c7a28de9f07c6623f50b355c7d177d8c00ce8ce760fe85a8f3e8bb7534fd7",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Uff-Da! Island Norske Spotted Flogging Tacos on TV! No surprise that islander John Norby is on TV. Sue Frause photo. Being a TV star hasn\\u2019t changed John Norby one iota. OK, star may be a bit of a stretch. But John does appear on a TV commercial here in the Pacific Northwest and there are more coming up. \\u201cI\\u2019m a Norske flogging tacos!\\u201d laughed John, stomping his feet in delight. John and I are having late afternoon tea at Useless Bay Coffee in Langley. The 61-year-old islander, who moved to Whidbey in 1969, admits his new \\u201ccareer\\u201d is something of a surprise. \\u201cI\\u2019ve never done any acting,\\u201d said John, whose long resume includes cheese factory worker, carpenter, merchant marine, machinist and shipwright to name a few. He\\u2019s been in unions since he was 17 years old and is currently employed by the Washington State Ferries. The commercial came about when his sister spotted a casting call notice at the Sons of Norway lodge in Olympia. Taco Time was looking for a gaggle of Norwegian-looking fellas for a commercial to be shot in Seattle. She passed along the information to John, he made an appointment with Jodi Rothfield Casting in Seattle, and the rest is entertainment history. So what did he have to do for the audition, his best Stan Boreson/Uncle Torvald impersonation? Nope, he simply spoke in Norwegian; sang a Norwegian folk song; and told Sven and Olly jokes in his spot-on Norwegian dialect. The gig turned out to be an all-day fish taco shoot at the Buckaroo Tavern in Fremont. \\u201cOne guy was a real actor, and the rest of us were Norwegians \\u2014 except for one Swede,\\u201d said John. He provided his own wardrobe, including his late father\\u2019s stocking cap and a hand-knit blue and white sweater made by a cousin in Norway. For John, the commercial was a lark. And when he mentions it to people, they smile. He likes that part best. John will also appear in the new Xbox 360 game Alan Wake, coming out in 2008. He\\u2019ll be digitalized and there will be no remnants of his Scandihoovian garb: he\\u2019ll play an older biker decked out in a leather vest. Oh, and there\\u2019s a big party next month in Ballard. That would be the 17th of May celebration, in honor of Norwegian Constitution Day. John will ride on the Olympia Sons of Norway boat in the annual parade, tossing herring to the kids along the route. Then he laughs that John Norby laugh and stomps his feet. If you don\\u2019t own a TV, can\\u2019t stand TV, or TIVO out the all commercials on TV, you can watch the commercial right here. Just click I SAW JOHN NORBY ON TV and then click on the cactus. You may have to watch it a few times to catch John. He\\u2019s sitting on a stool in the back, wearing a cap and the handmade blue and white sweater made by his cousin in Norway.\", \"candidate_facts\": [\"John Norby appears on a television commercial in the Pacific Northwest.\", \"John Norby is a sixty-one-year-old islander who moved to Whidbey in 1969.\", \"John Norby admits his new television career is something of a surprise.\", \"John Norby said he has never done any acting before.\", \"John Norby's resume includes cheese factory worker, carpenter, merchant marine, machinist and shipwright.\", \"John Norby has been in unions since he was seventeen years old.\", \"John Norby is currently employed by the Washington State Ferries.\", \"John Norby's sister spotted a casting call notice at the Sons of Norway lodge.\", \"Taco Time sought Norwegian-looking fellas for a commercial shot in Seattle.\", \"John Norby made an appointment with Jodi Rothfield Casting in Seattle.\", \"John Norby spoke Norwegian and sang a Norwegian folk song at his audition.\", \"The gig was an all-day fish taco shoot at the Buckaroo Tavern.\", \"John Norby provided his own wardrobe including his late father's stocking cap.\", \"John Norby will appear in the Xbox 360 game Alan Wake in 2008.\", \"John Norby will ride on the Olympia Sons of Norway boat in the parade.\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:01:06.880315+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1bc566f4-831c-42ca-af5f-ec531207a113",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1186,
+      "completion_tokens": 59,
+      "total_tokens": 1245,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1186
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1994998749999866
+}

@@ -1,0 +1,202 @@
+{
+  "group_sha256": "6b3b93cfe3725510cd49c75a301ccff3b097cdd011e3dce21cf863f56ec73689",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson journeyed to a city.",
+          "raw_amr": "# ::snt Alice Johnson journeyed to a city.\n(j / journey-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (c / city))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted.\n(d / delight-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson found something.",
+          "raw_amr": "# ::snt Alice Johnson found something.\n(f / find-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; 'traveled' to 'journeyed', 'happy' to 'delighted', and 'discovered' to 'found' are acceptable synonyms, and 'very' to 'extremely' preserves intensity."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson journeyed to a city.",
+          "raw_amr": "# ::snt Alice Johnson journeyed to a city.\n(j / journey-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (c / city))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted.\n(d / delight-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson found something.",
+          "raw_amr": "# ::snt Alice Johnson found something.\n(f / find-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 0; all entities, events, and relations are preserved with acceptable synonym substitutions."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson journeyed to a city. Alice Johnson is extremely glad. Alice Johnson found something. Alice Johnson is extremely glad about something. Alice Johnson is extremely glad about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson journeyed to a city.",
+          "raw_amr": "# ::snt Alice Johnson journeyed to a city.\n(j / journey-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (c / city))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "Alice Johnson is extremely glad.",
+          "raw_amr": "# ::snt Alice Johnson is extremely glad.\n(g / glad-02\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson found something.",
+          "raw_amr": "# ::snt Alice Johnson found something.\n(f / find-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Alice Johnson is extremely glad about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely glad about something.\n(g / glad-02\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / ADJ\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson is extremely glad about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely glad about something.\n(g / glad-02\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / ADJ\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; 'glad' is an acceptable synonym for 'happy' and does not change meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson journeyed to a city. Alice Johnson is extremely delighted. Alice Johnson found something. Alice Johnson is extremely delighted about something. Alice Johnson is extremely delighted about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson journeyed to a city.",
+          "raw_amr": "# ::snt Alice Johnson journeyed to a city.\n(j / journey-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (c / city))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / LOC))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted.\n(d / delight-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x2 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson found something.",
+          "raw_amr": "# ::snt Alice Johnson found something.\n(f / find-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        },
+        {
+          "text": "Alice Johnson is extremely delighted about something.",
+          "raw_amr": "# ::snt Alice Johnson is extremely delighted about something.\n(d / delight-01\n      :ARG0 (s / something)\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :degree (e / extreme))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :degree (x3 / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 1; all entities, events, and relations are preserved with acceptable synonym substitutions."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

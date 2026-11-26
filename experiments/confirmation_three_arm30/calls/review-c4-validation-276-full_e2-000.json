@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-276-full_e2",
+  "ordinal": 0,
+  "request_sha256": "7d9184ec3d91ac001a194f9bc9aed4d2784b7dbf0b265eca32f3ae7c9d40d80e",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nRead the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\n\nCANDIDATE 0:\nThe article about Philip Roth should be read. A Wikipedia entry was created by Philip Roth from something. Reading of the article about Philip Roth is required. Something was turned by Philip Roth into a Wikipedia entry. The article concerning Philip Roth must be read.\n\nCANDIDATE 1:\nThe article about Philip Roth must be read. A Wikipedia entry was made out of something by Philip Roth. The article about Philip Roth is to be read. Something was turned into a Wikipedia entry by Philip Roth. Reading the article about Philip Roth is required.\n\nCANDIDATE 2:\nAn article concerning Philip Roth is to be read. A Wikipedia entry was produced by Philip Roth from something. The article about Philip Roth is to be read. Into a Wikipedia entry, something was changed by Philip Roth. Concerning Philip Roth, the article is to be read.\n\nCANDIDATE 3:\nAn article concerning Philip Roth is to be read. A Wikipedia entry was produced by Philip Roth through the alteration of something. The article about Philip Roth is to be read. Into a Wikipedia entry, something was changed by Philip Roth. Concerning Philip Roth, the article is to be read."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:53:18.611071+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "da85d575-6e5e-427e-8114-9303f3433b0f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 265,
+      "total_tokens": 611,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 346
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All key entities, events, and relations are preserved: reading the Philip Roth article and Roth turning something into a Wikipedia entry. Passive/active and modal variations do not change meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is fully preserved, including the repeated instruction to read the article and Roth's action of turning something into a Wikipedia entry.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is preserved. Minor syntactic changes such as 'concerning' for 'about' and fronting 'Into a Wikipedia entry' do not alter entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Core meaning is preserved, but 'through the alteration of something' adds a manner/means detail not present in the source, slightly reducing semantic fidelity without changing a major entity, event, or relation.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 3.365861582999969
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-263",
+  "ordinal": 0,
+  "request_sha256": "cd906c056c332387514a339d01ae21f36fc688902b17c9413b3126210487c729",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\n\nCANDIDATE 0:\nGreg Abbott declined an offer. He turned down a proposal. The governor rejected a request. His denial was directed at himself. Abbott said no to something.\n\nCANDIDATE 1:\nGreg Abbott turned down an offer, rejected a proposal, and declined a request. The governor said no to himself. Abbott refused something.\n\nCANDIDATE 2:\nGreg Abbott refused an invitation. The governor said no to a suggestion. He dismissed a petition. His rejection was aimed at his own person. Abbott turned down something.\n\nCANDIDATE 3:\nGreg Abbott said no to a suggestion that came from Greg Abbott. The governor turned down a request made by Greg Abbott. He rejected an offer that Greg Abbott had proposed. Abbott declined something from Abbott."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:03:32.484460+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9372e3ca-8b4d-46d5-8c8b-c2553330ed96",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 253,
+      "total_tokens": 509,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 256
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Preserves Abbott's refusal and self-directed denial, but adds specific objects (offer, proposal, request) not in the source and changes the vague 'something' into concrete entities.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Preserves Abbott's refusal and self-directed denial, but adds specific objects (offer, proposal, request) not present in the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Preserves Abbott's refusal and self-directed rejection, but introduces specific objects (invitation, suggestion, petition) not stated in the source.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core refusal, Abbott as agent, and the self-directed relation; adds concrete objects but does not alter entities, polarity, modality, attribution, or the main event.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5650304999999776
+}

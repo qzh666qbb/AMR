@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 0,
+  "attempt": 2,
+  "call_id": "dsconf-pilot-004-slot-00-attempt-02",
+  "template_index": 38,
+  "template": "(x0 / V\n    :ARG1 (x1 / V\n              :mod (x3 / N))\n    :ARG2 (x2 / X))",
+  "template_sha256": "bef73be925fbc0b8d1a1e7f17191140fe86fc34f117422d2ff6e433132af504e",
+  "user_prompt_sha256": "085ff4a485a69d1265d7c2fdfe134523da2b59172ffb7b4ceb577c271a4edaef",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "5effed224c29f926b38e844a56c58a191d334894d14e7f607670ce099f4c1ee5",
+  "candidate": "The Supreme Court's decision to consider striking down mandatory fees could sharply weaken the unions that represent millions of teachers and other public employees.",
+  "candidate_sha256": "f206984f00d27349e6b3ee28837a8040f46ffb5c88ad757d6a2a2796938f54c0",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 26,
+    "total_tokens": 466,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 184
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "f4fa17ae-e100-4dea-82ab-52e7ea8ffa91",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(p / possible-01\n      :ARG1 (w / weaken-01\n            :ARG0 (d / decide-01\n                  :ARG0 (g / government-organization\n                        :name (n / name\n                              :op1 \"Supreme\"\n                              :op2 \"Court\"))\n                  :ARG1 (c / consider-02\n                        :ARG0 g\n                        :ARG1 (s / strike-down-05\n                              :ARG0 g\n                              :ARG1 (f / fee\n                                    :ARG1-of (m / mandate-01)))))\n            :ARG1 (u / union\n                  :ARG0-of (r / represent-01\n                        :ARG1 (a / and\n                              :op1 (p2 / person\n                                    :ARG0-of (t / teach-01)\n                                    :quant (m2 / multiple\n                                          :op1 1000000))\n                              :op2 (p3 / person\n                                    :ARG1-of (e / employ-01\n                                          :ARG0 (p4 / public))\n                                    :mod (o / other)))))\n            :manner (s2 / sharp)))",
+  "raw_amr_sha256": "6aebeb3e6ec5d04a879056943a070283c601d6c1d377fd4e94ead29b02c23d49",
+  "candidate_template_amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x2 / V\n                        :ARG0 (x5 / NE\n                                  :name (x7 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                        :ARG1 (x6 / V\n                                  :ARG0 x5\n                                  :ARG1 (x8 / N\n                                            :ARG0 x5\n                                            :ARG1 (x9 / N\n                                                      :ARG1-of (m / V)))))\n              :ARG1 (x3 / N\n                        :ARG0-of (r / V\n                                    :ARG1 (a / N\n                                             :op1 (p2 / N\n                                                      :ARG0-of (t / V)\n                                                      :quant (m2 / N\n                                                                 :op1 1000000))\n                                             :op2 (p3 / N\n                                                      :ARG1-of (e / V\n                                                                  :ARG0 (p4 / N))\n                                                      :mod (o / ADJ)))))\n              :manner (x4 / ADJ)))",
+  "candidate_template_amr_sha256": "14d8eacdfea506482062441d02422c7860e9aac00e9b60265e1de7ea1978dec6",
+  "score_seed": 2602259249,
+  "threshold": 0.75,
+  "score": 0.16987175140533428,
+  "accepted": false
+}

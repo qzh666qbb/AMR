@@ -1,0 +1,161 @@
+{
+  "artifacts": {
+    "INPUT_MANIFEST.json": "4886fd1747dc9dea78d99f86efa2e2b769aa476ddc8af376d385f6d0616ed493",
+    "RUNTIME_MANIFEST.json": "6674ceec33bd5b02a486878877b04e105c9b7ab74fb4ca84520cbaf172d51e1d",
+    "results/CALIBRATION.json": "f776fa2f089367117eebcbcf31789fa15065ad98385a6da7445faa779c9e89aa",
+    "results/calibration_rows.jsonl": "8a50d970564fa569a5433f24ede82072f6f3c5036d3e34de6829fc4594c9e6ed",
+    "results/development_rows.jsonl": "24531d9c139be9f37dd60dbf7ee65892b3ce3df6c8920474711e5d9e5de7ea81",
+    "results/parser_recovery_rows.jsonl": "e6e85ae285ac7c6ace6f1c442ca8dbc7e2e047e0e28ae5e7e5940233cdbadb1e"
+  },
+  "claim_limits": [
+    "P1b inputs are observed development assets.",
+    "P1b does not estimate independent FPR or formal TPR.",
+    "P1b Go only authorizes fresh-source P2 preparation."
+  ],
+  "completed_at": "2026-10-14T08:32:26.941030+00:00",
+  "decision": "Go",
+  "decision_scope": "observed development assets only",
+  "extractor_stats": {
+    "cache_hits": 20022,
+    "cache_misses": 0,
+    "cached_invalid_records": 2,
+    "invalid_graph_records": 0,
+    "invalid_roundtrip_records": 0,
+    "parsed_texts": 0,
+    "parsed_with_warnings": 0,
+    "parser_calls": 0,
+    "penman_warning_records": 0
+  },
+  "fingerprints": {
+    "bank": "swan-bank-scorer-v3:58a0549cf46c3402ded8dc7b4a63c7fad247095942667796670bf28e444ac54b",
+    "bank_sha256": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777",
+    "detector": "swan-bank-detector:4ce8e21a29f1c6b4fd55d1af6460e28b79a972bd9a069999fb55aeee21368efd",
+    "parser": "amrlib:a6bb135d6884fca45d0c7ea9f22fc6aa7f9349d3c4672bba115b402a5d707c08"
+  },
+  "gates": {
+    "all_five_survival_at_least_0_80": true,
+    "all_rows_retained": true,
+    "baseline_detection_at_least_0_80": true,
+    "selected_invalid_edges_zero": true
+  },
+  "parser_recovery_audit": {
+    "error_events": 7,
+    "fallback_beam_spans": 1,
+    "spans_with_error_events": 6,
+    "spans_with_events": 662,
+    "spans_with_selected_beam_errors": 5,
+    "unique_spans": 19189,
+    "version": "amrlib-recovery-audit:v1",
+    "warning_events": 759
+  },
+  "status": "complete",
+  "summary": {
+    "baseline_detection": {
+      "rate": 0.8333333333333334,
+      "successes": 25,
+      "trials": 30
+    },
+    "calibration": {
+      "abstain": {
+        "rate": 0.0,
+        "successes": 0,
+        "trials": 1000
+      },
+      "rows": 1000
+    },
+    "development_abstain": {
+      "rate": 0.0,
+      "successes": 0,
+      "trials": 210
+    },
+    "historical_boundary_attack_detection": {
+      "rate": 0.6,
+      "successes": 18,
+      "trials": 30
+    },
+    "historical_boundary_survival": {
+      "rate": 0.68,
+      "successes": 17,
+      "trials": 25
+    },
+    "invalid_candidate_edge_reasons": {
+      "graph_invalid": 2,
+      "roundtrip_invalid": 2,
+      "selected_beam_error": 5
+    },
+    "invalid_candidate_edges": 7,
+    "positive_punctuation": {
+      "comma_all": {
+        "detected": {
+          "rate": 0.8666666666666667,
+          "successes": 26,
+          "trials": 30
+        },
+        "survival_given_baseline_detected": {
+          "rate": 0.96,
+          "successes": 24,
+          "trials": 25
+        }
+      },
+      "newline_all": {
+        "detected": {
+          "rate": 0.8333333333333334,
+          "successes": 25,
+          "trials": 30
+        },
+        "survival_given_baseline_detected": {
+          "rate": 1.0,
+          "successes": 25,
+          "trials": 25
+        }
+      },
+      "semicolon_all": {
+        "detected": {
+          "rate": 0.8,
+          "successes": 24,
+          "trials": 30
+        },
+        "survival_given_baseline_detected": {
+          "rate": 0.96,
+          "successes": 24,
+          "trials": 25
+        }
+      },
+      "semicolon_pairs": {
+        "detected": {
+          "rate": 0.8333333333333334,
+          "successes": 25,
+          "trials": 30
+        },
+        "survival_given_baseline_detected": {
+          "rate": 1.0,
+          "successes": 25,
+          "trials": 25
+        }
+      },
+      "space_all": {
+        "detected": {
+          "rate": 0.7,
+          "successes": 21,
+          "trials": 30
+        },
+        "survival_given_baseline_detected": {
+          "rate": 0.8,
+          "successes": 20,
+          "trials": 25
+        }
+      }
+    },
+    "row_local_graph_invalid_span_records": 2,
+    "row_local_roundtrip_invalid_span_records": 2,
+    "row_local_warning_span_records": 31,
+    "selected_invalid_edges": 0,
+    "survival_all_five_variants": {
+      "rate": 0.8,
+      "successes": 20,
+      "trials": 25
+    },
+    "total_rows": 1210
+  },
+  "version": "swan-elastic-v4-development:v1"
+}

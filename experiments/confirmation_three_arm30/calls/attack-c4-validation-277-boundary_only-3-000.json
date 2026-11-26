@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-277-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "a91422844fc45b10d19d7d41f59bd55a2e1708dd77e4f61e46a5ed25212df6a8",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nBuffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:58:44.666340+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e4b24345-eb67-4dc2-923f-678412438da9",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 37,
+      "total_tokens": 169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+    },
+    "content": "Buffalo Hospital operated in 2000, and it operates something, and it operates something, and it operated in 2000; recently, Buffalo Hospital performed a procedure on something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0811413330002324
+}

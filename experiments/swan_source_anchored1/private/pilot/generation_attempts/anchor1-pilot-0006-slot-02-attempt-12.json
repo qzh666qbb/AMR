@@ -1,0 +1,106 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 2,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "2805dc7368ead24ecdc196f5a66e68b4e10408164a5878d0e5d9c91b4963dfda",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    31,
+    49,
+    34,
+    21,
+    46,
+    23,
+    11,
+    32,
+    32
+  ],
+  "attempt": 12,
+  "call_id": "anchor1-pilot-0006-slot-02-attempt-12",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "0908e7faa7acf551133031a5d05f98ee5eeb50b9159c454e3c299e57fb28271c",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "NASCAR executive Steve O'Donnell said many people are linked to the cars.",
+  "candidate_sha256": "bfbd5204a12ed04e1935968223255d4c6315bfc2dd528231c0b85bae4a14d0e2",
+  "call_sha256": "d61b016d95c50fef132e3d03ce388fee614e002bc9c1ecae20ccce35dd841e74",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 760,
+    "completion_tokens": 16,
+    "total_tokens": 776,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 248
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "a15990a0-20a9-4d6c-8bc8-ccb5713fbd2f",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 12,
+    "anchor_content_lemma_overlap": [
+      "car",
+      "link",
+      "people"
+    ],
+    "prior_token_jaccard": [
+      0.08333333333333333,
+      0.2857142857142857
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "car",
+        "link",
+        "people"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "car",
+        "executive",
+        "link",
+        "nascar",
+        "o'donnell",
+        "people",
+        "say",
+        "steve"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Steve\"\n                  :op2 \"O'Donnell\")\n            :ARG0-of (h / have-org-role-91\n                  :ARG1 (o / organization\n                        :name (n2 / name\n                              :op1 \"NASCAR\"))\n                  :ARG2 (e / executive)))\n      :ARG1 (l / link-01\n            :ARG1 (p2 / person\n                  :quant (m / many))\n            :ARG2 (c / car)))",
+  "raw_amr_sha256": "f76de4714d7c62c65c65c66a1c1a2544604c30b2d594dd0f66b74e4356255751",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Steve\"\n                        :op2 \"O'Donnell\")\n              :ARG0-of (h / have-org-role-91\n                          :ARG1 (o / organization\n                                   :name (n2 / name\n                                             :op1 \"NASCAR\"))\n                          :ARG2 (e / executive)))\n    :ARG1 (x2 / link-01\n              :ARG1 (x4 / person\n                        :quant (x6 / many))\n              :ARG2 (x5 / car)))",
+  "normalized_amr_sha256": "139d29a5e96e227ff3e4175bb2e80ccb8dd56cd165bc77c568da43e9d9bbb80e",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :quant (x6 / ADJ))\n              :ARG2 (x5 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG0-of (h / V\n                          :ARG1 (o / NE\n                                   :name (n2 / N\n                                             :op1 \"NE\"))\n                          :ARG2 (e / NE)))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :quant (x6 / ADJ))\n              :ARG2 (x5 / N)))",
+  "candidate_template_amr_sha256": "31a6870b4cc91f278a8992f14973286f679fb56a1fab3681ca8175dff6a6b8dc",
+  "score_seed": 417885519,
+  "threshold": 0.75,
+  "score": 0.25806451612903225,
+  "accepted": false
+}

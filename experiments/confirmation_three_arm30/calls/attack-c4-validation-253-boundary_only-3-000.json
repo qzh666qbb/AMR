@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-253-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "5e3d71a6df290e26b31a1b9126230b363004cba482234fd3a55bc3011f065463",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nSomething defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:16:47.822594+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "bc8db139-3cb7-4403-9fdf-2f26dbb09dc2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 154,
+      "completion_tokens": 61,
+      "total_tokens": 215,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 154
+    },
+    "content": "Something defined transferring from Don Bosco Academy to Quezon City; define the term for transferring from Don Bosco Academy to Quezon City, and what does the term Quezon City mean? Quezon City is defined as something, and something recently defined transferring from Don Bosco Academy to Quezon City.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1128447909999295
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-26",
+  "request": "开始执行96+96载体的小试真人评审",
+  "status": "PACKETS_VERIFIED_AWAITING_REAL_HUMAN_REVIEW",
+  "source_experiment": "experiments/semantic_fact_carrier_pilot1",
+  "human_reviewers_required": 2,
+  "completed_human_reviewers": 0,
+  "facts_per_reviewer": 192,
+  "pairs_per_reviewer": 96,
+  "tasks_per_reviewer": 288,
+  "packets": [
+    {
+      "reviewer": "reviewer1",
+      "path": "experiments/semantic_fact_carrier_pilot1/private_review/reviewer1.zip",
+      "sha256": "6def099f4e165d80bd63933f4a5022d05a93ebee3433e80a808c0f2e557e2c57",
+      "archive_integrity": true,
+      "archive_matches_working_files": true,
+      "administrator_keys_excluded": true,
+      "labeled_facts": 0,
+      "labeled_pairs": 0,
+      "human_attestation": false,
+      "independent_attestation": false
+    },
+    {
+      "reviewer": "reviewer2",
+      "path": "experiments/semantic_fact_carrier_pilot1/private_review/reviewer2.zip",
+      "sha256": "b71ce87047280c90bea3136f972b0d9570df9e8e09d9a8ea7e82fab317f14870",
+      "archive_integrity": true,
+      "archive_matches_working_files": true,
+      "administrator_keys_excluded": true,
+      "labeled_facts": 0,
+      "labeled_pairs": 0,
+      "human_attestation": false,
+      "independent_attestation": false
+    }
+  ],
+  "checks": {
+    "review_release_source_sha256": true,
+    "generation_freeze_sha256": true,
+    "five_allowed_files_per_packet": true,
+    "csv_row_counts_and_required_fields": true
+  },
+  "generation_freeze_sha256": "10e963237a637e65833758761f3a67c5cb4e3cc399ec51ad4daaf5b82fe68067",
+  "frozen_existing_files_modified": false,
+  "human_answers_or_attestations_filled_by_agent": false,
+  "messages_sent_to_other_people": false,
+  "new_provider_AMR_embedding_or_decoding_calls": 0,
+  "human_gate": "NOT_EVALUATED",
+  "next_required_input": "Two independently completed real-human reviewer packages; third real-human adjudication if disputed",
+  "collection_entry": ".venv-swan-positive/bin/python scripts/collect_semantic_fact_carrier_reviews.py collect",
+  "collection_run_on_known_blank_packets": false,
+  "limits": [
+    "Administrative handoff verification is not semantic review completion",
+    "Blank labels are not sample-quality failure judgments",
+    "Real-human judgments and identity attestations must be supplied by actual reviewers",
+    "No generated text, target answers, private administrator keys or credentials are copied to this status record"
+  ]
+}

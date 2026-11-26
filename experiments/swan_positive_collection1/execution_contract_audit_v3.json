@@ -1,0 +1,68 @@
+{
+  "schema_version": 3,
+  "created_at": "2026-09-16T15:23:01.125987+00:00",
+  "status": "verified_local_execution_ready_remote_unauthorized",
+  "all_checks_pass": true,
+  "execution_contract_sha256": "6ad9cc3c1f616bae23c6f55c8bf82c06f88e1e90f3d99b8cae616f510a79e207",
+  "checks": {
+    "contract": {
+      "status_frozen": true,
+      "local_execution_ready": true,
+      "remote_execution_unauthorized": true,
+      "source_manifest_hash": true,
+      "runtime_v2_hash": true,
+      "amendment_hash": true
+    },
+    "checkouts": {
+      "swan_head": true,
+      "swan_clean": true,
+      "s2match_head": true,
+      "s2match_clean": true
+    },
+    "dependencies": {
+      "code": true,
+      "control": true,
+      "resources": true
+    },
+    "python": {
+      "running_prefix_matches": true,
+      "all_official_pins_match": true,
+      "distribution_inventory_matches": true,
+      "spacy_model_380": true
+    },
+    "protocol": {
+      "ordered_bank_frozen": true,
+      "effective_top_p_omitted": true,
+      "usd_budget_bound_frozen": true,
+      "attempt_cap": true,
+      "amendment_records_rng_and_identity_corrections": true
+    },
+    "execution_boundary": {
+      "no_authorization_or_execution_artifacts": true,
+      "all_runtime_counts_zero": true,
+      "authorization_gate_pending": true,
+      "probe_gate_pending": true,
+      "main_not_authorized": true
+    }
+  },
+  "summary": {
+    "official_requirement_count": 16,
+    "distribution_count": 99,
+    "frozen_dependency_files": 30,
+    "sources": 35,
+    "pilot": 5,
+    "main": 30,
+    "execution_ready": true,
+    "remote_execution_authorized": false
+  },
+  "resource_counts": {
+    "aws_control_plane_calls": 0,
+    "model_probe_calls": 0,
+    "generation_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "next_gate": "Explicit user approval of both maximum USD and model-call budgets, followed by the frozen profile lookup and one model probe. Pilot generation remains blocked."
+}

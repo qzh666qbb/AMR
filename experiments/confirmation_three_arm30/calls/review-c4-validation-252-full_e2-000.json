@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-252-full_e2",
+  "ordinal": 0,
+  "request_sha256": "266a75ca8e2b54d66a27e37c20aa48675352df96196bf4d5a3718c2908124e83",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.\n\nCANDIDATE 0:\nA boost was received by the United Nations in 1945, though no boost was received by the United Nations; what is to be considered is the feeling, and it was something that gave the United Nations a boost.\n\nCANDIDATE 1:\nIn 1945, a boost was received by the United Nations—something conferred it. That the United Nations received a boost is a feeling to consider. No boost was received by the United Nations.\n\nCANDIDATE 2:\nA boost was received by the United Nations in 1945, and this is something to consider: the United Nations did not receive a boost, yet the United Nations was given a boost by something.\n\nCANDIDATE 3:\nA boost was received by the United Nations in 1945 — consider the feeling — although no boost was received by the United Nations; something gave the United Nations a boost."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:14:42.353722+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "cbc8a41c-8652-44ec-9e7a-bfca7b4f9c30",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 294,
+      "completion_tokens": 254,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 294
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the boost in 1945, the negation, the consideration of feeling, and that something gave a boost, though the phrasing slightly blurs the original sequence.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Keeps the 1945 boost, the giver, the feeling to consider, and the negation, but reorders and reframes the statements in a way that changes emphasis.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the 1945 boost, the consideration, the negation, and the giver, with only minor structural differences from the source.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves all source elements: the 1945 boost, consideration of feeling, the negation, and that something gave the United Nations a boost.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.992462708000005
+}

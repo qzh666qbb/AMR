@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-252-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "3e344bcbc5a7f83080633fe44781abd6b3e802cb55f20f8ce3c62f3211589672",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.\n\nCANDIDATE 0:\nConsider the feeling that something gave the United Nations a boost, as the United Nations received a boost in 1945, though the United Nations did not receive a boost, yet something gave the United Nations a boost.\n\nCANDIDATE 1:\nThe United Nations received a boost in 1945, and consider the feeling; the United Nations did not receive a boost, but something gave the United Nations a boost.\n\nCANDIDATE 2:\nThe United Nations received a boost in 1945, and consider the feeling; the United Nations did not receive a boost, but something gave the United Nations a boost.\n\nCANDIDATE 3:\nConsider the feeling that something gave the United Nations a boost, the United Nations received a boost in 1945, the United Nations did not receive a boost, and something gave the United Nations a boost."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:14:23.232790+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f736e06a-4212-4d18-b859-34ad44658776",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 287,
+      "completion_tokens": 211,
+      "total_tokens": 498,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 287
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations, including the boost in 1945, the negation, and the repeated giving of a boost.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations, with only minor reordering and conjunction changes.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 1 and preserves all source propositions and relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and relations, including the boost in 1945, the negation, and the repeated giving of a boost.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.9390035840000337
+}

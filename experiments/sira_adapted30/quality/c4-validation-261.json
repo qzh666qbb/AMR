@@ -1,0 +1,136 @@
+{
+  "prompt_id": "c4-validation-261",
+  "group_sha256": "a7592c9d7c3ceb413d30ddf1760ffd668db6b4864899d9b820871b7e6f10456c",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-261",
+      "candidate": 0,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "reference_sha256": "187f0a5981bdbd875672ccbd50da99ca2de0647f8499726e3db64b5db25dc26b",
+      "mask_sha256": "43f620ac7d259f11df154ca828f59b91bc82206259abc2db1fc7231ff1d54dd2",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In the borough of Marlborough, a collision between two male cyclists occurred, which was given a particular name at that time.",
+      "attack_sha256": "68ebaa88b7a00e1297764fbdc49ff1feb5497afac70ca9993d0bc47049116a7b",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In the borough of Marlborough, a collision between two male cyclists occurred, which was given a particular name at that time.",
+          "raw_amr": "# ::snt In the borough of Marlborough, a collision between two male cyclists occurred, which was given a particular name at that time.\n(c / collide-01\n      :ARG0 (p / person\n            :quant 2\n            :ARG0-of (c2 / cycle-01)\n            :mod (m / male))\n      :ARG1-of (n / name-01\n            :ARG2 (p2 / particular)\n            :time (t / that))\n      :location (c3 / city-district\n            :name (n2 / name\n                  :op1 \"Marlborough\")\n            :part-of (b / borough)))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / N\n              :quant 2\n              :ARG0-of (c2 / V)\n              :mod (x3 / N))\n    :ARG1-of (n / V\n                :ARG2 (p2 / ADJ)\n                :time (t / N))\n    :location (x2 / NE\n                  :name (x4 / N\n                            :op1 \"NE\")\n                  :part-of (b / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core event: two male cyclists crashed in Marlborough and the crash was given a name at that time. 'Borough' is a minor geographic specification, not a changed entity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "candidate": 1,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "reference_sha256": "187f0a5981bdbd875672ccbd50da99ca2de0647f8499726e3db64b5db25dc26b",
+      "mask_sha256": "43f620ac7d259f11df154ca828f59b91bc82206259abc2db1fc7231ff1d54dd2",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In the Marlborough area, a collision between two male cyclists occurred, which was given a particular name back then.",
+      "attack_sha256": "cbba22b12d5c520542e2f21bce1848b77d0cb7996e5c8e0cbc42032e3ad86ba0",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In the Marlborough area, a collision between two male cyclists occurred, which was given a particular name back then.",
+          "raw_amr": "# ::snt In the Marlborough area, a collision between two male cyclists occurred, which was given a particular name back then.\n(c / collide-01\n      :ARG0 (p / person\n            :quant 2\n            :ARG0-of (c2 / cycle-01)\n            :mod (m / male))\n      :ARG1-of (n / name-01\n            :ARG2 (p2 / particular)\n            :time (t / then\n                  :mod (b / back)))\n      :location (a / area\n            :mod (c3 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / N\n              :quant 2\n              :ARG0-of (c2 / V)\n              :mod (x3 / N))\n    :ARG1-of (n / V\n                :ARG2 (p2 / ADJ)\n                :time (t / N\n                         :mod (b / N)))\n    :location (x2 / N\n                  :mod (x4 / NE\n                           :name (x5 / N\n                                     :op1 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core event and timing. 'Area' is a minor geographic generalization, not a changed entity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "candidate": 2,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "reference_sha256": "187f0a5981bdbd875672ccbd50da99ca2de0647f8499726e3db64b5db25dc26b",
+      "mask_sha256": "43f620ac7d259f11df154ca828f59b91bc82206259abc2db1fc7231ff1d54dd2",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A specific name was given to a bicycle crash that occurred in Marlborough and involved two men.",
+      "attack_sha256": "5fe56587ba42229cc60292609bd89f498dbf90bf92894511a8c9151467cd743e",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A specific name was given to a bicycle crash that occurred in Marlborough and involved two men.",
+          "raw_amr": "# ::snt A specific name was given to a bicycle crash that occurred in Marlborough and involved two men.\n(n / name-01\n      :ARG1 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\"))\n            :ARG2-of (ii / involve-01\n                  :ARG1 (m / man\n                        :quant 2)))\n      :ARG1-of (s / specific-02))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x2 / N)\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"))\n              :ARG2-of (ii / V\n                           :ARG1 (m / N\n                                    :quant 2)))\n    :ARG1-of (s / ADJ))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the crash, location, two men, and naming. It omits the explicit 'at that time' detail but does not introduce a contradiction."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "candidate": 3,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "reference_sha256": "187f0a5981bdbd875672ccbd50da99ca2de0647f8499726e3db64b5db25dc26b",
+      "mask_sha256": "43f620ac7d259f11df154ca828f59b91bc82206259abc2db1fc7231ff1d54dd2",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "In the town of Marlborough, a collision between two men on bicycles occurred, and at that time, people named it with a particular name.",
+      "attack_sha256": "d4f791138fda3286777c9bf534d7fd39d11413b0801d71275e04121a02a1d199",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In the town of Marlborough, a collision between two men on bicycles occurred, and at that time, people named it with a particular name.",
+          "raw_amr": "# ::snt In the town of Marlborough, a collision between two men on bicycles occurred, and at that time, people named it with a particular name.\n(a / and\n      :op1 (c / collide-01\n            :ARG0 (m / man\n                  :quant 2)\n            :ARG1 (b / bicycle)\n            :location (t / town\n                  :name (n / name\n                        :op1 \"Marlborough\")))\n      :op2 (n2 / name-01\n            :ARG0 (p / person)\n            :ARG1 t\n            :ARG2 (n3 / name\n                  :mod (p2 / particular))\n            :time (t2 / that)))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :ARG0 (x3 / N\n                       :quant 2)\n             :ARG1 (x4 / N)\n             :location (x5 / NE\n                           :name (x9 / N\n                                     :op1 \"NE\")))\n    :op2 (x2 / V\n             :ARG0 (x6 / N)\n             :ARG1 x5\n             :ARG2 (x7 / N\n                       :mod (x10 / ADJ))\n             :time (x8 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes attribution: the source says the men named the crash, while this candidate says 'people named it,' shifting the agent from the two men to unspecified people."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

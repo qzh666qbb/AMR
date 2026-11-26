@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-266-plain_paraphrase-2",
+  "ordinal": 0,
+  "request_sha256": "0e0a91d9f2b42493638c9c8a160d971652731f977378daa6e8b06b954bc96b4b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:42:04.915344+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e9f18386-ba25-4ead-8302-bee77dd513c3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 103,
+      "completion_tokens": 27,
+      "total_tokens": 130,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 103
+    },
+    "content": "Skyera was acquired by the startup. Skyera acquired the startup. Skyera holds significance to a degree. The company purchased something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.896079957999973
+}

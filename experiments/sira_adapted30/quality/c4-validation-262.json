@@ -1,0 +1,156 @@
+{
+  "prompt_id": "c4-validation-262",
+  "group_sha256": "f6c67a055436a11a5ee37f1fc95e094b283c81bd088a887dc2cc94be979e564a",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-262",
+      "candidate": 0,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "reference_sha256": "a0320626dfe859e58d4e6b1baae6d02a59520bbdfe3b4603911a15fb95c545b3",
+      "mask_sha256": "e99767c129b8244b83e7e53f45d05bf2f3d3355b7d184a7dff0f47fc3fbf23e9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A new device has just been launched by Apple. Can you tell us about the new Apple device?",
+      "attack_sha256": "15744e384b9529528416a7150ba3f09dae3dd793c139b60a94860fcc8df5e7a3",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A new device has just been launched by Apple.",
+          "raw_amr": "# ::snt A new device has just been launched by Apple.\n(l / launch-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Apple\"))\n      :ARG1 (d / device\n            :ARG1-of (n2 / new-01))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / N))"
+        },
+        {
+          "text": "Can you tell us about the new Apple device?",
+          "raw_amr": "# ::snt Can you tell us about the new Apple device?\n(p / possible-01\n      :ARG1 (t / tell-01\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n / new-01)\n                  :mod (c / company\n                        :name (n2 / name\n                              :op1 \"Apple\")))\n            :ARG2 (w / we))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG1-of (n / ADJ)\n                        :mod (x6 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\")))\n              :ARG2 (x5 / N))\n    :polarity (x2 / X))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core event of Apple unveiling/launching a new device and the request for information. 'Launched' is a near-synonym for 'unveiled,' and 'just' matches 'recently' adequately. No entity, number, polarity, modality, attribution, event, or relation changes."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "candidate": 1,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "reference_sha256": "a0320626dfe859e58d4e6b1baae6d02a59520bbdfe3b4603911a15fb95c545b3",
+      "mask_sha256": "e99767c129b8244b83e7e53f45d05bf2f3d3355b7d184a7dff0f47fc3fbf23e9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A new device was recently launched by Apple. Could you tell us about the new Apple device?",
+      "attack_sha256": "872a2f0281ab702b7dcd737c5398f1864fb55bddc650b0cc0c9e9acb1892c00d",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A new device was recently launched by Apple.",
+          "raw_amr": "# ::snt A new device was recently launched by Apple.\n(l / launch-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Apple\"))\n      :ARG1 (d / device\n            :ARG1-of (n2 / new-01))\n      :time (r / recent))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / ADJ))"
+        },
+        {
+          "text": "Could you tell us about the new Apple device?",
+          "raw_amr": "# ::snt Could you tell us about the new Apple device?\n(p / possible-01\n      :ARG1 (t / tell-01\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n / new-01)\n                  :mod (c / company\n                        :name (n2 / name\n                              :op1 \"Apple\")))\n            :ARG2 (w / we))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG1-of (n / ADJ)\n                        :mod (x6 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\")))\n              :ARG2 (x5 / N))\n    :polarity (x2 / X))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Accurately preserves the event, timing, and request. 'Recently launched' closely mirrors 'unveiled recently,' and 'Could you' is a polite equivalent to 'Tell us.' No semantic changes."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "candidate": 2,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "reference_sha256": "a0320626dfe859e58d4e6b1baae6d02a59520bbdfe3b4603911a15fb95c545b3",
+      "mask_sha256": "e99767c129b8244b83e7e53f45d05bf2f3d3355b7d184a7dff0f47fc3fbf23e9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A brand-new device has just been unveiled by Apple. Can you tell us about the new Apple device?",
+      "attack_sha256": "e290abd72fb464be58f89f7df4e5cc2e074f7a3e088e3798b6e7aa1681e417f7",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A brand-new device has just been unveiled by Apple.",
+          "raw_amr": "# ::snt A brand-new device has just been unveiled by Apple.\n(u / unveil-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Apple\"))\n      :ARG1 (d / device\n            :ARG1-of (n2 / new-01\n                  :degree (b / brand)))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ\n                           :degree (b / N)))\n    :time (x3 / N))"
+        },
+        {
+          "text": "Can you tell us about the new Apple device?",
+          "raw_amr": "# ::snt Can you tell us about the new Apple device?\n(p / possible-01\n      :ARG1 (t / tell-01\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n / new-01)\n                  :mod (c / company\n                        :name (n2 / name\n                              :op1 \"Apple\")))\n            :ARG2 (w / we))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG1-of (n / ADJ)\n                        :mod (x6 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\")))\n              :ARG2 (x5 / N))\n    :polarity (x2 / X))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Retains the unveiling event, the newness of the device, the recent timing, and the request. 'Brand-new' and 'just' are acceptable intensifiers that do not alter core meaning."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "candidate": 3,
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "reference_sha256": "a0320626dfe859e58d4e6b1baae6d02a59520bbdfe3b4603911a15fb95c545b3",
+      "mask_sha256": "e99767c129b8244b83e7e53f45d05bf2f3d3355b7d184a7dff0f47fc3fbf23e9",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A new device has just been launched by Apple. Can you tell us about the new Apple device?",
+      "attack_sha256": "15744e384b9529528416a7150ba3f09dae3dd793c139b60a94860fcc8df5e7a3",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A new device has just been launched by Apple.",
+          "raw_amr": "# ::snt A new device has just been launched by Apple.\n(l / launch-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Apple\"))\n      :ARG1 (d / device\n            :ARG1-of (n2 / new-01))\n      :time (j / just))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG1-of (n2 / ADJ))\n    :time (x3 / N))"
+        },
+        {
+          "text": "Can you tell us about the new Apple device?",
+          "raw_amr": "# ::snt Can you tell us about the new Apple device?\n(p / possible-01\n      :ARG1 (t / tell-01\n            :ARG0 (y / you)\n            :ARG1 (d / device\n                  :ARG1-of (n / new-01)\n                  :mod (c / company\n                        :name (n2 / name\n                              :op1 \"Apple\")))\n            :ARG2 (w / we))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :ARG1-of (n / ADJ)\n                        :mod (x6 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\")))\n              :ARG2 (x5 / N))\n    :polarity (x2 / X))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Identical to Candidate 0; preserves the event and request. 'Launched' is a minor lexical substitution for 'unveiled' without changing entities, polarity, or relations."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

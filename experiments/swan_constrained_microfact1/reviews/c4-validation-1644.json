@@ -1,0 +1,74 @@
+{
+  "prompt_id": "c4-validation-1644",
+  "source_sha256": "37e0997dbc4c170916b3bff8d10b7c285f320dbf96aa5cb6232583b5281a3bf4",
+  "passage_sha256": "260e3d4597e2d82c24aaca849d344a0d2619a9cd42ac31cc6c3c63d904f09016",
+  "runtime_sha256": "0c52c4fc7c514640f396fd5cd64fac7ebecca4c4e39bf2caf8cf389788e7d263",
+  "style_request_sha256": "cc56b5764bcdfe935ba121d6f72a09602ccef8f09d7c735de53acc6cf21303a5",
+  "grounding_request_sha256": "199360f07343af02fc185724a03eb0c34eb9f74721435788f2f7ccb1591b9bbc",
+  "style_response": {
+    "id": "dd0a8f89-3bb9-46e9-9db0-580ebde169a1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 379,
+      "completion_tokens": 55,
+      "total_tokens": 434,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 379
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage consists almost entirely of repeated, incomplete sentence fragments with no connected meaning or development.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "b5889359-b0eb-4e68-bc40-2fea1fc66f7b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1195,
+      "completion_tokens": 283,
+      "total_tokens": 1478,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1195
+    },
+    "content": "{\"faithfulness\": 2, \"atomicity\": 2, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": true, \"issues\": [\"Most candidate facts are truncated sentence fragments, not complete propositions\", \"Repeated near-duplicate facts about the national contest and Angie's List/Ariana Huffington's book\", \"Repeated near-duplicate facts about being a spokesperson for Flooring America\", \"Fact 3 ('Angie's List and Ariana Huffington's book were featured in a.') is an incomplete and unsupported claim\", \"Fact 11-13 ('In the past year, Angie's List and Ariana Huffington's book.') are incomplete and unsupported\", \"Facts 4 and 14-15 are truncated and omit the second half of the compound claim about designing a flooring line\", \"Referents such as 'the national contest' are not fully self-contained\"], \"reason\": \"The candidate facts are largely truncated fragments and near-duplicates of two source propositions: winning a national contest with Angie's List and Ariana Huffington's book, and being a spokesperson for Flooring America while designing a soft flooring line. They lack atomicity and self-containment, contain unsupported or incomplete claims, and repeat the same propositions many times.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage consists almost entirely of repeated, incomplete sentence fragments with no connected meaning or development."
+  },
+  "grounding": {
+    "faithfulness": 2,
+    "atomicity": 2,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": true,
+    "issues": [
+      "Most candidate facts are truncated sentence fragments, not complete propositions",
+      "Repeated near-duplicate facts about the national contest and Angie's List/Ariana Huffington's book",
+      "Repeated near-duplicate facts about being a spokesperson for Flooring America",
+      "Fact 3 ('Angie's List and Ariana Huffington's book were featured in a.') is an incomplete and unsupported claim",
+      "Fact 11-13 ('In the past year, Angie's List and Ariana Huffington's book.') are incomplete and unsupported",
+      "Facts 4 and 14-15 are truncated and omit the second half of the compound claim about designing a flooring line",
+      "Referents such as 'the national contest' are not fully self-contained"
+    ],
+    "reason": "The candidate facts are largely truncated fragments and near-duplicates of two source propositions: winning a national contest with Angie's List and Ariana Huffington's book, and being a spokesperson for Flooring America while designing a soft flooring line. They lack atomicity and self-containment, contain unsupported or incomplete claims, and repeat the same propositions many times."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

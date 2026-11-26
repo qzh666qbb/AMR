@@ -1,0 +1,202 @@
+{
+  "group_sha256": "918b2e0e707b8e226c4cf30b9d31d7f64340a7deea7fdda6a3fa32b7e89414fe",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Does Deerfield Beach not exist? Deerfield Beach signifies something to somebody. Think about the beach. Think about the beach. Somebody gave the beach the name Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Does Deerfield Beach not exist?",
+          "raw_amr": "# ::snt Does Deerfield Beach not exist?\n(e / exist-01\n      :polarity -\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Deerfield Beach signifies something to somebody.",
+          "raw_amr": "# ::snt Deerfield Beach signifies something to somebody.\n(s / signify-01\n      :ARG0 (b / beach\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :ARG1 (s2 / something)\n      :ARG2 (s3 / somebody))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Somebody gave the beach the name Deerfield Beach.",
+          "raw_amr": "# ::snt Somebody gave the beach the name Deerfield Beach.\n(n / name-01\n      :ARG0 (s / somebody)\n      :ARG1 (b / beach)\n      :ARG2 (n2 / name\n            :op1 \"Deerfield\"\n            :op2 \"Beach\"))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE)\n    :ARG2 (x3 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves the rhetorical question, the claim that Deerfield Beach means something to someone, the repeated beach consideration, and the naming event without changing entities, polarity, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Is it not the case that Deerfield Beach does not exist? Deerfield Beach signifies something to someone. Think about the beach. Think about the beach. A person gave the beach the name Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Is it not the case that Deerfield Beach does not exist?",
+          "raw_amr": "# ::snt Is it not the case that Deerfield Beach does not exist?\n(c / case-04\n      :ARG1 (e / exist-01\n            :polarity -\n            :ARG1 (l / local-region\n                  :name (n / name\n                        :op1 \"Deerfield\"\n                        :op2 \"Beach\")))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / N\n    :ARG1 (x1 / V\n              :polarity -\n              :ARG1 (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Deerfield Beach signifies something to someone.",
+          "raw_amr": "# ::snt Deerfield Beach signifies something to someone.\n(s / signify-01\n      :ARG0 (b / beach\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :ARG1 (s2 / something)\n      :ARG2 (s3 / someone))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "A person gave the beach the name Deerfield Beach.",
+          "raw_amr": "# ::snt A person gave the beach the name Deerfield Beach.\n(n / name-01\n      :ARG0 (p / person)\n      :ARG1 (b / beach)\n      :ARG2 (n2 / name\n            :op1 \"Deerfield\"\n            :op2 \"Beach\"))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE)\n    :ARG2 (x3 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', which reverses the polarity of the question."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Is it not the case that Deerfield Beach does not exist? To someone, Deerfield Beach holds meaning. Think about the beach. Think about the beach. An individual gave the beach the name Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Is it not the case that Deerfield Beach does not exist?",
+          "raw_amr": "# ::snt Is it not the case that Deerfield Beach does not exist?\n(c / case-04\n      :ARG1 (e / exist-01\n            :polarity -\n            :ARG1 (l / local-region\n                  :name (n / name\n                        :op1 \"Deerfield\"\n                        :op2 \"Beach\")))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / N\n    :ARG1 (x1 / V\n              :polarity -\n              :ARG1 (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "To someone, Deerfield Beach holds meaning.",
+          "raw_amr": "# ::snt To someone, Deerfield Beach holds meaning.\n(m / mean-01\n      :ARG1 (p / park\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :ARG2 (s / someone))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / N))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "An individual gave the beach the name Deerfield Beach.",
+          "raw_amr": "# ::snt An individual gave the beach the name Deerfield Beach.\n(n / name-01\n      :ARG0 (ii / individual)\n      :ARG1 (b / beach)\n      :ARG2 (n2 / name\n            :op1 \"Deerfield\"\n            :op2 \"Beach\"))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE)\n    :ARG2 (x3 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', reversing the polarity of the question."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Is it not the case that Deerfield Beach does not exist? Deerfield Beach holds significance for someone. Think about the beach. Think about the beach. An individual gave the beach the name Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Is it not the case that Deerfield Beach does not exist?",
+          "raw_amr": "# ::snt Is it not the case that Deerfield Beach does not exist?\n(c / case-04\n      :ARG1 (e / exist-01\n            :polarity -\n            :ARG1 (l / local-region\n                  :name (n / name\n                        :op1 \"Deerfield\"\n                        :op2 \"Beach\")))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / N\n    :ARG1 (x1 / V\n              :polarity -\n              :ARG1 (x3 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Deerfield Beach holds significance for someone.",
+          "raw_amr": "# ::snt Deerfield Beach holds significance for someone.\n(h / hold-01\n      :ARG0 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :ARG1 (s / significance)\n      :ARG2 (s2 / someone))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Think about the beach.",
+          "raw_amr": "# ::snt Think about the beach.\n(t / think-01\n      :ARG0 (y / you)\n      :ARG1 (b / beach))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "An individual gave the beach the name Deerfield Beach.",
+          "raw_amr": "# ::snt An individual gave the beach the name Deerfield Beach.\n(n / name-01\n      :ARG0 (ii / individual)\n      :ARG1 (b / beach)\n      :ARG2 (n2 / name\n            :op1 \"Deerfield\"\n            :op2 \"Beach\"))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE)\n    :ARG2 (x3 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 2,
+        "major_error": true,
+        "reason": "Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', reversing the polarity of the question."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

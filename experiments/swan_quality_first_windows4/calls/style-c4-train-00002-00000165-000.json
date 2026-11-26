@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000165",
+  "ordinal": 0,
+  "request_sha256": "a4aa1721addf77e58a137aa35a01346025f5c2f0a73e20023ae368654d019af4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nUniversity consortium initiated development when Blackboard started patent aggression. Code may not be 'iron' clad but it's good and free. Although Blackboard's much ballyhooed patent-fight with Desire2Learn, along with its recent aquisitition of WebCT has left a bad taste in some customers' mouths, there is an alternative in the online course-management software market. TechNews World reports that Sakai, oddly named after Iron Chef Hiroyuki Sakai of television fame, has debuted in a pilot program at Rutgers University. Rutgers used to use WebCT to manage online courses. However, Blackboard is expected to phase out WebCT in 2007, so Rutgers went shopping. After finding Blackboard too expensive, they settled on Sakai, said Charles Hedrick, university director for the office of instructional and research technology. \"[Sakai] is a wonderful teaching tool,\" said Leslie Fishbein, associate professor of American studies. Teaming up up Sakai benefits both the university and the company. The university gets a flexible and powerful course management software and the company gets to work out it kinks. \"Because Sakai is open source, the code is not as robust. We find bugs in the system, [but] we have to deal with it,\" says Gayle Stein, associate director for instructional technology."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:44:16.560143+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a3d09b2a-f0b7-40cb-a79b-bd80e2464a61",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 415,
+      "completion_tokens": 144,
+      "total_tokens": 559,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 415
+    },
+    "content": "{\"fluency\": 3, \"coherence\": 3, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is generally readable but has several grammatical errors and awkward phrasings ('University consortium initiated development when Blackboard started patent aggression,' 'Teaming up up Sakai,' 'work out it kinks'). Coherence is moderate: it presents a connected narrative about Sakai as an alternative to Blackboard, but some sentences feel abrupt or loosely linked. Nonredundancy is fair, though the opening and closing both touch on Sakai's code quality, and some claims are repeated or filler-like. Not severely problematic overall.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.644906374999998
+}

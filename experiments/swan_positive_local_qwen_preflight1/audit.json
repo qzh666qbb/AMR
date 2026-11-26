@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "status": "verified_stop_local_qwen_route",
+  "all_checks_pass": true,
+  "checks": {
+    "manifest_dependencies_match": true,
+    "exact_five_allocations": true,
+    "exact_50_calls_and_attempts": true,
+    "ten_attempts_per_slot": true,
+    "all_call_records_local_and_complete": true,
+    "all_candidate_call_links_match": true,
+    "all_slot_trace_hashes_match": true,
+    "all_scores_in_unit_interval": true,
+    "all_attempts_and_slots_rejected": true,
+    "all_slots_are_explicit_fallbacks": true,
+    "summary_counts_match": true,
+    "stop_decision_recomputed": true,
+    "no_remote_or_downstream_artifacts": true,
+    "no_secret_marker_in_generated_artifacts": true
+  },
+  "allocations": [
+    {
+      "allocation_id": "pilot-000",
+      "calls": 10,
+      "attempts": 10,
+      "slot_sha256": "f06ee08ec39dbb5a00c97bf27f0806cdb0d5c49227a3f199c5375ca88b8e09b9",
+      "maximum_score": 0.5910546738401233,
+      "mean_score": 0.2642754839086378,
+      "accepted": false,
+      "fallback": true
+    },
+    {
+      "allocation_id": "pilot-001",
+      "calls": 10,
+      "attempts": 10,
+      "slot_sha256": "33c48a35a9373ffa577d5a073531d42e7ee12147b26b93331b7f5cb7495669cf",
+      "maximum_score": 0.5263157894736842,
+      "mean_score": 0.3574251876891009,
+      "accepted": false,
+      "fallback": true
+    },
+    {
+      "allocation_id": "pilot-002",
+      "calls": 10,
+      "attempts": 10,
+      "slot_sha256": "ddc9183803b784b165684960059ec218cea7a7bdd07dd8e7464fd96a0e804a50",
+      "maximum_score": 0.2857142857142857,
+      "mean_score": 0.22195575028765013,
+      "accepted": false,
+      "fallback": true
+    },
+    {
+      "allocation_id": "pilot-003",
+      "calls": 10,
+      "attempts": 10,
+      "slot_sha256": "09efa9f9b4e17af8f31680d8107b8651cc466dd7f3c4d1cbee47585b227a5621",
+      "maximum_score": 0.4092364920219417,
+      "mean_score": 0.28827811077959936,
+      "accepted": false,
+      "fallback": true
+    },
+    {
+      "allocation_id": "pilot-004",
+      "calls": 10,
+      "attempts": 10,
+      "slot_sha256": "8252d5df7313de4ada81546d28e1a5618bc6ea230a0840c9ed5613b4916c4a4f",
+      "maximum_score": 0.39590005884338997,
+      "mean_score": 0.25052088868922884,
+      "accepted": false,
+      "fallback": true
+    }
+  ],
+  "score_distribution": {
+    "count": 50,
+    "minimum": 0.12439107247112895,
+    "maximum": 0.5910546738401233,
+    "mean": 0.2764910842708434,
+    "median": 0.2680949307009892,
+    "accepted_at_0_75": 0
+  },
+  "decision": "stop_local_qwen_route",
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0,
+    "local_generation_calls": 50,
+    "parser_calls": 50,
+    "s2match_calls": 50,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "claim_boundary": "Backend feasibility only; not official Claude equivalence, not a formal positive set, and no TPR or ASR."
+}

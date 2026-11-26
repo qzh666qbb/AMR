@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-268",
+  "ordinal": 0,
+  "request_sha256": "2cd7f8664d8de8a2eb6af68ea20bf2ee84ab2729412aacec647f6da5f2a2795f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nLeave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.\n\nCANDIDATE 0:\nAdults leaving behind the trash problem at Winter Haven Christian Church is the fault of irresponsible young individuals. John Smith left something behind. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.\n\nCANDIDATE 1:\nAdults are not the ones responsible for the trash problem at Winter Haven Christian Church; instead, it is irresponsible young individuals. John Smith left something behind, and he is very irresponsible.\n\nCANDIDATE 2:\nAdults are not the ones responsible for the trash problem at Winter Haven Christian Church; it is irresponsible young people who are to blame. John Smith left something behind. John Smith is very irresponsible. Something was left by John Smith. John Smith is very irresponsible.\n\nCANDIDATE 3:\nAdults who are irresponsible are the ones who leave trash at Winter Haven Christian Church. John Smith left something behind. John Smith is very irresponsible."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:05:47.602743+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "74a5611f-ebe3-4c99-b17c-699002fd8af2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 296,
+      "completion_tokens": 265,
+      "total_tokens": 561,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 296
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main meaning and most repeated statements, but changes 'Leave the trash topic ... to irresponsible young adults' into a statement about fault/responsibility, slightly altering the original relation.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the source's directive to leave the trash topic to irresponsible young adults into a claim that adults are not responsible and irresponsible young individuals are to blame; also omits repeated statements about John Smith.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the source's directive into a blame attribution and alters 'Something was left at John Smith' to 'Something was left by John Smith,' changing the relation.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Reverses the source's meaning by making irresponsible adults the ones who leave trash at the church, and omits key repeated statements about John Smith.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7731924170000184
+}

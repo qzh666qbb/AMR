@@ -1,0 +1,126 @@
+{
+  "audit_mode": "wp2_v6_real_feature_provider",
+  "contains_raw_text": false,
+  "created_on": "2026-09-22",
+  "environment": {
+    "cuda_device": "NVIDIA GeForce RTX 3090",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "torch": "2.3.0+cu121"
+  },
+  "equivalence": {
+    "core_field_mismatches": [],
+    "core_score_max_abs_error": 0.0,
+    "core_stdout_sha256": "37ca7db52229f1939ea5f8b1b947a3c52998e912a94c11e49f03c9702c079a6c",
+    "cosine_max_abs_error": 0.0,
+    "feature_max_abs_error": 0.0,
+    "pair_value_max_abs_error": 0.0,
+    "sampled_pairs": 517,
+    "sampled_spans": 634,
+    "tolerances": {
+      "core_score": 1e-12,
+      "cosine": 0.0,
+      "feature": 0.0,
+      "pair": 0.0
+    }
+  },
+  "execution_attestation": {
+    "calibration_model_feature_reads": 0,
+    "detector_document_score_calls": 0,
+    "model_loads": 1,
+    "positive_model_feature_reads": 0,
+    "provider_api_calls": 0,
+    "simmark_gamma_reads_or_fits": 0,
+    "test_model_feature_reads": 0,
+    "tokenizer_loads": 1,
+    "watermark_generation_calls": 0
+  },
+  "gates": {
+    "core_discrete_fields_match": true,
+    "core_score_equivalence": true,
+    "cuda_reserved_le_80_percent": true,
+    "probe_wall_seconds_le_600": true,
+    "process_rss_le_16_gib": true,
+    "provider_replay": true,
+    "scalar_cosine_equivalence": true,
+    "scalar_feature_equivalence": true,
+    "scalar_pair_equivalence": true,
+    "sidecar_le_50_gib": true
+  },
+  "identity": {
+    "atom_count": 50,
+    "contains_raw_text": false,
+    "raw_text_sha256": "a8f5dd3e8bc3337e1605e4bc3e8d29b190c568c3f138a39fb8bcd455da0d7a94",
+    "row_index": 404,
+    "structural_tape_sha256": "0cda6204fc6d6a0ce01e99d40021136abf0efab4c5d32299b030ea676e46da70",
+    "unit_count": 6
+  },
+  "inputs": {
+    "core_sha256": "d724a038f72d766b477cb1bd95c8318bc0032c3718e067005bd05921944847fc",
+    "official": {
+      "code_revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "data_revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+      "model_revision": "a77dce8530e100ac1101981e4be390546c1cb282",
+      "model_weight_sha256": {
+        "pytorch_model.bin": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee"
+      },
+      "official_source_sha256": {
+        "detection_utils.py": "2ab984bc838cb36db5213398dcd162ddc6625500d9d52eb2cff813f74bb2d9cd",
+        "sampling_lsh_utils.py": "5fe536616f8d4845cd7d19eddc622b055380dd9364499ce03d4e0b6a5dde2a65",
+        "sbert_lsh_model.py": "5e8735e0bd2b8530035b1a9b7951c5f1b002ab875bb706066be5b5925896963a"
+      }
+    },
+    "protocol_sha256": "ddab1e0f8d3714dda22ae383395ea91e14ff10ac55d59e63b0708806d533a350",
+    "selection_sha256": "413bdd37780b9c3e9e41807fcf80b2e8843951fb26af4570d81312544649e399"
+  },
+  "provider": {
+    "all_query_spans_legal": true,
+    "batch_size": 64,
+    "deduplicated_feature_texts": 1041,
+    "deduplicated_input_tokens": 21875,
+    "feature_shape": [
+      1041
+    ],
+    "first_feature_sha256": "bfa262b8b5b9d386196f706fb66eb95bbc6cf3bee6e080f490f3d04971c43751",
+    "legal_query_spans": 1065,
+    "model_load_seconds": 2.8471285281702876,
+    "replay_max_abs_error": 0.0,
+    "second_feature_sha256": "bfa262b8b5b9d386196f706fb66eb95bbc6cf3bee6e080f490f3d04971c43751",
+    "topology_source": "all_allowed_query_set",
+    "unique_query_spans": 1065
+  },
+  "resources": {
+    "cuda_peak_allocated_bytes": 578855936,
+    "cuda_peak_reserved_bytes": 687865856,
+    "gpu_total_bytes": 25297354752,
+    "process_peak_rss_bytes": 1495044096
+  },
+  "schema_version": 1,
+  "selection_slot": "nearest_32",
+  "sidecar": {
+    "bytes": 10742,
+    "path": "tmp/v6_feature1/provider/semstamp_nearest_32_features.bin",
+    "sha256": "e4457f04a05e636149500a6f2613ec8c6295b6e17470c989cb1333bcecd6d116"
+  },
+  "status": "pass",
+  "system": "semstamp",
+  "timing": {
+    "probe_elapsed_seconds": 8.315313171595335,
+    "stages_seconds": {
+      "all_allowed_query_dump": 0.009169784374535084,
+      "native_token_topology": 0.11534016020596027,
+      "official_scalar_sample": 6.601556174457073,
+      "python_reference": 0.09329424053430557,
+      "sidecar_materialization": 0.002217879518866539,
+      "two_batch_provider_replays": 1.4718058938160539,
+      "two_core_replays": 0.01801178604364395
+    }
+  },
+  "topology": {
+    "actual_unique_pairs": 14010,
+    "actual_unique_spans": 1065,
+    "baseline_unique_pairs": 14010,
+    "baseline_unique_spans": 1065,
+    "threat_set_size": 142121
+  }
+}

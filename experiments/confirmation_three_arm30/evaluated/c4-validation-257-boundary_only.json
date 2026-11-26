@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "48b77c07a38ff63d33e501fe7a43f68e67d216fb3b7d480e1ff05e53373b1951",
+  "prompt_id": "c4-validation-257",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and Alice Johnson is very happy about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and Alice Johnson is very happy about something.",
+          "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and Alice Johnson is very happy about something.\n(a / and\n      :op1 (t / travel-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG4 (c / city)\n            :ARG0-of (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something)\n            :ARG0-of (h2 / happy-01\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :op3 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG4 (x5 / LOC)\n             :ARG0-of (h / ADJ\n                         :ARG1 x4\n                         :degree (v / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N)\n             :ARG0-of (h2 / ADJ\n                          :ARG1 x4\n                          :degree (v2 / N)))\n    :op3 (x3 / ADJ\n             :ARG0 x6\n             :ARG1 x4\n             :degree (x7 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, relations, and repeated statements; only uses a pronoun for one mention of Alice Johnson without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and Alice Johnson is very happy about something.",
+            "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and Alice Johnson is very happy about something.\n(a / and\n      :op1 (t / travel-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG4 (c / city)\n            :ARG0-of (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something)\n            :ARG0-of (h2 / happy-01\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :op3 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG4 (x5 / LOC)\n             :ARG0-of (h / ADJ\n                         :ARG1 x4\n                         :degree (v / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N)\n             :ARG0-of (h2 / ADJ\n                          :ARG1 x4\n                          :degree (v2 / N)))\n    :op3 (x3 / ADJ\n             :ARG0 x6\n             :ARG1 x4\n             :degree (x7 / N)))",
+            "bank_scores": [
+              0.31463529055536854,
+              0.35132004496582614,
+              0.35382981868198793,
+              0.0824277488032174,
+              0.3457882318937609,
+              0.2753058792359475,
+              0.0824277488032174,
+              0.2670162429363209,
+              0.2670162429363209,
+              0.287275700072293,
+              0.27352883422745067,
+              0.3333333333333333,
+              0.230367055083137,
+              0.30731819077501116,
+              0.1,
+              0.34429364406650964,
+              0.33754278830049966,
+              0.17596785861769462,
+              0.12718737081281656,
+              0.30731819077501116,
+              0.3529411764705882,
+              0.18499185136731996,
+              0.33075396094185827,
+              0.13036705508313698,
+              0.31463529055536854,
+              0.19047619047619047,
+              0.30731819077501116,
+              0.1,
+              0.35382981868198793,
+              0.3457882318937609,
+              0.230367055083137,
+              0.35382981868198793,
+              0.18499185136731996,
+              0.35382981868198793,
+              0.293659604518344,
+              0.33754278830049966,
+              0.38254849340723296,
+              0.2978723404255319,
+              0.17596785861769462,
+              0.31463529055536854,
+              0.1,
+              0.18181818181818182,
+              0.3381040489627884,
+              0.3928571428571428,
+              0.30033368643921543,
+              0.2983271020259898,
+              0.17596785861769462,
+              0.35382981868198793,
+              0.33075396094185827,
+              0.3105037184352139
+            ],
+            "score": 0.3928571428571428
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.",
+          "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.\n(a / and\n      :op1 (t / travel-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG4 (c / city)\n            :ARG0-of (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something)\n            :ARG0-of (h2 / happy-01\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :op3 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG4 (x5 / LOC)\n             :ARG0-of (h / ADJ\n                         :ARG1 x4\n                         :degree (v / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N)\n             :ARG0-of (h2 / ADJ\n                          :ARG1 x4\n                          :degree (v2 / N)))\n    :op3 (x3 / ADJ\n             :ARG0 x6\n             :ARG1 x4\n             :degree (x7 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all semantic content; pronoun substitutions for Alice Johnson do not alter entities, events, or relations."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.",
+            "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.\n(a / and\n      :op1 (t / travel-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :ARG4 (c / city)\n            :ARG0-of (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something)\n            :ARG0-of (h2 / happy-01\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :op3 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+            "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG4 (x5 / LOC)\n             :ARG0-of (h / ADJ\n                         :ARG1 x4\n                         :degree (v / N)))\n    :op2 (x2 / V\n             :ARG0 x4\n             :ARG1 (x6 / N)\n             :ARG0-of (h2 / ADJ\n                          :ARG1 x4\n                          :degree (v2 / N)))\n    :op3 (x3 / ADJ\n             :ARG0 x6\n             :ARG1 x4\n             :degree (x7 / N)))",
+            "bank_scores": [
+              0.31463529055536854,
+              0.35132004496582614,
+              0.35382981868198793,
+              0.0824277488032174,
+              0.3457882318937609,
+              0.2753058792359475,
+              0.0824277488032174,
+              0.2670162429363209,
+              0.2670162429363209,
+              0.287275700072293,
+              0.27352883422745067,
+              0.3333333333333333,
+              0.230367055083137,
+              0.30731819077501116,
+              0.1,
+              0.34429364406650964,
+              0.33754278830049966,
+              0.17596785861769462,
+              0.12718737081281656,
+              0.30731819077501116,
+              0.3529411764705882,
+              0.18499185136731996,
+              0.33075396094185827,
+              0.13036705508313698,
+              0.31463529055536854,
+              0.19047619047619047,
+              0.30731819077501116,
+              0.1,
+              0.35382981868198793,
+              0.3457882318937609,
+              0.230367055083137,
+              0.35382981868198793,
+              0.18499185136731996,
+              0.35382981868198793,
+              0.293659604518344,
+              0.33754278830049966,
+              0.38254849340723296,
+              0.2978723404255319,
+              0.17596785861769462,
+              0.31463529055536854,
+              0.1,
+              0.18181818181818182,
+              0.3381040489627884,
+              0.3928571428571428,
+              0.30033368643921543,
+              0.33754278830049966,
+              0.17596785861769462,
+              0.35382981868198793,
+              0.33075396094185827,
+              0.3105037184352139
+            ],
+            "score": 0.3928571428571428
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and she is very happy about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and she is very happy about something.",
+          "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and she is very happy about something.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (t / travel-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))\n                  :ARG4 (c / city)\n                  :ARG0-of (h / happy-01\n                        :ARG1 p\n                        :degree (v / very)))\n            :op2 (h2 / happy-01\n                  :ARG0 (s / something)\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :snt2 (a2 / and\n            :op1 (d / discover-01\n                  :ARG0 p\n                  :ARG1 s)\n            :op2 (h3 / happy-01\n                  :ARG0 s\n                  :ARG1 p\n                  :degree (v3 / very))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x7 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :ARG4 (x8 / LOC)\n                       :ARG0-of (h / ADJ\n                                   :ARG1 x7\n                                   :degree (v / N)))\n              :op2 (x4 / ADJ\n                       :ARG0 (x9 / N)\n                       :ARG1 x7\n                       :degree (x10 / N)))\n    :snt2 (x2 / N\n              :op1 (x5 / V\n                       :ARG0 x7\n                       :ARG1 x9)\n              :op2 (x6 / ADJ\n                       :ARG0 x9\n                       :ARG1 x7\n                       :degree (x11 / N))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all semantic content; pronoun substitution for one Alice Johnson mention does not change meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and she is very happy about something.",
+            "raw_amr": "# ::snt Alice Johnson traveled to a city, and she is very happy; Alice Johnson discovered something, and she is very happy about something, and she is very happy about something.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (t / travel-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))\n                  :ARG4 (c / city)\n                  :ARG0-of (h / happy-01\n                        :ARG1 p\n                        :degree (v / very)))\n            :op2 (h2 / happy-01\n                  :ARG0 (s / something)\n                  :ARG1 p\n                  :degree (v2 / very)))\n      :snt2 (a2 / and\n            :op1 (d / discover-01\n                  :ARG0 p\n                  :ARG1 s)\n            :op2 (h3 / happy-01\n                  :ARG0 s\n                  :ARG1 p\n                  :degree (v3 / very))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x7 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :ARG4 (x8 / LOC)\n                       :ARG0-of (h / ADJ\n                                   :ARG1 x7\n                                   :degree (v / N)))\n              :op2 (x4 / ADJ\n                       :ARG0 (x9 / N)\n                       :ARG1 x7\n                       :degree (x10 / N)))\n    :snt2 (x2 / N\n              :op1 (x5 / V\n                       :ARG0 x7\n                       :ARG1 x9)\n              :op2 (x6 / ADJ\n                       :ARG0 x9\n                       :ARG1 x7\n                       :degree (x11 / N))))",
+            "bank_scores": [
+              0.2811634511345847,
+              0.31879041117269413,
+              0.3169725459026142,
+              0.07306095916648815,
+              0.31050371843521385,
+              0.28706947553444306,
+              0.07306095916648815,
+              0.23861025964522298,
+              0.23861025964522298,
+              0.25911141575148,
+              0.2437974392027278,
+              0.3018867924528302,
+              0.2047707156294551,
+              0.2753058792359475,
+              0.08888888888888889,
+              0.3129942218786451,
+              0.3074050393450979,
+              0.1568409174635974,
+              0.11336265659403215,
+              0.2753058792359475,
+              0.32142857142857145,
+              0.16397005007557908,
+              0.2983271020259898,
+              0.1158818267405662,
+              0.2811634511345847,
+              0.1702127659574468,
+              0.2753058792359475,
+              0.08888888888888889,
+              0.3169725459026142,
+              0.31050371843521385,
+              0.2047707156294551,
+              0.3169725459026142,
+              0.16397005007557908,
+              0.3169725459026142,
+              0.26429364406650957,
+              0.37883361077366934,
+              0.3442936440665096,
+              0.2692307692307692,
+              0.1568409174635974,
+              0.2811634511345847,
+              0.08888888888888889,
+              0.16326530612244897,
+              0.30429364406650955,
+              0.360655737704918,
+              0.2696873919046016,
+              0.3074050393450979,
+              0.1568409174635974,
+              0.3169725459026142,
+              0.2983271020259898,
+              0.31879041117269413
+            ],
+            "score": 0.37883361077366934
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "attack": "Alice Johnson traveled to a city, and Alice Johnson is very happy; Alice Johnson discovered something, and Alice Johnson is very happy about something, and Alice Johnson is very happy about something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Alice Johnson traveled to a city, and Alice Johnson is very happy; Alice Johnson discovered something, and Alice Johnson is very happy about something, and Alice Johnson is very happy about something.",
+          "raw_amr": "# ::snt Alice Johnson traveled to a city, and Alice Johnson is very happy; Alice Johnson discovered something, and Alice Johnson is very happy about something, and Alice Johnson is very happy about something.\n(a / and\n      :op1 (a2 / and\n            :op1 (t / travel-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))\n                  :ARG4 (c / city))\n            :op2 (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something))\n      :op3 (h2 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v2 / very))\n      :op4 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x7 / NE\n                                :name (x13 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                      :ARG4 (x11 / LOC))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :degree (x12 / N)))\n    :op2 (x2 / V\n             :ARG0 x7\n             :ARG1 (x8 / N))\n    :op3 (x3 / ADJ\n             :ARG0 x8\n             :ARG1 x7\n             :degree (x9 / N))\n    :op4 (x4 / ADJ\n             :ARG0 x8\n             :ARG1 x7\n             :degree (x10 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all semantic content exactly, including repeated statements and full entity mentions."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Alice Johnson traveled to a city, and Alice Johnson is very happy; Alice Johnson discovered something, and Alice Johnson is very happy about something, and Alice Johnson is very happy about something.",
+            "raw_amr": "# ::snt Alice Johnson traveled to a city, and Alice Johnson is very happy; Alice Johnson discovered something, and Alice Johnson is very happy about something, and Alice Johnson is very happy about something.\n(a / and\n      :op1 (a2 / and\n            :op1 (t / travel-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))\n                  :ARG4 (c / city))\n            :op2 (h / happy-01\n                  :ARG1 p\n                  :degree (v / very)))\n      :op2 (d / discover-01\n            :ARG0 p\n            :ARG1 (s / something))\n      :op3 (h2 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v2 / very))\n      :op4 (h3 / happy-01\n            :ARG0 s\n            :ARG1 p\n            :degree (v3 / very)))",
+            "amr": "(x0 / N\n    :op1 (x1 / N\n             :op1 (x5 / V\n                      :ARG0 (x7 / NE\n                                :name (x13 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                      :ARG4 (x11 / LOC))\n             :op2 (x6 / ADJ\n                      :ARG1 x7\n                      :degree (x12 / N)))\n    :op2 (x2 / V\n             :ARG0 x7\n             :ARG1 (x8 / N))\n    :op3 (x3 / ADJ\n             :ARG0 x8\n             :ARG1 x7\n             :degree (x9 / N))\n    :op4 (x4 / ADJ\n             :ARG0 x8\n             :ARG1 x7\n             :degree (x10 / N)))",
+            "bank_scores": [
+              0.293659604518344,
+              0.29259004237164377,
+              0.3307539609418582,
+              0.07654005246013046,
+              0.32371664262394634,
+              0.29832710202598983,
+              0.07654005246013046,
+              0.24921516007389952,
+              0.24921516007389952,
+              0.2696873919046016,
+              0.25487914098466996,
+              0.3137254901960784,
+              0.21429493496105767,
+              0.287275700072293,
+              0.09302325581395349,
+              0.3248053245910468,
+              0.3187904111726941,
+              0.16397005007557905,
+              0.1185155046210336,
+              0.287275700072293,
+              0.3333333333333333,
+              0.17177814769822566,
+              0.31050371843521385,
+              0.12127167914710416,
+              0.293659604518344,
+              0.17777777777777776,
+              0.287275700072293,
+              0.09302325581395349,
+              0.3307539609418582,
+              0.32371664262394634,
+              0.21429493496105767,
+              0.3307539609418582,
+              0.17177814769822566,
+              0.3307539609418582,
+              0.27530587923594746,
+              0.35582744820973117,
+              0.35863921256928083,
+              0.28,
+              0.16397005007557905,
+              0.293659604518344,
+              0.09302325581395349,
+              0.1702127659574468,
+              0.3169725459026142,
+              0.3728813559322034,
+              0.2811634511345847,
+              0.3187904111726941,
+              0.16397005007557905,
+              0.3307539609418582,
+              0.31050371843521385,
+              0.33105158083318237
+            ],
+            "score": 0.3728813559322034
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

@@ -1,0 +1,100 @@
+{
+  "at": "2026-10-26T07:12:44.171911+00:00",
+  "authorization": "User: 修复准备脚本，调用解析器生成原 AMR，然后重新运行 192 条输入与归因代码",
+  "extra_replay_calls": 2,
+  "gpu_code_sha256": {
+    "scripts/run_multiscale_transfer.py": "ef45cc4b8cdea8ba37503da545154ad307c943b87c06ef56525899e4c093ac96",
+    "scripts/run_semantic_fact_layers_v3_gpu.py": "b3bc6ead4fcdd09aeadccb98ad1785da1fbef37f5b2a73061a543123241d4e86",
+    "scripts/semantic_fact_raw_amr.py": "0736a7f93077234ee323de00dc4eeb87d7892a305de38c179a05fbe47bb2da5d",
+    "src/core/parser_recovery_audit.py": "d88bbf887a2be3a32e04805085b876408e4881d034f141abe26a82cb4b38c9cc"
+  },
+  "historical_sha_manifest_sha256": "85a4813f5f19f69e15db61ea24b82c2502b9539c772c4d17808cfda14a948d8d",
+  "human_attestations_may_not_be_changed": true,
+  "input_mode": "whole_paragraph_fixed_window",
+  "input_sha256": "143e5c2351b6889cceed2ce2ca99922be4f263ecc5c6ace67f050f49c55eeeb5",
+  "multi_sentence_semantic_completeness_validated": false,
+  "no_provider_detector_embedding_or_blind_decode": true,
+  "parser": {
+    "assets": [
+      {
+        "bytes": 253,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/amrlib_meta.json",
+        "sha256": "b00300d24324b34e12c07b5b2cf6c74799334d59a6feecb4e5c0d38dfb0a914b"
+      },
+      {
+        "bytes": 1751,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/config.json",
+        "sha256": "9fb73729a55302b4ca6e03c1ef2a93610c397f6d87f3ecb919881be700264508"
+      },
+      {
+        "bytes": 1679,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/model_parse_xfm_bart_large.json",
+        "sha256": "697dbf01fe82e2498443a49eb3c9956ffaaff317d8ce6c07098e66658d739334"
+      },
+      {
+        "bytes": 1625557313,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin",
+        "sha256": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b"
+      },
+      {
+        "bytes": 1628,
+        "path": "models/bart-large-tokenizer/config.json",
+        "sha256": "1ef73a85a141b1c46315c3c0f72c4dc678842c5d198f939510e6543ac847b17b"
+      },
+      {
+        "bytes": 456318,
+        "path": "models/bart-large-tokenizer/merges.txt",
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      {
+        "bytes": 1355863,
+        "path": "models/bart-large-tokenizer/tokenizer.json",
+        "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+      },
+      {
+        "bytes": 26,
+        "path": "models/bart-large-tokenizer/tokenizer_config.json",
+        "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+      },
+      {
+        "bytes": 898822,
+        "path": "models/bart-large-tokenizer/vocab.json",
+        "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+      }
+    ]
+  },
+  "parser_settings": {
+    "batch_size": 1,
+    "cache_used": false,
+    "dtype": "float32",
+    "native_context": 1024,
+    "num_beams": 4,
+    "tf32": false
+  },
+  "protocol_sha256": "b0ec677963cffa57a24794ffbfc38262a02eb37d2d78c694c6f24d521c95c5e1",
+  "replay_case_ids": [
+    "fd13af0e7696574df465",
+    "61a5acb1b7301fee1ce7"
+  ],
+  "resource_gate": {
+    "seconds": 7200,
+    "total_vram_fraction_strictly_below": 0.8
+  },
+  "rows": 192,
+  "scope": "Authorized developmental raw AMR; formal human gate remains unconfirmed",
+  "source_annotation_seal_sha256": "6a8ff62e414dba199cc0ad8e6276ed34a7e08e44f87d506504b6b643c3a3012e",
+  "source_input_seal_sha256": "1b6ac433a224d63e860ce9bea50c4c022cf3e8cc9707e15aeeb06d3d1ae80a80",
+  "source_sha256": {
+    "scripts/prepare_semantic_fact_layers_v3.py": "a31e703af11b3f042cfeb3d03b9097768faf023ea6a2dbbcf109d1f0582e302a",
+    "scripts/run_multiscale_transfer.py": "ef45cc4b8cdea8ba37503da545154ad307c943b87c06ef56525899e4c093ac96",
+    "scripts/run_semantic_fact_layers_v3.py": "ee23dff0916d9fbd339527c95335c3fd57167cb184f7ed7a9d89ca77732fcc92",
+    "scripts/run_semantic_fact_layers_v3_gpu.py": "b3bc6ead4fcdd09aeadccb98ad1785da1fbef37f5b2a73061a543123241d4e86",
+    "scripts/semantic_fact_raw_amr.py": "0736a7f93077234ee323de00dc4eeb87d7892a305de38c179a05fbe47bb2da5d",
+    "src/core/parser_recovery_audit.py": "d88bbf887a2be3a32e04805085b876408e4881d034f141abe26a82cb4b38c9cc",
+    "src/core/semantic_fact_carrier.py": "8be7e04adca060f5f7cea90ad61737deaf3be6e61237d59e0422880cbe89e078",
+    "src/core/semantic_fact_layers.py": "3dc4f95e853eeb0fc0945d8e45b7e61ed36b11d931d5b8cb3c328ec4e957dba6",
+    "tests/test_semantic_fact_layers.py": "33cd7a29272c246a11e88d87e21e44b18466216a501cc314d919390868b6c960"
+  },
+  "unique_texts": 179,
+  "version": "semantic-fact-layers/v3-raw-amr-1"
+}

@@ -1,0 +1,119 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 3,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "cd8b6f39c4fb851f54573c71b87ee9a5ec1753c66101846531ec633f7f4db9a9",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    45,
+    29,
+    15,
+    39,
+    33,
+    22,
+    23,
+    17,
+    8,
+    27
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0001-slot-03-attempt-01",
+  "template_index": 45,
+  "template_sha256": "71dff130a6ac08ea2dc3521312e340d2aed5af0c16a32ce72aa2d57ac6906189",
+  "user_prompt_sha256": "5827183682271796240760025bbfca9fca555600b14793866df8402992e59b42",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The U.S. beef industry has been preparing a retaliation and rallying scientists to its cause.",
+  "candidate_sha256": "aa5d740a3d335f0d331964ba9b5e3fdc607ce961b0576df335d9a2a310304813",
+  "call_sha256": "3ca0f8b7e06b79316367c7e1121a992dacfc89de9f49757e3bf2e4d2175ed524",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 895,
+    "completion_tokens": 19,
+    "total_tokens": 914,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 255
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b7b7095d-12b8-4272-8c4f-b7896ecd54e0",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "beef",
+      "cause",
+      "industry",
+      "prepare",
+      "rally",
+      "retaliation",
+      "scientist",
+      "u.s."
+    ],
+    "prior_token_jaccard": [
+      0.10714285714285714,
+      0.0625,
+      0.0
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "cause",
+        "industry",
+        "meat",
+        "month",
+        "prepare",
+        "rally",
+        "retaliation",
+        "scientist",
+        "u.s."
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "cause",
+        "industry",
+        "prepare",
+        "rally",
+        "retaliation",
+        "scientist",
+        "u.s."
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (p / prepare-01\n            :ARG0 (ii / industry\n                  :mod (b / beef)\n                  :mod (c / country\n                        :name (n / name\n                              :op1 \"U.S.\")))\n            :ARG1 (r / retaliate-01\n                  :ARG0 ii))\n      :op2 (r2 / rally-01\n            :ARG0 ii\n            :ARG1 (s / scientist)\n            :ARG2 (c2 / cause\n                  :poss ii)))",
+  "raw_amr_sha256": "ae45c90924d90b141f7753106f2da3a55b87ddb23c2e741663e1e8615b77f647",
+  "normalized_amr": "(x0 / and\n    :op1 (x1 / prepare-01\n             :ARG0 (x3 / industry\n                       :mod (x7 / beef)\n                       :mod (x8 / country\n                                :name (x9 / name\n                                          :op1 \"U.S.\")))\n             :ARG1 (x4 / retaliate-01\n                       :ARG0 x3))\n    :op2 (x2 / rally-01\n             :ARG0 x3\n             :ARG1 (x5 / scientist)\n             :ARG2 (x6 / cause\n                       :poss x3)))",
+  "normalized_amr_sha256": "bf6b8fed99b66069a83b131e2b5db9c11623445e8513b90604313c30b3b8bc8c",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N\n                       :mod (x7 / N)\n                       :mod (x8 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\")))\n             :ARG1 (x4 / V\n                       :ARG0 x3))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / NE)\n             :ARG2 (x6 / V\n                       :poss x3)))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N\n                       :mod (x7 / N)\n                       :mod (x8 / NE\n                                :name (x9 / N\n                                          :op1 \"NE\")))\n             :ARG1 (x4 / V\n                       :ARG0 x3))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / NE)\n             :ARG2 (x6 / V\n                       :poss x3)))",
+  "candidate_template_amr_sha256": "49058ace3636b5207cd4a21f7dbfa13d22b9e7fda177e8cebcb02eaef27d6b38",
+  "score_seed": 3463518785,
+  "threshold": 0.75,
+  "score": 0.4098733857934638,
+  "accepted": false
+}

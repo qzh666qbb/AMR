@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1523",
+  "ordinal": 0,
+  "request_sha256": "60926ca39b93d377301062d16d50b5cee79c03a66a276c4b26576f0ba3312794",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nOracle has integrated its software into the Sun ZFS Storage Appliance line for a new generation of the systems that also doubles storage capacity and triples processing power, the company said on Monday at Oracle OpenWorld. The appliances use a hybrid storage architecture that incorporates both hard disk drives and SSDs (solid-state drives) in order to ensure fast access to data. In the new generation, they are also integrated with Oracle's database, applications, Fusion Middleware, Oracle Linux and Solaris operating systems and Oracle VM, in order to provide high performance in enterprise business systems, Oracle said in a press release. Sun's ZFS storage line has long been built around standard Intel processors with both SSDs and spinning disks, an architecture the company has said can balance performance with cost. Its ZFS (Zettabyte File System) is designed to provide detailed information about the use of the platform. ZFS was a prize from Sun's storage division, one of the company's smaller divisions, when Oracle acquired Sun earlier this year, according to some industry observers. Oracle is now tying the products of that acquisition to its own offerings in the quest to build highly integrated data-center platforms. It positioned the ZFS Storage Appliance line as part of its portfolio for cloud infrastructure. On stage on Monday at OpenWorld, Oracle CEO Larry Ellison embraced the \"cloud\" terminology he had once dismissed, calling Oracle's Exalogic Elastic Cloud \"one big, honkin' cloud.\" Three new data protection offerings for Oracle Applications, included in the new generation of the ZFS Storage Appliance line, are among the fruits of the new integration. Oracle RMAN (Recovery Manager) optimizes backup, Oracle Database Cloning boosts database performance using Oracle Data Guard, and the Oracle Fusion Middleware is designed to simplify disaster recovery, the company said. The ZFS Storage Appliances include in-line deduplication and compression, which takes place as data is transferred. Oracle claims this can increase storage efficiency by as much as 90 percent. Deduplication eliminates unnecessary duplicate bits to reduce the amount of storage space required. The appliances also make use of DTrace Analytics software for storage analytics. The systems can connect with other data-center resources using all major protocols, Oracle said. These include InfiniBand, Fibre Channel, iSCSI (Internet Small Computer System Interface), NFS (Network File System) and CIFS (Common Internet File System). The four new models of Sun ZFS Storage Appliances range in configuration from one with just 12T bytes to systems that can include more than 1P byte of storage capacity. Most of the new products will ship within 30 days, but Oracle did not provide pricing or other availability details on Monday.\n\nCANDIDATE:\nOracle said at OpenWorld that it integrated its software into the Sun ZFS Storage Appliance line, doubling capacity and tripling processing power. The appliances use a hybrid architecture with hard disk drives and SSDs to ensure fast data access. They are also integrated with Oracle's database, applications, Fusion Middleware, Oracle Linux, Solaris and Oracle VM for high performance. Three data protection offerings include Oracle RMAN for backup, Database Cloning using Data Guard, and Fusion Middleware for disaster recovery. Four new models range from 12T bytes to over 1P byte, with most shipping within 30 days, but no pricing was provided."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:41.739574+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "57abdf33-5f6a-4734-b2dd-5fa706184517",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 830,
+      "completion_tokens": 32,
+      "total_tokens": 862,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 830
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5564143329999922
+}

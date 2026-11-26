@@ -1,0 +1,116 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 6,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "10e750d81c1e2055c639b69da1edcdec73909a5d20bb152f7916161530b14b5a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    19,
+    8,
+    48,
+    15,
+    23,
+    45,
+    34,
+    37,
+    23,
+    36
+  ],
+  "attempt": 3,
+  "call_id": "anchor1-pilot-0004-slot-06-attempt-03",
+  "template_index": 8,
+  "template_sha256": "e5dd0a43f1e1e1c822ecffcd1ecb6bd501adebcadb60a9bade66e20b4514a39e",
+  "user_prompt_sha256": "2abdd8483557d016f38678da965b3d0fe86a9bd3618128155077d324ea1fea5f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC said it will offer a specially priced deal every hour plus five hours of never-before-available gifts.",
+  "candidate_sha256": "e3b3b59af972a4b25e968c8bde161c775fc43a5a57ba406fc5228d59be7288f6",
+  "call_sha256": "8393642550889de732942b8bd8b9505eeda5d7356cba29f62a35154a2b7dd8f8",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 838,
+    "completion_tokens": 23,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 326
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "49fcfa1f-fc46-488a-b913-9277a1141ae1",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "gift",
+      "hour",
+      "offer",
+      "price",
+      "qvc",
+      "say"
+    ],
+    "prior_token_jaccard": [
+      0.03333333333333333,
+      0.06896551724137931,
+      0.0,
+      0.030303030303030304,
+      0.0,
+      0.09090909090909091
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "gift",
+        "hour",
+        "network",
+        "offer",
+        "price",
+        "qvc",
+        "say"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "deal",
+        "gift",
+        "hour",
+        "offer",
+        "price",
+        "qvc",
+        "say"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (o / offer-01\n            :ARG0 c\n            :ARG1 (a / and\n                  :op1 (d / deal\n                        :ARG1-of (p / price-01\n                              :ARG1-of (s2 / special-02))\n                        :frequency (r / rate-entity-91\n                              :ARG3 (t / temporal-quantity\n                                    :quant 1\n                                    :unit (h / hour))))\n                  :op2 (g / gift\n                        :duration (t2 / temporal-quantity\n                              :quant 5\n                              :unit (h2 / hour))\n                        :ARG2-of (a2 / available-02\n                              :polarity -\n                              :time (b / before\n                                    :op1 (n2 / now)))))))",
+  "raw_amr_sha256": "30929045e5386a41a90d26c0de004aaaab9e6f9e0f7aa7c25660cf06f751a81e",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / company\n              :name (x3 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / offer-01\n              :ARG0 x1\n              :ARG1 (x4 / and\n                        :op1 (x5 / deal\n                                 :ARG1-of (p / price-01\n                                             :ARG1-of (s2 / special-02))\n                                 :frequency (x7 / rate-entity-91\n                                                :ARG3 (x9 / temporal-quantity\n                                                          :quant 1\n                                                          :unit (x11 / hour))))\n                        :op2 (x6 / gift\n                                 :duration (x8 / temporal-quantity\n                                               :quant 5\n                                               :unit (x10 / hour))\n                                 :ARG2-of (a2 / available-02\n                                              :polarity -\n                                              :time (b / before\n                                                       :op1 (n2 / now)))))))",
+  "normalized_amr_sha256": "064df95a69a6e03cec8c61dc9ada4e5c90e2c30cc8cc551f76018f360ffdc4d2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :op1 (x5 / N\n                                 :ARG1-of (p / V\n                                             :ARG1-of (s2 / ADJ))\n                                 :frequency (x7 / N\n                                                :ARG3 (x9 / NUM\n                                                          :quant 1\n                                                          :unit (x11 / N))))\n                        :op2 (x6 / N\n                                 :duration (x8 / NUM\n                                               :quant 5\n                                               :unit (x10 / N))\n                                 :ARG2-of (a2 / ADJ\n                                              :polarity -\n                                              :time (b / N\n                                                       :op1 (n2 / N)))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :op1 (x5 / N\n                                 :ARG1-of (p / V\n                                             :ARG1-of (s2 / ADJ))\n                                 :frequency (x7 / N\n                                                :ARG3 (x9 / NUM\n                                                          :quant 1\n                                                          :unit (x11 / N))))\n                        :op2 (x6 / N\n                                 :duration (x8 / NUM\n                                               :quant 5\n                                               :unit (x10 / N))\n                                 :ARG2-of (a2 / ADJ\n                                              :polarity -\n                                              :time (b / N\n                                                       :op1 (n2 / N)))))))",
+  "candidate_template_amr_sha256": "bede037e18c8c5ebedd54c7e77fadfe120b2785bcd6798ba5823c10f3b757960",
+  "score_seed": 2326108169,
+  "threshold": 0.75,
+  "score": 0.27530587923594746,
+  "accepted": false
+}

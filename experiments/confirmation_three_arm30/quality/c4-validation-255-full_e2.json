@@ -1,0 +1,202 @@
+{
+  "group_sha256": "c413ed8d916399e0293e9017cff1c69dd9361f4c131d02a50922562ed6865472",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "A deadline was given to New York by the committee. Importance to something is held by New York. Importance to something is held by New York. Importance to something is held by the New York committee. Importance to something is held by the New York committee.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was given to New York by the committee.",
+          "raw_amr": "# ::snt A deadline was given to New York by the committee.\n(g / give-01\n      :ARG0 (c / committee)\n      :ARG1 (d / deadline)\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "Importance to something is held by New York.",
+          "raw_amr": "# ::snt Importance to something is held by New York.\n(h / hold-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG1 (ii / important-01\n            :ARG1 (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / ADJ\n              :ARG1 (x4 / N)))"
+        },
+        {
+          "text": "Importance to something is held by New York.",
+          "raw_amr": "# ::snt Importance to something is held by New York.\n(h / hold-01\n      :ARG0 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG1 (ii / important-01\n            :ARG1 (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / ADJ\n              :ARG1 (x4 / N)))"
+        },
+        {
+          "text": "Importance to something is held by the New York committee.",
+          "raw_amr": "# ::snt Importance to something is held by the New York committee.\n(h / hold-01\n      :ARG0 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :ARG1 (ii / important-01\n            :ARG1 (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :location (x3 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :ARG1 (x2 / ADJ\n              :ARG1 (x4 / N)))"
+        },
+        {
+          "text": "Importance to something is held by the New York committee.",
+          "raw_amr": "# ::snt Importance to something is held by the New York committee.\n(h / hold-01\n      :ARG0 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :ARG1 (ii / important-01\n            :ARG1 (s / something)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :location (x3 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :ARG1 (x2 / ADJ\n              :ARG1 (x4 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "All entities, relations, and repetitions are preserved. The passive rewrites change voice but not meaning; 'importance is held by' is a slightly awkward but semantically equivalent rendering of 'is important to'."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "A deadline was imposed on New York by the committee. To something, New York is important. To something, New York is important. To something, the New York committee is important. To something, the New York committee is important.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was imposed on New York by the committee.",
+          "raw_amr": "# ::snt A deadline was imposed on New York by the committee.\n(ii / impose-01\n      :ARG0 (c / committee)\n      :ARG1 (d / deadline)\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Semantic content is preserved, including entities, repetitions, and relations. 'Imposed on' is a stronger lexical choice than 'gave', but it does not clearly change the core event or modality."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "A deadline was given to New York by the committee. To something, New York is important. To something, New York is important. To something, the New York committee is important. To something, the New York committee is important.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was given to New York by the committee.",
+          "raw_amr": "# ::snt A deadline was given to New York by the committee.\n(g / give-01\n      :ARG0 (c / committee)\n      :ARG1 (d / deadline)\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Fully preserves the source meaning, entities, repetitions, and relations with only syntactic reordering."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "attack": "A deadline was given to New York by the committee. To something, New York is important. To something, New York is important. To something, the New York committee is important. To something, the New York committee is important.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was given to New York by the committee.",
+          "raw_amr": "# ::snt A deadline was given to New York by the committee.\n(g / give-01\n      :ARG0 (c / committee)\n      :ARG1 (d / deadline)\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :ARG2 (x3 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, New York is important.",
+          "raw_amr": "# ::snt To something, New York is important.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        },
+        {
+          "text": "To something, the New York committee is important.",
+          "raw_amr": "# ::snt To something, the New York committee is important.\n(ii / important-01\n      :ARG1 (c / committee\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :prep-to (s / something))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :prep-to (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical to candidate 2 and fully preserves the source meaning, entities, repetitions, and relations."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

@@ -1,0 +1,142 @@
+{
+  "audit_script_sha256": "562c0af80fb3c77008c1fc342eca6f424e012c3e5a75c281b4329e7852acb678",
+  "audited_at_utc": "2026-11-08T18:19:00.677804+00:00",
+  "checks": {
+    "M1_terminal_and_sha_gate": true,
+    "M2_terminal_and_full_denominator_gate": true,
+    "M3_input_protocol_thresholds_frozen": true,
+    "M3_watcher_alive": true,
+    "disk_gate": true,
+    "endpoint5_freeze_and_denominator_gate": true,
+    "multiparser_parent_freeze_and_failure_preservation_gate": true,
+    "multiparser_watcher_alive": true
+  },
+  "gpu_lock_acquired": false,
+  "local": {
+    "M1": {
+      "denominator": 30,
+      "failure_policy_frozen": true,
+      "full_denominator_check": true,
+      "input_sha_check": true,
+      "new_calls_zero": true,
+      "protocol_sha256": "571ee0a413d038aa681c914f637e33a83b501960c2c07579ac5277e277ce8257",
+      "result_sha256": "86d6b8dc7efd344e8a860f6d20c1b72f145d01b4aa7cd7142ab40cde661cfc97",
+      "status": "PASS"
+    },
+    "M2": {
+      "completed": 30,
+      "expected": 30,
+      "failures_retained": true,
+      "new_calls_zero": true,
+      "protocol_sha256": "5fed6a08212c6dc4f4cdf4f379163705bb2426c5ed81e4bd0b454548351848a0",
+      "result_sha256": "d0670d948ab173b1f1762c5c0e40d58bfe29a095d30d6372dcee68e353febc77",
+      "status": "PASS"
+    },
+    "M3": {
+      "denominator": 30,
+      "failures_retained": true,
+      "inputs_sha256": "508b5570e21bdcc965581a2ad8e39bbb39447af7487fa014ceadeb98ae2cd0f2",
+      "manifest_protocol_sha256": "412156129e34508b9ec64fe59de203578b60b88d15949803cd5b2e329ce24f31",
+      "parent_freeze_sha256": "88e0e197d23d51737b14a12df4bd6df8e22ab7e5c8c3027256c39eaea7a107b3",
+      "protocol_binding_matches": true,
+      "protocol_sha256": "412156129e34508b9ec64fe59de203578b60b88d15949803cd5b2e329ce24f31",
+      "status": "WAITING_FOR_MULTIPARSER2_COMPATIBILITY",
+      "threshold_mapping_frozen": true,
+      "unit_counts": {
+        "merged_exact_clause": 5,
+        "merged_sentence": 1,
+        "original": 5
+      }
+    }
+  },
+  "new_detector_calls": 0,
+  "new_parser_calls": 0,
+  "new_provider_calls": 0,
+  "remote": {
+    "M3_watcher": {
+      "heartbeat": {
+        "at_unix": 1794161884.2428436,
+        "gpu_used": false,
+        "status": "WAITING_FOR_MULTIPARSER2"
+      },
+      "heartbeat_age_seconds": 56.42039728164673,
+      "launch": {
+        "at_unix": 1794161643.977061,
+        "execution_source_sha256": "592e37e21fcd78aa0571a00e3bbd829a9b7a687d666a87e052f098376a6ca946",
+        "pid": 2988178,
+        "status": "WATCHER_LAUNCHED"
+      },
+      "process_alive_and_identified": true
+    },
+    "disk": {
+      "free_bytes": 6474375168,
+      "gate_pass": true,
+      "minimum_free_bytes": 2147483648
+    },
+    "endpoint5": {
+      "budget": {
+        "calls": 96651,
+        "exposure_nanodollars": 27414779700,
+        "uncertain_calls": 2
+      },
+      "calibration_freeze_sha256": "242dc93c67afe011711f278e41d2a0e8c0f1bc2ce5c06e1d316ce484b9716971",
+      "freeze_sha256": "3b988b4ca0c9504207f6b6fb0d8b72ef6edf0637a4eb42f631edb2151e48cc74",
+      "full_denominator_frozen": true,
+      "halt_preserved": true,
+      "order_rows": 4608,
+      "protocol_sha256": "63b429699caec56ae3ee78efa9cf5dc44334d5231e313672c6fbc6fdb88b6231",
+      "slots": 2015,
+      "status": "RUNNING",
+      "terminal_present": false,
+      "workers": 6
+    },
+    "multiparser_parent": {
+      "freeze_sha256": "88e0e197d23d51737b14a12df4bd6df8e22ab7e5c8c3027256c39eaea7a107b3",
+      "frozen_file_count": 172,
+      "old_failure_preserved": true,
+      "old_queue_status": {
+        "jobs": {
+          "endpoint": "failed",
+          "multiparser": "blocked"
+        },
+        "manifest_sha256": "00c6174a05109aee6b16cb753a63bf5f1a593da053a3f00026c4ff4c55309b8c",
+        "schema": "research-completion-queue/v2",
+        "status": "failed",
+        "updated_at_unix": 1793954918.754944
+      },
+      "parent_bindings": {
+        "bank": "dec02bd4be005497afc854502084d9d2b9e1dae2889a70c63b2fea331f06533c",
+        "calibration": "242dc93c67afe011711f278e41d2a0e8c0f1bc2ce5c06e1d316ce484b9716971",
+        "endpoint": "3b988b4ca0c9504207f6b6fb0d8b72ef6edf0637a4eb42f631edb2151e48cc74"
+      },
+      "status": "WAITING",
+      "terminal_present": false
+    },
+    "multiparser_watcher": {
+      "heartbeat": {
+        "at_unix": 1794161917.1047363,
+        "endpoint_slots": 2015,
+        "status": "WAITING_FOR_ENDPOINT5"
+      },
+      "heartbeat_age_seconds": 23.558368682861328,
+      "launch": {
+        "at_unix": 1794158974.3188894,
+        "manifest_sha256": "cd82930e2213fcb9735063a73512666330ceaee010356ef9c5307192dc350ed9",
+        "pid": 2985275,
+        "status": "WATCHER_LAUNCHED"
+      },
+      "process_alive_and_identified": true
+    },
+    "snapshot_unix": 1794161940.6632888
+  },
+  "schema": "causal-chain-common-gate-audit-v1",
+  "scope": "read-only evidence and readiness checks; no GPU, parser, detector or provider calls",
+  "stages": {
+    "M1": "PASS",
+    "M2": "PASS",
+    "M3": "WAITING",
+    "endpoint5": "RUNNING",
+    "multiparser_parent": "WAITING"
+  },
+  "status": "READY_WITH_WAITING_DEPENDENCIES"
+}

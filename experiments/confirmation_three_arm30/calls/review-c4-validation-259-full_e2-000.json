@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-259-full_e2",
+  "ordinal": 0,
+  "request_sha256": "ac967daffee97ed197e80ee29abc708e87afd47d90d8f649d310c852f5ae41ba",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.\n\nCANDIDATE 0:\nRegarding Google, the latest news is what is now covered. Has a change at Google not occurred? The team should be told the latest news about Google. Something was launched by Google in a location. Something new was launched by Google recently.\n\nCANDIDATE 1:\nRegarding Google, the latest news is now being covered. Has Google not changed? The latest news about Google should be told to the team. Something was launched by Google in a location. Something new was launched by Google recently.\n\nCANDIDATE 2:\nGoogle is the subject of the most recent news. Has Google remained unchanged? The team should be informed of the most recent news regarding Google. At a location, something was launched by Google. Something new was launched by Google not long ago.\n\nCANDIDATE 3:\nConcerning Google, the latest news is what is covered now. Has Google really remained unchanged? The team should be told the latest news about Google. Something was launched by Google in a location. Something new was launched by Google recently."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:48:08.327462+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d8177b85-8b83-45ca-8e46-ab01a4369d01",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 317,
+      "completion_tokens": 217,
+      "total_tokens": 534,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 317
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, polarity, and relations are preserved; only voice/word order changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is fully preserved; passive constructions and minor wording changes do not alter the source content.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is preserved; 'not long ago' is an acceptable paraphrase of 'recently' and no entities or relations change.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Core meaning is preserved, but adding 'really' slightly intensifies the question, a minor modality shift rather than a major error.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5086789580000186
+}

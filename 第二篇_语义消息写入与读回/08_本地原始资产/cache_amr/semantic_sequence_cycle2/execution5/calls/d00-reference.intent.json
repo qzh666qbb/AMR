@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T16:10:01.232599+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Where should the miniature shadow theatre's largest backdrop panel go, given the limited space in this crate?\"}, {\"slot\": 1, \"text\": \"Should Nolan Fairbrook hand Priya the largest backdrop panel before we close the crate, and what padding would keep its corners from bending?\"}, {\"slot\": 2, \"text\": \"Hand Priya the largest backdrop panel, then slide the foam corner guards onto it before we close the crate.\"}, {\"slot\": 3, \"text\": \"Should Felix FairbrookA slip the second velvet curtain into the side pocket or lay it flat against the crate wall?\"}, {\"slot\": 4, \"text\": \"Should Felix FairbrookA place the second velvet curtain against the crate wall, and what wrapping will protect its leading edge?\"}, {\"slot\": 5, \"text\": \"Should Owen pack the smallest oil lamp before or after Felix FairbrookA wraps the second velvet curtain?\"}, {\"slot\": 6, \"text\": \"Please ask Iris FairbrookA to confirm the loading order for the miniature shadow theatre's remaining panels.\"}, {\"slot\": 7, \"text\": \"Does Nolan FairbrookA need to check the loading order for the miniature shadow theatre's remaining panels with Iris FairbrookA?\"}]\nPARAPHRASE\nWith the crate’s space so limited, where should the miniature shadow theatre’s largest backdrop panel go? Should Nolan Fairbrook hand Priya the largest backdrop panel before we close the crate, and what padding would keep its corners from bending? Hand Priya the largest backdrop panel, then slide the foam corner guards onto it before we close the crate. Should Felix FairbrookA slip the second velvet curtain into the side pocket, or lay it flat against the crate wall? Should Felix FairbrookA place the second velvet curtain against the crate wall, and what wrapping will protect its leading edge? Should Owen pack the smallest oil lamp before or after Felix FairbrookA wraps the second velvet curtain? Please ask Iris FairbrookA to confirm the loading order for the miniature shadow theatre’s remaining panels. Does Nolan FairbrookA need to check the loading order for the miniature shadow theatre’s remaining panels with Iris FairbrookA?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "67e3962fe1f60bdcee4f9cc78ff8609c6f75645b1b9d4779b9801751d1801b00"
+}

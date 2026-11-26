@@ -1,0 +1,1224 @@
+{
+  "status": "complete_construction_gate_failed",
+  "decision": "stop_before_amr_parser_and_s2match",
+  "protocol": {
+    "version": 1,
+    "source_cohort": "confirmation_three_arm30 frozen baselines",
+    "selection": "Earliest explicit independent-clause split, then earliest non-overlapping related declarative merge; no detector score enters construction or selection",
+    "split_rule": "Existing semicolon or coordinating VERB/AUX conjunct with an explicit subject; both resulting clauses need explicit subjects, finite roots, and at least three lexical tokens",
+    "merge_rule": "Adjacent period-final explicit-subject finite clauses sharing at least one non-stopword content lemma",
+    "invariants": [
+      "case-insensitive lexical sequence and order are unchanged",
+      "NLTK sentence count is unchanged",
+      "merge and split affect different source sentences",
+      "restored text and units equal the frozen original exactly"
+    ],
+    "original_positive_rule": "historical z > 2.33",
+    "gate": "At least one historically detected document must admit an exchange before AMR parsing or S2Match",
+    "network_calls": 0
+  },
+  "coverage": {
+    "documents": 30,
+    "historically_detected": 29,
+    "documents_with_split_candidate": 0,
+    "documents_with_merge_candidate": 23,
+    "documents_with_any_exchange": 0,
+    "eligible_detected_exchanges": 0
+  },
+  "asset_inventory": {
+    "official_expected_paths": {
+      "third_party/SWAN/output/watermarked": false,
+      "third_party/SWAN/data/c4-val": false,
+      "third_party/SWAN/data/c4-human": false
+    },
+    "official_watermarked_release_present": false,
+    "prior_searches": {
+      "swan_natural_mixed_windows1": {
+        "summary_sha256": "93f2a4e0e63ec1ed51548d406d32d1f85f6dda92521d437742431f17ac706cab",
+        "status": "complete",
+        "decision": "stop_natural_mixed_window_route"
+      },
+      "swan_natural_narrative_windows2": {
+        "summary_sha256": "3e10f189beb8336d9cfc1260b8fd21b6d2a6e3edbffeb0c8212e953ed96599ff",
+        "status": "complete_corpus_gate_failed",
+        "decision": "stop_natural_narrative_window_route"
+      },
+      "swan_c4_train_narrative_windows3": {
+        "summary_sha256": "4615ecd13b2d7c5b91673c84e32a2016fe3553420486d2de637d6cc3d7278cc2",
+        "status": "complete",
+        "decision": "stop_c4_train_narrative_window_route"
+      },
+      "swan_quality_first_windows4": {
+        "summary_sha256": "6152abf3548e95d89dd6442eeea4cc376ff250419caf833efe07121d48572094",
+        "status": "complete",
+        "decision": "stop_quality_first_window_route"
+      },
+      "swan_known_positive1": {
+        "summary_sha256": "70ecd42f61b7febb052bbdb0b55f483a68a4e65159a198d0512f63ff6c05cce6",
+        "status": "complete",
+        "decision": "base_chain_pass_parser_mismatch"
+      }
+    },
+    "interpretation": "The official checkout contains generation code and AMR banks but no released watermarked-text dataset. Prior normal-length searches are not eligible watermarked positives."
+  },
+  "documents": [
+    {
+      "prompt_id": "c4-validation-250",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-250.json",
+      "source_sha256": "dd6cd04c3e1bbfda71a63b32b1b58c39a92219ae3739f17b017cc963cd5f6214",
+      "original_text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "original_text_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "lexical_sha256": "16fa6af204e119b0e11b4d814329d900de07d17da42b1a364471763dc2a6fbdb",
+      "words": 36,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 4,
+        "green_rate": 0.8,
+        "z": 2.840187787218772
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "facebook"
+          ],
+          "text": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook; Facebook is the Facebook."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "alice",
+            "johnson",
+            "museum",
+            "visit"
+          ],
+          "text": "Alice Johnson visited a museum; Someone visited a museum named Alice Johnson."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-251.json",
+      "source_sha256": "05390e3f26dbc2e9167420e4b6b97e6e048c0bcde5628a6e5d912174ff36487f",
+      "original_text": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "original_text_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "lexical_sha256": "a5ebdb137471e28224f43a76ec267ac19bbeda3d1dab46153d6500a915bf78b8",
+      "words": 32,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-252.json",
+      "source_sha256": "55f2bc0c979e06d54a76a03ee3a802749059adbf67517a9536d490eeb7193542",
+      "original_text": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "original_text_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "lexical_sha256": "602b202eae56a54b5a87bf9d08f24d0b90a5fc0707aa3b3e4cdf376466afebe8",
+      "words": 33,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "boost",
+            "nations",
+            "receive",
+            "united"
+          ],
+          "text": "The United Nations received a boost in 1945; The United Nations did not receive a boost."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "boost",
+            "nations",
+            "united"
+          ],
+          "text": "The United Nations did not receive a boost; Something gave the United Nations a boost."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-253",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-253.json",
+      "source_sha256": "31895e6e7c32f0d00fe1facdcb54bd3f8b04279d32210038c47b9a8ee5359ddd",
+      "original_text": "Something defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.",
+      "original_text_sha256": "ded0854d5ae21d23bbdac7d2f264ac3f4a5a94f9efc0e23f8f18f79c75b0cc44",
+      "lexical_sha256": "fea85b1be011b23d52fcd74cd95f43999c9240fbe43227e88e2966cd78d3f2b0",
+      "words": 46,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-254.json",
+      "source_sha256": "c3ad67aef910e5299e11a565508b8055baff84af3d53aaa8382198851e7432d2",
+      "original_text": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "original_text_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "lexical_sha256": "515bb20ff87a91cbd2222584fd2362072e3ee29a981f62529c454c39d7fc59b2",
+      "words": 34,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "alice",
+            "concern",
+            "question",
+            "smith"
+          ],
+          "text": "The question concerns Alice Smith; The question concerns a concept by Alice Smith."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "alice",
+            "concept",
+            "question",
+            "smith"
+          ],
+          "text": "The question concerns a concept by Alice Smith; Alice, question the concept by Alice Smith."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "alice",
+            "concept",
+            "question",
+            "smith"
+          ],
+          "text": "Alice, question the concept by Alice Smith; Alice, question the concept by Alice Smith."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "alice",
+            "concept",
+            "question",
+            "smith"
+          ],
+          "text": "Alice, question the concept by Alice Smith; Alice, question the concept by Alice Smith."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-255.json",
+      "source_sha256": "187facfed377e0b0ee1a88e4a4111e129531f197fbe7ccee569bb855f915498a",
+      "original_text": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "original_text_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "lexical_sha256": "9cacb1d6faf5e5287e89847cc3dccfaac6c15cf3dfef63648befb0c6aad87e6c",
+      "words": 35,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "new",
+            "york"
+          ],
+          "text": "The committee gave New York a deadline; New York is important to something."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "important",
+            "new",
+            "york"
+          ],
+          "text": "New York is important to something; New York is important to something."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "important",
+            "new",
+            "york"
+          ],
+          "text": "New York is important to something; The New York committee is important to something."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "committee",
+            "important",
+            "new",
+            "york"
+          ],
+          "text": "The New York committee is important to something; The New York committee is important to something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-256.json",
+      "source_sha256": "6f41a06d3abe42e7286a6fa97b21c5240cb697a537ea6568f3b28e3f667bb68b",
+      "original_text": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "original_text_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "lexical_sha256": "3572a7f35050f04379c0f78d6401567d9082258566f5f0fa33ea4bad43527ec4",
+      "words": 25,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "alice",
+            "johnson",
+            "sunset"
+          ],
+          "text": "Alice Johnson enjoyed the sunset from the deep lot; Alice Johnson explained the sunset."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-257.json",
+      "source_sha256": "b814828cd07c8945c91217522014c020556cfd082363a69c8acbf683f484962e",
+      "original_text": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "original_text_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "lexical_sha256": "7a9f8ab43cd3278a24aef3d9b86e6f4385f7c916e02d311018bc54418e3d3c20",
+      "words": 29,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "alice",
+            "johnson"
+          ],
+          "text": "Alice Johnson traveled to a city; Alice Johnson is very happy."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "alice",
+            "johnson"
+          ],
+          "text": "Alice Johnson is very happy; Alice Johnson discovered something."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "alice",
+            "johnson"
+          ],
+          "text": "Alice Johnson discovered something; Alice Johnson is very happy about something."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "alice",
+            "happy",
+            "johnson"
+          ],
+          "text": "Alice Johnson is very happy about something; Alice Johnson is very happy about something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-258.json",
+      "source_sha256": "cde47d76517fb0f682fd57b4154d5ce90f13caba47a52307616b9502cc872027",
+      "original_text": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "original_text_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "lexical_sha256": "d285d40915a2bb12921e3e1771aef0d25cf4b26e8bf812cdf89ce7d216dfb3c1",
+      "words": 28,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "arrest",
+            "charge",
+            "result"
+          ],
+          "text": "The arrest resulted in charges; The arrest resulted in charges."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-259.json",
+      "source_sha256": "14767fa12490f68adc88b566b840b6e714e273d06caaa31c8316e0b18f0847b6",
+      "original_text": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "original_text_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "lexical_sha256": "936cfd793e1f9dba28764feb5ab0f6b7a48678a8aa82e706eb54afe3b457c304",
+      "words": 29,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "google",
+            "launch"
+          ],
+          "text": "Google launched something in a location; Google recently launched something new."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-260.json",
+      "source_sha256": "7ae05448564b7a5ef56b2979e7d429cbd075d40f412fa1103472bdac95aadf88",
+      "original_text": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "original_text_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "lexical_sha256": "393ccba76a24f3db4f7abe2902722ec4e9eedaa1b373f05c8f7a37172ac65f50",
+      "words": 17,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-261.json",
+      "source_sha256": "8e7539d53aa90e437ea8da662fbe932cfddee4ef34a911e1407aeeba25005307",
+      "original_text": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "original_text_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "lexical_sha256": "bd274fdacd93a49d11bc5334e156cffd400d4335453e4f0f087ba7eb401f6afe",
+      "words": 39,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "crash",
+            "man"
+          ],
+          "text": "The two men crashed at the Marlborough location; The men named the crash."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "crash",
+            "name"
+          ],
+          "text": "The men named the crash; The bicycle crash in Marlborough was named something at the time."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "crash",
+            "name"
+          ],
+          "text": "The bicycle crash in Marlborough was named something at the time; The men named the crash."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-262.json",
+      "source_sha256": "30801410531f4b9399728458ff4f2a4658315b772859483fadbf2cd5ebca9b9e",
+      "original_text": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "original_text_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "lexical_sha256": "ff310a5c19e8cbecfd6fbfb77166c645b23b37bf57ebc203e06ee69e9a474f95",
+      "words": 29,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "apple",
+            "device",
+            "new",
+            "unveil"
+          ],
+          "text": "Apple unveiled a new device recently; Apple unveiled a new device."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-263",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-263.json",
+      "source_sha256": "89a844549465557a8c38935090d313f15d790a1e16b654491827ca91b35723c8",
+      "original_text": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "original_text_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "lexical_sha256": "79c48783917dd87dacc18e47fdc3e210b95f93c06a1338d713117775db9cfa6e",
+      "words": 25,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "abbott",
+            "greg",
+            "refuse"
+          ],
+          "text": "Greg Abbott refused something; Greg Abbott refused something."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "abbott",
+            "greg"
+          ],
+          "text": "The refusal of Greg Abbott was a refusal to Greg Abbott; Greg Abbott refused something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-264",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-264.json",
+      "source_sha256": "cd37d0d88cbc2f3c6bcb108ac20d2ef31b09164f7e484368475a6413ed177315",
+      "original_text": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "original_text_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "lexical_sha256": "09421e47bdb07c324e3c280ab84e9f341a4689532e4e63df885275a6b53a75d0",
+      "words": 34,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "bragg",
+            "fort",
+            "jere",
+            "melo",
+            "remember"
+          ],
+          "text": "Jere Melo is remembered in Fort Bragg; Jere Melo is remembered in Fort Bragg."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-265.json",
+      "source_sha256": "70916409de24bbdd6c066e039ae475b6041524f6fc93a73a55d13cc2e7266e7d",
+      "original_text": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "original_text_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "lexical_sha256": "8712c721d6857df6c0aa69881a91cf116324082b8b2803439d915dc3865e2014",
+      "words": 20,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "clarithromycin",
+            "infection",
+            "treat"
+          ],
+          "text": "Clarithromycin treats an infection; Clarithromycin treats an infection immediately."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-266.json",
+      "source_sha256": "09aa253616e7ebdc44114e6f64a40a0437125e6d6a2d1c868d585fc29c89ed54",
+      "original_text": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "original_text_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "lexical_sha256": "49919819ed2e9db5d5063784ce455bd98f7a9d71a2f07dd40b915f3567e2fb7a",
+      "words": 23,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "buy",
+            "skyera",
+            "startup"
+          ],
+          "text": "Skyera was bought by the startup; Skyera bought the startup."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "skyera"
+          ],
+          "text": "Skyera bought the startup; Skyera is significant to an extent."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-267.json",
+      "source_sha256": "a7a5a7104e884f855539156e7480338f0d2977331ad37a60ed2ccbd93d868e5a",
+      "original_text": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "original_text_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "lexical_sha256": "505cf3f47b7c184e7acb0eed09460c6c9edc3613d3108f7701bb586b8b2cf6e7",
+      "words": 28,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-268.json",
+      "source_sha256": "ce9d2f724e3cc649688053e8f4469df558c57aefb4ecc213c7a11a5b62ffc03f",
+      "original_text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "original_text_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "lexical_sha256": "b1ca05bc119ca15bdaf8873de5f19708c260af2cc72d2c7bb8f0541e93d5e57e",
+      "words": 33,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "john",
+            "smith"
+          ],
+          "text": "John Smith left something; John Smith is very irresponsible."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "john",
+            "smith"
+          ],
+          "text": "John Smith is very irresponsible; Something was left at John Smith."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "john",
+            "smith"
+          ],
+          "text": "Something was left at John Smith; John Smith is very irresponsible."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-269.json",
+      "source_sha256": "16182a0582359197cd41bcf23d227e2736f959c05cbee7c5b8aa136eb6968f9b",
+      "original_text": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "original_text_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "lexical_sha256": "da72d1966edec4e865d9f259de73dcd162f60a8d89d2fa0f1ef07fea589b0466",
+      "words": 40,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 3,
+        "green_rate": 0.6,
+        "z": 1.8073922282301278
+      },
+      "historically_detected_at_2_33": false,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "edinburg"
+          ],
+          "text": "Edinburg has an age; The Hidalgo County call center provides assistance to Edinburg regarding one weather issue."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "edinburg",
+            "weather"
+          ],
+          "text": "The Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "edinburg",
+            "weather"
+          ],
+          "text": "Edinburg is relevant to weather; The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-270.json",
+      "source_sha256": "71ae041ed18b5de023568dc1b1ef055609e09880ae4e0b9c794489820ba86ee2",
+      "original_text": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "original_text_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "lexical_sha256": "ccf204e502a0d10fb1bfa6d3c8ca9904dc1c7d66e3dea7cd27b0387bbd2d3d67",
+      "words": 28,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "mean",
+            "post",
+            "seymour",
+            "vfw"
+          ],
+          "text": "Seymour VFW Post means something; Seymour VFW Post means something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-271",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-271.json",
+      "source_sha256": "879adde8d450bce148b9a67671b8224adfeeeb2b04b2f1705a49a1889111ec23",
+      "original_text": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "original_text_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "lexical_sha256": "f300c411f30338e9ee0e92effbad959179a653db9bbb41777457bc0c5e335ca8",
+      "words": 40,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "european",
+            "kingdom",
+            "union",
+            "united"
+          ],
+          "text": "The United Kingdom is an idea about one European Union; The United Kingdom leaving the European Union means something."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "kingdom",
+            "united"
+          ],
+          "text": "The United Kingdom leaving the European Union means something; The United Kingdom proposes an idea."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "kingdom",
+            "united"
+          ],
+          "text": "The United Kingdom proposes an idea; The United Kingdom leaving the European Union means something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-272",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-272.json",
+      "source_sha256": "56086f2106dae04990cfb9b4dfde20bac6be1c6ad30c89cd7e3d6570655043a0",
+      "original_text": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "original_text_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "lexical_sha256": "e962cc76d203ece5836030672da65c9c916b77aa1c73a6f5c00c7a25b2ebabe8",
+      "words": 25,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-273.json",
+      "source_sha256": "c4f2b9ff731ab39690ea9e60faae448e21fed4b119863a4f32f9298756cc5ef6",
+      "original_text": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "original_text_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "lexical_sha256": "d001818c3e5ec9770feeb7bbcf61b621e1a0d3a1c75ccba0306d31b6a40ed21c",
+      "words": 23,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-274",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-274.json",
+      "source_sha256": "f3c686aa877b61e490bc8c5bd932e5725dfc4067bae604b73af3a8f04ef4b2af",
+      "original_text": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "original_text_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "lexical_sha256": "cea76be1e265def40b930cfcdc8a6134a4a5ff8672a7295d98cc6ddf0f078fbe",
+      "words": 29,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "anders",
+            "dewayne",
+            "dustin"
+          ],
+          "text": "Dustin Dewayne Anders is the name of something; Dustin Dewayne Anders discussed something."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "anders",
+            "dewayne",
+            "discuss",
+            "dustin"
+          ],
+          "text": "Dustin Dewayne Anders discussed something; Dustin Dewayne Anders discussed something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-275.json",
+      "source_sha256": "3b7478cf9c6955547ad122405e056510c66026328fb20073e58c166610734dd7",
+      "original_text": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "original_text_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "lexical_sha256": "ca385677627d438b47d81e4253a70c0c14fa3cf21bba0bafff3e77c1e2ff24b1",
+      "words": 34,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "higgs",
+            "peter"
+          ],
+          "text": "Peter Higgs is a scientific legend; Peter Higgs is a renowned scientist to that extent."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "higgs",
+            "peter"
+          ],
+          "text": "Peter Higgs is a renowned scientist to that extent; Peter Higgs is a scientific legend."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-276.json",
+      "source_sha256": "fab27548db97b8f9bae457155c8e49fd00061bc9b5772f4351bd12b6daabc2d8",
+      "original_text": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "original_text_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "lexical_sha256": "57fbb422e91a8ac4b889d8403d362bbb704d1fd701c599a175f15627f6bf3f48",
+      "words": 34,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-277",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-277.json",
+      "source_sha256": "c00ecd0e14a8b20a21a617e19cb3a39a8f71dc6b7281c7aaef1b4356c1d77fd4",
+      "original_text": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "original_text_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "lexical_sha256": "5d226153163da967d7dd32e30198008a014c48e091dd1ab9aab25f4fb8b1d414",
+      "words": 26,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "buffalo",
+            "hospital",
+            "operate"
+          ],
+          "text": "Buffalo Hospital operated in 2000; Buffalo Hospital operates something."
+        },
+        {
+          "boundary_index": 1,
+          "shared_content_lemmas": [
+            "buffalo",
+            "hospital",
+            "operate"
+          ],
+          "text": "Buffalo Hospital operates something; Buffalo Hospital operates something."
+        },
+        {
+          "boundary_index": 2,
+          "shared_content_lemmas": [
+            "buffalo",
+            "hospital",
+            "operate"
+          ],
+          "text": "Buffalo Hospital operates something; Buffalo Hospital operated in 2000."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "buffalo",
+            "hospital"
+          ],
+          "text": "Buffalo Hospital operated in 2000; Recently, Buffalo Hospital performed a procedure on something."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-278",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-278.json",
+      "source_sha256": "42bbc98d8d8e7b6103c4836b5384ba74816e3bca692a3b30ff192a8148924d50",
+      "original_text": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "original_text_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "lexical_sha256": "cd709d53b44b86890d12618a54426189f37fe7625180b3501b7d1e647c405fd4",
+      "words": 31,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "foley",
+            "mick",
+            "noelle"
+          ],
+          "text": "A daughter of Mick Foley is Noelle Foley; Noelle Foley is important to Mick Foley."
+        },
+        {
+          "boundary_index": 3,
+          "shared_content_lemmas": [
+            "foley",
+            "mick"
+          ],
+          "text": "Mick Foley discusses something; One daughter of Mick Foley is Noelle Foley."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    },
+    {
+      "prompt_id": "c4-validation-279",
+      "source": "experiments/confirmation_three_arm30/baselines/c4-validation-279.json",
+      "source_sha256": "529daa5061ba3c8b654a3803d43e5e78b5ba82c4d5091aadef5000ee887093d8",
+      "original_text": "The event defined the Fleming Lady Wildcats. The event defined the Fleming Lady Wildcats. Define the meaning of the event for the Fleming Lady Wildcats. Define the event's topic Fleming Lady Wildcats for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.",
+      "original_text_sha256": "74f71e61bc3be953f1a255f961c558e332beb964006e8a4ffa94119425cd98f0",
+      "lexical_sha256": "bd2010274e142ae63ee2eb9ff2e8f1851314c4d27f7b2022d0f2379ef69a940f",
+      "words": 42,
+      "units": 5,
+      "historical_detection": {
+        "n": 5,
+        "green": 5,
+        "green_rate": 1.0,
+        "z": 3.8729833462074166
+      },
+      "historically_detected_at_2_33": true,
+      "split_candidates": [],
+      "merge_candidates": [
+        {
+          "boundary_index": 0,
+          "shared_content_lemmas": [
+            "define",
+            "event",
+            "fleming",
+            "lady",
+            "wildcats"
+          ],
+          "text": "The event defined the Fleming Lady Wildcats; The event defined the Fleming Lady Wildcats."
+        }
+      ],
+      "exchange_candidate_count": 0,
+      "selected_exchange": null,
+      "eligible": false
+    }
+  ],
+  "records": [],
+  "dependencies": {
+    "official_readme": "e50c6ae440d46bed190069c654f80771d5d1a7bd497c2df8a9b2121e9519c6ed",
+    "confirmation_final_analysis": "bda4333775b71c67a9f3369d24c836a800fd33b901f040b1c2fbc4d7ec13a2c3",
+    "script": "4c9094a0e9a47813683a7b5cbfc31a4a0c18c5fc7fc3a3d5f15040b49de83bd8",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-250.json": "dd6cd04c3e1bbfda71a63b32b1b58c39a92219ae3739f17b017cc963cd5f6214",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-251.json": "05390e3f26dbc2e9167420e4b6b97e6e048c0bcde5628a6e5d912174ff36487f",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-252.json": "55f2bc0c979e06d54a76a03ee3a802749059adbf67517a9536d490eeb7193542",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-253.json": "31895e6e7c32f0d00fe1facdcb54bd3f8b04279d32210038c47b9a8ee5359ddd",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-254.json": "c3ad67aef910e5299e11a565508b8055baff84af3d53aaa8382198851e7432d2",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-255.json": "187facfed377e0b0ee1a88e4a4111e129531f197fbe7ccee569bb855f915498a",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-256.json": "6f41a06d3abe42e7286a6fa97b21c5240cb697a537ea6568f3b28e3f667bb68b",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-257.json": "b814828cd07c8945c91217522014c020556cfd082363a69c8acbf683f484962e",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-258.json": "cde47d76517fb0f682fd57b4154d5ce90f13caba47a52307616b9502cc872027",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-259.json": "14767fa12490f68adc88b566b840b6e714e273d06caaa31c8316e0b18f0847b6",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-260.json": "7ae05448564b7a5ef56b2979e7d429cbd075d40f412fa1103472bdac95aadf88",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-261.json": "8e7539d53aa90e437ea8da662fbe932cfddee4ef34a911e1407aeeba25005307",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-262.json": "30801410531f4b9399728458ff4f2a4658315b772859483fadbf2cd5ebca9b9e",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-263.json": "89a844549465557a8c38935090d313f15d790a1e16b654491827ca91b35723c8",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-264.json": "cd37d0d88cbc2f3c6bcb108ac20d2ef31b09164f7e484368475a6413ed177315",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-265.json": "70916409de24bbdd6c066e039ae475b6041524f6fc93a73a55d13cc2e7266e7d",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-266.json": "09aa253616e7ebdc44114e6f64a40a0437125e6d6a2d1c868d585fc29c89ed54",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-267.json": "a7a5a7104e884f855539156e7480338f0d2977331ad37a60ed2ccbd93d868e5a",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-268.json": "ce9d2f724e3cc649688053e8f4469df558c57aefb4ecc213c7a11a5b62ffc03f",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-269.json": "16182a0582359197cd41bcf23d227e2736f959c05cbee7c5b8aa136eb6968f9b",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-270.json": "71ae041ed18b5de023568dc1b1ef055609e09880ae4e0b9c794489820ba86ee2",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-271.json": "879adde8d450bce148b9a67671b8224adfeeeb2b04b2f1705a49a1889111ec23",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-272.json": "56086f2106dae04990cfb9b4dfde20bac6be1c6ad30c89cd7e3d6570655043a0",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-273.json": "c4f2b9ff731ab39690ea9e60faae448e21fed4b119863a4f32f9298756cc5ef6",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-274.json": "f3c686aa877b61e490bc8c5bd932e5725dfc4067bae604b73af3a8f04ef4b2af",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-275.json": "3b7478cf9c6955547ad122405e056510c66026328fb20073e58c166610734dd7",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-276.json": "fab27548db97b8f9bae457155c8e49fd00061bc9b5772f4351bd12b6daabc2d8",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-277.json": "c00ecd0e14a8b20a21a617e19cb3a39a8f71dc6b7281c7aaef1b4356c1d77fd4",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-278.json": "42bbc98d8d8e7b6103c4836b5384ba74816e3bca692a3b30ff192a8148924d50",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-279.json": "529daa5061ba3c8b654a3803d43e5e78b5ba82c4d5091aadef5000ee887093d8"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1578",
+  "ordinal": 0,
+  "request_sha256": "9c78953bb08746ab8396daff9b52f2a1babeddd57d1e2a63c704b9e7b5ab3c2b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Move over Tim Hortons, Montreal's \\\"King of the Food Court\\\" Stanley Ma is swallowing Ontario's second largest coffee and doughnut chain. Through a subsidiary of his company, MTY Food Group Inc., Ma is buying Country Style Food Services Inc., owners of 490 Country Style and Buns Master locations. The move fulfills the mainly Asian-style fast-food operator's goal of entering the coffee market, pitting it against far larger rivals Tim Hortons and Starbucks. Before the purchase, which closes May 1, MTY owned 24 fast-food chains, including Tiki-Ming, Sushi Shop and Sukiyaki. Buying Country Style dramatically boosts the number of locations MTY owns to nearly 1,500, up from 1,000. It also gives the company a far bigger presence in Ontario, where it also owns Yogen Fruz and Cultures. The purchase price will be disclosed when the deal closes May 1, a spokesperson for MTY said. MTY is expected to pay cash, the spokesperson added. MTY has no immediate plans to change Country Style, said Rick Martens, who is staying on as president and chief financial officer of the coffee and doughnut chain. \\\"My role will remain the same,\\\" Martens said. \\\"There are no plans to change anything.\\\" In its previous acquisitions, Martens said, MTY has kept the management and infrastructure in place and operated the new chains as independent brands. The seller is CAI Capital Partners, a Montreal-based private equity firm, Martens said. Martens, who joined Country Style as it was emerging from bankruptcy protection seven years ago, has been making over the brand. A new \\\"bistro deli\\\" look, new menu, and new prices all aim to capture more women and more health-conscious consumers by emphasizing bagels, soups and salads over the more traditional doughnut fare. But competition between coffee chains is bound to intensify as consumers look for ways to scale back spending. While Country Style appears to be trying to emulate Tim Hortons in look and feel, Tim's remains the far larger player with more than 3,000 outlets across Canada and the U.S. Still, Country Style will boost MTY's buying power with suppliers and also bring cross-promotion opportunities between its brands. That could mean selling Country Style coffee through other MTY-owned brands, or moving some mall-based MTY outlets into Country's Style standalone stores, much as Tim Hortons teamed up with Wendy's. Ma founded MTY 25 years ago with one restaurant he financed himself. An immigrant from Hong Kong, he came to Canada with his family in his teens. The company has grown both through acquisitions and by developing its own brands. It went public in 1996. Yesterday on the Toronto Stock Exchange, MTY shares closed down 10 cents at $7.40, down from its 52-week high last May of $10.01, but above November's low of $6.02.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"Stanley Ma is described as Montreal's King of the Food Court.\\\",\\\"MTY Food Group Inc. is buying Country Style Food Services Inc. through a subsidiary.\\\",\\\"Country Style Food Services Inc. owns 490 Country Style and Buns Master locations.\\\",\\\"The purchase fulfills MTY's goal of entering the coffee market.\\\",\\\"The purchase pits MTY against far larger rivals Tim Hortons and Starbucks.\\\",\\\"The purchase closes on May 1 according to the source.\\\",\\\"Before the purchase MTY owned 24 fast-food chains.\\\",\\\"MTY's chains included Tiki-Ming, Sushi Shop and Sukiyaki.\\\",\\\"Buying Country Style boosts MTY's locations to nearly 1,500 from 1,000.\\\",\\\"The purchase gives MTY a far bigger presence in Ontario.\\\",\\\"MTY also owns Yogen Fruz and Cultures in Ontario.\\\",\\\"The purchase price will be disclosed when the deal closes May 1.\\\",\\\"An MTY spokesperson said MTY is expected to pay cash.\\\",\\\"Rick Martens is staying on as Country Style's president and chief financial officer.\\\",\\\"The seller is CAI Capital Partners, a Montreal-based private equity firm.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:25.236531+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8e094845-61d9-4e4d-b85d-7984a86b9bfb",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1075,
+      "completion_tokens": 59,
+      "total_tokens": 1134,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1075
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1169988750000073
+}

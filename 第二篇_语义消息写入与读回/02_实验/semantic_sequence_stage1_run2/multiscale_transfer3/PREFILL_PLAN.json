@@ -1,0 +1,105 @@
+{
+  "at": "2026-10-23T02:22:37.481309+00:00",
+  "cache_scope": "Current run only; no predecessor or legacy cache import",
+  "capacity_policy": "Wait for all worker reservations plus headroom to fit below 80% global GPU memory",
+  "freeze_sha256": "0657aa9dc2a73173c57860d9e3921e63b5df938eaec671edd31962fb05f9643a",
+  "gpu_memory_fraction_max": 0.8,
+  "memory_headroom_mib": 768,
+  "on_unbound_diagnostic_or_mismatch": "Stop primary and permanent HALT",
+  "parallel_single_input_replay": "Every worker must match three fixed cached parse SHAs exactly",
+  "parser_config": {
+    "assets": [
+      {
+        "bytes": 253,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/amrlib_meta.json",
+        "sha256": "b00300d24324b34e12c07b5b2cf6c74799334d59a6feecb4e5c0d38dfb0a914b"
+      },
+      {
+        "bytes": 1751,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/config.json",
+        "sha256": "9fb73729a55302b4ca6e03c1ef2a93610c397f6d87f3ecb919881be700264508"
+      },
+      {
+        "bytes": 1679,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/model_parse_xfm_bart_large.json",
+        "sha256": "697dbf01fe82e2498443a49eb3c9956ffaaff317d8ce6c07098e66658d739334"
+      },
+      {
+        "bytes": 1625557313,
+        "path": "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin",
+        "sha256": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b"
+      },
+      {
+        "bytes": 1628,
+        "path": "models/bart-large-tokenizer/config.json",
+        "sha256": "1ef73a85a141b1c46315c3c0f72c4dc678842c5d198f939510e6543ac847b17b"
+      },
+      {
+        "bytes": 456318,
+        "path": "models/bart-large-tokenizer/merges.txt",
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      {
+        "bytes": 1355863,
+        "path": "models/bart-large-tokenizer/tokenizer.json",
+        "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+      },
+      {
+        "bytes": 26,
+        "path": "models/bart-large-tokenizer/tokenizer_config.json",
+        "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+      },
+      {
+        "bytes": 898822,
+        "path": "models/bart-large-tokenizer/vocab.json",
+        "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+      }
+    ],
+    "batch_size": 1,
+    "dtype": "float32",
+    "input_limit": 1024,
+    "invalid_or_bound_error": "Exclude span scores, retain missing features and denominators",
+    "num_beams": 4,
+    "output_limit": 1024,
+    "tf32": false,
+    "unbound_warning": "Permanent halt; same manifest cannot resume"
+  },
+  "previous_plan_sha256": "a9dbdb0c247dfb3d469250f94e10f39f48160992944cffdb57ed6f34f3730736",
+  "reservation_evidence": {
+    "observed_peak_reserved_mib": 1990.492566196986,
+    "precheck_sha256": "500f98bbda49678b782487ffe6ed736e2847a3161fdd013b83427c6da0ac7c54",
+    "reservation_multiplier": 1.25,
+    "round_up_mib": 256
+  },
+  "revision": 3,
+  "revision_reason": "Three workers could not fit alongside concurrent GPU work; one helper uses the measured precheck peak plus 25% reservation and existing 768 MiB headroom",
+  "samples": [
+    {
+      "arm": "unwatermarked",
+      "doc_id": 0,
+      "index": 0,
+      "kind": "original_sentence"
+    },
+    {
+      "arm": "positive",
+      "doc_id": 0,
+      "index": 0,
+      "kind": "S6"
+    },
+    {
+      "arm": "positive",
+      "doc_id": 0,
+      "index": 0,
+      "kind": "S12"
+    }
+  ],
+  "scope": "Parser caches only; no scoring, fitting, threshold or input changes",
+  "source_sha256": "0008ce457ccc83013d162d49c098b22829ff7052f3ed5eaac81dff8b9bdd71e9",
+  "stage_gates": [
+    "SIGNAL_COMPLETE.json",
+    "PRECHECK.json",
+    "CLEAN_COMPLETE.json"
+  ],
+  "worker_memory_reservation_mib": 2560,
+  "workers": 1
+}

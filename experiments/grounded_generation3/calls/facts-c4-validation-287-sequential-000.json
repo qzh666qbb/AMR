@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-287-sequential",
+  "ordinal": 0,
+  "request_sha256": "63c75f70e044d6742592957a2492529eaa12e16b366c8c29cbd5bc49eae5c7d2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nBill Maher delivered a scathing review of President Donald Trump's Rose Garden speech Friday, branding the appearance \"crackers.\" &quot;Barack Obama knew about this from day one,&quot; diGenova maintained Wednesday on &quot;Hannity.&quot; &quot;He authorized it. Brennan and Clapper Informed him. Everybody..\n\nCANDIDATE:\nBill Maher delivered a scathing review of President Donald Trump's Rose Garden speech Friday, branding the appearance \"crackers,\" according to the supplied source material. On Wednesday, diGenova maintained during an appearance on “Hannity” that Barack Obama knew about this from day one and authorized it, according to the source. According to the source, diGenova further claimed that Brennan and Clapper informed Barack Obama about the matter, stating that everybody was aware of it. According to the source, diGenova also stated that Brennan and Clapper informed Barack Obama, adding that everybody was aware of the matter. According to the source, diGenova's remarks were made during a Wednesday appearance on \"Hannity,\" where he asserted that Barack Obama authorized the matter."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T02:39:31.549900+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9e1c1c06-2451-4564-8299-217c43d79b1c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 378,
+      "completion_tokens": 32,
+      "total_tokens": 410,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 378
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.066773750000003
+}

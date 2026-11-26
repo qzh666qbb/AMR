@@ -1,0 +1,121 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 0,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "5b185640781f623e363921892d20c32fca66b510908c8efb7a8ac5d5fb6f9673",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    10,
+    37,
+    5,
+    49,
+    22,
+    46,
+    20,
+    6,
+    18,
+    5
+  ],
+  "attempt": 0,
+  "call_id": "anchor1-pilot-0000-slot-00-attempt-00",
+  "template_index": 10,
+  "template_sha256": "352baea44d2a03f2f2512db625f37c11ca3f8c9abed2c1d0307f1eebfcccdb3e",
+  "user_prompt_sha256": "f99d4996766465021a7a25913c70abf4e024d706c2cb80c4d83ef5e91c685106",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Government agencies at the local, state and federal level all employ marketing professionals in various areas.",
+  "candidate_sha256": "80a322949bf0fe0e08473244a9f1158a4bd86d69672d1c04bb431a211236c3c7",
+  "call_sha256": "bc715020512fe4509a03003d38e936a2e0703afaf3c6a491ae0e9858bc5b26c2",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 764,
+    "completion_tokens": 18,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 508
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "856af619-bc80-4aa1-93a1-69b7231993c7",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "area",
+      "employ",
+      "government",
+      "level",
+      "marketing",
+      "professional",
+      "state"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "area",
+        "bond",
+        "disposal",
+        "employ",
+        "government",
+        "include",
+        "level",
+        "limit",
+        "marketing",
+        "professional",
+        "property",
+        "purchasing",
+        "relation",
+        "sale",
+        "state"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "area",
+        "employ",
+        "government",
+        "level",
+        "marketing",
+        "professional",
+        "state"
+      ]
+    }
+  },
+  "raw_amr": "(e / employ-01\n      :ARG0 (a / agency\n            :mod (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :location (a2 / and\n                  :op1 (l / level\n                        :ARG1-of (l2 / local-02))\n                  :op2 (l3 / level\n                        :mod (s / state))\n                  :op3 (l4 / level\n                        :mod (f / federal))\n                  :mod (a3 / all)))\n      :ARG1 (p / professional\n            :topic (m / market-01))\n      :location (a4 / area\n            :mod (v / various)))",
+  "raw_amr_sha256": "78512733fbacb14840743950d5a00ce740a0f2b5a4b780cb6ff6a301bcb0d84d",
+  "normalized_amr": "(x0 / employ-01\n    :ARG0 (x1 / agency\n              :mod (x5 / government-organization\n                       :ARG0-of (g2 / govern-01))\n              :location (x4 / and\n                            :op1 (x9 / level\n                                     :ARG1-of (l2 / local-02))\n                            :op2 (x10 / level\n                                      :mod (x12 / state))\n                            :op3 (x11 / level\n                                      :mod (x13 / federal))\n                            :mod (x8 / all)))\n    :ARG1 (x2 / professional\n              :topic (x6 / market-01))\n    :location (x3 / area\n                  :mod (x7 / various)))",
+  "normalized_amr_sha256": "13b6dd2608ecd321479164c85f74c35ba62e4f3779637acad2d047476892a5ca",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V))\n              :location (x4 / N\n                            :op1 (x9 / N\n                                     :ARG1-of (l2 / ADJ))\n                            :op2 (x10 / N\n                                      :mod (x12 / LOC))\n                            :op3 (x11 / N\n                                      :mod (x13 / ADJ))\n                            :mod (x8 / N)))\n    :ARG1 (x2 / ADJ\n              :topic (x6 / V))\n    :location (x3 / N\n                  :mod (x7 / ADJ)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x5 / N\n                       :ARG0-of (g2 / V))\n              :location (x4 / N\n                            :op1 (x9 / N\n                                     :ARG1-of (l2 / ADJ))\n                            :op2 (x10 / N\n                                      :mod (x12 / LOC))\n                            :op3 (x11 / N\n                                      :mod (x13 / ADJ))\n                            :mod (x8 / N)))\n    :ARG1 (x2 / ADJ\n              :topic (x6 / V))\n    :location (x3 / N\n                  :mod (x7 / ADJ)))",
+  "candidate_template_amr_sha256": "b1ee411754320bb3aaf6c1f85e21f76a5866dba9b8942f9e3f30edf4036922f6",
+  "score_seed": 698027612,
+  "threshold": 0.75,
+  "score": 0.13036705508313698,
+  "accepted": false
+}

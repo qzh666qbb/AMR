@@ -1,0 +1,152 @@
+{
+  "group_sha256": "3903ff849c3242444c29a9adc456b7923b38856e4aca09e5cb5f1d31f8f63083",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Does Deerfield Beach not exist? Deerfield Beach means something to someone; consider the beach; consider the beach; someone named the beach Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Does Deerfield Beach not exist?",
+          "raw_amr": "# ::snt Does Deerfield Beach not exist?\n(e / exist-01\n      :polarity -\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :polarity (a / amr-unknown))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x2 / X))"
+        },
+        {
+          "text": "Deerfield Beach means something to someone; consider the beach; consider the beach; someone named the beach Deerfield Beach.",
+          "raw_amr": "# ::snt Deerfield Beach means something to someone; consider the beach; consider the beach; someone named the beach Deerfield Beach.\n(m / multi-sentence\n      :snt1 (m2 / mean-01\n            :ARG1 (b / beach\n                  :name (n / name\n                        :op1 \"Deerfield\"\n                        :op2 \"Beach\"))\n            :ARG2 (s / something)\n            :ARG3 (s2 / someone))\n      :snt2 (c / consider-02\n            :ARG0 (s3 / someone)\n            :ARG1 (b2 / beach))\n      :snt3 (n2 / name-01\n            :ARG0 (s4 / someone)\n            :ARG1 b2\n            :ARG2 (b3 / beach)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG1 (x4 / NE\n                        :name (x11 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))\n              :ARG2 (x5 / N)\n              :ARG3 (x6 / N))\n    :snt2 (x2 / V\n              :ARG0 (x7 / N)\n              :ARG1 (x8 / NE))\n    :snt3 (x3 / V\n              :ARG0 (x9 / N)\n              :ARG1 x8\n              :ARG2 (x10 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, polarity, and relations; only punctuation changes, with no semantic alteration."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach. Someone named the beach Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?",
+          "raw_amr": "# ::snt Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?\n(e / exist-01\n      :polarity -\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :polarity (a / amr-unknown)\n      :concession (m / mean-01\n            :ARG1 l\n            :ARG2 (s / something)\n            :ARG3 (s2 / someone)))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x3 / X)\n    :concession (x2 / V\n                    :ARG1 x1\n                    :ARG2 (x5 / N)\n                    :ARG3 (x6 / N)))"
+        },
+        {
+          "text": "Consider the beach; consider the beach.",
+          "raw_amr": "# ::snt Consider the beach; consider the beach.\n(m / multi-sentence\n      :snt1 (c / consider-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (b / beach))\n      :snt2 (c2 / consider-02\n            :mode imperative\n            :ARG0 (y2 / you)\n            :ARG1 b))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / NE))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 x4))"
+        },
+        {
+          "text": "Someone named the beach Deerfield Beach.",
+          "raw_amr": "# ::snt Someone named the beach Deerfield Beach.\n(n / name-01\n      :ARG0 (s / someone)\n      :ARG1 (b / beach\n            :name (n2 / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Adds an 'even though' relation between the first two clauses, slightly shifting rhetorical structure but not changing entities, numbers, polarity, modality, attribution, events, or core relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach: someone named the beach Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?",
+          "raw_amr": "# ::snt Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?\n(e / exist-01\n      :polarity -\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :polarity (a / amr-unknown)\n      :concession (m / mean-01\n            :ARG1 l\n            :ARG2 (s / something)\n            :ARG3 (s2 / someone)))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x3 / X)\n    :concession (x2 / V\n                    :ARG1 x1\n                    :ARG2 (x5 / N)\n                    :ARG3 (x6 / N)))"
+        },
+        {
+          "text": "Consider the beach; consider the beach: someone named the beach Deerfield Beach.",
+          "raw_amr": "# ::snt Consider the beach; consider the beach: someone named the beach Deerfield Beach.\n(m / multi-sentence\n      :snt1 (c / consider-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (b / beach))\n      :snt2 (c2 / consider-02\n            :mode imperative\n            :ARG0 (y2 / you)\n            :ARG1 (b2 / beach))\n      :snt3 (n / name-01\n            :ARG0 (s / someone)\n            :ARG1 (b3 / beach\n                  :name (n2 / name\n                        :op1 \"Deerfield\"\n                        :op2 \"Beach\"))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / NE))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x6 / N)\n              :ARG1 (x7 / NE))\n    :snt3 (x3 / V\n              :ARG0 (x8 / N)\n              :ARG1 (x9 / NE\n                        :name (x10 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\"))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Adds 'even though' and changes the final punctuation to a colon, slightly altering clause linkage but preserving all core semantic content."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "attack": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone? Consider the beach; consider the beach. Someone named the beach Deerfield Beach.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?",
+          "raw_amr": "# ::snt Does Deerfield Beach not exist, even though Deerfield Beach means something to someone?\n(e / exist-01\n      :polarity -\n      :ARG1 (l / local-region\n            :name (n / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\"))\n      :polarity (a / amr-unknown)\n      :concession (m / mean-01\n            :ARG1 l\n            :ARG2 (s / something)\n            :ARG3 (s2 / someone)))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :polarity (x3 / X)\n    :concession (x2 / V\n                    :ARG1 x1\n                    :ARG2 (x5 / N)\n                    :ARG3 (x6 / N)))"
+        },
+        {
+          "text": "Consider the beach; consider the beach.",
+          "raw_amr": "# ::snt Consider the beach; consider the beach.\n(m / multi-sentence\n      :snt1 (c / consider-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (b / beach))\n      :snt2 (c2 / consider-02\n            :mode imperative\n            :ARG0 (y2 / you)\n            :ARG1 b))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / NE))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 x4))"
+        },
+        {
+          "text": "Someone named the beach Deerfield Beach.",
+          "raw_amr": "# ::snt Someone named the beach Deerfield Beach.\n(n / name-01\n      :ARG0 (s / someone)\n      :ARG1 (b / beach\n            :name (n2 / name\n                  :op1 \"Deerfield\"\n                  :op2 \"Beach\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Adds 'even though' between the first two clauses; otherwise preserves all entities, events, polarity, and relations."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

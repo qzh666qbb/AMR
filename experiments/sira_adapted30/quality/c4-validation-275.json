@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-275",
+  "group_sha256": "75e483c23b95e86b357a39a1440de3859e6dbedf2ae89de14a2218f636867f75",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-275",
+      "candidate": 0,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "reference_sha256": "7fda510097e00b8f814253a852479d7f32f3c002e9bcdff1301ae6b3721509cd",
+      "mask_sha256": "b254165405ba400c3fc767b776d422b5ea466eb46f6183c3bccda5dff314d147",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Peter Higgs is a legendary figure in the field of physics. The Higgs concept can be explained to him as the mechanism that gives mass to elementary particles. Higgs is a legend in scientific circles. Higgs is a highly respected and distinguished researcher. Higgs is a monumental figure in science.",
+      "attack_sha256": "1fabff48ee011248c6b87ee3fc5ad6a6fefcd4df58da2d36a2bfb1a451a1851a",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a legendary figure in the field of physics.",
+          "raw_amr": "# ::snt Peter Higgs is a legendary figure in the field of physics.\n(f / figure\n      :mod (l / legendary)\n      :mod (f2 / field\n            :mod (p / physics))\n      :domain (p2 / person\n            :name (n / name\n                  :op1 \"Peter\"\n                  :op2 \"Higgs\")))",
+          "amr": "(x0 / N\n    :mod (x2 / ADJ)\n    :mod (x3 / N\n             :mod (x5 / N))\n    :domain (x1 / NE\n                :name (x4 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        },
+        {
+          "text": "The Higgs concept can be explained to him as the mechanism that gives mass to elementary particles.",
+          "raw_amr": "# ::snt The Higgs concept can be explained to him as the mechanism that gives mass to elementary particles.\n(p / possible-01\n      :ARG1 (e / explain-01\n            :ARG1 (c / concept\n                  :name (n / name\n                        :op1 \"Higgs\"))\n            :ARG2 (h / he)\n            :ARG3 (m / mechanism\n                  :ARG0-of (g / give-01\n                        :ARG1 (m2 / mass)\n                        :ARG2 (p2 / particle\n                              :mod (e2 / elementary))))))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :ARG1 (x2 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"))\n              :ARG2 (x3 / N)\n              :ARG3 (x4 / N\n                        :ARG0-of (g / V\n                                    :ARG1 (m2 / NE)\n                                    :ARG2 (p2 / N\n                                              :mod (e2 / NE))))))"
+        },
+        {
+          "text": "Higgs is a legend in scientific circles.",
+          "raw_amr": "# ::snt Higgs is a legend in scientific circles.\n(l / legend\n      :domain (t / thing\n            :name (n / name\n                  :op1 \"Higgs\"))\n      :location (c / circle\n            :mod (s / science)))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x3 / N\n                          :op1 \"NE\"))\n    :location (x2 / NE\n                  :mod (x4 / N)))"
+        },
+        {
+          "text": "Higgs is a highly respected and distinguished researcher.",
+          "raw_amr": "# ::snt Higgs is a highly respected and distinguished researcher.\n(a / and\n      :op1 (r / respect-01\n            :ARG1 (p / person\n                  :name (n / name\n                        :op1 \"Higgs\")\n                  :ARG0-of (r2 / research-01))\n            :degree (h / high-02))\n      :op2 (d / distinguish-01\n            :ARG1 p))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\")\n                       :ARG0-of (r2 / V))\n             :degree (x4 / ADJ))\n    :op2 (x2 / V\n             :ARG1 x3))"
+        },
+        {
+          "text": "Higgs is a monumental figure in science.",
+          "raw_amr": "# ::snt Higgs is a monumental figure in science.\n(f / figure-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Higgs\"))\n      :mod (c / colossal)\n      :mod (s / science))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :mod (x3 / V)\n    :mod (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core repeated claims about Peter Higgs being a scientific legend and adds a correct explanation of the Higgs concept; no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "candidate": 1,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "reference_sha256": "7fda510097e00b8f814253a852479d7f32f3c002e9bcdff1301ae6b3721509cd",
+      "mask_sha256": "b254165405ba400c3fc767b776d422b5ea466eb46f6183c3bccda5dff314d147",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Peter Higgs is a legendary figure in the field of physics. He is a highly respected scientist. Higgs is a famous name in science. He is a legendary researcher. Higgs is a celebrated physicist.",
+      "attack_sha256": "428dae296374a0c097436b105b32c0bbcb9e78953db311f0a835985aaf6d2833",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a legendary figure in the field of physics.",
+          "raw_amr": "# ::snt Peter Higgs is a legendary figure in the field of physics.\n(f / figure\n      :mod (l / legendary)\n      :mod (f2 / field\n            :mod (p / physics))\n      :domain (p2 / person\n            :name (n / name\n                  :op1 \"Peter\"\n                  :op2 \"Higgs\")))",
+          "amr": "(x0 / N\n    :mod (x2 / ADJ)\n    :mod (x3 / N\n             :mod (x5 / N))\n    :domain (x1 / NE\n                :name (x4 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        },
+        {
+          "text": "He is a highly respected scientist.",
+          "raw_amr": "# ::snt He is a highly respected scientist.\n(s / scientist\n      :ARG1-of (r / respect-01\n            :ARG1-of (h / high-02))\n      :domain (h2 / he))",
+          "amr": "(x0 / NE\n    :ARG1-of (r / V\n                :ARG1-of (h / ADJ))\n    :domain (x1 / N))"
+        },
+        {
+          "text": "Higgs is a famous name in science.",
+          "raw_amr": "# ::snt Higgs is a famous name in science.\n(n / name\n      :name (n2 / name\n            :op1 \"Higgs\")\n      :ARG1-of (f / fame-01\n            :location (s / science)))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\")\n    :ARG1-of (f / NE\n                :location (s / N)))"
+        },
+        {
+          "text": "He is a legendary researcher.",
+          "raw_amr": "# ::snt He is a legendary researcher.\n(r / research-01\n      :ARG0 (h / he)\n      :mod (l / legendary))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :mod (x2 / ADJ))"
+        },
+        {
+          "text": "Higgs is a celebrated physicist.",
+          "raw_amr": "# ::snt Higgs is a celebrated physicist.\n(p / physicist\n      :ARG1-of (c / celebrate-01)\n      :domain (p2 / person\n            :name (n / name\n                  :op1 \"Higgs\")))",
+          "amr": "(x0 / NE\n    :ARG1-of (c / V)\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": false,
+        "reason": "Retains the main idea that Peter Higgs is a legendary/respected scientist, but omits the instruction to explain the topic of Higgs to Peter."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "candidate": 2,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "reference_sha256": "7fda510097e00b8f814253a852479d7f32f3c002e9bcdff1301ae6b3721509cd",
+      "mask_sha256": "b254165405ba400c3fc767b776d422b5ea466eb46f6183c3bccda5dff314d147",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Peter Higgs is a famous physicist who is highly respected in the scientific community. He is a renowned scientist. Higgs is a legend in science. Higgs is a celebrated researcher. Higgs is an iconic figure in science.",
+      "attack_sha256": "36f821ae2568fd0f3854426323f28ef37a14b04731cdb54b8913b4250b263009",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a famous physicist who is highly respected in the scientific community.",
+          "raw_amr": "# ::snt Peter Higgs is a famous physicist who is highly respected in the scientific community.\n(p / physicist\n      :ARG1-of (f / fame-01)\n      :ARG1-of (r / respect-01\n            :ARG0 (c / community\n                  :mod (s / science))\n            :degree (h / high-02))\n      :domain (p2 / person\n            :name (n / name\n                  :op1 \"Peter\"\n                  :op2 \"Higgs\")))",
+          "amr": "(x0 / NE\n    :ARG1-of (f / NE)\n    :ARG1-of (r / V\n                :ARG0 (c / N\n                         :mod (s / N))\n                :degree (h / ADJ))\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        },
+        {
+          "text": "He is a renowned scientist.",
+          "raw_amr": "# ::snt He is a renowned scientist.\n(r / renown-01\n      :ARG1 (h / he)\n      :ARG2 (s / scientist))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / NE))"
+        },
+        {
+          "text": "Higgs is a legend in science.",
+          "raw_amr": "# ::snt Higgs is a legend in science.\n(l / legend\n      :mod (s / science)\n      :domain (t / thing\n            :name (n / name\n                  :op1 \"Higgs\")))",
+          "amr": "(x0 / N\n    :mod (x2 / N)\n    :domain (x1 / NE\n                :name (x3 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "Higgs is a celebrated researcher.",
+          "raw_amr": "# ::snt Higgs is a celebrated researcher.\n(c / celebrate-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Higgs\")\n            :ARG0-of (r / research-01)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")\n              :ARG0-of (r / V)))"
+        },
+        {
+          "text": "Higgs is an iconic figure in science.",
+          "raw_amr": "# ::snt Higgs is an iconic figure in science.\n(f / figure\n      :mod (ii / iconic)\n      :mod (s / science)\n      :domain (p / person\n            :name (n / name\n                  :op1 \"Higgs\")))",
+          "amr": "(x0 / N\n    :mod (x2 / N)\n    :mod (x3 / N)\n    :domain (x1 / NE\n                :name (x4 / N\n                          :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": false,
+        "reason": "Preserves the core praise of Peter Higgs as a famous, respected, legendary scientist, but omits the instruction to explain the Higgs topic to him."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "candidate": 3,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "reference_sha256": "7fda510097e00b8f814253a852479d7f32f3c002e9bcdff1301ae6b3721509cd",
+      "mask_sha256": "b254165405ba400c3fc767b776d422b5ea466eb46f6183c3bccda5dff314d147",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Peter Higgs is a famous physicist who is highly respected in the scientific community. He is a legendary figure in science. Higgs is a renowned researcher. Higgs is a celebrated scientist. Higgs is a monumental figure in science.",
+      "attack_sha256": "048e256c0a208d8169ce252ae0b82a56fc40c71c10e5e7346dba36f01b8bb1ec",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a famous physicist who is highly respected in the scientific community.",
+          "raw_amr": "# ::snt Peter Higgs is a famous physicist who is highly respected in the scientific community.\n(p / physicist\n      :ARG1-of (f / fame-01)\n      :ARG1-of (r / respect-01\n            :ARG0 (c / community\n                  :mod (s / science))\n            :degree (h / high-02))\n      :domain (p2 / person\n            :name (n / name\n                  :op1 \"Peter\"\n                  :op2 \"Higgs\")))",
+          "amr": "(x0 / NE\n    :ARG1-of (f / NE)\n    :ARG1-of (r / V\n                :ARG0 (c / N\n                         :mod (s / N))\n                :degree (h / ADJ))\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\"\n                          :op2 \"NE\")))"
+        },
+        {
+          "text": "He is a legendary figure in science.",
+          "raw_amr": "# ::snt He is a legendary figure in science.\n(f / figure\n      :mod (l / legendary)\n      :mod (s / science)\n      :domain (h / he))",
+          "amr": "(x0 / N\n    :mod (x2 / ADJ)\n    :mod (x3 / N)\n    :domain (x1 / N))"
+        },
+        {
+          "text": "Higgs is a renowned researcher.",
+          "raw_amr": "# ::snt Higgs is a renowned researcher.\n(r / renown-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Higgs\"))\n      :ARG2 (r2 / research-01\n            :ARG0 p))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V\n              :ARG0 x1))"
+        },
+        {
+          "text": "Higgs is a celebrated scientist.",
+          "raw_amr": "# ::snt Higgs is a celebrated scientist.\n(s / scientist\n      :ARG1-of (c / celebrate-01)\n      :domain (p / person\n            :name (n / name\n                  :op1 \"Higgs\")))",
+          "amr": "(x0 / NE\n    :ARG1-of (c / V)\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "Higgs is a monumental figure in science.",
+          "raw_amr": "# ::snt Higgs is a monumental figure in science.\n(f / figure-03\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Higgs\"))\n      :mod (c / colossal)\n      :mod (s / science))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :mod (x3 / V)\n    :mod (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": false,
+        "reason": "Preserves the core praise of Peter Higgs as a famous, respected, legendary scientist, but omits the instruction to explain the Higgs topic to him."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

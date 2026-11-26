@@ -1,0 +1,116 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 0,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "6df1e7a41f09259c12a23ce54e75ec417eb971cdb9933b7ee57fb06d404cd44d",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    15,
+    40,
+    3,
+    14,
+    44,
+    39,
+    42,
+    13,
+    49,
+    42
+  ],
+  "attempt": 1,
+  "call_id": "anchor1-pilot-0004-slot-00-attempt-01",
+  "template_index": 15,
+  "template_sha256": "3f8e0fe1fb8906e01a974b2ced848e327944d164c7abf306f5492c06e3dbaa50",
+  "user_prompt_sha256": "dde1556cb21d5d1b2819e6806d9d079b03189ab61a709161e1c7f1ac5cf54653",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Rose said the company expects to join the fray with other retailers this year after many months of planning.",
+  "candidate_sha256": "a1306e618a2b69ebcff047bc9b834f5088eb085c95ec6b596ae24c11ded3c8db",
+  "call_sha256": "de25bbb6f603bf039e97fc2107eb661bdcd9db69928b422d9e6e0af6500b41db",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 841,
+    "completion_tokens": 20,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 201
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "d5209347-5c9a-4131-9484-7be5d8210c75",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 19,
+    "anchor_content_lemma_overlap": [
+      "expect",
+      "fray",
+      "join",
+      "month",
+      "retailer",
+      "rose",
+      "say",
+      "year"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "expect",
+        "fray",
+        "join",
+        "month",
+        "plan",
+        "retailer",
+        "rose",
+        "say",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "company",
+        "expect",
+        "fray",
+        "join",
+        "month",
+        "planning",
+        "retailer",
+        "rose",
+        "say",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Rose\"))\n      :ARG1 (e / expect-01\n            :ARG0 (c / company)\n            :ARG1 (j / join-01\n                  :ARG0 c\n                  :ARG1 (r / retailer\n                        :mod (o / other))\n                  :ARG2 (f / fray)\n                  :time (y / year\n                        :mod (t / this))\n                  :time (a / after\n                        :op1 (p2 / plan-01\n                              :ARG0 c\n                              :duration (m / many\n                                    :op1 (t2 / temporal-quantity\n                                          :quant 1\n                                          :unit (m2 / month))))))))",
+  "raw_amr_sha256": "a555b486cb534e28b10cbc9cd04a62afe07d63e52ed277d3d78c4479f4ae998b",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x3 / name\n                        :op1 \"Rose\"))\n    :ARG1 (x2 / expect-01\n              :ARG0 (x4 / company)\n              :ARG1 (x5 / join-01\n                        :ARG0 x4\n                        :ARG1 (x6 / retailer\n                                  :mod (x10 / other))\n                        :ARG2 (x7 / fray)\n                        :time (x9 / year\n                                  :mod (x12 / this))\n                        :time (x8 / after\n                                  :op1 (x11 / plan-01\n                                            :ARG0 x4\n                                            :duration (x13 / many\n                                                           :op1 (x14 / temporal-quantity\n                                                                     :quant 1\n                                                                     :unit (x15 / month))))))))",
+  "normalized_amr_sha256": "4f0a2097110b00f937ec09ce3ce686b2d11a0a046f007dea8a868d1e11452cbd",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / V\n                        :ARG0 x4\n                        :ARG1 (x6 / N\n                                  :mod (x10 / ADJ))\n                        :ARG2 (x7 / N)\n                        :time (x9 / N\n                                  :mod (x12 / N))\n                        :time (x8 / N\n                                  :op1 (x11 / V\n                                            :ARG0 x4\n                                            :duration (x13 / ADJ\n                                                           :op1 (x14 / NUM\n                                                                     :quant 1\n                                                                     :unit (x15 / N))))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / V\n                        :ARG0 x4\n                        :ARG1 (x6 / N\n                                  :mod (x10 / ADJ))\n                        :ARG2 (x7 / N)\n                        :time (x9 / N\n                                  :mod (x12 / N))\n                        :time (x8 / N\n                                  :op1 (x11 / V\n                                            :ARG0 x4\n                                            :duration (x13 / ADJ\n                                                           :op1 (x14 / NUM\n                                                                     :quant 1\n                                                                     :unit (x15 / N))))))))",
+  "candidate_template_amr_sha256": "a5f2de81fedcd2de24f93c383ab2243d9194dd42d370b15893a500bc801e030a",
+  "score_seed": 2889660317,
+  "threshold": 0.75,
+  "score": 0.36254117364765065,
+  "accepted": false
+}

@@ -1,0 +1,58 @@
+{
+  "prompt_id": "c4-validation-1593",
+  "source_sha256": "cbc2e75331423859f8cefae4b2c0035ac688d3ce91aa46d3767aa28de933ec30",
+  "passage_sha256": "afc88f99e5862768aca07e3194dff921b58157dbedf6bc89f5e50574a65b6e4c",
+  "runtime_sha256": "50d1e49bd93e587689d07cf999634f3ff6ddb85fada010eb48cebbb728164e63",
+  "style_request_sha256": "eec2209087b38eea490cae7ae48a84a1c5882ef4ccc7f9b1d168bd374e8fe648",
+  "grounding_request_sha256": "d5f0bae874a0f599e6e0a42cf470a491a59c3030f07e74ea0cbda7f6406663f2",
+  "style_response": {
+    "id": "da997e7c-760e-43b9-9b5c-32768ba16b6e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 502,
+      "completion_tokens": 94,
+      "total_tokens": 596,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 502
+    },
+    "content": "{\n  \"fluency\": 2,\n  \"coherence\": 1,\n  \"nonredundancy\": 2,\n  \"severe_problem\": true,\n  \"reason\": \"The passage is a disjointed list of unrelated sports and news facts with no narrative or logical connection, making it largely incoherent. It also contains multiple references to Isaiah Thomas (the basketball player and the historical figure) without clarification, creating confusion and redundancy.\"\n}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "6916052b-5e18-4c40-a36e-32d69ec89b83",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1104,
+      "completion_tokens": 249,
+      "total_tokens": 1353,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1104
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": false,\n  \"duplicate_pairs\": [],\n  \"issues\": [\n    {\n      \"index\": 13,\n      \"candidate_claim\": \"He performed the first public reading of the Declaration of Independence in Worcester, Massachusetts and reported the first account of the Battles of Lexington and Concord.\",\n      \"source_evidence\": \"He performed the first public reading of the Declaration of Independence in Worcester, Massachusetts and reported the first account of the Battles of Lexington and Concord.\",\n      \"reason\": \"The sentence uses the pronoun 'He' without an explicit referent in the sentence, making it not self-contained.\"\n    },\n    {\n      \"index\": 14,\n      \"candidate_claim\": \"He was the founder of the American Antiquarian Society.\",\n      \"source_evidence\": \"He was the founder of the American Antiquarian Society.\",\n      \"reason\": \"The sentence uses the pronoun 'He' without an explicit referent in the sentence, making it not self-contained.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 2,
+    "coherence": 1,
+    "nonredundancy": 2,
+    "severe_problem": true,
+    "reason": "The passage is a disjointed list of unrelated sports and news facts with no narrative or logical connection, making it largely incoherent. It also contains multiple references to Isaiah Thomas (the basketball player and the historical figure) without clarification, creating confusion and redundancy."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  },
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

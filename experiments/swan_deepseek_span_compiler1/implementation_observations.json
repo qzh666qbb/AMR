@@ -1,0 +1,40 @@
+{
+  "status": "posthoc_nonoverriding_observation",
+  "formal_decision": "stop_deepseek_span_compiler_route",
+  "planning": {
+    "batches": 10,
+    "strictly_decoded_batches": 9,
+    "decoded_plans": 270,
+    "failed_batch": {
+      "prompt_id": "c4-validation-1643",
+      "batch": 1,
+      "finish_reason": "stop",
+      "observed_plan_count": 29,
+      "required_plan_count": 30
+    }
+  },
+  "compiler_check_pass_counts": {
+    "denominator": 270,
+    "evidence_in_source": 256,
+    "ordered_nonoverlapping_spans": 235,
+    "span_punctuation": 217,
+    "span_boundaries": 255,
+    "word_bounds": 57,
+    "one_terminal_period": 217,
+    "resolved_subject_as_implemented": 206,
+    "normalized_unique": 269,
+    "prior_jaccard": 268,
+    "all_checks": 16
+  },
+  "implementation_bias": {
+    "issue": "The shared unresolved-pronoun set omitted the second-person pronoun 'you', although the protocol rejects unresolved pronoun subjects.",
+    "formal_selected_counts": [5, 0, 4, 2, 5],
+    "saved-response_reclassification_with_you_rejected": [3, 0, 4, 2, 5],
+    "formally_eligible_you_plans_removed": 2,
+    "scope_limit": "The second planning batch was conditioned on the formal first-batch selection, so this is only a saved-response reclassification, not a counterfactual rerun."
+  },
+  "scientific_effect": "The discrepancy can only reduce the already failing construction counts. It does not change any document pass, parser decision, continuation gate, or final decision.",
+  "formal_labels_changed": false,
+  "manifest_changed": false,
+  "decision_changed": false
+}

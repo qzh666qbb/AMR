@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-train-00002-00000110",
+  "ordinal": 0,
+  "request_sha256": "ee2064e36f32661cc9e1a34f6b6c7d4ba7fc0dcb0560b50a204abc576f0b1f94",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nNFL.com's Ian Rapoport reported Thursday that the Cardinals expect to soon cut Kolb, according to two sources briefed on the situation. \"He won't be on the roster by this weekend,\" one source told Rapoport. The timing of the news makes sense. Kolb is due a $2 million roster bonus on March 17, and he's due $9 million in base salary in 2013. The Cardinals made it clear that Kolb would have to take a significant pay cut to remain with the team. It sounds like that's not going to happen. It's quite possible the Cardinals simply decided Kolb wasn't a fit for new coach Bruce Arians' vertical offense. With Drew Stanton in place after signing in free agency, the Cardinals now look comfortable enough at quarterback. They have Stanton, Brian Hoyer, Ryan Lindley and John Skelton on the roster. We'd expect Lindley or Skelton to be released, and the Cardinals probably will add a quarterback in the draft. Kolb's agents could push for a resolution shortly before the free-agent market dries up. Matt Cassel was released Thursday, joining Ryan Fitzpatrick as the best free-agent quarterbacks available."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T11:44:06.564567+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "754f7730-a888-46ee-9c9d-d2b1e5e1e55a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 391,
+      "completion_tokens": 90,
+      "total_tokens": 481,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 391
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 5, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is fluent and coherent, with clear connections between the reported news, financial details, and team context. It is mostly nonredundant, though the final sentence about other free-agent quarterbacks is somewhat tangential and slightly repetitive in listing available quarterbacks.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2293869169999994
+}

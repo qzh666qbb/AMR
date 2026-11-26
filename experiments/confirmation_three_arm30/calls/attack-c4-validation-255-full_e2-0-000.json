@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-255-full_e2-0",
+  "ordinal": 0,
+  "request_sha256": "a88cbe9acec086c4963598dbb12850b949f006fa9dc2486f57be51f21e90cdbb",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:26:09.228292+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "eac6b4ac-d58d-47d8-8520-a40ff8b672a9",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 51,
+      "total_tokens": 163,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 112
+    },
+    "content": "A deadline was given to New York by the committee. Importance to something is held by New York. Importance to something is held by New York. Importance to something is held by the New York committee. Importance to something is held by the New York committee.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1014195409999843
+}

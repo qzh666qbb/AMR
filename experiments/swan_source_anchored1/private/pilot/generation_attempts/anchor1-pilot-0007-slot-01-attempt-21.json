@@ -1,0 +1,122 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 1,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "0ddc54e8a261e08715462f6526275ad7339ddd7cab7a9739f84ef443a8ac83e6",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    12,
+    8,
+    4,
+    18,
+    29,
+    19,
+    29,
+    21,
+    29,
+    44
+  ],
+  "attempt": 21,
+  "call_id": "anchor1-pilot-0007-slot-01-attempt-21",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "fbe916a14f0c39c01412abb7d2ca2c5f6abee4ebbb18045306ed849ca84f4814",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Major League Baseball's annual amateur draft begins today, and Jeff Deardorff likely will not wait long.",
+  "candidate_sha256": "9ada4fed6f5fc692b105f4b0ad770e00f57edd161f994188fa85d41c61d9cb08",
+  "call_sha256": "50b0d631b3359b59cde2c321a756bf0168b645111fcf412226edcdd2767f5fc4",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 735,
+    "completion_tokens": 22,
+    "total_tokens": 757,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 479
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "c28140a2-e91a-49f6-b17a-2d66498ae90d",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "amateur",
+      "baseball",
+      "begin",
+      "deardorff",
+      "draft",
+      "league",
+      "major",
+      "today",
+      "wait"
+    ],
+    "prior_token_jaccard": [
+      0.07692307692307693
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "amateur",
+        "baseball",
+        "begin",
+        "deardorff",
+        "draft",
+        "expectation",
+        "league",
+        "major",
+        "phone",
+        "ring",
+        "today",
+        "wait"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "amateur",
+        "baseball",
+        "begin",
+        "deardorff",
+        "draft",
+        "jeff",
+        "league",
+        "major",
+        "today",
+        "wait"
+      ]
+    }
+  },
+  "raw_amr": "(a / and\n      :op1 (b / begin-01\n            :ARG1 (d / draft-02\n                  :ARG0 (l / league\n                        :name (n / name\n                              :op1 \"Major\"\n                              :op2 \"League\"\n                              :op3 \"Baseball\"))\n                  :ARG1 (a2 / amateur)\n                  :frequency (r / rate-entity-91\n                        :ARG3 (t / temporal-quantity\n                              :quant 1\n                              :unit (y / year))))\n            :time (t2 / today))\n      :op2 (l2 / likely-01\n            :ARG1 (w / wait-01\n                  :polarity -\n                  :ARG1 (p / person\n                        :name (n2 / name\n                              :op1 \"Jeff\"\n                              :op2 \"Deardorff\"))\n                  :ARG1-of (l3 / long-03))))",
+  "raw_amr_sha256": "1d8883c30257a7b3a1f41d5d769184e96f1f678b0764bc5ac50bc64a720acd4a",
+  "normalized_amr": "(x0 / and\n    :op1 (x1 / begin-01\n             :ARG1 (x3 / draft-02\n                       :ARG0 (x6 / league\n                                 :name (x10 / name\n                                            :op1 \"Major\"\n                                            :op2 \"League\"\n                                            :op3 \"Baseball\"))\n                       :ARG1 (x7 / amateur)\n                       :frequency (x8 / rate-entity-91\n                                      :ARG3 (x11 / temporal-quantity\n                                                 :quant 1\n                                                 :unit (x13 / year))))\n             :time (x4 / today))\n    :op2 (x2 / likely-01\n             :ARG1 (x5 / wait-01\n                       :polarity -\n                       :ARG1 (x9 / person\n                                 :name (x12 / name\n                                            :op1 \"Jeff\"\n                                            :op2 \"Deardorff\"))\n                       :ARG1-of (l3 / long-03))))",
+  "normalized_amr_sha256": "827c717a442157f9d3e0747c4962993d687e74bdea29c5511a25d7517ab666d8",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG0 (x6 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"\n                                            :op3 \"NE\"))\n                       :ARG1 (x7 / NE)\n                       :frequency (x8 / N\n                                      :ARG3 (x11 / NUM\n                                                 :quant 1\n                                                 :unit (x13 / N))))\n             :time (x4 / N))\n    :op2 (x2 / ADJ\n             :ARG1 (x5 / V\n                       :polarity -\n                       :ARG1 (x9 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :ARG1-of (l3 / V))))",
+  "candidate_template_amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / V\n                       :ARG0 (x6 / NE\n                                 :name (x10 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"\n                                            :op3 \"NE\"))\n                       :ARG1 (x7 / NE)\n                       :frequency (x8 / N\n                                      :ARG3 (x11 / NUM\n                                                 :quant 1\n                                                 :unit (x13 / N))))\n             :time (x4 / N))\n    :op2 (x2 / ADJ\n             :ARG1 (x5 / V\n                       :polarity -\n                       :ARG1 (x9 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :ARG1-of (l3 / V))))",
+  "candidate_template_amr_sha256": "79c52305992661f01b3a8e2608f0fb14fdea15b341720ccf835c03a307cb3141",
+  "score_seed": 3461308422,
+  "threshold": 0.75,
+  "score": 0.13953488372093023,
+  "accepted": false
+}

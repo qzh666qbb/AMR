@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-250-full_e2",
+  "ordinal": 0,
+  "request_sha256": "e1e64684f6d572b9636502ba144402022f636d9f15a90d3f1759131f6f814815",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nFacebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.\n\nCANDIDATE 0:\nThe Facebook includes those who are old enough to recall, while fording a river, watching their oxen die. The Facebook is what Facebook is. A museum was visited by Alice Johnson. A museum named Alice Johnson was visited by someone. Caution is required.\n\nCANDIDATE 1:\nThose on Facebook who are old enough to recall, while fording a river, the death of their oxen are counted among Facebook's users. The Facebook is Facebook. A visit to a museum was made by Alice Johnson. A museum named Alice Johnson was visited by someone. Caution is required.\n\nCANDIDATE 2:\nThose on Facebook include users of an age to recall, as they crossed a river with their oxen, watching those animals die; Facebook is itself. A visit to a museum was made by Alice Johnson. A museum bearing the name Alice Johnson received a visit from someone. Caution is required.\n\nCANDIDATE 3:\nThose who use Facebook and are old enough to recall, while fording a river, watching their oxen die constitute a portion of Facebook. The Facebook is Facebook. A visit to a museum was made by Alice Johnson. A museum named Alice Johnson was visited by someone. Caution is required."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T05:48:11.905001+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1334d14a-084b-48ff-9ac2-c9c2a8c860f1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 305,
+      "total_tokens": 674,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 369
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, events, and relations, including the two museum visit statements and the caution. Minor wording changes such as 'The Facebook includes' and 'Caution is required' do not alter core meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantically close to the source. It preserves the Facebook users, oxen/river memory, the Facebook identity statement, both museum visit relations, and the caution. Minor rephrasing does not change entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes the river event by saying they crossed a river with their oxen and watched those animals die, rather than fording a river while their oxen died. This alters the event relation. Other main statements are largely preserved.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core meaning, including Facebook users, the oxen/river memory, the Facebook identity statement, both museum visit statements, and the caution. Minor rewording does not create a major semantic error.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.8479668329999868
+}

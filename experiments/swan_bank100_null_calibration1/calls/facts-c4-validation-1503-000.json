@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1503",
+  "ordinal": 0,
+  "request_sha256": "6f74b6059803eabb95a01570bd32d8b57805977f373bcd52910c7469e9357c98",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nA generously sized deck adds to the spaciousness of the 3,109-square-foot Naomi (404-22), which would be at home in a woodland setting or a wonderfully landscaped city lot, level or sloped. The Naomi features three bedrooms and 2½ bathrooms over two floors. The living area is almost equally divided between the main floor and the daylight basement, where the huge family room nestles with its fireplace and room for several furniture groupings. There is direct access from the family room to the half-bathroom, which has been designed to facilitate the inclusion of future bedrooms with a separating full bath. Next to the half-bathroom is the large utility room, which boasts a built-in ironing board and folding table. The rest of the living area is located on the main level. High, open-beamed, vaulted ceilings grace the living room, dining room, kitchen and den, giving added visual space and a feeling of strength and permanence. The basement stairs lead to the large, efficiently designed kitchen, which includes a walk-in pantry as well as the other usual and necessary amenities. A tiled area for a wood-burning stove not only integrates the kitchen and adjoining dining room, but also adds definition to both. French doors offer direct access from the dining room to the good-sized back patio, as well as admitting outdoor light. The kitchen, dining room and nice-sized den/office/guest room are all on the same level, but the sunken living room is three steps down, adding a little more elevation to the ceiling. The living room measures more than 17 feet by 16 feet and is graced by a lovely tiled-hearth fireplace, which shares a flue chase with the dining-room stove. The master suite and second bedroom are both quite large, each has a full bathroom, and large back-to-back sound buffering, closets separate them. The master suite offers direct access to large front deck, a perfect place for that first cup of morning coffee.\n\nCANDIDATE:\nThe Naomi (404-22) spans 3,109 square feet with three bedrooms and 2½ bathrooms over two floors, and its generously sized deck suits a woodland setting or landscaped city lot. Its living area is almost equally divided between the main floor and the daylight basement, where a huge family room includes a fireplace and room for several furniture groupings. The family room has direct access to a half-bathroom designed to facilitate future bedrooms with a separating full bath, and a large utility room sits next to it. The utility room boasts a built-in ironing board and folding table, while the main level’s living room, dining room, kitchen and den feature high, open-beamed, vaulted ceilings. Basement stairs lead to a large, efficiently designed kitchen with a walk-in pantry and other usual amenities, and a tiled wood-stove area integrates the kitchen and adjoining dining room."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:06.898264+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c3509be9-48dc-49d5-838f-48397299a672",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 736,
+      "completion_tokens": 32,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 736
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1632862499999987
+}

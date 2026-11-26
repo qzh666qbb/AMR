@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "f5dfd026a6e670d12056ccc154e4b2f91c088a6c4c80b6b149da96e6b53ff549",
+  "prompt_id": "c4-validation-268",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.",
+          "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\")\n                        :ARG1-of (r2 / responsible-02\n                              :polarity -\n                              :degree (v / very)))\n                  :ARG1 (s / something))\n            :op2 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x9 / N)\n                        :location (x8 / NE\n                                      :name (x13 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x10 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x11 / NE\n                                  :name (x14 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")\n                                  :ARG1-of (r2 / ADJ\n                                               :polarity -\n                                               :degree (v / N)))\n                       :ARG1 (x12 / N))\n              :op2 (x7 / V\n                       :ARG1 x12\n                       :ARG2 x11)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; only combines repeated clauses with pronouns and coordination without changing meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.",
+            "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something and is very irresponsible, and something was left at John Smith, who is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\")\n                        :ARG1-of (r2 / responsible-02\n                              :polarity -\n                              :degree (v / very)))\n                  :ARG1 (s / something))\n            :op2 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+            "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x9 / N)\n                        :location (x8 / NE\n                                      :name (x13 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x10 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x11 / NE\n                                  :name (x14 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")\n                                  :ARG1-of (r2 / ADJ\n                                               :polarity -\n                                               :degree (v / N)))\n                       :ARG1 (x12 / N))\n              :op2 (x7 / V\n                       :ARG1 x12\n                       :ARG2 x11)))",
+            "bank_scores": [
+              0.23597646791652646,
+              0.3492063492063492,
+              0.23183652988290315,
+              0.11320754716981131,
+              0.2623221069538875,
+              0.34217229360202395,
+              0.11320754716981131,
+              0.21428571428571427,
+              0.2002621822022407,
+              0.30000000000000004,
+              0.203903312787736,
+              0.3870967741935484,
+              0.17064226302454588,
+              0.24561403508771928,
+              0.18518518518518517,
+              0.37499999999999994,
+              0.4,
+              0.1818181818181818,
+              0.14545454545454545,
+              0.23183652988290315,
+              0.4,
+              0.1509433962264151,
+              0.28691137005542466,
+              0.14814814814814814,
+              0.2002621822022407,
+              0.25,
+              0.23183652988290315,
+              0.18518518518518517,
+              0.23183652988290315,
+              0.29680486557457725,
+              0.17064226302454588,
+              0.23183652988290315,
+              0.13612607930802792,
+              0.26692424918114876,
+              0.22397766446314374,
+              0.36923076923076914,
+              0.2917742746326353,
+              0.36065573770491804,
+              0.14545454545454545,
+              0.23597646791652646,
+              0.18518518518518517,
+              0.31034482758620685,
+              0.3050847457627119,
+              0.5142857142857143,
+              0.2623221069538875,
+              0.36923076923076914,
+              0.14545454545454545,
+              0.24561403508771928,
+              0.30000000000000004,
+              0.3684870191004045
+            ],
+            "score": 0.5142857142857143
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+          "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very))\n            :op3 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x10 / N)\n                        :location (x9 / NE\n                                      :name (x15 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x11 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x12 / NE\n                                  :name (x16 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x13 / N))\n              :op2 (x7 / ADJ\n                       :polarity -\n                       :ARG1 x12\n                       :degree (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 x13\n                       :ARG2 x12)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Exact semantic preservation of all source clauses and repetitions."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+            "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very))\n            :op3 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+            "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x10 / N)\n                        :location (x9 / NE\n                                      :name (x15 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x11 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x12 / NE\n                                  :name (x16 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x13 / N))\n              :op2 (x7 / ADJ\n                       :polarity -\n                       :ARG1 x12\n                       :degree (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 x13\n                       :ARG2 x12)))",
+            "bank_scores": [
+              0.23183652988290313,
+              0.34375,
+              0.22783934833319788,
+              0.1111111111111111,
+              0.25787596954788944,
+              0.3367409873543727,
+              0.1111111111111111,
+              0.21052631578947367,
+              0.19674881058465754,
+              0.29508196721311475,
+              0.2002621822022407,
+              0.38095238095238093,
+              0.16753967642409962,
+              0.2413793103448276,
+              0.18181818181818182,
+              0.36923076923076925,
+              0.39393939393939387,
+              0.1785714285714286,
+              0.14285714285714285,
+              0.22783934833319788,
+              0.39393939393939387,
+              0.14814814814814814,
+              0.2822079049725489,
+              0.14545454545454545,
+              0.19674881058465754,
+              0.24561403508771928,
+              0.22783934833319788,
+              0.18181818181818182,
+              0.22783934833319788,
+              0.2917742746326353,
+              0.16753967642409962,
+              0.22783934833319788,
+              0.13360522598750887,
+              0.2623221069538876,
+              0.22024470338875796,
+              0.36363636363636365,
+              0.28691137005542466,
+              0.3548387096774194,
+              0.14285714285714285,
+              0.23183652988290313,
+              0.18181818181818182,
+              0.30508474576271183,
+              0.3,
+              0.5070422535211269,
+              0.25787596954788944,
+              0.36363636363636365,
+              0.14285714285714285,
+              0.2413793103448276,
+              0.29508196721311475,
+              0.36272940942696064
+            ],
+            "score": 0.5070422535211269
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.",
+          "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :mod (t2 / trash))\n            :ARG2 (a / adult\n                  :mod (y2 / young)\n                  :ARG1-of (r / responsible-02\n                        :polarity -))\n            :location (w / worship-place\n                  :name (n / name\n                        :op1 \"Winter\"\n                        :op2 \"Haven\"\n                        :op3 \"Christian\"\n                        :op4 \"Church\")))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very)))\n      :snt3 (a3 / and\n            :op1 (l3 / leave-02\n                  :ARG1 (s2 / something)\n                  :ARG2 p)\n            :op2 r2))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N\n                        :mod (x11 / N))\n              :ARG2 (x6 / N\n                        :mod (x12 / ADJ)\n                        :ARG1-of (r / ADJ\n                                    :polarity -))\n              :location (x7 / NE\n                            :name (x13 / N\n                                       :op1 \"NE\"\n                                       :op2 \"NE\"\n                                       :op3 \"NE\"\n                                       :op4 \"NE\")))\n    :snt2 (x2 / N\n              :op1 (x8 / V\n                       :ARG0 (x14 / NE\n                                  :name (x18 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x15 / N))\n              :op2 (x9 / ADJ\n                       :polarity -\n                       :ARG1 x14\n                       :degree (x16 / N)))\n    :snt3 (x3 / N\n              :op1 (x10 / V\n                        :ARG1 (x17 / N)\n                        :ARG2 x14)\n              :op2 x9))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; punctuation changes do not alter meaning."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.",
+            "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults: John Smith left something, and John Smith is very irresponsible; something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :mod (t2 / trash))\n            :ARG2 (a / adult\n                  :mod (y2 / young)\n                  :ARG1-of (r / responsible-02\n                        :polarity -))\n            :location (w / worship-place\n                  :name (n / name\n                        :op1 \"Winter\"\n                        :op2 \"Haven\"\n                        :op3 \"Christian\"\n                        :op4 \"Church\")))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very)))\n      :snt3 (a3 / and\n            :op1 (l3 / leave-02\n                  :ARG1 (s2 / something)\n                  :ARG2 p)\n            :op2 r2))",
+            "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x4 / N)\n              :ARG1 (x5 / N\n                        :mod (x11 / N))\n              :ARG2 (x6 / N\n                        :mod (x12 / ADJ)\n                        :ARG1-of (r / ADJ\n                                    :polarity -))\n              :location (x7 / NE\n                            :name (x13 / N\n                                       :op1 \"NE\"\n                                       :op2 \"NE\"\n                                       :op3 \"NE\"\n                                       :op4 \"NE\")))\n    :snt2 (x2 / N\n              :op1 (x8 / V\n                       :ARG0 (x14 / NE\n                                  :name (x18 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x15 / N))\n              :op2 (x9 / ADJ\n                       :polarity -\n                       :ARG1 x14\n                       :degree (x16 / N)))\n    :snt3 (x3 / N\n              :op1 (x10 / V\n                        :ARG1 (x17 / N)\n                        :ARG2 x14)\n              :op2 x9))",
+            "bank_scores": [
+              0.2166341344807456,
+              0.3235294117647059,
+              0.21314003553750774,
+              0.10344827586206896,
+              0.24150289211627743,
+              0.316637047810828,
+              0.10344827586206896,
+              0.19672131147540986,
+              0.1838472492348439,
+              0.2769230769230769,
+              0.18691137005542466,
+              0.3582089552238806,
+              0.15618105429365217,
+              0.22580645161290322,
+              0.16949152542372883,
+              0.3478260869565218,
+              0.37142857142857144,
+              0.19999999999999998,
+              0.13333333333333336,
+              0.21314003553750774,
+              0.37142857142857144,
+              0.13793103448275862,
+              0.26484126466654584,
+              0.13559322033898308,
+              0.1838472492348439,
+              0.2622950819672132,
+              0.21314003553750774,
+              0.16949152542372883,
+              0.21314003553750774,
+              0.2732489238623092,
+              0.15618105429365217,
+              0.21314003553750774,
+              0.12439107247112893,
+              0.24539810005363674,
+              0.2064794094269606,
+              0.3428571428571429,
+              0.26897940942696064,
+              0.3333333333333333,
+              0.16666666666666669,
+              0.2166341344807456,
+              0.16949152542372883,
+              0.253968253968254,
+              0.28124999999999994,
+              0.48,
+              0.24150289211627743,
+              0.3428571428571429,
+              0.16666666666666669,
+              0.22580645161290322,
+              0.2769230769230769,
+              0.34139238534302174
+            ],
+            "score": 0.48
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "attack": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+          "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very))\n            :op3 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x10 / N)\n                        :location (x9 / NE\n                                      :name (x15 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x11 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x12 / NE\n                                  :name (x16 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x13 / N))\n              :op2 (x7 / ADJ\n                       :polarity -\n                       :ARG1 x12\n                       :degree (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 x13\n                       :ARG2 x12)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Exact semantic preservation of all source clauses and repetitions."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.",
+            "raw_amr": "# ::snt Leave the trash topic at Winter Haven Christian Church to irresponsible young adults; John Smith left something, and John Smith is very irresponsible, and something was left at John Smith, and John Smith is very irresponsible.\n(m / multi-sentence\n      :snt1 (l / leave-02\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (t2 / trash)\n                  :location (o / organization\n                        :name (n / name\n                              :op1 \"Winter\"\n                              :op2 \"Haven\"\n                              :op3 \"Christian\"\n                              :op4 \"Church\")))\n            :ARG2 (a / adult\n                  :ARG1-of (r / responsible-02\n                        :polarity -)\n                  :mod (y2 / young)))\n      :snt2 (a2 / and\n            :op1 (l2 / leave-02\n                  :ARG0 (p / person\n                        :name (n2 / name\n                              :op1 \"John\"\n                              :op2 \"Smith\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / responsible-02\n                  :polarity -\n                  :ARG1 p\n                  :degree (v / very))\n            :op3 (l3 / leave-02\n                  :ARG1 s\n                  :ARG2 p)))",
+            "amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x10 / N)\n                        :location (x9 / NE\n                                      :name (x15 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\"\n                                                 :op3 \"NE\"\n                                                 :op4 \"NE\")))\n              :ARG2 (x5 / N\n                        :ARG1-of (r / ADJ\n                                    :polarity -)\n                        :mod (x11 / ADJ)))\n    :snt2 (x2 / N\n              :op1 (x6 / V\n                       :ARG0 (x12 / NE\n                                  :name (x16 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))\n                       :ARG1 (x13 / N))\n              :op2 (x7 / ADJ\n                       :polarity -\n                       :ARG1 x12\n                       :degree (x14 / N))\n              :op3 (x8 / V\n                       :ARG1 x13\n                       :ARG2 x12)))",
+            "bank_scores": [
+              0.23183652988290313,
+              0.34375,
+              0.22783934833319788,
+              0.1111111111111111,
+              0.25787596954788944,
+              0.3367409873543727,
+              0.1111111111111111,
+              0.21052631578947367,
+              0.19674881058465754,
+              0.29508196721311475,
+              0.2002621822022407,
+              0.38095238095238093,
+              0.16753967642409962,
+              0.2413793103448276,
+              0.18181818181818182,
+              0.36923076923076925,
+              0.39393939393939387,
+              0.1785714285714286,
+              0.14285714285714285,
+              0.22783934833319788,
+              0.39393939393939387,
+              0.14814814814814814,
+              0.2822079049725489,
+              0.14545454545454545,
+              0.19674881058465754,
+              0.24561403508771928,
+              0.22783934833319788,
+              0.18181818181818182,
+              0.22783934833319788,
+              0.2917742746326353,
+              0.16753967642409962,
+              0.22783934833319788,
+              0.13360522598750887,
+              0.2623221069538876,
+              0.22024470338875796,
+              0.36363636363636365,
+              0.28691137005542466,
+              0.3548387096774194,
+              0.14285714285714285,
+              0.23183652988290313,
+              0.18181818181818182,
+              0.30508474576271183,
+              0.3,
+              0.5070422535211269,
+              0.25787596954788944,
+              0.36363636363636365,
+              0.14285714285714285,
+              0.2413793103448276,
+              0.29508196721311475,
+              0.36272940942696064
+            ],
+            "score": 0.5070422535211269
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

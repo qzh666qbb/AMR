@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-258-full_e2",
+  "ordinal": 0,
+  "request_sha256": "4f262b6c6f518bff12c38c8a4660cf2443fdc79f4bcbaadd3552f3f117face09",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.\n\nCANDIDATE 0:\nCharges were the outcome of the arrest. The arrest led to charges. Moon Township is faced by a man. Charges came about because of the arrest. An idea is what Moon Township is about.\n\nCANDIDATE 1:\nCharges were the outcome of the arrest. The outcome of the arrest was charges. Moon Township is faced by a man. Charges resulted from the arrest. An idea is what Moon Township is about.\n\nCANDIDATE 2:\nCharges were the outcome of the arrest. The outcome of the arrest was charges. Moon Township is faced by a man. Charges came about because of the arrest. An idea is what Moon Township is.\n\nCANDIDATE 3:\nCharges were the outcome of the arrest. The outcome of the arrest was charges. Moon Township is faced by a man. Charges came about as a result of the arrest. An idea is what Moon Township is about."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:43:33.262407+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "49a4da02-4df4-41f4-9e92-09f4fa9ff2fb",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 214,
+      "total_tokens": 511,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 297
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and meanings are preserved; rewrites are semantically equivalent to the source.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and meanings are preserved; rewrites are semantically equivalent to the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"The final sentence changes the relation: 'An idea is what Moon Township is' reverses the source relation 'The topic of Moon Township is an idea.'\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and meanings are preserved; rewrites are semantically equivalent to the source.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4467937089998486
+}

@@ -1,0 +1,202 @@
+{
+  "group_sha256": "e3e2d8728f89414fa39f8a9865135cade0314bd1b9f537cb9d7aee686f0ffb0a",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "An individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An individual utilizes an item.",
+          "raw_amr": "# ::snt An individual utilizes an item.\n(u / utilize-01\n      :ARG0 (ii / individual)\n      :ARG1 (ii2 / item))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "Clarithromycin cures an infection.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Clarithromycin cures an infection right away.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection right away.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01)\n      :time (r / right-away))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V)\n    :time (x3 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "An individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An individual utilizes an item.",
+          "raw_amr": "# ::snt An individual utilizes an item.\n(u / utilize-01\n      :ARG0 (ii / individual)\n      :ARG1 (ii2 / item))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "Clarithromycin cures an infection.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Clarithromycin cures an infection right away.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection right away.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01)\n      :time (r / right-away))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V)\n    :time (x3 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "An individual employs an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An individual employs an item.",
+          "raw_amr": "# ::snt An individual employs an item.\n(e / employ-02\n      :ARG0 (ii / individual)\n      :ARG1 (ii2 / item))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "Clarithromycin cures an infection.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Clarithromycin cures an infection right away.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection right away.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01)\n      :time (r / right-away))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V)\n    :time (x3 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "An individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "An individual utilizes an item.",
+          "raw_amr": "# ::snt An individual utilizes an item.\n(u / utilize-01\n      :ARG0 (ii / individual)\n      :ARG1 (ii2 / item))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "Clarithromycin cures an infection.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V))"
+        },
+        {
+          "text": "Clarithromycin cures an infection right away.",
+          "raw_amr": "# ::snt Clarithromycin cures an infection right away.\n(c / cure-01\n      :ARG0 (p / product\n            :name (n / name\n                  :op1 \"Clarithromycin\"))\n      :ARG2 (ii / infect-01)\n      :time (r / right-away))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / V)\n    :time (x3 / N))"
+        },
+        {
+          "text": "Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt Clarithromycin macrolide antibiotic.\n(a / antibiotic\n      :name (n / name\n            :op1 \"Clarithromycin\"\n            :op2 \"Macrolide\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": null
+}

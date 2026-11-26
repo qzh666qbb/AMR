@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-09-17T07:14:10.812413+00:00",
+  "status": "frozen_remote_unauthorized",
+  "workflow": "swan_positive_deepseek_preflight1",
+  "source_manifest_sha256": "b049d4e4ad97285959d602f978d3fff0247ae0195a99ccce1a652ac4fb8a80bd",
+  "official_execution_contract_sha256": "6ad9cc3c1f616bae23c6f55c8bf82c06f88e1e90f3d99b8cae616f510a79e207",
+  "sources": [
+    {
+      "allocation_id": "pilot-000",
+      "generation_prompt": "In response to your article \"US needs fast policy fix on India, Pakistan\" (Feb.",
+      "normalized_source_sha256": "89523fb01ba3f02e62deda6d8f006018178a3ad0b779b8d582532b449f1a35fe"
+    },
+    {
+      "allocation_id": "pilot-001",
+      "generation_prompt": "The FINANCIAL -- With the number of displaced people in the world at more than 60 million in 2015 \u2013 a total that counts both those living inside and outside of their.",
+      "normalized_source_sha256": "f1f8aeb8f630558290f675b9f83a360b876e6f50d1395446e19fa247c0812737"
+    },
+    {
+      "allocation_id": "pilot-002",
+      "generation_prompt": "The CTA Red Lline subway track at the Roosevelt Road station on September 27, 2012.",
+      "normalized_source_sha256": "f88aafc9832db86c79b49d3a12ba7dad21683670febbae73a56c567722131dab"
+    },
+    {
+      "allocation_id": "pilot-003",
+      "generation_prompt": "Business confidence and expectations for revenue and exports are down in several major economies that have China as a major trading partner.",
+      "normalized_source_sha256": "7c58b6ed032cc945ca36d86ab7ff1ef5206b425785ed265fe099eb9464de201f"
+    },
+    {
+      "allocation_id": "pilot-004",
+      "generation_prompt": "Wales defender James Chester hopes new national coach Paul Trollope can continue the good work done by outgoing assistant boss Kit Symons.",
+      "normalized_source_sha256": "9d30534519b48a908a21d5143be4db7655684e051f8118ca822338a9535546a3"
+    }
+  ],
+  "backend": {
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "model_requested": "deepseek-flash",
+    "required_model_returned": "deepseek-flash",
+    "thinking": "disabled",
+    "not_official_equivalent": true,
+    "reason": "DeepSeek-V4.1-Flash replaces Claude Sonnet 4.5 only for backend feasibility."
+  },
+  "protocol": {
+    "documents": 5,
+    "slots_per_document": 1,
+    "max_trials_per_slot": 10,
+    "max_templates_per_slot": 2,
+    "retries_per_template": 5,
+    "s2match_threshold": 0.75,
+    "max_new_tokens": 50,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "probe_calls": 1,
+    "maximum_generation_calls": 50,
+    "maximum_total_calls": 51,
+    "continue_gate": "At least 3 of 5 first slots accepted within 10 trials. Otherwise stop the DeepSeek route.",
+    "no_parameter_changes_after_outputs": true,
+    "no_detection": true,
+    "no_attack": true,
+    "no_tpr_or_asr_claim": true
+  },
+  "packages": {
+    "requests": "2.32.5",
+    "torch": "2.4.1",
+    "transformers": "4.45.2"
+  },
+  "dependencies": {
+    "scripts/run_swan_positive_deepseek_preflight.py": "bcc67355425673710871c7ed4960ba5926e69cbe86179a8834ca70d4485e1317",
+    "scripts/test_swan_positive_deepseek_preflight.py": "3d69bae5ff0d64c850503619ad635bc757e6e5357e7f9fc706ca4cb4a31dfa02",
+    "scripts/run_swan_positive_collection.py": "4c337dcc3e42c9ee991eabad09cf9cee83edd984c3307cd2647537975d234afd",
+    "experiments/swan_positive_collection1/source_manifest.json": "b049d4e4ad97285959d602f978d3fff0247ae0195a99ccce1a652ac4fb8a80bd",
+    "experiments/swan_positive_collection1/execution_contract_v3.json": "6ad9cc3c1f616bae23c6f55c8bf82c06f88e1e90f3d99b8cae616f510a79e207",
+    "third_party/SWAN_official_2ca0c207_clean/injection/injection_amr_utils.py": "a9465e8e8cb7e1e9560179bcd8395e9b3b12bca307b8192bcd64e7dee0726f4f",
+    "third_party/swan_s2match_runtime_711a231d/provenance.json": "01ae9f4b40c86b0588c7e31f8e5b2f6ab481c7be7cfbe7530e64d206e3bffdec"
+  },
+  "authorization": {
+    "required_status": "explicitly_authorized",
+    "required_fields": [
+      "max_cost_usd",
+      "max_model_calls",
+      "explicit_user_statement",
+      "approved_at",
+      "credential_rotated"
+    ],
+    "active_file_exists": false
+  },
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  }
+}

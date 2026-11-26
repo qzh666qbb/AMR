@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-251-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "d2addbc8519e820745c0df67c00de6cd5ea99931bd0ccdcace3a078410a7c0c0",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nStart a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\n\nCANDIDATE 0:\nStart a small farm! Alice Johnson farms in a small area, a small farm of an idea. Start your small farm on the idea of Alice Johnson; Alice Johnson was not started.\n\nCANDIDATE 1:\nStart a small farm on the idea of Alice Johnson, who farms in a small area—a small farm of an idea—and start your small farm on the idea of Alice Johnson, though Alice Johnson was not started.\n\nCANDIDATE 2:\nStart a small farm! Alice Johnson farms in a small area, a small farm of an idea, so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.\n\nCANDIDATE 3:\nStart a small farm! Alice Johnson farms in a small area—a small farm of an idea—so start your small farm on the idea of Alice Johnson; Alice Johnson was not started."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:11:50.959246+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f1cbf02c-d33b-41ef-8029-ee06679937e1",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 289,
+      "completion_tokens": 215,
+      "total_tokens": 504,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 289
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, polarity, and relations; only punctuation and conjunction changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Adds a relative clause and repeats the instruction, but no entity, number, polarity, modality, attribution, event, or relation is changed.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Adds 'so' as a connective, slightly altering discourse relation but not changing core meaning or entities.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Uses em dashes and 'so' for flow; semantic content and all key relations remain intact.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8330231669999932
+}

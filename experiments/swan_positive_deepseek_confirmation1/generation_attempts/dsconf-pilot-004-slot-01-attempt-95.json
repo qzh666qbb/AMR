@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 1,
+  "attempt": 95,
+  "call_id": "dsconf-pilot-004-slot-01-attempt-95",
+  "template_index": 24,
+  "template": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / X))",
+  "template_sha256": "08e052bba48617e7abdfa1752886ef3c5ca0fb0b0968b577f8eb463e454728c0",
+  "user_prompt_sha256": "5f865958720d071914030dd49a153c6597db37c4c564d7310c464975e9ec43d6",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "eaad2ffbdbd32feba9b057bb24a21843e90be48572ec2a21e6f261786ee8f5e1",
+  "candidate": "The Supreme Court should consider whether the union fees are fair to the millions of teachers and other public employees.",
+  "candidate_sha256": "ede6e45126e05726e6e077998e6e18a8f48fc64df357e6da9024ff9f64c7bc6e",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 21,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 201
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "04132c08-37f8-4f96-ae40-cfa0bcf9621c",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(r / recommend-01\n      :ARG1 (c / consider-02\n            :ARG0 (g / government-organization\n                  :name (n / name\n                        :op1 \"Supreme\"\n                        :op2 \"Court\"))\n            :ARG1 (t / truth-value\n                  :polarity-of (f / fair-01\n                        :ARG1 (f2 / fee\n                              :mod (u / union))\n                        :ARG2 (a / and\n                              :op1 (p / person\n                                    :ARG0-of (t2 / teach-01)\n                                    :quant (m / multiple\n                                          :op1 1000000))\n                              :op2 (p2 / person\n                                    :ARG1-of (e / employ-01\n                                          :ARG0 g\n                                          :ARG1-of (p3 / public-02)))\n                              :mod (o / other))))))",
+  "raw_amr_sha256": "b4da29744223b6df2c09958a1a50731ea77a3b2fdd449fadb9dcad9c1063b713",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / N\n                        :polarity-of (f / ADJ\n                                        :ARG1 (f2 / N\n                                                  :mod (u / N))\n                                        :ARG2 (a / N\n                                                 :op1 (p / N\n                                                         :ARG0-of (t2 / V)\n                                                         :quant (m / N\n                                                                   :op1 1000000))\n                                                 :op2 (p2 / N\n                                                          :ARG1-of (e / V\n                                                                      :ARG0 x2\n                                                                      :ARG1-of (p3 / N)))\n                                                 :mod (o / ADJ))))))",
+  "candidate_template_amr_sha256": "88fea67384504720b386725d037dfacbd6080a2c8ac37e9f2efa6c7724c005d9",
+  "score_seed": 2325789891,
+  "threshold": 0.75,
+  "score": 0.26666666666666666,
+  "accepted": false
+}

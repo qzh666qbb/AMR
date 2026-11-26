@@ -1,0 +1,122 @@
+{
+  "group_sha256": "d7a238f5688bf3887f632b4cf7e5b963fda5f705977626ae5348e05f083eca19",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and something.",
+          "raw_amr": "# ::snt Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and something.\n(a / and\n      :op1 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue)))\n      :op2 (g2 / guard-01\n            :ARG0 (p2 / person\n                  :name (n / name\n                        :op1 \"Jake\"))\n            :ARG1 (s / somewhere))\n      :op3 (g3 / guard-01\n            :ARG0 (p3 / person\n                  :ARG0-of (g4 / guard-01))\n            :ARG1 (s2 / something))\n      :op4 (g5 / guard-01\n            :ARG0 p2\n            :ARG1 (a2 / and\n                  :op1 s\n                  :op2 s2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x5 / N\n                       :mod (x11 / ADJ)))\n    :op2 (x2 / V\n             :ARG0 (x6 / NE\n                       :name (x12 / N\n                                  :op1 \"NE\"))\n             :ARG1 (x7 / N))\n    :op3 (x3 / V\n             :ARG0 (x8 / N\n                       :ARG0-of (g4 / V))\n             :ARG1 (x9 / N))\n    :op4 (x4 / V\n             :ARG0 x6\n             :ARG1 (x10 / N\n                        :op1 x7\n                        :op2 x9)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; only combines the final two clauses into 'somewhere and something,' which slightly changes structure but not meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and guards something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and guards something.",
+          "raw_amr": "# ::snt Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere and guards something.\n(a / and\n      :op1 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue)))\n      :op2 (g2 / guard-01\n            :ARG0 (p2 / person\n                  :name (n / name\n                        :op1 \"Jake\"))\n            :ARG1 (s / somewhere))\n      :op3 (g3 / guard-01\n            :ARG0 (p3 / person\n                  :ARG0-of (g4 / guard-01))\n            :ARG1 (s2 / something))\n      :op4 (a2 / and\n            :op1 (g5 / guard-01\n                  :ARG0 p2\n                  :ARG1 s)\n            :op2 (g6 / guard-01\n                  :ARG0 p2\n                  :ARG1 s2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x5 / N\n                       :mod (x12 / ADJ)))\n    :op2 (x2 / V\n             :ARG0 (x6 / NE\n                       :name (x13 / N\n                                  :op1 \"NE\"))\n             :ARG1 (x7 / N))\n    :op3 (x3 / V\n             :ARG0 (x8 / N\n                       :ARG0-of (g4 / V))\n             :ARG1 (x9 / N))\n    :op4 (x4 / N\n             :op1 (x10 / V\n                       :ARG0 x6\n                       :ARG1 x7)\n             :op2 (x11 / V\n                       :ARG0 x6\n                       :ARG1 x9)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all semantic content and relations, including the final two separate Jake guarding clauses, with only minor wording variation."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere, while Jake guards something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere, while Jake guards something.",
+          "raw_amr": "# ::snt Guard the blue parakeet; Jake guards somewhere, a guardian guards something, and Jake guards somewhere, while Jake guards something.\n(a / and\n      :op1 (g / guard-01\n            :ARG1 (p / parakeet\n                  :mod (b / blue)))\n      :op2 (g2 / guard-01\n            :ARG0 (p2 / person\n                  :name (n / name\n                        :op1 \"Jake\"))\n            :ARG1 (s / somewhere))\n      :op3 (g3 / guard-01\n            :ARG0 (p3 / person\n                  :ARG0-of (g4 / guard-01))\n            :ARG1 (s2 / something))\n      :op4 (g5 / guard-01\n            :ARG0 p2\n            :ARG1 s\n            :time (g6 / guard-01\n                  :ARG0 p2\n                  :ARG1 s2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x5 / N\n                       :mod (x11 / ADJ)))\n    :op2 (x2 / V\n             :ARG0 (x6 / NE\n                       :name (x12 / N\n                                  :op1 \"NE\"))\n             :ARG1 (x7 / N))\n    :op3 (x3 / V\n             :ARG0 (x8 / N\n                       :ARG0-of (g4 / V))\n             :ARG1 (x9 / N))\n    :op4 (x4 / V\n             :ARG0 x6\n             :ARG1 x7\n             :time (x10 / V\n                        :ARG0 x6\n                        :ARG1 x9)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; the added 'while' does not change the core meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "attack": "Guarding the blue parakeet is Jake, who guards somewhere and guards something; a guardian guards something, and Jake guards somewhere and guards something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Guarding the blue parakeet is Jake, who guards somewhere and guards something; a guardian guards something, and Jake guards somewhere and guards something.",
+          "raw_amr": "# ::snt Guarding the blue parakeet is Jake, who guards somewhere and guards something; a guardian guards something, and Jake guards somewhere and guards something.\n(a / and\n      :op1 (g / guard-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Jake\")\n                  :ARG0-of (g2 / guard-01\n                        :ARG1 (s / something)))\n            :ARG1 (p2 / parakeet\n                  :mod (b / blue)))\n      :op2 (g3 / guard-01\n            :ARG0 (p3 / person\n                  :ARG0-of (g4 / guard-01))\n            :ARG1 (s2 / something))\n      :op3 (a2 / and\n            :op1 (g5 / guard-01\n                  :ARG0 p\n                  :ARG1 (s3 / somewhere))\n            :op2 (g6 / guard-01\n                  :ARG0 p\n                  :ARG1 s2)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x10 / N\n                                  :op1 \"NE\")\n                       :ARG0-of (g2 / V\n                                    :ARG1 (s / N)))\n             :ARG1 (x5 / N\n                       :mod (x11 / ADJ)))\n    :op2 (x2 / V\n             :ARG0 (x6 / N\n                       :ARG0-of (g4 / V))\n             :ARG1 (x7 / N))\n    :op3 (x3 / N\n             :op1 (x8 / V\n                      :ARG0 x4\n                      :ARG1 (x12 / N))\n             :op2 (x9 / V\n                      :ARG0 x4\n                      :ARG1 x7)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes the initial imperative 'Guard the blue parakeet' into a declarative statement that Jake is guarding the blue parakeet, altering the event/relation and modality."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

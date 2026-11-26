@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-250-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "4ed65beeb08fa0f9f1b56ca51b1db5d299bcd48c76881601ac98d299f92de65a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nFacebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T05:46:39.712791+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6caec33e-18c3-4640-b667-db44fc08be38",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 46,
+      "total_tokens": 184,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 138
+    },
+    "content": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook, and Facebook is the Facebook; Alice Johnson visited a museum, and someone visited a museum named Alice Johnson, so be careful.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1591838749999965
+}

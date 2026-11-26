@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-274-full_e2",
+  "ordinal": 0,
+  "request_sha256": "38446bcf207e38f8537d6b81bfb9668139f384004e2277853091731580d14e26",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.\n\nCANDIDATE 0:\nThe topic is to be told to Dustin Dewayne Anders, whose name something bears and who died; something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders.\n\nCANDIDATE 1:\nRegarding the topic, information should be conveyed to Dustin Dewayne Anders, who is deceased; this individual, Dustin Dewayne Anders, constitutes the name of something, and something was discussed by Dustin Dewayne Anders, as well as something being discussed by Dustin Dewayne Anders.\n\nCANDIDATE 2:\nThe topic should be told to Dustin Dewayne Anders. Something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders. Something bears the name Dustin Dewayne Anders. Dustin Dewayne Anders is deceased.\n\nCANDIDATE 3:\nThe topic must be told to Dustin Dewayne Anders, who died; Dustin Dewayne Anders is something's name, and something was discussed by Dustin Dewayne Anders, and something was discussed by Dustin Dewayne Anders."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:38:47.015649+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f541a526-4afe-40e5-9afc-2037858aa007",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 337,
+      "completion_tokens": 311,
+      "total_tokens": 648,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 337
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all main propositions and entities, including Dustin Dewayne Anders's death, the topic being told to him, his name being something's name, and two discussions. Minor rephrasing only; no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantically preserves the source content, including death, topic conveyance, name relation, and two discussions. Adds minor wording such as 'information should be conveyed' and 'this individual,' but does not materially change entities, events, or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves all source propositions: Dustin Dewayne Anders died, the topic should be told to him, he is the name of something, and he discussed something twice. No semantic changes.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes modality from 'Tell' / 'is to be told' to 'must be told,' which alters the strength of the obligation. Other content is preserved, but this is a modality change.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.151350750000347
+}

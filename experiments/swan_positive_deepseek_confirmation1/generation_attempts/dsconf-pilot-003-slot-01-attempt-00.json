@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-003",
+  "slot": 1,
+  "attempt": 0,
+  "call_id": "dsconf-pilot-003-slot-01-attempt-00",
+  "template_index": 3,
+  "template": "(x0 / V\n    :ARG1 (x1 / V)\n    :ARG2 (x2 / X))",
+  "template_sha256": "94fb132b54bcdc55e5cb9aadea7118bd4569eb700857106b021992ed75c6945e",
+  "user_prompt_sha256": "cd956cc840ae15f4d88ff92164bbe3918d9ba2c125913b46eb59a6d18756b1f4",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "f6a8182e8f91d2c60bf4fe5e37a0d7e1d6ca3551be2f6fb5a5aab770b889287e",
+  "candidate": "The authorities are investigating what caused the Chinese national's death after he was found dead in his room on Sunday evening in the capital's Kakab commune in Por Sen Chey district.",
+  "candidate_sha256": "9a80149720e51e9b4c444b6c102860a29bc5bac71cee792d6858f5a31dc8deee",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 434,
+    "completion_tokens": 36,
+    "total_tokens": 470,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 178
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "edb590a4-3cd4-4ba6-a6ce-380a1d18eed7",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(ii / investigate-01\n      :ARG0 (a / authority)\n      :ARG1 (t / thing\n            :ARG0-of (c / cause-01\n                  :ARG1 (d / die-01\n                        :ARG1 (p / person\n                              :mod (c2 / country\n                                    :name (n / name\n                                          :op1 \"China\"))\n                              :mod (n2 / nation)))))\n      :time (a2 / after\n            :op1 (f / find-01\n                  :ARG1 p\n                  :ARG2 (d2 / die-01\n                        :ARG1 p)\n                  :location (r / room\n                        :poss p)\n                  :time (d3 / date-entity\n                        :weekday (s / sunday)\n                        :dayperiod (e / evening))\n                  :location (c3 / commune\n                        :name (n3 / name\n                              :op1 \"Kakab\")\n                        :location (c4 / city-district\n                              :name (n4 / name\n                                    :op1 \"Por\"\n                                    :op2 \"Sen\"\n                                    :op3 \"Chey\"))\n                        :poss (c5 / capital)))))",
+  "raw_amr_sha256": "43a6543333c35400fa799eaf60238514e3ed7f30132cc2fda57732ee37e481ac",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :ARG0-of (c / V\n                          :ARG1 (d / V\n                                   :ARG1 (x5 / N\n                                             :mod (x11 / NE\n                                                       :name (x17 / N\n                                                                  :op1 \"NE\"))\n                                             :mod (x10 / N)))))\n    :time (x3 / N\n              :op1 (x4 / V\n                       :ARG1 x5\n                       :ARG2 (x6 / V\n                                 :ARG1 x5)\n                       :location (x7 / N\n                                     :poss x5)\n                       :time (x9 / NUM\n                                 :weekday (x16 / NE)\n                                 :dayperiod (x15 / N))\n                       :location (x8 / NE\n                                     :name (x13 / N\n                                                :op1 \"NE\")\n                                     :location (x12 / NE\n                                                    :name (x18 / N\n                                                               :op1 \"NE\"\n                                                               :op2 \"NE\"\n                                                               :op3 \"NE\"))\n                                     :poss (x14 / N)))))",
+  "candidate_template_amr_sha256": "cb8a20b2eb4d535c33434f119a8b87919d26f23606b51a09cb266f235ade3a59",
+  "score_seed": 2700765920,
+  "threshold": 0.75,
+  "score": 0.12883361077366928,
+  "accepted": false
+}

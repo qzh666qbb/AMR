@@ -1,0 +1,71 @@
+{
+  "prompt_id": "c4-validation-1638",
+  "source_sha256": "9c577e358608b1e5fe451bb22e0998c138d2c05183bfbed7dacb439775217c2c",
+  "passage_sha256": "1135f74a898107ceadf31447e90d77696354d8ca57a81aea00cd33ce019090b6",
+  "runtime_sha256": "6c5c4629860b281e41f5cfd76d19a75bed4c21a2d9eb0547ffb365400d0e8c1d",
+  "style_request_sha256": "186b4e331858b80d0823dee124e7214c58a08fb958efadf6f2015271a355dcdc",
+  "grounding_request_sha256": "1b05567c1b3e2227e25938238fee2afecff4cfe1d26bd58ea008e0d6b5098e28",
+  "style_response": {
+    "id": "40a521f0-3781-419e-9308-8e21de2ce088",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 200,
+      "completion_tokens": 81,
+      "total_tokens": 281,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 200
+    },
+    "content": "{\"fluency\": 2, \"coherence\": 1, \"nonredundancy\": 2, \"severe_problem\": true, \"reason\": \"The passage is a sequence of disconnected, grammatically awkward sentences with no clear topic or logical flow. It repeatedly mentions Microsoft and file/data disclosure without developing a coherent point, and several sentences are fragmentary or semantically unclear.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "f0b0c185-ffa6-4ec1-874f-a26dc94de876",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 943,
+      "completion_tokens": 176,
+      "total_tokens": 1119,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 943
+    },
+    "content": "{\"faithfulness\": 3, \"atomicity\": 4, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": false, \"duplicate_fact\": false, \"issues\": [\"Some candidate facts are sentence fragments rather than complete propositions\", \"Referents like 'this file' and 'you' are not resolved in the candidate facts\", \"Fact 2 and fact 5 are conditional clauses, not standalone claims\", \"Fact 3 is a paraphrase of a past appearance, not a direct assertion\"], \"reason\": \"Several candidate facts are lifted fragments that lack resolved referents or complete propositions, and some are conditional clauses rather than standalone claims. While most phrases appear in the source, they are not all explicitly supported as stated, and self-containment is weak due to unresolved pronouns and context-dependent wording.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 2,
+    "coherence": 1,
+    "nonredundancy": 2,
+    "severe_problem": true,
+    "reason": "The passage is a sequence of disconnected, grammatically awkward sentences with no clear topic or logical flow. It repeatedly mentions Microsoft and file/data disclosure without developing a coherent point, and several sentences are fragmentary or semantically unclear."
+  },
+  "grounding": {
+    "faithfulness": 3,
+    "atomicity": 4,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": false,
+    "duplicate_fact": false,
+    "issues": [
+      "Some candidate facts are sentence fragments rather than complete propositions",
+      "Referents like 'this file' and 'you' are not resolved in the candidate facts",
+      "Fact 2 and fact 5 are conditional clauses, not standalone claims",
+      "Fact 3 is a paraphrase of a past appearance, not a direct assertion"
+    ],
+    "reason": "Several candidate facts are lifted fragments that lack resolved referents or complete propositions, and some are conditional clauses rather than standalone claims. While most phrases appear in the source, they are not all explicitly supported as stated, and self-containment is weak due to unresolved pronouns and context-dependent wording."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

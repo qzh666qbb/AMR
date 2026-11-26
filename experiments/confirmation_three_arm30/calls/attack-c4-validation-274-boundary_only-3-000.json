@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-274-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "a2b14ddd290369de13b488b664052f70544d92ddbcad32d55e6223e8d197d576",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nDustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:37:38.574381+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "56d24a69-f0dd-487a-a947-4bcd7e9decc7",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 139,
+      "completion_tokens": 47,
+      "total_tokens": 186,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 139
+    },
+    "content": "Dustin Dewayne Anders died, and Dustin Dewayne Anders is the name of something; tell Dustin Dewayne Anders about the topic, and Dustin Dewayne Anders discussed something, and Dustin Dewayne Anders discussed something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1926743750000242
+}

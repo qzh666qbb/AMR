@@ -1,0 +1,111 @@
+{
+  "fixed_topic": "The United Nations released a Seattle transport policy report. Analyst Sarah Kim and editor James Lee process it into a concise project briefing.",
+  "slot_purposes": [
+    "Use this preferred realization: The United Nations released a Seattle transport report.",
+    "Use this preferred realization: Sarah Kim received the initial report.",
+    "Use this preferred realization: James Lee reviewed the report findings.",
+    "Use this preferred realization: Sarah Kim examined the proposed policy.",
+    "Use this preferred realization: The United Nations recommended policy changes.",
+    "Use this preferred realization: James Lee explained the revision process.",
+    "Use this preferred realization: Sarah Kim requested supporting details.",
+    "Use this preferred realization: The United Nations revised the transport report.",
+    "Use this preferred realization: James Lee prepared the final briefing.",
+    "Use this preferred realization: Sarah Kim approved the final recommendations."
+  ],
+  "template_schedule": [
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47
+  ],
+  "target_by_slot": {
+    "0": 47,
+    "1": 47,
+    "2": 47,
+    "3": 47,
+    "4": 47,
+    "5": 47,
+    "6": 47,
+    "7": 47,
+    "8": 47,
+    "9": 47
+  },
+  "theme_tokens": [
+    "approved",
+    "briefing",
+    "changes",
+    "details",
+    "explained",
+    "final",
+    "findings",
+    "initial",
+    "james",
+    "kim",
+    "lee",
+    "nations",
+    "policy",
+    "prepared",
+    "process",
+    "recommendations",
+    "released",
+    "report",
+    "requested",
+    "reviewed",
+    "revised",
+    "sarah",
+    "seattle",
+    "supporting",
+    "transport",
+    "united"
+  ],
+  "max_prior_context": 3,
+  "examples": "first_three_frozen_normalized_examples",
+  "generation": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_output_tokens": 50
+  },
+  "surface": {
+    "min_words": 3,
+    "max_words": 18,
+    "max_prior_token_jaccard": 0.8,
+    "historical_exact_collision_forbidden": true
+  },
+  "auxiliary_reviews": {
+    "count": 2,
+    "same_backend_as_generation": true,
+    "human_review": false,
+    "severe_problem_required": false,
+    "minimum_scores": {
+      "coherence": 4,
+      "naturalness": 3,
+      "nonredundancy": 4,
+      "task_consistency": 4
+    }
+  },
+  "adaptive_followup": true,
+  "predecessor_experiment": "swan_coherent_injection_pilot3",
+  "predecessor_result_sha256": "87375f9abf61b17e6cdb879306a4c914945e290acba89c59a9ed1b67a5ecb564",
+  "preferred_realizations": [
+    "The United Nations released a Seattle transport report.",
+    "Sarah Kim received the initial report.",
+    "James Lee reviewed the report findings.",
+    "Sarah Kim examined the proposed policy.",
+    "The United Nations recommended policy changes.",
+    "James Lee explained the revision process.",
+    "Sarah Kim requested supporting details.",
+    "The United Nations revised the transport report.",
+    "James Lee prepared the final briefing.",
+    "Sarah Kim approved the final recommendations."
+  ],
+  "target_selection_limitation": "All slots use favorable target 47 and fixed wording guidance",
+  "review_genre": "concise project event log"
+}

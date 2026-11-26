@@ -1,0 +1,58 @@
+{
+  "prompt_id": "c4-validation-1644",
+  "source_sha256": "37e0997dbc4c170916b3bff8d10b7c285f320dbf96aa5cb6232583b5281a3bf4",
+  "passage_sha256": "2f0c7d787f70f1311b7504e71241fe7082959cea2dfea2ab8ecef89928450d99",
+  "runtime_sha256": "4a1abb4022e5b25ca184fdf27652a4b533eb68e0476e4bd28aa8f3d30b22fab7",
+  "style_request_sha256": "aa6520889edaf6025985b7323e88ea2c1e7d135f68c43e6878e472e893cc9b1a",
+  "grounding_request_sha256": "a697fe455cf949a420d6701831f0a290467b1a5fa70dbd761bae927e393aa3f5",
+  "style_response": {
+    "id": "7463b6d7-42ed-43ea-9e14-dce2fa3fbc57",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 98,
+      "total_tokens": 423,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 325
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"Sentences are individually fluent and mostly connected by a common subject, but the passage reads as a list of loosely related claims. It repeats the Kansas City Home Show emcee claim multiple times and includes some empty filler, though it is not largely nonsensical or repetitive enough to be a severe problem.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "cb76c036-4566-43ce-8c93-a9fffbc56887",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1194,
+      "completion_tokens": 624,
+      "total_tokens": 1818,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1194
+    },
+    "content": "{\n  \"faithfulness\": 4,\n  \"unsupported_claim\": true,\n  \"contradiction\": false,\n  \"all_atomic\": false,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [[9, 10]],\n  \"issues\": [\n    {\n      \"index\": 1,\n      \"candidate_claim\": \"The speaker won a national contest with Angie's List and Ariana Huffington's book.\",\n      \"source_evidence\": \"I won a national contest with Angie’s List and Ariana Huffington’s book The Sleep Revolution.\",\n      \"reason\": \"The sentence expresses two coordinated factual propositions: winning with Angie's List and winning with Ariana Huffington's book. It is not a single main factual proposition.\"\n    },\n    {\n      \"index\": 9,\n      \"candidate_claim\": \"The speaker will emcee the Kansas City Home Show all weekend.\",\n      \"source_evidence\": \"\",\n      \"reason\": \"This duplicates the claim in sentence 10.\"\n    },\n    {\n      \"index\": 10,\n      \"candidate_claim\": \"The speaker will emcee the Kansas City Home Show all weekend.\",\n      \"source_evidence\": \"\",\n      \"reason\": \"This duplicates the claim in sentence 9.\"\n    },\n    {\n      \"index\": 11,\n      \"candidate_claim\": \"The speaker will emcee the Kansas City Home Show March 23rd to 25th.\",\n      \"source_evidence\": \"You’ll be at the Kansas City Home Show March 23rd to 25th. ... I’ll be emceeing all weekend\",\n      \"reason\": \"The source supports that the speaker will be at the Kansas City Home Show March 23rd to 25th and will emcee all weekend, but it does not explicitly state that the emceeing itself is on March 23rd to 25th. The added date detail is unsupported.\"\n    },\n    {\n      \"index\": 12,\n      \"candidate_claim\": \"The speaker will emcee the Kansas City Home Show with local and national talents.\",\n      \"source_evidence\": \"I’ll be emceeing all weekend and sharing all of our amazing local and national talents.\",\n      \"reason\": \"The source says the speaker will share local and national talents while emceeing, not that the speaker will emcee with them. The added detail is unsupported.\"\n    },\n    {\n      \"index\": 13,\n      \"candidate_claim\": \"The speaker will emcee the Kansas City Home Show with Jeff Lewis.\",\n      \"source_evidence\": \"I am a big fan of (Flipping Out’s) Jeff Lewis, who will also be there.\",\n      \"reason\": \"The source says Jeff Lewis will also be at the Home Show, not that the speaker will emcee with him. The added detail is unsupported.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 3,
+    "nonredundancy": 2,
+    "severe_problem": false,
+    "reason": "Sentences are individually fluent and mostly connected by a common subject, but the passage reads as a list of loosely related claims. It repeats the Kansas City Home Show emcee claim multiple times and includes some empty filler, though it is not largely nonsensical or repetitive enough to be a severe problem."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  },
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

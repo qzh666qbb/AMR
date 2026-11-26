@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-09-16T14:39:29.223117+00:00",
+  "experiment": "swan_positive_collection1",
+  "status": "verified_source_frozen_execution_corrected_not_ready",
+  "decision": "block_execution_pending_protocol_dependency_and_budget_gates",
+  "checks": {
+    "official_checkout": {
+      "head_matches": true,
+      "tree_matches": true,
+      "origin_matches": true,
+      "checkout_clean": true,
+      "exact_36_path_inventory": true,
+      "all_blob_sha256_and_sizes_match": true
+    },
+    "legacy_vendor_comparison": {
+      "all_official_paths_present_in_legacy": true,
+      "exact_five_mismatch_set": true,
+      "mismatch_records_match": true,
+      "text_utils_byte_identical": true,
+      "frozen_counts_match": true
+    },
+    "supersession": {
+      "all_v1_artifacts_preserved": true,
+      "all_source_artifacts_preserved": true,
+      "supersession_scope_is_execution_only": true,
+      "v1_execution_claims_invalidated": true,
+      "source_allocation_remains_valid": true
+    },
+    "runtime_v2": {
+      "correction_hash_matches": true,
+      "official_inventory_matches_correction": true,
+      "source_manifest_hash_matches": true,
+      "source_manifest_v1_link_is_intact": true,
+      "source_allocation_count_and_cohorts_match": true,
+      "all_dependency_hashes_match": true,
+      "package_state_matches": true,
+      "dependency_state_is_not_misreported_ready": true,
+      "four_implementation_gaps_recorded": true,
+      "effective_top_p_is_honestly_omitted": true,
+      "template_rng_is_honestly_unseeded": true,
+      "execution_locked": true
+    },
+    "pre_execution_v2": {
+      "all_hashes_match": true,
+      "source_preparation_complete": true,
+      "execution_not_ready_or_authorized": true,
+      "all_remote_and_compute_counts_zero": true,
+      "only_one_prior_public_download": true,
+      "no_downstream_artifacts": true
+    }
+  },
+  "all_checks_pass": true,
+  "official_provenance": {
+    "commit": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+    "tree_oid": "2195cce5bb83eb2c965c8753f00e899324c8d0eb",
+    "tracked_files": 36,
+    "legacy_mismatches": 5
+  },
+  "allocation": {
+    "sources": 35,
+    "pilot": 5,
+    "main": 30,
+    "source_manifest_preserved": true
+  },
+  "readiness": {
+    "execution_ready": false,
+    "package_mismatches": [
+      "datasets",
+      "scikit-learn",
+      "boto3",
+      "matplotlib",
+      "pandas",
+      "tqdm"
+    ],
+    "implementation_gaps": [
+      "template_rng_unseeded",
+      "per_attempt_trace_unavailable",
+      "acceptance_state_not_persisted",
+      "claude_4_5_top_p_omitted"
+    ],
+    "execution_blocked_by": [
+      "unresolved protocol-to-official-implementation gaps",
+      "non-matching official Python requirements",
+      "missing S2Match runtime inside the official checkout",
+      "missing amrlib default parser-model wiring",
+      "missing frozen GloVe and NLTK environment bindings",
+      "explicit paid-budget authorization not granted",
+      "returned model identity not probed"
+    ]
+  },
+  "resource_counts": {
+    "public_dataset_http_requests": 1,
+    "paid_api_calls": 0,
+    "model_probe_calls": 0,
+    "generation_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "claim_boundary": "This audit verifies corrected official-code provenance and preservation of the frozen 35-source allocation. It reports no watermarked document, detector result, attack result, or ASR."
+}

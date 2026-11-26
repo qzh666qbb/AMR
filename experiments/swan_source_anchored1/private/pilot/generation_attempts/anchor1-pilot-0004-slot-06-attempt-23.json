@@ -1,0 +1,117 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 6,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "10e750d81c1e2055c639b69da1edcdec73909a5d20bb152f7916161530b14b5a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    19,
+    8,
+    48,
+    15,
+    23,
+    45,
+    34,
+    37,
+    23,
+    36
+  ],
+  "attempt": 23,
+  "call_id": "anchor1-pilot-0004-slot-06-attempt-23",
+  "template_index": 37,
+  "template_sha256": "ab8d2103952edcef233865646f4ab08d81602f2abd711597eefde868f3ba6fe0",
+  "user_prompt_sha256": "7ee93d6722b499e415de1d804ac8d05f699f67235fdffbc0b320990a15d251d9",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC said it will offer a specially priced item every hour during its Black Friday coverage.",
+  "candidate_sha256": "84ad2daf8a36d482fe8c2c528f6725e8ab0f32c6ef1cf54465df920e8839a8aa",
+  "call_sha256": "8408245bafb65968496049a95262099be3875a840dd362a4f264d0182e145bf7",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 864,
+    "completion_tokens": 18,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 224
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6115f3da-e3e6-4779-bd29-b31b2a1270ff",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "hour",
+      "offer",
+      "price",
+      "qvc",
+      "say"
+    ],
+    "prior_token_jaccard": [
+      0.034482758620689655,
+      0.15384615384615385,
+      0.0,
+      0.03125,
+      0.037037037037037035,
+      0.20689655172413793
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "gift",
+        "hour",
+        "network",
+        "offer",
+        "price",
+        "qvc",
+        "say"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "black",
+        "coverage",
+        "friday",
+        "hour",
+        "item",
+        "offer",
+        "price",
+        "qvc",
+        "say"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"QVC\"))\n      :ARG1 (o / offer-01\n            :ARG0 c\n            :ARG1 (ii / item\n                  :ARG1-of (p / price-01\n                        :ARG1-of (s2 / special-02)))\n            :frequency (r / rate-entity-91\n                  :ARG3 (t / temporal-quantity\n                        :quant 1\n                        :unit (h / hour)))\n            :time (c2 / cover-03\n                  :ARG0 c\n                  :ARG1 (e / event\n                        :name (n2 / name\n                              :op1 \"Black\"\n                              :op2 \"Friday\")))))",
+  "raw_amr_sha256": "6dfe2af6922114f5e321673af0ebb5741577027b959a523b84c17c0c8d590458",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / company\n              :name (x3 / name\n                        :op1 \"QVC\"))\n    :ARG1 (x2 / offer-01\n              :ARG0 x1\n              :ARG1 (x4 / item\n                        :ARG1-of (p / price-01\n                                    :ARG1-of (s2 / special-02)))\n              :frequency (x5 / rate-entity-91\n                             :ARG3 (x7 / temporal-quantity\n                                       :quant 1\n                                       :unit (x9 / hour)))\n              :time (x6 / cover-03\n                        :ARG0 x1\n                        :ARG1 (x8 / event\n                                  :name (x10 / name\n                                             :op1 \"Black\"\n                                             :op2 \"Friday\")))))",
+  "normalized_amr_sha256": "f00dcef666efc37a696fbff0d888e90ce89c96c5da1fc14491ffe731b19ec7b2",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG1-of (p / V\n                                    :ARG1-of (s2 / ADJ)))\n              :frequency (x5 / N\n                             :ARG3 (x7 / NUM\n                                       :quant 1\n                                       :unit (x9 / N)))\n              :time (x6 / V\n                        :ARG0 x1\n                        :ARG1 (x8 / NE\n                                  :name (x10 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG1-of (p / V\n                                    :ARG1-of (s2 / ADJ)))\n              :frequency (x5 / N\n                             :ARG3 (x7 / NUM\n                                       :quant 1\n                                       :unit (x9 / N)))\n              :time (x6 / V\n                        :ARG0 x1\n                        :ARG1 (x8 / NE\n                                  :name (x10 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")))))",
+  "candidate_template_amr_sha256": "1e9e4a8d6a62b6d765d2b2bcad9fa88d932f6590252df9717406b3885c22f66e",
+  "score_seed": 1193324590,
+  "threshold": 0.75,
+  "score": 0.34782608695652173,
+  "accepted": false
+}

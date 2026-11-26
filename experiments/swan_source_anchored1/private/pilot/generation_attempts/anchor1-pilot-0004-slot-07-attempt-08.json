@@ -1,0 +1,123 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 7,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "ce4e2028a69d63d27c25f1c7da77616238937eff03d574840203f129284ce371",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    23,
+    37,
+    7,
+    35,
+    43,
+    17,
+    1,
+    3,
+    37
+  ],
+  "attempt": 8,
+  "call_id": "anchor1-pilot-0004-slot-07-attempt-08",
+  "template_index": 37,
+  "template_sha256": "ab8d2103952edcef233865646f4ab08d81602f2abd711597eefde868f3ba6fe0",
+  "user_prompt_sha256": "4edf5d2ac6ba62efc4682423d6cdd0e3201e7ff351d3e661b6b59f50d5430bcc",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Rival HSN mailed one million gift guides to past customers for the first time this year.",
+  "candidate_sha256": "03f289b25f101e861d9f50b25ec37496067c5402deb69121016eb5e9566874fa",
+  "call_sha256": "43c13cd325262ba088821e4276db9298070fc3310e6b189a57446af5f576f009",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 871,
+    "completion_tokens": 19,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 231
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "9889283d-3676-4824-bbd2-6d16d2599d73",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "gift",
+      "guide",
+      "hsn",
+      "mail",
+      "time",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.15384615384615385,
+      0.15384615384615385,
+      0.07142857142857142,
+      0.1,
+      0.16666666666666666,
+      0.029411764705882353,
+      0.0
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "buy",
+        "gift",
+        "guide",
+        "hsn",
+        "mail",
+        "network",
+        "past",
+        "people",
+        "rival",
+        "sale",
+        "thing",
+        "time",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "customer",
+        "gift",
+        "guide",
+        "hsn",
+        "mail",
+        "time",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(m / mail-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"HSN\")\n            :mod (r / rival))\n      :ARG1 (g / guide\n            :quant 1000000\n            :topic (g2 / gift-01))\n      :ARG2 (c2 / customer\n            :mod (p / past))\n      :ord (o / ordinal-entity\n            :value 1\n            :range (y / year\n                  :mod (t / this))))",
+  "raw_amr_sha256": "075590f724083215885b9a4b104acce6e57f71c93748cd0a64220dbd4feb396a",
+  "normalized_amr": "(x0 / mail-01\n    :ARG0 (x1 / company\n              :name (x6 / name\n                        :op1 \"HSN\")\n              :mod (x5 / rival))\n    :ARG1 (x2 / guide\n              :quant 1000000\n              :topic (x7 / gift-01))\n    :ARG2 (x3 / customer\n              :mod (x8 / past))\n    :ord (x4 / ordinal-entity\n             :value 1\n             :range (x9 / year\n                        :mod (x10 / this))))",
+  "normalized_amr_sha256": "ac92eb86b6a6f12a9340740486ca9bf5d333f4c738182eba7053af17f9461580",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x6 / N\n                        :op1 \"NE\")\n              :mod (x5 / NE))\n    :ARG1 (x2 / V\n              :quant 1000000\n              :topic (x7 / N))\n    :ARG2 (x3 / N\n              :mod (x8 / ADJ))\n    :ord (x4 / ADJ\n             :value 1\n             :range (x9 / N\n                        :mod (x10 / N))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x6 / N\n                        :op1 \"NE\")\n              :mod (x5 / NE))\n    :ARG1 (x2 / V\n              :quant 1000000\n              :topic (x7 / N))\n    :ARG2 (x3 / N\n              :mod (x8 / ADJ))\n    :ord (x4 / ADJ\n             :value 1\n             :range (x9 / N\n                        :mod (x10 / N))))",
+  "candidate_template_amr_sha256": "fd72b7f8f57499b8ec3725c3a38fa95000a49cb878387fd4850c88dfe179a4de",
+  "score_seed": 2129717240,
+  "threshold": 0.75,
+  "score": 0.4615384615384615,
+  "accepted": false
+}

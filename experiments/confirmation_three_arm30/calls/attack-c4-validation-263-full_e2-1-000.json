@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-263-full_e2-1",
+  "ordinal": 0,
+  "request_sha256": "846dc664ed6a87fcf8d44c3eecfcf0d36aecc857508df5ac8240a65cee5dc020",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:26:20.869279+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e78ac1d1-2443-4f1e-a879-bcd5db6192a2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 102,
+      "completion_tokens": 35,
+      "total_tokens": 137,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 102
+    },
+    "content": "Greg Abbott declined something. It was Greg Abbott who refused something. As for Greg Abbott, his refusal constituted a refusal to Greg Abbott. A refusal was made by Greg Abbott.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7984074999999962
+}

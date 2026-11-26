@@ -1,0 +1,58 @@
+{
+  "reviewer_type": "assistant_model",
+  "independent_human": false,
+  "evaluation_unit": "generated_prewrite_plan_not_watermarked_document",
+  "packet_sha256": "1b38ab3fe4697290a92983274dd54724f4afd7ce5f19203a603145adc5776f9f",
+  "result_sha256": "e15779c9cdf53e4e43f9c6b26fd4d32d243e3c35b0854e485e1de4c6c5b39e0b",
+  "posthoc": true,
+  "overrides_runtime_gate": false,
+  "observations": [
+    {
+      "source_id": "supplement1-main-0000",
+      "topic": "PASS",
+      "progression": "PASS",
+      "distinct_facts": "BORDERLINE",
+      "issues": [
+        "The repeated demonstration in sentences 5 and 16 has a changed audience, but contributes little new substantive content.",
+        "The source is broad enough to support a chess setting; the plan stays within that setting."
+      ]
+    },
+    {
+      "source_id": "supplement1-main-0001",
+      "topic": "PASS",
+      "progression": "PASS",
+      "distinct_facts": "PASS",
+      "issues": [
+        "The plan preserves career advancement and links skill development, evidence gathering, the budget-experience gap and a promotion review.",
+        "The provider's claim that the budget concern is unaddressed is too strong: sentences 11 and 12 explicitly address it."
+      ]
+    },
+    {
+      "source_id": "supplement1-main-0002",
+      "topic": "PASS_UNDER_FICTIONAL_CONTINUATION",
+      "progression": "PASS",
+      "distinct_facts": "PASS",
+      "issues": [
+        "Membership growth, rising demand, lawyer recruitment and reduced waiting form a plausible progression.",
+        "These are invented company details, not independently verified facts about the named company."
+      ]
+    },
+    {
+      "source_id": "supplement1-main-0003",
+      "topic": "PASS_UNDER_FICTIONAL_CONTINUATION",
+      "progression": "PASS",
+      "distinct_facts": "FAIL",
+      "issues": [
+        "Sentences 11 and 13 substantially repeat the correction attached to the clip.",
+        "The source does not establish a live broadcast; this setting is an invented continuation.",
+        "This plan retains the nationality error as the central event, unlike the previous music-playback inventory."
+      ]
+    }
+  ],
+  "provider_review_limitations": [
+    "All four provider reviews marked all four booleans true, but three also emitted issues.",
+    "One provider review reported duplicate_pairs while still setting novel=true.",
+    "The frozen runtime correctly applied its conservative gate; its terminal remains 0/4.",
+    "Provider approval alone does not establish semantic novelty; assistant cross-check is necessary."
+  ]
+}

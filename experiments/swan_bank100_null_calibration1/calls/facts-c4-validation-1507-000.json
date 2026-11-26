@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1507",
+  "ordinal": 0,
+  "request_sha256": "81f5438ce0b73d2b84ff4ce7ba9ded19f47ae8fb38365c75510d6b22df32b131",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nTampering or not, Bryce Harper isn’t backing down from his pitch to Mike Trout. The Anaheim Angels clearly weren’t happy with Harper’s remarks and contacted Major League Baseball about the potential tampering violation. Asked about it Wednesday, Harper stood his ground. \"They talked to me a little bit, not MLB or anything like that,\" Harper said, via The Athletic. \"When that time comes, when guys are free agents, we'll see what happens. \"If I didn't mean it, I wouldn't have said it.\" Harper began his public recruitment of Trout during his introductory press conference and went a step further Tuesday on 94-WIP. Trout, scheduled to become a free agent in 2020, didn’t miss Harper’s comments. \"Obviously I saw it,” Trout said, per Jeff Fletcher of the Orange County Register. “He’s excited. He’s excited about his team. I have no control what he says.\" But MLB Commissioner Rob Manfred does. \"Given our rules, players recruiting other players who are still under contract or under reserve to another club is a rule violation,\" Manfred told The Associated Press at the Boston College Chief Executives Club. \"So, obviously not anxious to see that. \"We're in the process of gathering information about the comments and the context in which they were made. We're talking to both clubs and when we're ready to decide whether it did or it didn't we'll let you know.\" According to MLB Rule 3(k), \"negotiations or dealings respecting employment, either present or prospective, between any player, coach or manager and any Major or Minor League Club other than the Club with which the player is under contract” is prohibited. On the field, Harper participated in a simulated game Wednesday and, after a walk and strikeout, homered off Jerad Eickhoff (video below courtesy of NBC Sports Philadelphia). \"It felt good, just getting out there and seeing pitches, seeing spin,\" Harper told NBC Sports Philadelphia. \"Glad Eickhoff was out there. If he's healthy, we're going to be pretty damn good, he's going to be able to help our staff a lot.\"\n\nCANDIDATE:\nBryce Harper did not back down from his pitch to Mike Trout, and the Anaheim Angels contacted Major League Baseball about a potential tampering violation. Harper said “they” talked to him a little bit, not MLB, and maintained that if he didn’t mean it, he wouldn’t have said it. He began publicly recruiting Trout during his introductory press conference and went further Tuesday on 94-WIP; Trout, scheduled to become a free agent in 2020, said he saw it. MLB Commissioner Rob Manfred said players recruiting players still under contract or reserve to another club is a rule violation, and MLB is gathering information and talking to both clubs. Harper participated in a simulated game Wednesday, walking, striking out, and homering off Jerad Eickhoff, then said it felt good seeing pitches and spin."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:12.783805+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1e7a5476-8ac6-4f74-8d9a-5ddde1a18ad5",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 32,
+      "total_tokens": 800,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 768
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7671816250000063
+}

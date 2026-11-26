@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-269-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "c54efdafe954cfe5ab444fc8dbc79fb41edf2a67ec922f7bc1a256ed6f650a29",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nEdinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:09:59.467272+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "880eb949-d561-4e20-849c-3ab5116a37f3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 152,
+      "completion_tokens": 60,
+      "total_tokens": 212,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 152
+    },
+    "content": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9423809999998412
+}

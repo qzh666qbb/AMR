@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-272-boundary_only-3",
+  "ordinal": 0,
+  "request_sha256": "51e9256e876ef527f00f80a9c586dd4e36ba9597cc13012e6a69eb91852b1777",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\nCandidate variant: 3"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:28:28.969349+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "41e0fee5-c629-4558-9514-ebf28203afcc",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 35,
+      "total_tokens": 164,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+    },
+    "content": "Reading that Alice visited France surprised me, so be careful. Read the painkiller instructions; read the painkiller instructions. Read the instructions about Alice France to Bob.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0375690419996317
+}

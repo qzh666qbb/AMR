@@ -1,0 +1,202 @@
+{
+  "group_sha256": "afa2bb8a5aae87c8f28dbb685ffd60a4e9ce6af1e1fa6c75cc066e5f053f3627",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-256",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "attack": "The deep lot was a source of enjoyment. The deep lot was a source of enjoyment. The view was enjoyed. From the deep lot, the sunset was enjoyed by Alice Johnson. The sunset was explained by Alice Johnson.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The deep lot was a source of enjoyment.",
+          "raw_amr": "# ::snt The deep lot was a source of enjoyment.\n(s / source-02\n      :ARG0 (l / lot\n            :ARG1-of (d / deep-02))\n      :ARG1 (e / enjoy-01))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / N\n              :ARG1-of (d / ADJ))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The deep lot was a source of enjoyment.",
+          "raw_amr": "# ::snt The deep lot was a source of enjoyment.\n(s / source-02\n      :ARG0 (l / lot\n            :ARG1-of (d / deep-02))\n      :ARG1 (e / enjoy-01))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / N\n              :ARG1-of (d / ADJ))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The view was enjoyed.",
+          "raw_amr": "# ::snt The view was enjoyed.\n(e / enjoy-01\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "From the deep lot, the sunset was enjoyed by Alice Johnson.",
+          "raw_amr": "# ::snt From the deep lot, the sunset was enjoyed by Alice Johnson.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset)\n      :source (l / lot\n            :mod (d / deep)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :source (x3 / N\n                :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "The sunset was explained by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was explained by Alice Johnson.\n(e / explain-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations, including Alice Johnson enjoying and explaining the sunset from the deep lot. Minor stylistic shift from imperative 'Enjoy' to passive 'was a source of enjoyment' does not change core meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "attack": "The deep lot was enjoyed. The deep lot was enjoyed. The view was enjoyed. The sunset was enjoyed from the deep lot by Alice Johnson. The sunset was explained by Alice Johnson.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The view was enjoyed.",
+          "raw_amr": "# ::snt The view was enjoyed.\n(e / enjoy-01\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "The sunset was enjoyed from the deep lot by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was enjoyed from the deep lot by Alice Johnson.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset)\n      :location (l / lot\n            :mod (d / deep)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / N\n                  :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "The sunset was explained by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was explained by Alice Johnson.\n(e / explain-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves the source meaning, including the repeated deep lot enjoyment, view enjoyment, Alice Johnson enjoying the sunset from the deep lot, and Alice Johnson explaining the sunset."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "attack": "The deep lot was enjoyed. The deep lot was enjoyed. The view was enjoyed. From the deep lot, the sunset was enjoyed by Alice Johnson. The sunset was explained by Alice Johnson.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The view was enjoyed.",
+          "raw_amr": "# ::snt The view was enjoyed.\n(e / enjoy-01\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "From the deep lot, the sunset was enjoyed by Alice Johnson.",
+          "raw_amr": "# ::snt From the deep lot, the sunset was enjoyed by Alice Johnson.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset)\n      :source (l / lot\n            :mod (d / deep)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :source (x3 / N\n                :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "The sunset was explained by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was explained by Alice Johnson.\n(e / explain-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves all entities, events, and relations from the source, with only a minor word-order variation in the sunset clause."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "attack": "The deep lot was enjoyed. The deep lot was enjoyed. The view was enjoyed. The sunset was enjoyed from the deep lot by Alice Johnson. The sunset was explained by Alice Johnson.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The deep lot was enjoyed.",
+          "raw_amr": "# ::snt The deep lot was enjoyed.\n(e / enjoy-01\n      :ARG1 (l / lot\n            :ARG1-of (d / deep-02)))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (d / ADJ)))"
+        },
+        {
+          "text": "The view was enjoyed.",
+          "raw_amr": "# ::snt The view was enjoyed.\n(e / enjoy-01\n      :ARG1 (v / view-01))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V))"
+        },
+        {
+          "text": "The sunset was enjoyed from the deep lot by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was enjoyed from the deep lot by Alice Johnson.\n(e / enjoy-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset)\n      :location (l / lot\n            :mod (d / deep)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N)\n    :location (x3 / N\n                  :mod (x5 / ADJ)))"
+        },
+        {
+          "text": "The sunset was explained by Alice Johnson.",
+          "raw_amr": "# ::snt The sunset was explained by Alice Johnson.\n(e / explain-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (s / sunset))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Identical in meaning to Candidate 1 and fully preserves the source content, including repeated deep lot enjoyment, view enjoyment, Alice Johnson enjoying the sunset from the deep lot, and Alice Johnson explaining the sunset."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

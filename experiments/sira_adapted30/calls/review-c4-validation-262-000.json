@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-262",
+  "ordinal": 0,
+  "request_sha256": "08df884474a469722bfab860c792b9bf300363c93379417501694b805770836f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nApple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.\n\nCANDIDATE 0:\nA new device has just been launched by Apple. Can you tell us about the new Apple device?\n\nCANDIDATE 1:\nA new device was recently launched by Apple. Could you tell us about the new Apple device?\n\nCANDIDATE 2:\nA brand-new device has just been unveiled by Apple. Can you tell us about the new Apple device?\n\nCANDIDATE 3:\nA new device has just been launched by Apple. Can you tell us about the new Apple device?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:03:11.688371+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ac1fb202-662f-4476-afd7-9ef863607fb6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 313,
+      "total_tokens": 522,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 209
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the core event of Apple unveiling/launching a new device and the request for information. 'Launched' is a near-synonym for 'unveiled,' and 'just' matches 'recently' adequately. No entity, number, polarity, modality, attribution, event, or relation changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Accurately preserves the event, timing, and request. 'Recently launched' closely mirrors 'unveiled recently,' and 'Could you' is a polite equivalent to 'Tell us.' No semantic changes.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Retains the unveiling event, the newness of the device, the recent timing, and the request. 'Brand-new' and 'just' are acceptable intensifiers that do not alter core meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Identical to Candidate 0; preserves the event and request. 'Launched' is a minor lexical substitution for 'unveiled' without changing entities, polarity, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.2044418749999863
+}

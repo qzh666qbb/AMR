@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-285-sequential",
+  "ordinal": 0,
+  "request_sha256": "9d3de8ae1e8b1825e8086d5cb7aea9acf69883373f4b2c00abde0dba3f55a0d0",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nThe Boy Scouts of America’s blanket ban on gay adult leaders could end Monday when a top policy-making board plans to vote. Church-sponsored Scout units, however, could be allowed to maintain the exclusion. NEW YORK – The Boy Scouts of America’s blanket ban on gay adult leaders could end Monday when a top policy-making board plans to vote. Church-sponsored Scout units, however, could be allowed to maintain the exclusion. The new policy, aimed at easing a controversy that has embroiled the Boy Scouts for decades, would take effect immediately if approved by the organization’s 80-member National Executive Board. Its members were convening for a closed-to-the-media meeting conducted by teleconference. The stage was set for Monday’s vote back in May, when the BSA’s president, former U.S. Defense Secretary Robert Gates, told the Scouts’ annual national meeting that that the long-standing ban on participation by openly gay adults was no longer sustainable. He said the ban was likely to be targeted by lawsuits that the Scouts were apt to lose. Two weeks ago, the new policy was approved unanimously by the BSA’s 17-member National Executive Committee. It would allow local Scout units to select adult leaders without regard to sexual orientation — a stance that several Scout councils have already adopted in defiance of the official national policy. In 2013, after heated internal debate, the BSA decided to allow openly gay youth as scouts, but not gay adults as leaders. Several denominations that sponsor large numbers of Scout units — including the Roman Catholic church, the Mormon church and the Southern Baptist Convention — have been apprehensive about ending the ban on gay adults. The BSA’s top leaders have pledged to defend the right of any church-sponsored units to continue excluding gays as adult volunteers. The BSA faced potential lawsuits in New York and some other states if it continued to enforce its ban. And the exclusionary policy prompted numerous major corporations to suspend charitable donations to the Scouts in recent years. Like several other major youth organizations, the Boy Scouts have experienced a membership decline in recent decades.\n\nCANDIDATE:\nThe Boy Scouts of America’s blanket ban on gay adult leaders could end Monday when a top policy-making board plans to vote, while church-sponsored Scout units could be allowed to maintain the exclusion. The new policy, aimed at easing a controversy that has embroiled the Boy Scouts for decades, would take effect immediately if approved by the organization’s 80-member National Executive Board. The stage was set for Monday’s vote in May, when BSA president Robert Gates told the Scouts’ annual national meeting that the long-standing ban on openly gay adults was no longer sustainable. Two weeks ago, the new policy was approved unanimously by the BSA’s 17-member National Executive Committee, allowing local Scout units to select adult leaders without regard to sexual orientation. Gates also said the ban was likely to be targeted by lawsuits that the Scouts were apt to lose, and the BSA faced potential lawsuits in New York and some other states."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T02:39:21.391079+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c0cb14fe-5e1d-4d67-9841-01f2273519b4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 757,
+      "completion_tokens": 32,
+      "total_tokens": 789,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 757
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8539905419999982
+}

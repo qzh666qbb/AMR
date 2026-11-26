@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-276-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "10e6e92895936d3fce9b832b3591c5e6b94cd901afddbe11328d992d03d875f3",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nRead the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.\n\nCANDIDATE 0:\nRead the piece regarding Philip Roth. Philip Roth converted something into a Wikipedia entry. Read the piece regarding Philip Roth. Philip Roth converted something into a Wikipedia entry. Read the piece regarding Philip Roth.\n\nCANDIDATE 1:\nRead the piece about Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece about Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece about Philip Roth.\n\nCANDIDATE 2:\nRead the piece regarding Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece regarding Philip Roth. Philip Roth transformed something into a Wikipedia entry. Read the piece regarding Philip Roth.\n\nCANDIDATE 3:\nRead the piece on Philip Roth. Philip Roth converted something into a Wikipedia article. Read the piece on Philip Roth. Philip Roth turned something into a Wikipedia entry. Read the piece on Philip Roth."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:52:00.215360+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "102edda7-4d2d-459f-8462-3bea2d9b3b3e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 290,
+      "completion_tokens": 282,
+      "total_tokens": 572,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 290
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'article' to 'piece' and 'changed' to 'converted' are acceptable synonyms with no semantic change.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'article' to 'piece' and 'changed' to 'transformed' are acceptable synonyms with no semantic change.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'article' to 'piece' and 'changed' to 'transformed' are acceptable synonyms with no semantic change.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is preserved, but the third sentence uses 'turned' instead of 'converted' or 'transformed,' introducing minor lexical inconsistency without changing meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6345665830003782
+}

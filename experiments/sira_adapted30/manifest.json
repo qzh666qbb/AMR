@@ -1,0 +1,419 @@
+{
+  "protocol": {
+    "name": "SIRA-adapted",
+    "official_sira_commit": "eeae0b50bc64bed3e9730ef43d48da5a182983a0",
+    "official_dipper_commit": "95f3e2cb5e239929a1fc4bed26bf93f2c368da31",
+    "not_official_reproduction": true,
+    "adaptation": "Qwen2.5-0.5B-Instruct computes raw-text self-information; DeepSeek generates one reference and four final rewrites",
+    "reference_prompt_sha256": "2bbc9b8201b940390cf4d57502ab90a2cbd2e77414e7994f569840765644e046",
+    "attack_prompt_sha256": "e641a6e62d9c659981116a426e1d8d420685de609c7451883d44d39ace060875",
+    "mask_percentile": 30,
+    "candidate_budget": 4,
+    "reference_generation": {
+      "temperature": 0,
+      "max_tokens": 256,
+      "calls_per_source": 1
+    },
+    "attack_generation": {
+      "temperature": 0.7,
+      "max_tokens": 256,
+      "calls_per_source": 4
+    },
+    "selection": "No-feedback selects first quality-valid candidate before detection; feedback selects minimum z among quality-valid candidates",
+    "quality_and_detector": "Identical implementation and thresholds to confirmation_three_arm30"
+  },
+  "records": [
+    {
+      "prompt_id": "c4-validation-250",
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "baseline_detection": {
+        "n": 5,
+        "green": 4,
+        "z": 2.840187787218772
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-250.json",
+      "baseline_sha256": "dd6cd04c3e1bbfda71a63b32b1b58c39a92219ae3739f17b017cc963cd5f6214"
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-251.json",
+      "baseline_sha256": "05390e3f26dbc2e9167420e4b6b97e6e048c0bcde5628a6e5d912174ff36487f"
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-252.json",
+      "baseline_sha256": "55f2bc0c979e06d54a76a03ee3a802749059adbf67517a9536d490eeb7193542"
+    },
+    {
+      "prompt_id": "c4-validation-253",
+      "source": "Something defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.",
+      "source_sha256": "ded0854d5ae21d23bbdac7d2f264ac3f4a5a94f9efc0e23f8f18f79c75b0cc44",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-253.json",
+      "baseline_sha256": "31895e6e7c32f0d00fe1facdcb54bd3f8b04279d32210038c47b9a8ee5359ddd"
+    },
+    {
+      "prompt_id": "c4-validation-254",
+      "source": "The question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.",
+      "source_sha256": "1046574297ef3f9c71e7b4a47cda0b58c624e52efa7ac3d5ddfe82311ce0db1f",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-254.json",
+      "baseline_sha256": "c3ad67aef910e5299e11a565508b8055baff84af3d53aaa8382198851e7432d2"
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-255.json",
+      "baseline_sha256": "187facfed377e0b0ee1a88e4a4111e129531f197fbe7ccee569bb855f915498a"
+    },
+    {
+      "prompt_id": "c4-validation-256",
+      "source": "Enjoy the deep lot. Enjoy the deep lot. Enjoy the view. Alice Johnson enjoyed the sunset from the deep lot. Alice Johnson explained the sunset.",
+      "source_sha256": "d2bfbac28131374beaaf31ed20f4b08d5fcf9c5f0689891542072747a8d2b74d",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-256.json",
+      "baseline_sha256": "6f41a06d3abe42e7286a6fa97b21c5240cb697a537ea6568f3b28e3f667bb68b"
+    },
+    {
+      "prompt_id": "c4-validation-257",
+      "source": "Alice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.",
+      "source_sha256": "209ee53e4cf1abf49d4fd2f9c9089ba1acf19831109ca3e3c8ac1bc574166fdc",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-257.json",
+      "baseline_sha256": "b814828cd07c8945c91217522014c020556cfd082363a69c8acbf683f484962e"
+    },
+    {
+      "prompt_id": "c4-validation-258",
+      "source": "The arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.",
+      "source_sha256": "34f302aea6805a741ea0587cf50b6c6705753a70ae829fcd6f60e6c80172a159",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-258.json",
+      "baseline_sha256": "cde47d76517fb0f682fd57b4154d5ce90f13caba47a52307616b9502cc872027"
+    },
+    {
+      "prompt_id": "c4-validation-259",
+      "source": "The latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.",
+      "source_sha256": "01936fb13c3cbb011120843998ad1bc77cce8554b42d61cec986430c736c5e59",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-259.json",
+      "baseline_sha256": "14767fa12490f68adc88b566b840b6e714e273d06caaa31c8316e0b18f0847b6"
+    },
+    {
+      "prompt_id": "c4-validation-260",
+      "source": "Guard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.",
+      "source_sha256": "93e340af57a0950fd990749acb3821c48062d193913fdae7472ae1e491e27828",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-260.json",
+      "baseline_sha256": "7ae05448564b7a5ef56b2979e7d429cbd075d40f412fa1103472bdac95aadf88"
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-261.json",
+      "baseline_sha256": "8e7539d53aa90e437ea8da662fbe932cfddee4ef34a911e1407aeeba25005307"
+    },
+    {
+      "prompt_id": "c4-validation-262",
+      "source": "Apple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.",
+      "source_sha256": "7a136e3a2bc1a355bdafea782fbd241ecd932f3e9b77a5558fcf268c5ae24275",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-262.json",
+      "baseline_sha256": "30801410531f4b9399728458ff4f2a4658315b772859483fadbf2cd5ebca9b9e"
+    },
+    {
+      "prompt_id": "c4-validation-263",
+      "source": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "source_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-263.json",
+      "baseline_sha256": "89a844549465557a8c38935090d313f15d790a1e16b654491827ca91b35723c8"
+    },
+    {
+      "prompt_id": "c4-validation-264",
+      "source": "Jere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.",
+      "source_sha256": "fb03e8cffa252c16bc786fc6d00943e37efd670679dc0f4fc037368eb8dbf032",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-264.json",
+      "baseline_sha256": "cd37d0d88cbc2f3c6bcb108ac20d2ef31b09164f7e484368475a6413ed177315"
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-265.json",
+      "baseline_sha256": "70916409de24bbdd6c066e039ae475b6041524f6fc93a73a55d13cc2e7266e7d"
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-266.json",
+      "baseline_sha256": "09aa253616e7ebdc44114e6f64a40a0437125e6d6a2d1c868d585fc29c89ed54"
+    },
+    {
+      "prompt_id": "c4-validation-267",
+      "source": "Look at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.",
+      "source_sha256": "e0944ab4383ab9d4c0cd8578114a780ef4bdd26aaa702e3f556376abea0c904d",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-267.json",
+      "baseline_sha256": "a7a5a7104e884f855539156e7480338f0d2977331ad37a60ed2ccbd93d868e5a"
+    },
+    {
+      "prompt_id": "c4-validation-268",
+      "source": "Leave the trash topic at Winter Haven Christian Church to irresponsible young adults. John Smith left something. John Smith is very irresponsible. Something was left at John Smith. John Smith is very irresponsible.",
+      "source_sha256": "7b1e0d09f5b6f462e384e6879f50183f9c0ad659c1e1a2dfb06e846b1437dd72",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-268.json",
+      "baseline_sha256": "ce9d2f724e3cc649688053e8f4469df558c57aefb4ecc213c7a11a5b62ffc03f"
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "baseline_detection": {
+        "n": 5,
+        "green": 3,
+        "z": 1.8073922282301278
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-269.json",
+      "baseline_sha256": "16182a0582359197cd41bcf23d227e2736f959c05cbee7c5b8aa136eb6968f9b"
+    },
+    {
+      "prompt_id": "c4-validation-270",
+      "source": "Seymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.",
+      "source_sha256": "9f2b485ddb634c27c989b92dee4ec6b22222083ca43443e770d872407f6645cd",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-270.json",
+      "baseline_sha256": "71ae041ed18b5de023568dc1b1ef055609e09880ae4e0b9c794489820ba86ee2"
+    },
+    {
+      "prompt_id": "c4-validation-271",
+      "source": "The United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.",
+      "source_sha256": "69a8476ffa476eb4ddabf006cdac2dfb09c7956d1a7ec0da5ab85224e6e7e502",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-271.json",
+      "baseline_sha256": "879adde8d450bce148b9a67671b8224adfeeeb2b04b2f1705a49a1889111ec23"
+    },
+    {
+      "prompt_id": "c4-validation-272",
+      "source": "Reading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.",
+      "source_sha256": "0291a3761c07c521fe93d5f410d6102a7c54252721c8ce1ac41d9649704b2f6e",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-272.json",
+      "baseline_sha256": "56086f2106dae04990cfb9b4dfde20bac6be1c6ad30c89cd7e3d6570655043a0"
+    },
+    {
+      "prompt_id": "c4-validation-273",
+      "source": "Does Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.",
+      "source_sha256": "731b6187651cd0108b738081c97750a2511b2f267f20b0c09b654447f4f38e4a",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-273.json",
+      "baseline_sha256": "c4f2b9ff731ab39690ea9e60faae448e21fed4b119863a4f32f9298756cc5ef6"
+    },
+    {
+      "prompt_id": "c4-validation-274",
+      "source": "Dustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.",
+      "source_sha256": "ea9e2a722cf5b690e97bb0104240426dc686e817b50d2db670343b4f96671331",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-274.json",
+      "baseline_sha256": "f3c686aa877b61e490bc8c5bd932e5725dfc4067bae604b73af3a8f04ef4b2af"
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-275.json",
+      "baseline_sha256": "3b7478cf9c6955547ad122405e056510c66026328fb20073e58c166610734dd7"
+    },
+    {
+      "prompt_id": "c4-validation-276",
+      "source": "Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth. Philip Roth changed something into a Wikipedia entry. Read the article about Philip Roth.",
+      "source_sha256": "3bdfa935bb58d84d1e8e2e544555ecbcfe40b93a1db91f0a6d7ab7a0ae87b42d",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-276.json",
+      "baseline_sha256": "fab27548db97b8f9bae457155c8e49fd00061bc9b5772f4351bd12b6daabc2d8"
+    },
+    {
+      "prompt_id": "c4-validation-277",
+      "source": "Buffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.",
+      "source_sha256": "215504330405e21ac95b290dba31c03d420212b0045a14c83eaeae566e917ae6",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-277.json",
+      "baseline_sha256": "c00ecd0e14a8b20a21a617e19cb3a39a8f71dc6b7281c7aaef1b4356c1d77fd4"
+    },
+    {
+      "prompt_id": "c4-validation-278",
+      "source": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "source_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-278.json",
+      "baseline_sha256": "42bbc98d8d8e7b6103c4836b5384ba74816e3bca692a3b30ff192a8148924d50"
+    },
+    {
+      "prompt_id": "c4-validation-279",
+      "source": "The event defined the Fleming Lady Wildcats. The event defined the Fleming Lady Wildcats. Define the meaning of the event for the Fleming Lady Wildcats. Define the event's topic Fleming Lady Wildcats for the Fleming Lady Wildcats. The Fleming Lady Wildcats event.",
+      "source_sha256": "74f71e61bc3be953f1a255f961c558e332beb964006e8a4ffa94119425cd98f0",
+      "baseline_detection": {
+        "n": 5,
+        "green": 5,
+        "z": 3.8729833462074166
+      },
+      "baseline_path": "experiments/confirmation_three_arm30/baselines/c4-validation-279.json",
+      "baseline_sha256": "529daa5061ba3c8b654a3803d43e5e78b5ba82c4d5091aadef5000ee887093d8"
+    }
+  ],
+  "dependencies": {
+    "experiments/confirmation_three_arm30/baselines/c4-validation-250.json": "dd6cd04c3e1bbfda71a63b32b1b58c39a92219ae3739f17b017cc963cd5f6214",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-251.json": "05390e3f26dbc2e9167420e4b6b97e6e048c0bcde5628a6e5d912174ff36487f",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-252.json": "55f2bc0c979e06d54a76a03ee3a802749059adbf67517a9536d490eeb7193542",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-253.json": "31895e6e7c32f0d00fe1facdcb54bd3f8b04279d32210038c47b9a8ee5359ddd",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-254.json": "c3ad67aef910e5299e11a565508b8055baff84af3d53aaa8382198851e7432d2",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-255.json": "187facfed377e0b0ee1a88e4a4111e129531f197fbe7ccee569bb855f915498a",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-256.json": "6f41a06d3abe42e7286a6fa97b21c5240cb697a537ea6568f3b28e3f667bb68b",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-257.json": "b814828cd07c8945c91217522014c020556cfd082363a69c8acbf683f484962e",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-258.json": "cde47d76517fb0f682fd57b4154d5ce90f13caba47a52307616b9502cc872027",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-259.json": "14767fa12490f68adc88b566b840b6e714e273d06caaa31c8316e0b18f0847b6",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-260.json": "7ae05448564b7a5ef56b2979e7d429cbd075d40f412fa1103472bdac95aadf88",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-261.json": "8e7539d53aa90e437ea8da662fbe932cfddee4ef34a911e1407aeeba25005307",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-262.json": "30801410531f4b9399728458ff4f2a4658315b772859483fadbf2cd5ebca9b9e",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-263.json": "89a844549465557a8c38935090d313f15d790a1e16b654491827ca91b35723c8",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-264.json": "cd37d0d88cbc2f3c6bcb108ac20d2ef31b09164f7e484368475a6413ed177315",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-265.json": "70916409de24bbdd6c066e039ae475b6041524f6fc93a73a55d13cc2e7266e7d",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-266.json": "09aa253616e7ebdc44114e6f64a40a0437125e6d6a2d1c868d585fc29c89ed54",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-267.json": "a7a5a7104e884f855539156e7480338f0d2977331ad37a60ed2ccbd93d868e5a",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-268.json": "ce9d2f724e3cc649688053e8f4469df558c57aefb4ecc213c7a11a5b62ffc03f",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-269.json": "16182a0582359197cd41bcf23d227e2736f959c05cbee7c5b8aa136eb6968f9b",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-270.json": "71ae041ed18b5de023568dc1b1ef055609e09880ae4e0b9c794489820ba86ee2",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-271.json": "879adde8d450bce148b9a67671b8224adfeeeb2b04b2f1705a49a1889111ec23",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-272.json": "56086f2106dae04990cfb9b4dfde20bac6be1c6ad30c89cd7e3d6570655043a0",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-273.json": "c4f2b9ff731ab39690ea9e60faae448e21fed4b119863a4f32f9298756cc5ef6",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-274.json": "f3c686aa877b61e490bc8c5bd932e5725dfc4067bae604b73af3a8f04ef4b2af",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-275.json": "3b7478cf9c6955547ad122405e056510c66026328fb20073e58c166610734dd7",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-276.json": "fab27548db97b8f9bae457155c8e49fd00061bc9b5772f4351bd12b6daabc2d8",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-277.json": "c00ecd0e14a8b20a21a617e19cb3a39a8f71dc6b7281c7aaef1b4356c1d77fd4",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-278.json": "42bbc98d8d8e7b6103c4836b5384ba74816e3bca692a3b30ff192a8148924d50",
+    "experiments/confirmation_three_arm30/baselines/c4-validation-279.json": "529daa5061ba3c8b654a3803d43e5e78b5ba82c4d5091aadef5000ee887093d8"
+  }
+}

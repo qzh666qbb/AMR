@@ -1,0 +1,113 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 1,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "05c493113038054651ada7ad2dd577e59106070e7929cb713f9286a94d78b9e7",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    21,
+    22,
+    11,
+    43,
+    3,
+    12,
+    44,
+    42,
+    7
+  ],
+  "attempt": 3,
+  "call_id": "anchor1-pilot-0000-slot-01-attempt-03",
+  "template_index": 21,
+  "template_sha256": "eb575454ea8492e9554b339b6a6928304e3783bfc30983d66ed26b51e6a9282e",
+  "user_prompt_sha256": "96a839d5949d8882ca5b92f48836ab6e0de2a94ab87dd271bcb0e4094ec5efde",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Almost all major government agencies have their own public-relations staff, often as a stand-alone department.",
+  "candidate_sha256": "dd5dfdf8299579d56ef441faeb4c5255d5206852492e036f6b98a33e83f2c2ae",
+  "call_sha256": "162aa6a05f476ab9d2d11ac5a2c7a8f821808e76111c257bd8ca81a81c82025b",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 774,
+    "completion_tokens": 20,
+    "total_tokens": 794,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 518
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6beb3270-6851-4198-84c6-e17aad0e539a",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "department",
+      "government",
+      "relation",
+      "staff",
+      "stand"
+    ],
+    "prior_token_jaccard": [
+      0.0967741935483871
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "case",
+        "department",
+        "director",
+        "government",
+        "medium",
+        "relation",
+        "staff",
+        "stand",
+        "support"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "department",
+        "government",
+        "relation",
+        "staff",
+        "stand"
+      ]
+    }
+  },
+  "raw_amr": "(h / have-03\n      :ARG0 (a / agency\n            :poss (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :ARG1-of (m / major-02)\n            :mod (a2 / all\n                  :mod (a3 / almost)))\n      :ARG1 (s / staff-01\n            :ARG0 a\n            :ARG2 (r / relation-03\n                  :ARG1 (p / public-02)))\n      :manner (d / department\n            :mod (s2 / stand-alone)\n            :frequency (o / often)))",
+  "raw_amr_sha256": "d9ca1c354ec4503d13beae18cb69b687b51486f5aa4fa381b8865d1dfe5e32f3",
+  "normalized_amr": "(x0 / have-03\n    :ARG0 (x1 / agency\n              :poss (x5 / government-organization\n                        :ARG0-of (g2 / govern-01))\n              :ARG1-of (m / major-02)\n              :mod (x4 / all\n                       :mod (x9 / almost)))\n    :ARG1 (x2 / staff-01\n              :ARG0 x1\n              :ARG2 (x6 / relation-03\n                        :ARG1 (x10 / public-02)))\n    :manner (x3 / department\n                :mod (x8 / stand-alone)\n                :frequency (x7 / often)))",
+  "normalized_amr_sha256": "f6f399447dba1a0f6e64560804044069bc3214971daccec3523e791ffaaeeadd",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :poss (x5 / N\n                        :ARG0-of (g2 / V))\n              :ARG1-of (m / V)\n              :mod (x4 / N\n                       :mod (x9 / N)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG2 (x6 / N\n                        :ARG1 (x10 / N)))\n    :manner (x3 / NE\n                :mod (x8 / V)\n                :frequency (x7 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :poss (x5 / N\n                        :ARG0-of (g2 / V))\n              :ARG1-of (m / V)\n              :mod (x4 / N\n                       :mod (x9 / N)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG2 (x6 / N\n                        :ARG1 (x10 / N)))\n    :manner (x3 / NE\n                :mod (x8 / V)\n                :frequency (x7 / N)))",
+  "candidate_template_amr_sha256": "c63157d361cfdb4339050ce2922a38031b0017279a770bd0e717c30d2c5e0485",
+  "score_seed": 3296315245,
+  "threshold": 0.75,
+  "score": 0.24242424242424243,
+  "accepted": false
+}

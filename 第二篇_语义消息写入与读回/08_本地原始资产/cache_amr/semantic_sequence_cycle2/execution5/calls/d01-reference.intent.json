@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T16:10:02.814035+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Will Nolan FairbrookB place Priya\\u2019s rain gauge on the garden bench before the afternoon shower arrives?\"}, {\"slot\": 1, \"text\": \"Later, when Priya checks the gauge after the shower, what water level will the markings show?\"}, {\"slot\": 2, \"text\": \"Please explain to Felix the purpose of that metal bracket before you attach it.\"}, {\"slot\": 3, \"text\": \"When will Hazel FairbrookB Linden place Priya\\u2019s rain gauge on the garden bench?\"}, {\"slot\": 4, \"text\": \"Is it Owen FairbrookB or Iris FairbrookB who should hand the bracket to Felix before the shower?\"}, {\"slot\": 5, \"text\": \"Is there a specific place where Priya\\u2019s rain gauge should sit on the bench before the shower?\"}, {\"slot\": 6, \"text\": \"Please explain the purpose of that metal bracket to Felix before Owen FairbrookB attaches it.\"}, {\"slot\": 7, \"text\": \"What exactly should Priya FairbrookB tell Felix FairbrookB Linden about the bracket's purpose?\"}]\nPARAPHRASE\nWill Nolan FairbrookB put Priya’s rain gauge on the garden bench before the afternoon shower comes? When Priya checks the gauge after the shower, what water level will the markings show? Before you attach that metal bracket, please explain its purpose to Felix. When will Hazel FairbrookB Linden put Priya’s rain gauge on the garden bench? Should Owen FairbrookB hand the bracket to Felix before the shower, or is it Iris FairbrookB who should do so? Is there a particular spot on the bench where Priya’s rain gauge should sit before the shower? Please explain the purpose of that metal bracket to Felix before Owen FairbrookB attaches it. What exactly should Priya FairbrookB tell Felix FairbrookB Linden about the bracket’s purpose?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "b405cc816485f22f76796114a3b569d9845131a519c234ab1aaa1e57bbce9224"
+}

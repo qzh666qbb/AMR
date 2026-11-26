@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-258-boundary_only-2",
+  "ordinal": 0,
+  "request_sha256": "125b26aa34c5070ce7c03d0110ee057d72ad967cc892ae6e15f9b7ee1d088f11",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe arrest resulted in charges. The arrest resulted in charges. A man faces Moon Township. The arrest resulted in charges. The topic of Moon Township is an idea.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:42:54.096190+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "73f1d87c-fd98-454a-a250-5552cc7f9fe3",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 35,
+      "total_tokens": 163,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 128
+    },
+    "content": "The arrest resulted in charges, and the arrest resulted in charges; a man faces Moon Township, the arrest resulted in charges, and the topic of Moon Township is an idea.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0497368329999972
+}

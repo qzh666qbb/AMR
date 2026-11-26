@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-263-plain_paraphrase-0",
+  "ordinal": 0,
+  "request_sha256": "71537afe05da8a85dea1566cc67e6ddac14e287f65220e09daf105a7e92ca295",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:26:17.012521+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5b43203f-5f2d-43c9-b5e2-aae68e634e5a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 102,
+      "completion_tokens": 32,
+      "total_tokens": 134,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 102
+    },
+    "content": "Greg Abbott declined something. Greg Abbott declined something. Greg Abbott. The declination of Greg Abbott was a declination to Greg Abbott. Greg Abbott declined something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9828518329999838
+}

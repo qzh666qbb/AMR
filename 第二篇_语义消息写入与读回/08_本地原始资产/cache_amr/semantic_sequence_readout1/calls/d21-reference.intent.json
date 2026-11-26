@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:32.132308+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Before we roll the woven willow screens into the van, could you tell me what kind of latch holds each folding panel open?\"}, {\"slot\": 1, \"text\": \"Hazel, please tell me which panel hinges let you lock each screen flat against the wind.\"}, {\"slot\": 2, \"text\": \"Does Owen know what time the van needs to leave for the outdoor reading?\"}, {\"slot\": 3, \"text\": \"Does anyone remember which corner straps keep the rolled willow screens from unrolling during the drive?\"}, {\"slot\": 4, \"text\": \"Does Nolan Fairbrook know which size of cable ties we should use for the bundled screens?\"}, {\"slot\": 5, \"text\": \"Priya FairbrookV, please tell me what the answer is about NE NE.\"}, {\"slot\": 6, \"text\": \"Does Felix FairbrookV know how the rolled willow screens should be labeled for the van?\"}, {\"slot\": 7, \"text\": \"Does Hazel FairbrookV know whether the panel hinges lock each screen flat against the wind?\"}]\nPARAPHRASE\nBefore we roll the woven willow screens into the van, could you tell me what kind of latch holds each folding panel open? Hazel, please tell me which panel hinges let you lock each screen flat against the wind. Does Owen know what time the van needs to leave for the outdoor reading? Does anyone remember which corner straps keep the rolled willow screens from unrolling during the drive? Does Nolan Fairbrook know which size of cable ties we should use for the bundled screens? Priya FairbrookV, please tell me what the answer is about NE NE. Does Felix FairbrookV know how the rolled willow screens should be labeled for the van? Does Hazel FairbrookV know whether the panel hinges lock each screen flat against the wind?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "2bb067353831b7bf1ef7908354be2a0e42682217f8ed059e8aa8da9b33fd2ab1"
+}

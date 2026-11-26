@@ -1,0 +1,50 @@
+{
+  "allocation_id": "final1-pilot-0006",
+  "slot": 4,
+  "attempt": 38,
+  "call_id": "final1-pilot-0006-slot-04-attempt-38",
+  "template_index": 10,
+  "template": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\"\n              :op2 \"NE\")\n    :mod (x1 / X))",
+  "template_sha256": "352baea44d2a03f2f2512db625f37c11ca3f8c9abed2c1d0307f1eebfcccdb3e",
+  "user_prompt_sha256": "ada9c4f7905b8abb355030c18a2508a71f9c2e6449a451d1c5cb1efaf32f5a47",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "feb70953ad5b80f23ac3c6148348d09e0b0fab12c8250495ecaa41dda6486349",
+  "candidate": "Alice, who is hungry before she starts cooking, has a name consisting of two parts.",
+  "candidate_sha256": "70a4cbf4de178dc7579846fbd638a2058066197e3ea5f3151f22fffa14c29f47",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 444,
+    "completion_tokens": 18,
+    "total_tokens": 462,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 188
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "4326c7ad-6a51-4e5d-adbb-9b8bbf56856d",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "raw_amr": "(n / name-01\n      :ARG1 (p / person\n            :name (n2 / name\n                  :op1 \"Alice\")\n            :ARG0-of (h / hunger-01\n                  :time (b / before\n                        :op1 (s / start-01\n                              :ARG0 p\n                              :ARG1 (c / cook-01\n                                    :ARG0 p)))))\n      :ARG1-of (c2 / consist-01\n            :ARG2 (p2 / part\n                  :quant 2)))",
+  "raw_amr_sha256": "18e1dc99998e1c5ef1075333ba34f94c42fceff462400aab8e14a873e66e2f20",
+  "normalized_amrs": [
+    "(x0 / name-01\n    :ARG1 (x1 / person\n              :name (x2 / name\n                        :op1 \"Alice\")\n              :ARG0-of (h / hunger-01\n                          :time (b / before\n                                   :op1 (s / start-01\n                                           :ARG0 x1\n                                           :ARG1 (c / cook-01\n                                                    :ARG0 x1)))))\n    :ARG1-of (c2 / consist-01\n                 :ARG2 (p2 / part\n                           :quant 2)))",
+    "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")\n              :ARG0-of (h / N\n                          :time (b / N\n                                   :op1 (s / V\n                                           :ARG0 x1\n                                           :ARG1 (c / V\n                                                    :ARG0 x1)))))\n    :ARG1-of (c2 / V\n                 :ARG2 (p2 / N\n                           :quant 2)))"
+  ],
+  "normalized_amr_sha256": [
+    "2711cbed214e116d5581eb63513f4e48d3f3f549d0eb873e0fb22de2bab705b9",
+    "2c43e1b1af44de01dab7e318ebcbb933cfe1b67fa2e78f18057a1c7b279c7207"
+  ],
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")\n              :ARG0-of (h / N\n                          :time (b / N\n                                   :op1 (s / V\n                                           :ARG0 x1\n                                           :ARG1 (c / V\n                                                    :ARG0 x1)))))\n    :ARG1-of (c2 / V\n                 :ARG2 (p2 / N\n                           :quant 2)))",
+  "candidate_template_before_final_normalization_sha256": "2c43e1b1af44de01dab7e318ebcbb933cfe1b67fa2e78f18057a1c7b279c7207",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")\n              :ARG0-of (h / N\n                          :time (b / N\n                                   :op1 (s / V\n                                           :ARG0 x1\n                                           :ARG1 (c / V\n                                                    :ARG0 x1)))))\n    :ARG1-of (c2 / V\n                 :ARG2 (p2 / N\n                           :quant 2)))",
+  "candidate_template_amr_sha256": "2c43e1b1af44de01dab7e318ebcbb933cfe1b67fa2e78f18057a1c7b279c7207",
+  "score_seed": 1509675448,
+  "threshold": 0.75,
+  "score": 0.26666666666666666,
+  "accepted": false
+}

@@ -1,0 +1,202 @@
+{
+  "group_sha256": "338f2b71c407f3f98b68104fcb75df5cd248ca304290461ac03b217e6633c9b5",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Instruct the men to state the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash its name. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Instruct the men to state the name of the Marlborough bicycle crash.",
+          "raw_amr": "# ::snt Instruct the men to state the name of the Marlborough bicycle crash.\n(ii / instruct-01\n      :ARG1 (m / man)\n      :ARG2 (s / state-01\n            :ARG0 m\n            :ARG1 (t / thing\n                  :ARG2-of (n / name-01\n                        :ARG1 (c / crash-01\n                              :ARG1 (b / bicycle)\n                              :location (c2 / city\n                                    :name (n2 / name\n                                          :op1 \"Marlborough\")))))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / V\n              :ARG0 x1\n              :ARG1 (x3 / N\n                        :ARG2-of (n / V\n                                    :ARG1 (c / V\n                                             :ARG1 (b / N)\n                                             :location (c2 / NE\n                                                           :name (n2 / N\n                                                                     :op1 \"NE\")))))))"
+        },
+        {
+          "text": "The two men crashed at the Marlborough location.",
+          "raw_amr": "# ::snt The two men crashed at the Marlborough location.\n(c / crash-01\n      :ARG1 (m / man\n            :quant 2)\n      :location (l / location\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :quant 2)\n    :location (x2 / N\n                  :location (x3 / NE\n                                :name (x4 / N\n                                          :op1 \"NE\"))))"
+        },
+        {
+          "text": "The men gave the crash its name.",
+          "raw_amr": "# ::snt The men gave the crash its name.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time.\n(n / name-02\n      :ARG1 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\")))\n      :ARG2 (s / something)\n      :time (t / time))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x4 / N)\n              :location (x5 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x2 / N)\n    :time (x3 / N))"
+        },
+        {
+          "text": "The men named the crash.",
+          "raw_amr": "# ::snt The men named the crash.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves most meaning, but 'Instruct the men to state' changes the original imperative 'Tell the men' into a command to state, slightly shifting the speech act while keeping the core event and entities intact."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Inform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash a name. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Inform the men of the name of the Marlborough bicycle crash.",
+          "raw_amr": "# ::snt Inform the men of the name of the Marlborough bicycle crash.\n(ii / inform-01\n      :ARG1 (m / man)\n      :ARG2 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / V\n              :ARG1 (x3 / N)\n              :location (x4 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"))))"
+        },
+        {
+          "text": "The two men crashed at the Marlborough location.",
+          "raw_amr": "# ::snt The two men crashed at the Marlborough location.\n(c / crash-01\n      :ARG1 (m / man\n            :quant 2)\n      :location (l / location\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :quant 2)\n    :location (x2 / N\n                  :location (x3 / NE\n                                :name (x4 / N\n                                          :op1 \"NE\"))))"
+        },
+        {
+          "text": "The men gave the crash a name.",
+          "raw_amr": "# ::snt The men gave the crash a name.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time.\n(n / name-02\n      :ARG1 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\")))\n      :ARG2 (s / something)\n      :time (t / time))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x4 / N)\n              :location (x5 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x2 / N)\n    :time (x3 / N))"
+        },
+        {
+          "text": "The men named the crash.",
+          "raw_amr": "# ::snt The men named the crash.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": false,
+        "reason": "Mostly preserves meaning, but 'Inform the men of the name' changes 'Tell the men the name' into informing rather than telling, and 'gave the crash a name' weakens the definite naming relation present in the source."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Inform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Inform the men of the name of the Marlborough bicycle crash.",
+          "raw_amr": "# ::snt Inform the men of the name of the Marlborough bicycle crash.\n(ii / inform-01\n      :ARG1 (m / man)\n      :ARG2 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / V\n              :ARG1 (x3 / N)\n              :location (x4 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"))))"
+        },
+        {
+          "text": "The two men crashed at the Marlborough location.",
+          "raw_amr": "# ::snt The two men crashed at the Marlborough location.\n(c / crash-01\n      :ARG1 (m / man\n            :quant 2)\n      :location (l / location\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :quant 2)\n    :location (x2 / N\n                  :location (x3 / NE\n                                :name (x4 / N\n                                          :op1 \"NE\"))))"
+        },
+        {
+          "text": "The men named the crash.",
+          "raw_amr": "# ::snt The men named the crash.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time.\n(n / name-02\n      :ARG1 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\")))\n      :ARG2 (s / something)\n      :time (t / time))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x4 / N)\n              :location (x5 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x2 / N)\n    :time (x3 / N))"
+        },
+        {
+          "text": "The men named the crash.",
+          "raw_amr": "# ::snt The men named the crash.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main entities and events, but 'Inform the men of the name' differs from 'Tell the men the name' in speech act, though no major entity, number, polarity, or event change occurs."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-261",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "Tell the men the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men named the crash. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "source_sha256": "6ce19d39f971e856413544a8013a87cdc65e076ed39a6c1723a8b52ccd4186bd",
+      "attack": "Inform the men of the name of the Marlborough bicycle crash. The two men crashed at the Marlborough location. The men gave the crash its name. The bicycle crash in Marlborough was named something at the time. The men named the crash.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Inform the men of the name of the Marlborough bicycle crash.",
+          "raw_amr": "# ::snt Inform the men of the name of the Marlborough bicycle crash.\n(ii / inform-01\n      :ARG1 (m / man)\n      :ARG2 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / V\n              :ARG1 (x3 / N)\n              :location (x4 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"))))"
+        },
+        {
+          "text": "The two men crashed at the Marlborough location.",
+          "raw_amr": "# ::snt The two men crashed at the Marlborough location.\n(c / crash-01\n      :ARG1 (m / man\n            :quant 2)\n      :location (l / location\n            :location (c2 / city\n                  :name (n / name\n                        :op1 \"Marlborough\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :quant 2)\n    :location (x2 / N\n                  :location (x3 / NE\n                                :name (x4 / N\n                                          :op1 \"NE\"))))"
+        },
+        {
+          "text": "The men gave the crash its name.",
+          "raw_amr": "# ::snt The men gave the crash its name.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The bicycle crash in Marlborough was named something at the time.",
+          "raw_amr": "# ::snt The bicycle crash in Marlborough was named something at the time.\n(n / name-02\n      :ARG1 (c / crash-01\n            :ARG1 (b / bicycle)\n            :location (c2 / city\n                  :name (n2 / name\n                        :op1 \"Marlborough\")))\n      :ARG2 (s / something)\n      :time (t / time))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x4 / N)\n              :location (x5 / NE\n                            :name (x6 / N\n                                      :op1 \"NE\")))\n    :ARG2 (x2 / N)\n    :time (x3 / N))"
+        },
+        {
+          "text": "The men named the crash.",
+          "raw_amr": "# ::snt The men named the crash.\n(n / name-01\n      :ARG0 (m / man)\n      :ARG1 (c / crash-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning and all entities/events, but 'Inform the men of the name' changes the original imperative 'Tell the men' into an informing construction, a minor semantic shift."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

@@ -1,0 +1,79 @@
+{
+  "manifest_sha256": "bd02fce51992f9f7fcecf4586505de26ce1c030eca9c97345fb61bee1624cb3f",
+  "slot": 0,
+  "attempt": 0,
+  "call_id": "coherent-slot-00-attempt-00",
+  "context": "Write the next sentence of a cohesive concise twenty-step project event log.\nFIXED TOPIC: The United Nations housing policy team runs a twenty-stage report project. Analyst Laura Chen and editor Michael Ross process evidence, revisions, recommendations, and the final briefing.\nEVENT 1/20 PURPOSE: State that United Nations opened the project.\nRECENT ACCEPTED SENTENCES:\n(none)\nThe target AMR is mandatory. Express one simple event with the named actor and one project object. Continue the same workflow, avoid extra clauses and recipients, use 5 to 9 words, and output exactly one complete sentence.",
+  "context_sha256": "7f0f1df4034c6a7189291b0465dbe49b0179758e29505d941631d8e3c74a714a",
+  "prior_selected_sha256": [],
+  "slot_purpose": "State that United Nations opened the project.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "e9228aa48f28c5d4a67205cd90853f10e162ef007a605bfc6ef7b6d0dd87484b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "72d06e460f60e4a2273d77c9d13160e61d67e0499569e9737dfb8377b05190b5",
+  "candidate": "The United Nations opened the housing policy report project.",
+  "candidate_sha256": "30e61a75749217c2c8c1fcd2b6773e089c4f429e9a95b67495b189d2163a6788",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 10,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 290
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "3f797e53-6bc8-4c32-9ec9-d5723dc01954",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 9,
+    "theme_overlap": [
+      "housing",
+      "nations",
+      "opened",
+      "policy",
+      "project",
+      "report",
+      "united"
+    ],
+    "prior_token_jaccard": [],
+    "word_count_5_9": true
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(o / open-01\n      :ARG0 (o2 / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (p / project\n            :topic (r / report\n                  :topic (p2 / policy-01\n                        :ARG2 (h / house-01)))))",
+  "raw_amr_sha256": "950931263f20ec622077d43d48221c94e097f7195a5aaf8aff7084f2f4716a96",
+  "normalized_amr": "(x0 / open-01\n    :ARG0 (x1 / organization\n              :name (x3 / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n    :ARG1 (x2 / project\n              :topic (x4 / report\n                         :topic (x5 / policy-01\n                                    :ARG2 (x6 / house-01)))))",
+  "normalized_amr_sha256": "49230af1adc646f35ced21ab540df2eed6ee59521966aa692b4fb4ad33ed8037",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x4 / V\n                         :topic (x5 / N\n                                    :ARG2 (x6 / V)))))",
+  "candidate_template_before_final_normalization_sha256": "fb609b049630c35586a88ab4b7deda3ee978d498d2f058d95b1d90c182908636",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :topic (x4 / V\n                         :topic (x5 / N\n                                    :ARG2 (x6 / V)))))",
+  "candidate_template_amr_sha256": "fb609b049630c35586a88ab4b7deda3ee978d498d2f058d95b1d90c182908636",
+  "score_seed": 469877878,
+  "threshold": 0.75,
+  "score": 0.6923076923076923,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

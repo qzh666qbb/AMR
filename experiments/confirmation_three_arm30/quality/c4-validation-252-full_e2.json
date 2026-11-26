@@ -1,0 +1,132 @@
+{
+  "group_sha256": "3f779b92dc3c07dd8d2ab04bdb5fd125b91bd877a87b31345fa0cacf64451ee1",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-252",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "attack": "A boost was received by the United Nations in 1945, though no boost was received by the United Nations; what is to be considered is the feeling, and it was something that gave the United Nations a boost.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A boost was received by the United Nations in 1945, though no boost was received by the United Nations; what is to be considered is the feeling, and it was something that gave the United Nations a boost.",
+          "raw_amr": "# ::snt A boost was received by the United Nations in 1945, though no boost was received by the United Nations; what is to be considered is the feeling, and it was something that gave the United Nations a boost.\n(a / and\n      :op1 (h / have-concession-91\n            :ARG1 (r / receive-01\n                  :ARG0 (o / organization\n                        :name (n / name\n                              :op1 \"United\"\n                              :op2 \"Nations\"))\n                  :ARG1 (b / boost-01)\n                  :time (d / date-entity\n                        :year 1945))\n            :ARG2 (r2 / receive-01\n                  :polarity -\n                  :ARG0 o\n                  :ARG1 (b2 / boost-01)))\n      :op2 (a2 / and\n            :op1 (c / consider-02\n                  :ARG1 (f / feel-01))\n            :op2 (s / something\n                  :domain f\n                  :ARG0-of (g / give-01\n                        :ARG1 (b3 / boost-01)\n                        :ARG2 o))))",
+          "amr": "(x0 / N\n    :op1 (x1 / N\n             :ARG1 (x3 / V\n                       :ARG0 (x7 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\"\n                                            :op2 \"NE\"))\n                       :ARG1 (x8 / V)\n                       :time (x9 / NUM\n                                 :year 1945))\n             :ARG2 (x4 / V\n                       :polarity -\n                       :ARG0 x7\n                       :ARG1 (x10 / V)))\n    :op2 (x2 / N\n             :op1 (x5 / V\n                      :ARG1 (x11 / V))\n             :op2 (x6 / N\n                      :domain x11\n                      :ARG0-of (g / V\n                                  :ARG1 (b3 / V)\n                                  :ARG2 x7))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the boost in 1945, the negation, the consideration of feeling, and that something gave a boost, though the phrasing slightly blurs the original sequence."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "attack": "In 1945, a boost was received by the United Nations—something conferred it. That the United Nations received a boost is a feeling to consider. No boost was received by the United Nations.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "In 1945, a boost was received by the United Nations—something conferred it.",
+          "raw_amr": "# ::snt In 1945, a boost was received by the United Nations—something conferred it.\n(r / receive-01\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (b / boost-01\n            :ARG0 (s / something\n                  :ARG0-of (c / confer-01\n                        :ARG1 (ii / it))))\n      :time (d / date-entity\n            :year 1945))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x5 / N\n                        :ARG0-of (c / V\n                                    :ARG1 (ii / N))))\n    :time (x3 / NUM\n              :year 1945))"
+        },
+        {
+          "text": "That the United Nations received a boost is a feeling to consider.",
+          "raw_amr": "# ::snt That the United Nations received a boost is a feeling to consider.\n(f / feel-01\n      :ARG1 (r / receive-01\n            :ARG0 (o / organization\n                  :name (n / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n            :ARG1 (b / boost-01))\n      :ARG1-of (c / consider-02))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :ARG0 (x2 / NE\n                        :name (x4 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x3 / V))\n    :ARG1-of (c / V))"
+        },
+        {
+          "text": "No boost was received by the United Nations.",
+          "raw_amr": "# ::snt No boost was received by the United Nations.\n(r / receive-01\n      :polarity -\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (b / boost-01))",
+          "amr": "(x0 / V\n    :polarity -\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": false,
+        "reason": "Keeps the 1945 boost, the giver, the feeling to consider, and the negation, but reorders and reframes the statements in a way that changes emphasis."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "attack": "A boost was received by the United Nations in 1945, and this is something to consider: the United Nations did not receive a boost, yet the United Nations was given a boost by something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A boost was received by the United Nations in 1945, and this is something to consider: the United Nations did not receive a boost, yet the United Nations was given a boost by something.",
+          "raw_amr": "# ::snt A boost was received by the United Nations in 1945, and this is something to consider: the United Nations did not receive a boost, yet the United Nations was given a boost by something.\n(a / and\n      :op1 (r / receive-01\n            :ARG0 (o / organization\n                  :name (n / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n            :ARG1 (b / boost-01)\n            :time (d / date-entity\n                  :year 1945))\n      :op2 (s / something\n            :ARG1-of (c / consider-02)\n            :domain (c2 / contrast-01\n                  :ARG1 (r2 / receive-01\n                        :polarity -\n                        :ARG0 o\n                        :ARG1 (b2 / boost-01))\n                  :ARG2 (g / give-01\n                        :ARG0 (s2 / something)\n                        :ARG1 (b3 / boost-01)\n                        :ARG2 o))))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x7 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x4 / V)\n             :time (x5 / NUM\n                       :year 1945))\n    :op2 (x2 / N\n             :ARG1-of (c / V)\n             :domain (x6 / V\n                         :ARG1 (x8 / V\n                                   :polarity -\n                                   :ARG0 x3\n                                   :ARG1 (x10 / V))\n                         :ARG2 (x9 / V\n                                   :ARG0 (x11 / N)\n                                   :ARG1 (x12 / V)\n                                   :ARG2 x3))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the 1945 boost, the consideration, the negation, and the giver, with only minor structural differences from the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-252",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "Something gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.",
+      "source_sha256": "e261e58e4d5696c31d2761eed7066395eecc0eb769eb322f1b2145dabffd7eba",
+      "attack": "A boost was received by the United Nations in 1945 — consider the feeling — although no boost was received by the United Nations; something gave the United Nations a boost.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A boost was received by the United Nations in 1945 — consider the feeling — although no boost was received by the United Nations; something gave the United Nations a boost.",
+          "raw_amr": "# ::snt A boost was received by the United Nations in 1945 — consider the feeling — although no boost was received by the United Nations; something gave the United Nations a boost.\n(m / multi-sentence\n      :snt1 (r / receive-01\n            :ARG0 (o / organization\n                  :name (n / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n            :ARG1 (b / boost-01)\n            :time (d / date-entity\n                  :year 1945))\n      :snt2 (c / consider-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (f / feel-01\n                  :ARG1 (h / have-concession-91\n                        :ARG1 (g / give-01\n                              :ARG0 (s / something)\n                              :ARG1 (b2 / boost-01)\n                              :ARG2 o)\n                        :ARG2 (r2 / receive-01\n                              :polarity -\n                              :ARG0 o\n                              :ARG1 b)))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / NE\n                        :name (x8 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x4 / V)\n              :time (x5 / NUM\n                        :year 1945))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x6 / N)\n              :ARG1 (x7 / V\n                        :ARG1 (x9 / N\n                                  :ARG1 (x10 / V\n                                             :ARG0 (x12 / N)\n                                             :ARG1 (x13 / V)\n                                             :ARG2 x3)\n                                  :ARG2 (x11 / V\n                                             :polarity -\n                                             :ARG0 x3\n                                             :ARG1 x4)))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Closely preserves all source elements: the 1945 boost, consideration of feeling, the negation, and that something gave the United Nations a boost."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

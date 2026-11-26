@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-253-full_e2",
+  "ordinal": 0,
+  "request_sha256": "546e27cf0508262c69052282bb8018f6661e2d9f3b239870139a559a4ef3d87f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 0:\nThe definition of a transfer from Don Bosco Academy to Quezon City is something. The term for a transfer from Don Bosco Academy to Quezon City is defined. As for the meaning of the term Quezon City, what is it? Quezon City is something, by definition. What has recently been defined is a transfer from Don Bosco Academy to Quezon City.\n\nCANDIDATE 1:\nThe definition of the term for transferring from Don Bosco Academy to Quezon City concerns something; what is meant by the term Quezon City is that Quezon City is defined as something, and something has recently been defined as transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 2:\nThe term for a transfer from Don Bosco Academy to Quezon City is defined as something; what is meant by the term Quezon City? Something is what Quezon City is defined as. A transfer from Don Bosco Academy to Quezon City has recently been defined as something.\n\nCANDIDATE 3:\nThe definition of a transfer from Don Bosco Academy to Quezon City is something; the term for a transfer from Don Bosco Academy to Quezon City is defined as this. As for what the term Quezon City means, Quezon City is defined as something. A transfer from Don Bosco Academy to Quezon City has recently been defined as something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:18:10.216370+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "2c54ede4-3ca5-477c-9ba6-09565aded501",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 415,
+      "completion_tokens": 294,
+      "total_tokens": 709,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 415
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, events, and relations, including the transfer, Don Bosco Academy, Quezon City, definition, and recency. Minor wording shifts do not change core meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves the source content, but the first clause shifts from defining the transfer itself to defining the term for transferring, and the final clause slightly changes the relation by saying something was defined as transferring rather than that a transfer was recently defined.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the key entities and relations, including the transfer, Don Bosco Academy, Quezon City, definition, and recency. The wording is compressed but does not introduce a major semantic error.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves the source meaning, including the transfer, Don Bosco Academy, Quezon City, definition, and recent definition. Minor additions such as 'as this' do not alter the core semantics.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1810017499999503
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-255-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "2d2e2e126a2862113ec06d63fcdae9941f57bf020a2b43646a5d4fba3d25e389",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\n\nCANDIDATE 0:\nThe committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n\nCANDIDATE 1:\nThe committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.\n\nCANDIDATE 2:\nThe committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something; the New York committee is important to something.\n\nCANDIDATE 3:\nThe committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:26:45.025863+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "39bd4d9c-3047-457b-aaeb-49a91c79e80f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 306,
+      "completion_tokens": 200,
+      "total_tokens": 506,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 306
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, relations, and repetitions from the source; only punctuation and conjunction formatting differ.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0 and preserves all source content without semantic changes.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all source propositions and repetitions; only the final punctuation differs, with no semantic change.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidates 0 and 1 and fully preserves the source meaning and structure.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.199495541999994
+}

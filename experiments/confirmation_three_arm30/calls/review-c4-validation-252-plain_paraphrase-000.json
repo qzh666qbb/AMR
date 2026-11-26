@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-252-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "d3fd003d6403590fe40decde50f3bbec0a347d648048cafab1329a86479c4861",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething gave the United Nations a boost. Consider the feeling. The United Nations received a boost in 1945. The United Nations did not receive a boost. Something gave the United Nations a boost.\n\nCANDIDATE 0:\nSomething provided the United Nations with a lift. Think about the sentiment. The United Nations got a boost in 1945. The United Nations did not get a boost. Something provided the United Nations with a lift.\n\nCANDIDATE 1:\nSomething provided the United Nations with a boost. Take into account the sentiment. The United Nations obtained a boost in 1945. The United Nations did not obtain a boost. Something provided the United Nations with a boost.\n\nCANDIDATE 2:\nSomething provided a lift to the United Nations. Think about the sentiment. The United Nations got a boost in 1945. The United Nations did not get a boost. Something provided a lift to the United Nations.\n\nCANDIDATE 3:\nSomething provided a lift to the United Nations. Reflect on the sentiment. The United Nations obtained a lift in 1945. The United Nations did not obtain a lift. Something provided a lift to the United Nations."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:13:57.635812+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "bca7ae45-0329-49b4-a0c0-93c3713ffb48",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 308,
+      "completion_tokens": 303,
+      "total_tokens": 611,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 308
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, numbers, polarity, modality, attribution, events, and relations are preserved; 'gave a boost' is accurately paraphrased as 'provided with a lift' and 'feeling' as 'sentiment'.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is fully preserved; 'gave a boost' is rendered as 'provided with a boost' and 'feeling' as 'sentiment' without changing any key elements.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is intact; 'gave the United Nations a boost' is rephrased as 'provided a lift to the United Nations' and 'feeling' as 'sentiment' with no entity, number, polarity, or relation changes.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All core meaning is preserved; 'gave a boost' becomes 'provided a lift' and 'feeling' becomes 'sentiment', with no changes to entities, numbers, polarity, modality, attribution, events, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.880014792000054
+}

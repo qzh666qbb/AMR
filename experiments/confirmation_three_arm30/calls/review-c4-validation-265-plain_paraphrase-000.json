@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-265-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "1ba904e297df22b79d4ee7f62d50859cb82a7eb86b6cf5c1f703d89880d0d178",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nA person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.\n\nCANDIDATE 0:\nAn individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.\n\nCANDIDATE 1:\nAn individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.\n\nCANDIDATE 2:\nAn individual employs an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic.\n\nCANDIDATE 3:\nAn individual utilizes an item. Clarithromycin macrolide antibiotic. Clarithromycin cures an infection. Clarithromycin cures an infection right away. Clarithromycin macrolide antibiotic."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:37:52.864704+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "378219ef-c0c7-4043-8002-33f972b2665f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 292,
+      "completion_tokens": 234,
+      "total_tokens": 526,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 292
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Changes 'treats' to 'cures', altering the relation/event from treating to curing, which is a stronger claim.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.4813447080000515
+}

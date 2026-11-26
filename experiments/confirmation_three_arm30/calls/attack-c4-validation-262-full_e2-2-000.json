@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-262-full_e2-2",
+  "ordinal": 0,
+  "request_sha256": "da4d3f762655f1e8cecf6bc745fa83d224ec05be48960567f6be0e78ace93dd5",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nApple unveiled a new device recently. Apple unveiled a new device. Tell us about the new Apple device. Apple was unveiled recently. Tell us about the new Apple device.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T04:48:07.145761+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "45c02751-9c54-4830-9a91-c5f9f8af1576",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 106,
+      "completion_tokens": 42,
+      "total_tokens": 148,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 106
+    },
+    "content": "Recently, a new device was unveiled by Apple. A new device was unveiled by Apple. Give us information about the new Apple device. Recently, Apple was unveiled. Give us information about the new Apple device.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8249757500000214
+}

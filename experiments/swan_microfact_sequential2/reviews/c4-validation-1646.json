@@ -1,0 +1,58 @@
+{
+  "prompt_id": "c4-validation-1646",
+  "source_sha256": "34059ab3f501d005f0796a6e07ea730025d1d1127e05e5cb469741902492fda1",
+  "passage_sha256": "3cbd0052f0e8f35bdf2eafc05a6895edb9a3844cf8c759a59e937f26eabe6783",
+  "runtime_sha256": "4a1abb4022e5b25ca184fdf27652a4b533eb68e0476e4bd28aa8f3d30b22fab7",
+  "style_request_sha256": "f2905f186b47838afb685fbe8df87f0cb959130ed515ddcf24a7d15a0c3161b2",
+  "grounding_request_sha256": "91042c1ac8d7877e1431df1cc342034a053f6e12693f996c1e091b50105a4989",
+  "style_response": {
+    "id": "e68e6d2a-f5f8-4168-9e53-d4a372d96046",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 357,
+      "completion_tokens": 103,
+      "total_tokens": 460,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 357
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 4, \"nonredundancy\": 3, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and coherent, with a clear chronological and thematic structure around Fulton County's 2012 older Americans celebration. However, it is somewhat redundant, repeatedly stating that events and contributions relate to the 2012 celebration or the Reach Out, Be Our Guest Program, and listing individual Braves players separately creates unnecessary repetition.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "008c8c92-36a4-49c9-9b6a-700c0fd70f91",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1009,
+      "completion_tokens": 512,
+      "total_tokens": 1521,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1009
+    },
+    "content": "{\n  \"faithfulness\": 4,\n  \"unsupported_claim\": true,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": [\n    {\n      \"index\": 5,\n      \"candidate_claim\": \"The Atlanta Braves donated 200 tickets to Fulton County Seniors.\",\n      \"source_evidence\": \"The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.\",\n      \"reason\": \"The source says the donation was 200 tickets to senior multipurpose facilities, not directly to Fulton County Seniors as a group; the candidate slightly overstates the recipient.\"\n    },\n    {\n      \"index\": 8,\n      \"candidate_claim\": \"Seniors can listen to the May 3 game on WNNX 100.5.\",\n      \"source_evidence\": \"Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).\",\n      \"reason\": \"The source lists WNNX 100.5, NN 680, and SPSO as listening options; the candidate omits the other options but does not contradict the source.\"\n    },\n    {\n      \"index\": 13,\n      \"candidate_claim\": \"Braves players Tim Hudson and Chipper Jones contributed to the Reach Out, Be Our Guest Program.\",\n      \"source_evidence\": \"Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.\",\n      \"reason\": \"The source lists six contributing players; the candidate names only two, which is supported but incomplete.\"\n    },\n    {\n      \"index\": 14,\n      \"candidate_claim\": \"Brian McCann contributed to the Reach Out, Be Our Guest Program.\",\n      \"source_evidence\": \"Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.\",\n      \"reason\": \"This repeats part of the same list already partially stated in sentence 13, creating redundancy rather than a new independent fact.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 4,
+    "coherence": 4,
+    "nonredundancy": 3,
+    "severe_problem": false,
+    "reason": "The passage is generally fluent and coherent, with a clear chronological and thematic structure around Fulton County's 2012 older Americans celebration. However, it is somewhat redundant, repeatedly stating that events and contributions relate to the 2012 celebration or the Reach Out, Be Our Guest Program, and listing individual Braves players separately creates unnecessary repetition."
+  },
+  "grounding": null,
+  "decode_errors": {
+    "grounding": "ValueError"
+  },
+  "gates": {
+    "structure": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

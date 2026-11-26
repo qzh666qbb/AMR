@@ -1,0 +1,105 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 3,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "92188d2840e691016236dbae5d0fbe0cf9e878f5551378d6e8bc47c061f52209",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    6,
+    41,
+    19,
+    21,
+    42,
+    15,
+    12,
+    0,
+    40,
+    1
+  ],
+  "attempt": 3,
+  "call_id": "anchor1-pilot-0002-slot-03-attempt-03",
+  "template_index": 41,
+  "template_sha256": "187184aa3997d638313798fce7c90e3baee9394997ed85ac981e40ad72b3bf62",
+  "user_prompt_sha256": "52c0c9c650ac0e966f0d7cfd06cb53add2ab1e734299740d5697b1af8a067919",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "We will bring our understanding and our connection with young people.",
+  "candidate_sha256": "50d07f1662f259a4f96a85faae39e99ba4a4266533eba35d9cdb0a915f781b88",
+  "call_sha256": "d8d7e5497e8b2121d5597b0cdbca43e238b1e55e65b03282017258dbe7408971",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 734,
+    "completion_tokens": 12,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 350
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "b9837858-2a36-4b00-9507-727126d4cea4",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 11,
+    "anchor_content_lemma_overlap": [
+      "bring",
+      "connection",
+      "people",
+      "understanding"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.0,
+      0.15789473684210525
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "bring",
+        "connection",
+        "people",
+        "understanding"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "bring",
+        "connection",
+        "people",
+        "understanding"
+      ]
+    }
+  },
+  "raw_amr": "(b / bring-01\n      :ARG0 (w / we)\n      :ARG1 (a / and\n            :op1 (u / understand-01\n                  :ARG0 w)\n            :op2 (c / connect-01\n                  :ARG1 w\n                  :ARG2 (p / person\n                        :mod (y / young)))))",
+  "raw_amr_sha256": "8ebd9de2660196771e480c325f0a4c14d97cce31d46151f3775e488ee163705a",
+  "normalized_amr": "(x0 / bring-01\n    :ARG0 (x1 / we)\n    :ARG1 (x2 / and\n              :op1 (x3 / understand-01\n                       :ARG0 x1)\n              :op2 (x4 / connect-01\n                       :ARG1 x1\n                       :ARG2 (x5 / person\n                                 :mod (x6 / young)))))",
+  "normalized_amr_sha256": "0accd97bb4eea85b60528df89b96b2d54a7cd524e375becf393e46c33fb86830",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x3 / V\n                       :ARG0 x1)\n              :op2 (x4 / V\n                       :ARG1 x1\n                       :ARG2 (x5 / N\n                                 :mod (x6 / ADJ)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :op1 (x3 / V\n                       :ARG0 x1)\n              :op2 (x4 / V\n                       :ARG1 x1\n                       :ARG2 (x5 / N\n                                 :mod (x6 / ADJ)))))",
+  "candidate_template_amr_sha256": "f678acced61b20e4ad255a8f583a98f49d806c18cfb56ad18ad448a3d8a8f3dd",
+  "score_seed": 3097841187,
+  "threshold": 0.75,
+  "score": 0.4444444444444444,
+  "accepted": false
+}

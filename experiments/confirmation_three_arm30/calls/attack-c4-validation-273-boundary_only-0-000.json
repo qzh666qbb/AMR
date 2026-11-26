@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-273-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "a670cb52a1abe0be8c039816f46e6f3bd4e9fd38b620a1dcddb0c34a13875da4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nDoes Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:32:15.040125+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6b49f7f4-3933-413f-a0f0-d36ecb48961f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 31,
+      "total_tokens": 157,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 126
+    },
+    "content": "Does Deerfield Beach not exist? Deerfield Beach means something to someone; consider the beach; consider the beach; someone named the beach Deerfield Beach.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0399408339999354
+}

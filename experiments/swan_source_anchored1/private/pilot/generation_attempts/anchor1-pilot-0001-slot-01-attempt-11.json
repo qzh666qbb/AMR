@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 1,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "f6d60e34ce4e53f88dd466e85d1539baf381754dab73ee7c3519912552203d2a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    4,
+    40,
+    4,
+    23,
+    32,
+    12,
+    12,
+    27,
+    14,
+    45
+  ],
+  "attempt": 11,
+  "call_id": "anchor1-pilot-0001-slot-01-attempt-11",
+  "template_index": 23,
+  "template_sha256": "be476a2baf4c38e7f14706f690ba027094eb6ac44df6e6f0e9dcf328b6dd935b",
+  "user_prompt_sha256": "68dfeb7852083778e8d32ad1aac864ac4ac12ed882fce85e21bf304c207b0ebb",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Red meat was placed in a lower category, meaning evidence for its causing cancer remains debatable.",
+  "candidate_sha256": "88c06b5b53e2fcd615fe0ce229f9faac63c313937dafa035c1d38c2f8a29fab9",
+  "call_sha256": "ab60dd505f763c4c674b38f1b80afecb2f080762bf804d146adf7f2d19d385f5",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 815,
+    "completion_tokens": 19,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 175
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bbdabacc-210d-4160-9cee-5e1e33fdc104",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "cancer",
+      "category",
+      "cause",
+      "evidence",
+      "mean",
+      "meat"
+    ],
+    "prior_token_jaccard": [
+      0.06896551724137931
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "cause",
+        "debate",
+        "evidence",
+        "include",
+        "lot",
+        "mean",
+        "meat",
+        "room"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cancer",
+        "category",
+        "cause",
+        "evidence",
+        "mean",
+        "meat",
+        "place",
+        "remain"
+      ]
+    }
+  },
+  "raw_amr": "(p / place-01\n      :ARG1 (m / meat\n            :ARG1-of (r / red-02))\n      :ARG2 (c / category\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (l / low-04\n                        :ARG1 c)\n                  :ARG3 (m2 / more)))\n      :ARG1-of (m3 / mean-01\n            :ARG2 (r2 / remain-01\n                  :ARG1 (e / evidence-01\n                        :ARG1 (c2 / cause-01\n                              :ARG0 m\n                              :ARG1 (d / disease\n                                    :name (n / name\n                                          :op1 \"cancer\"))))\n                  :ARG3 (d2 / debate-01\n                        :ARG1 e))))",
+  "raw_amr_sha256": "e1cb75432b93959518d6167832efd7b7cb5599bf8bf6d3697b6d6243f73eb00f",
+  "normalized_amr": "(x0 / place-01\n    :ARG1 (x1 / meat\n              :ARG1-of (r / red-02))\n    :ARG2 (x2 / category\n              :ARG1-of (h / have-degree-91\n                          :ARG2 (l / low-04\n                                   :ARG1 x2)\n                          :ARG3 (m2 / more)))\n    :ARG1-of (m3 / mean-01\n                 :ARG2 (r2 / remain-01\n                           :ARG1 (e / evidence-01\n                                    :ARG1 (c2 / cause-01\n                                              :ARG0 x1\n                                              :ARG1 (d / disease\n                                                       :name (n / name\n                                                                :op1 \"cancer\"))))\n                           :ARG3 (d2 / debate-01\n                                     :ARG1 e))))",
+  "normalized_amr_sha256": "3a05ccdc788e1185f0660090cd9bcd4045fe8911488bcf86705239c87a928a8f",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (r / ADJ))\n    :ARG2 (x2 / N\n              :ARG1-of (h / N\n                          :ARG2 (l / ADJ\n                                   :ARG1 x2)\n                          :ARG3 (m2 / N)))\n    :ARG1-of (m3 / V\n                 :ARG2 (r2 / V\n                           :ARG1 (e / V\n                                    :ARG1 (c2 / V\n                                              :ARG0 x1\n                                              :ARG1 (d / NE\n                                                       :name (n / N\n                                                                :op1 \"NE\"))))\n                           :ARG3 (d2 / V\n                                     :ARG1 e))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (r / ADJ))\n    :ARG2 (x2 / N\n              :ARG1-of (h / N\n                          :ARG2 (l / ADJ\n                                   :ARG1 x2)\n                          :ARG3 (m2 / N)))\n    :ARG1-of (m3 / V\n                 :ARG2 (r2 / V\n                           :ARG1 (e / V\n                                    :ARG1 (c2 / V\n                                              :ARG0 x1\n                                              :ARG1 (d / NE\n                                                       :name (n / N\n                                                                :op1 \"NE\"))))\n                           :ARG3 (d2 / V\n                                     :ARG1 e))))",
+  "candidate_template_amr_sha256": "7438ab2a6aad0bbf847b8a22abc73e07194a4c5d24721e77b414bec8f85c8ffe",
+  "score_seed": 3487448323,
+  "threshold": 0.75,
+  "score": 0.25641025641025644,
+  "accepted": false
+}

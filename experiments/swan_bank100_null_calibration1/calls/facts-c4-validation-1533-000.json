@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1533",
+  "ordinal": 0,
+  "request_sha256": "c68f0d64d270f80924bd9dbd8ac00c7c2fceddeb83d40e9a013161ea9ddd8670",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nFixed deposit or FD interest rates of SBI or State Bank of India range from 5.75 per cent to 6.85 per cent. Senior citizens get FD interest rate of 7.20% on deposits below Rs 1 crore for 1 year from SBI. Fixed deposit (FD) interest rates paid by SBI or State Bank of India range from 5.75 per cent to 6.85 per cent. However, small finance banks such as Jana Small Finance Bank, Equitas Small Finance Bank and AU Small Finance Bank provide interest rates up to 9.1 per cent on FDs, much higher than their larger peers. Consider this: on amounts below Rs 1 crore, SBI offers an FD interest rate of 6.70 per cent to general citizens for one year. However, on the same amount and maturity period, Jana Small Finance Bank and Equitas Small Finance Bank pays an interest rate of 8 per cent each while AU Small Finance Bank pays 7 per cent to the general public. Senior citizens with fixed deposit accounts in SBI earn an FD interest rate of 7.20 per cent on deposits below Rs 1 crore for one year. However, Jana Small Finance Bank pays 8.6 per cent, Equitas Small Finance Bank pays 8.5 per cent and AU Small Finance Bank offers 7.5 per cent on fixed deposits below Rs 1 crore for one year. Most small finance banks have a niche customer base. Higher FD interest rates and doorstep banking helps them garner more customers. Senior citizens will get an additional 0.6 per cent interest over and above the FD card rate, according to the bank's website - janabank.com. An FD interest rate of 0.5 per cent extra is paid to senior citizens. However, it is not applicable to NRE/NRO deposits, said the bank.\n\nCANDIDATE:\nState Bank of India's fixed deposit interest rates range from 5.75 per cent to 6.85 per cent, while senior citizens receive 7.20 per cent on deposits below Rs 1 crore for one year. Small finance banks including Jana Small Finance Bank, Equitas Small Finance Bank and AU Small Finance Bank provide interest rates up to 9.1 per cent on FDs, much higher than their larger peers. On amounts below Rs 1 crore, SBI offers general citizens 6.70 per cent for one year, but Jana and Equitas each pay 8 per cent while AU pays 7 per cent. For senior citizens on the same amount and period, Jana pays 8.6 per cent, Equitas pays 8.5 per cent and AU offers 7.5 per cent. Most small finance banks have a niche customer base, and higher FD interest rates plus doorstep banking help them garner more customers, though Jana's extra senior citizen rate excludes NRE/NRO deposits."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:53.029833+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "00233dd6-0fa0-49f5-873d-b70656d0b217",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 736,
+      "completion_tokens": 32,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 736
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.102013917000022
+}

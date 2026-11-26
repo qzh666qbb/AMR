@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-260",
+  "ordinal": 0,
+  "request_sha256": "d616517c85c1037952cf75217204ccb2483ba0b681b12c4518f4b7336a5f65aa",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\n\nCANDIDATE 0:\nWatch the blue parakeet. At an unknown place, Jake keeps watch. A guardian protects something. Jake guards something at a certain spot. Jake is keeping something safe.\n\nCANDIDATE 1:\nAt some spot, Jake keeps an eye out. There is a guard on duty. A guardian is watching over something. Jake is stationed as a guard somewhere. Something is being safeguarded by Jake.\n\nCANDIDATE 2:\nLet (et) observe the blue parakeet. (.) Jake is stationed somewhere as a sentinel. (.) A guardian watches over something. ( guards) Jake keeps watch at a certain place. (.) Something is being safeguarded by Jake. ( guards) Jake provides protection for something. (.)\n\nCANDIDATE 3:\nKeep an eye on the blue parakeet. At an unspecified place, Jake keeps watch. A guardian is safeguarding something. Jake is keeping watch at an unspecified location. Jake is safeguarding something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:02:24.605783+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "1dba4892-8514-4241-9586-7eedb582db5a",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 295,
+      "completion_tokens": 277,
+      "total_tokens": 572,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 295
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and relations: blue parakeet guarded, Jake guards somewhere/something, and a guardian guards something. Minor lexical shifts only; no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Mostly preserves guarding relations, but adds 'There is a guard on duty,' which introduces an extra guard entity/event not present in the source and changes the structure of the guardian relation.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Contains the core guarding content, but the inserted symbols and parenthetical fragments like '(et)', '( guards)' disrupt meaning and introduce non-source material, affecting semantic preservation.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Faithfully preserves all source propositions: guard the blue parakeet, Jake guards somewhere, a guardian guards something, Jake guards somewhere, and Jake guards something.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.4670902089999913
+}

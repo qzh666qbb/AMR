@@ -1,0 +1,132 @@
+{
+  "group_sha256": "24a1a35104ac8da3b6e798bb6f46b5aa68d01ea08e66c894b33ed3d0e201390a",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-263",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "source_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "attack": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott — the refusal of Greg Abbott was a refusal to Greg Abbott — refused something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott — the refusal of Greg Abbott was a refusal to Greg Abbott — refused something.",
+          "raw_amr": "# ::snt Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott — the refusal of Greg Abbott was a refusal to Greg Abbott — refused something.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (r / refuse-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Greg\"\n                              :op2 \"Abbott\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / refuse-01\n                  :ARG0 p\n                  :ARG1 s))\n      :snt2 (r3 / refuse-01\n            :ARG0 p\n            :ARG1 s\n            :ARG1-of (m2 / mean-01\n                  :ARG2 (r4 / refuse-01\n                        :ARG2 p))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x5 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                       :ARG1 (x6 / N))\n              :op2 (x4 / V\n                       :ARG0 x5\n                       :ARG1 x6))\n    :snt2 (x2 / V\n              :ARG0 x5\n              :ARG1 x6\n              :ARG1-of (m2 / V\n                           :ARG2 (r4 / V\n                                     :ARG2 x5))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all repeated statements and the refusal relation without changing entities, events, or polarity."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-263",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "source_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "attack": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.",
+          "raw_amr": "# ::snt Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.\n(c / contrast-01\n      :ARG1 (a / and\n            :op1 (r / refuse-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Greg\"\n                              :op2 \"Abbott\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / refuse-01\n                  :ARG0 p\n                  :ARG1 s))\n      :ARG2 (r3 / refuse-01\n            :ARG0 p\n            :ARG1 s\n            :ARG1-of (m / mean-01\n                  :ARG2 (r4 / refuse-01\n                        :ARG2 p))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x5 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                       :ARG1 (x6 / N))\n              :op2 (x4 / V\n                       :ARG0 x5\n                       :ARG1 x6))\n    :ARG2 (x2 / V\n              :ARG0 x5\n              :ARG1 x6\n              :ARG1-of (m / V\n                          :ARG2 (r4 / V\n                                    :ARG2 x5))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core refusal events and entities, but changes the standalone 'The refusal of Greg Abbott was a refusal to Greg Abbott' into a relative clause, slightly altering structure without changing meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-263",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "source_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "attack": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.",
+          "raw_amr": "# ::snt Greg Abbott refused something, and Greg Abbott refused something; Greg Abbott, whose refusal was a refusal to Greg Abbott, refused something.\n(c / contrast-01\n      :ARG1 (a / and\n            :op1 (r / refuse-01\n                  :ARG0 (p / person\n                        :name (n / name\n                              :op1 \"Greg\"\n                              :op2 \"Abbott\"))\n                  :ARG1 (s / something))\n            :op2 (r2 / refuse-01\n                  :ARG0 p\n                  :ARG1 s))\n      :ARG2 (r3 / refuse-01\n            :ARG0 p\n            :ARG1 s\n            :ARG1-of (m / mean-01\n                  :ARG2 (r4 / refuse-01\n                        :ARG2 p))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x5 / NE\n                                 :name (x7 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))\n                       :ARG1 (x6 / N))\n              :op2 (x4 / V\n                       :ARG0 x5\n                       :ARG1 x6))\n    :ARG2 (x2 / V\n              :ARG0 x5\n              :ARG1 x6\n              :ARG1-of (m / V\n                          :ARG2 (r4 / V\n                                    :ARG2 x5))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Identical to candidate 1; preserves entities and refusal relations, with only a structural rewrite of the refusal clause."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-263",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Greg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.",
+      "source_sha256": "f08660c3cba3bcf1183dfb1e574053e0b2b98a0edaec24406bab4513a9b6411e",
+      "attack": "Greg Abbott refused something, and Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott, and Greg Abbott refused something.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Greg Abbott refused something, and Greg Abbott refused something.",
+          "raw_amr": "# ::snt Greg Abbott refused something, and Greg Abbott refused something.\n(a / and\n      :op1 (r / refuse-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Greg\"\n                        :op2 \"Abbott\"))\n            :ARG1 (s / something))\n      :op2 (r2 / refuse-01\n            :ARG0 p\n            :ARG1 s))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / NE\n                       :name (x5 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x4 / N))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 x4))"
+        },
+        {
+          "text": "Greg Abbott.",
+          "raw_amr": "# ::snt Greg Abbott.\n(p / person\n      :name (n / name\n            :op1 \"Greg\"\n            :op2 \"Abbott\"))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "The refusal of Greg Abbott was a refusal to Greg Abbott, and Greg Abbott refused something.",
+          "raw_amr": "# ::snt The refusal of Greg Abbott was a refusal to Greg Abbott, and Greg Abbott refused something.\n(a / and\n      :op1 (r / refuse-01\n            :ARG1 (p / person\n                  :name (n / name\n                        :op1 \"Greg\"\n                        :op2 \"Abbott\"))\n            :domain (r2 / refuse-01\n                  :ARG0 p))\n      :op2 (r3 / refuse-01\n            :ARG0 p\n            :ARG1 (s / something)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG1 (x3 / NE\n                       :name (x6 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :domain (x4 / V\n                         :ARG0 x3))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x5 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content, including repeated refusals and the refusal relation, with only minor punctuation and conjunction changes."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

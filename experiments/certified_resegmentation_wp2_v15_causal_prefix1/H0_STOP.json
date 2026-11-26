@@ -1,0 +1,96 @@
+{
+  "captured_at_utc": "2026-09-30T07:56:08Z",
+  "contains_raw_text": false,
+  "decision": {
+    "b0_detector_health": "stop",
+    "b1_exact_certificate": "stop",
+    "h0_identity_freeze": "stop",
+    "next_action": "freeze this run without supplementation; any retry requires an independent successor protocol from attempt 0"
+  },
+  "g1_terminal": {
+    "attempt_count": 1111,
+    "eligible_count_claimed": 1000,
+    "failure_count_claimed": 111,
+    "positive_rows": 1000,
+    "prefix_acceptable": 372,
+    "prefix_checked": 372,
+    "prefix_unexplained_divergence": 0,
+    "self_reported_status": "go",
+    "terminal_reason": "target_eligible_reached"
+  },
+  "h0_execution": {
+    "error_message": "eligible G1 output fails P0 structure",
+    "error_type": "ValueError",
+    "h0_result_written": false,
+    "local_tests": "11/11",
+    "remote_tests": "11/11",
+    "sealed_checkpoint_content_parsed": false
+  },
+  "inputs": {
+    "g1_contract_sha256": "eb680c6b646b1712c043c2c2e3ca3b853a08a5b37f23f5547a643303eb39840f",
+    "g1_result": {
+      "bytes": 1432509,
+      "sha256": "c9d8bc4d1c56d39efbc01993e563403a299a66d55ea9de27a522b0ecdf1a2a3f"
+    },
+    "generation_runner_sha256": "1d91a61f24d82f483652244a0c526dbda1371ad940d99fec20ce1998d2a2230f",
+    "h0_runner_sha256": "01ec7d4208dda55550b575db57cc0f521f6afb7f72c026756ea31f0306c7ba3f",
+    "h0_test_sha256": "9c5c3069f689ec5937e2174e27acb7ee9777b7da275ae7d6b857c1232c6cc843",
+    "positive_identities": {
+      "bytes": 309094,
+      "rows": 1000,
+      "sha256": "fde40f2ecb8fcfe5653111739ea42bd2a7a8b5ae05da0b66c2b654fc6d5d6d38"
+    },
+    "protocol_sha256": "3cbbdb1569577ff0d104c9c9eaeeea54e3fbcae4423707db6b1023c01d095f9b",
+    "sealed_checkpoint_metadata_only": {
+      "bytes": 5329796,
+      "content_parsed": false,
+      "mode": "0o600",
+      "sha256": "b60bfdb8d84e358dca049f73a681609e23991c05e1f2327f1038c5d5e11d9404"
+    },
+    "v13_generation_runner_sha256": "9a2785b302a4a66b2a432eb148b08d2856fa4308693d9117854e5ef8ceedb87b",
+    "v13_protocol_sha256": "e3fa05e532986077840651ae37a1ff1b9a43a9a52706d2337a2435420b274768"
+  },
+  "protocol_violation": {
+    "affected_count": 5,
+    "all_accepted_segments_zero": true,
+    "all_exclusion_codes_empty": true,
+    "all_output_equals_prompt": true,
+    "all_terminated_with_empty_generation": true,
+    "attempt_indices": [
+      8,
+      561,
+      823,
+      834,
+      912
+    ],
+    "generation_validator_gap": "output_equals_prompt was recorded but did not add an exclusion code when the prompt itself contained at least two valid units",
+    "output_identities": [
+      "779463a692aa55134c947aa58d80facd703a6bca5a4a34f50e27c1cadc5041d2",
+      "4639775a7b370f382fa8be029fae31e358255fb7f00591b8b1806315dbe0a66a",
+      "845265da596928b629853cdbb7e65165cf0ede8d2a69921958f38c0fb3756e25",
+      "2194d4b754c6e4ca3282d2c0583fcb9773209d07ff3fa2a366dae4d8c75a10d6",
+      "4207c31802e58328364743c55ac1e22ccba3473b1a8a7a1df4c841104406b701"
+    ],
+    "positive_indices": [
+      7,
+      504,
+      745,
+      756,
+      829
+    ],
+    "protocol_rule": "prompt-only outputs must not be treated as positive"
+  },
+  "schema_version": 1,
+  "score_blind_attestation": {
+    "certificate_calls": 0,
+    "detector_imports": 0,
+    "detector_model_loads": 0,
+    "detector_score_reads": 0,
+    "detector_scores_computed": 0,
+    "raw_text_emitted_to_public_artifacts": false,
+    "resegmentation_calls": 0
+  },
+  "stage": "WP2-v15-H0-identity-freeze-stop",
+  "status": "stop",
+  "stop_reason": "prompt_only_positive_contract_violation"
+}

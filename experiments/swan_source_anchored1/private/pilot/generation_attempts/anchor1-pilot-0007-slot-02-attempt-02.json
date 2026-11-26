@@ -1,0 +1,103 @@
+{
+  "allocation_id": "anchor1-pilot-0007",
+  "slot": 2,
+  "source_sha256": "6e74d24aba633c798962876ccdb4dd52c6abf66e9e7d4d9cdf98d5c0320fd115",
+  "context_sha256": "f9cb3353d15f5f86008fc76fca15608e230277b82ce2bddab2f42e4fa394c8f4",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    1,
+    44,
+    27,
+    6,
+    4,
+    18,
+    41,
+    46,
+    11,
+    2
+  ],
+  "attempt": 2,
+  "call_id": "anchor1-pilot-0007-slot-02-attempt-02",
+  "template_index": 1,
+  "template_sha256": "b1541c30036c4cacc5ea199eab680d428677b8c63609dd5754527f10fa69b2de",
+  "user_prompt_sha256": "96d29762a4d02e92daade60bbcf999d369b15701581b81f717073eae114abb48",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Even in the most pessimistic scenario, Jeff Deardorff would be taken in the fifth round.",
+  "candidate_sha256": "64e7dab86466e1f7c3df438a8bd0f6912d5d5b84983ee534338fea8fd420bce8",
+  "call_sha256": "df6e604b72220edac85c02af510dbd367bdb60c9fcbeb02162f0c03b8c77fbdf",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 795,
+    "completion_tokens": 20,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 155
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "3062ee9d-229b-47f9-8cdd-dff9beaf6e70",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "round",
+      "scenario",
+      "take"
+    ],
+    "prior_token_jaccard": [
+      0.13636363636363635,
+      0.03571428571428571
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "round",
+        "scenario",
+        "take"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "deardorff",
+        "jeff",
+        "round",
+        "scenario",
+        "take"
+      ]
+    }
+  },
+  "raw_amr": "(t / take-01\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Jeff\"\n                  :op2 \"Deardorff\"))\n      :time (r / round\n            :ord (o / ordinal-entity\n                  :value 5))\n      :concession (h / have-concession-91\n            :ARG1 (s / scenario\n                  :ARG1-of (h2 / have-degree-91\n                        :ARG2 (p2 / pessimistic)\n                        :ARG3 (m / most)))))",
+  "raw_amr_sha256": "4044a992079750a33ddb272d252a7f15b58e42605514d2ec54bd1bc3d76f2663",
+  "normalized_amr": "(x0 / take-01\n    :ARG1 (x1 / person\n              :name (x4 / name\n                        :op1 \"Jeff\"\n                        :op2 \"Deardorff\"))\n    :time (x3 / round\n              :ord (x6 / ordinal-entity\n                       :value 5))\n    :concession (x2 / have-concession-91\n                    :ARG1 (x5 / scenario\n                              :ARG1-of (h2 / have-degree-91\n                                           :ARG2 (p2 / pessimistic)\n                                           :ARG3 (m / most)))))",
+  "normalized_amr_sha256": "7ed895e4cb353fb667e42406edbec75b9294682b859b2974512fdd9cae90a3a4",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x3 / ADJ\n              :ord (x6 / ADJ\n                       :value 5))\n    :concession (x2 / N\n                    :ARG1 (x5 / NE\n                              :ARG1-of (h2 / N\n                                           :ARG2 (p2 / ADJ)\n                                           :ARG3 (m / N)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :time (x3 / ADJ\n              :ord (x6 / ADJ\n                       :value 5))\n    :concession (x2 / N\n                    :ARG1 (x5 / NE\n                              :ARG1-of (h2 / N\n                                           :ARG2 (p2 / ADJ)\n                                           :ARG3 (m / N)))))",
+  "candidate_template_amr_sha256": "5e429b7dda0e9c4bc567837f5304ea2d5f428270f405a0073c85554acacfe04d",
+  "score_seed": 1606895331,
+  "threshold": 0.75,
+  "score": 0.4926841590596277,
+  "accepted": false
+}

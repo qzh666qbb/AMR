@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "call_id": "pilot-000-slot-00-attempt-01",
+  "request_sha256": "0f2f4690bd8a3056bef66be90dba86c71122784f1a3f8c52b3f34a790a6cc6f6",
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / N)))\n\n        Context: In response to your article \"US needs fast policy fix on India, Pakistan\" (Feb.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_tokens": 50,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "cost": {
+    "completed_before_call_usd": 0.000147,
+    "reserve": {
+      "request_body_bytes": 1956,
+      "input_token_bound": 2980,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.000954
+    },
+    "actual": {
+      "prompt_tokens": 430,
+      "cached_prompt_tokens": 256,
+      "uncached_prompt_tokens": 174,
+      "completion_tokens": 14,
+      "conservative_peak_cost_usd": 0.0001458
+    }
+  },
+  "started_at": "2026-09-17T07:44:42.572982+00:00",
+  "response": {
+    "id": "171b1be8-76d3-44ad-8aa6-3fd931f48848",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 430,
+      "completion_tokens": 14,
+      "total_tokens": 444,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 174
+    },
+    "text": "Address the urgent need for a swift policy adjustment regarding India and Pakistan.",
+    "stop_reason": "stop",
+    "response_metadata": {
+      "provider": "deepseek",
+      "response_id": "171b1be8-76d3-44ad-8aa6-3fd931f48848",
+      "model": "deepseek-flash"
+    },
+    "text_sha256": "61d00b88c656c4c4f00d17b97b8cf3b23724368c1066cafc70630f8107eca9fd"
+  }
+}

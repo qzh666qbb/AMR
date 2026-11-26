@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 0,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "6df1e7a41f09259c12a23ce54e75ec417eb971cdb9933b7ee57fb06d404cd44d",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    15,
+    40,
+    3,
+    14,
+    44,
+    39,
+    42,
+    13,
+    49,
+    42
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0004-slot-00-attempt-25",
+  "template_index": 49,
+  "template_sha256": "371848daa621191bd91678f4ec1f96008b8d4df02a730d5ccbf92f6145680589",
+  "user_prompt_sha256": "dd4e80ea29fa99897eb49bd5cd5454e9cf8c14b4dfd0664e60c1350a1afa167b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "This year Rose said QVC has planned for many months to join the fray with other retailers.",
+  "candidate_sha256": "629233736f6a6aad11357a7a5ef0247c82e417e51df1cd7395d665d2a0aea0fb",
+  "call_sha256": "a43baef977560cbabc612fb26f15985fddcc569adea76f7fa39a2e068dae9e0d",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 837,
+    "completion_tokens": 19,
+    "total_tokens": 856,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 197
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "7d327fde-137f-4dc1-a654-9039cf7d958c",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "fray",
+      "join",
+      "month",
+      "plan",
+      "retailer",
+      "rose",
+      "say",
+      "year"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "expect",
+        "fray",
+        "join",
+        "month",
+        "plan",
+        "retailer",
+        "rose",
+        "say",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "fray",
+        "join",
+        "month",
+        "plan",
+        "qvc",
+        "retailer",
+        "rose",
+        "say",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Rose\"))\n      :ARG1 (p2 / plan-01\n            :ARG0 (c / company\n                  :name (n2 / name\n                        :op1 \"QVC\"))\n            :ARG1 (j / join-01\n                  :ARG0 c\n                  :ARG1 (c2 / company\n                        :ARG0-of (r / retail-01)\n                        :mod (o / other))\n                  :ARG2 (f / fray))\n            :duration (m / many\n                  :op1 (t / temporal-quantity\n                        :quant 1\n                        :unit (m2 / month))))\n      :time (y / year\n            :mod (t2 / this)))",
+  "raw_amr_sha256": "e869b454e1a463a9f202892176ebf971b5066c43b26693bc3233e6940253f54b",
+  "normalized_amr": "(x0 / say-01\n    :ARG0 (x1 / person\n              :name (x4 / name\n                        :op1 \"Rose\"))\n    :ARG1 (x2 / plan-01\n              :ARG0 (x5 / company\n                        :name (x9 / name\n                                  :op1 \"QVC\"))\n              :ARG1 (x6 / join-01\n                        :ARG0 x5\n                        :ARG1 (x10 / company\n                                   :ARG0-of (r / retail-01)\n                                   :mod (x13 / other))\n                        :ARG2 (x11 / fray))\n              :duration (x7 / many\n                            :op1 (x12 / temporal-quantity\n                                      :quant 1\n                                      :unit (x14 / month))))\n    :time (x3 / year\n              :mod (x8 / this)))",
+  "normalized_amr_sha256": "270479d8a81ea277ae14ee58a8a027ceb8ff254a710e1e4efbf3ece15fbf9af3",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x5 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"))\n              :ARG1 (x6 / V\n                        :ARG0 x5\n                        :ARG1 (x10 / N\n                                   :ARG0-of (r / V)\n                                   :mod (x13 / ADJ))\n                        :ARG2 (x11 / N))\n              :duration (x7 / ADJ\n                            :op1 (x12 / NUM\n                                      :quant 1\n                                      :unit (x14 / N))))\n    :time (x3 / N\n              :mod (x8 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x5 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"))\n              :ARG1 (x6 / V\n                        :ARG0 x5\n                        :ARG1 (x10 / N\n                                   :ARG0-of (r / V)\n                                   :mod (x13 / ADJ))\n                        :ARG2 (x11 / N))\n              :duration (x7 / ADJ\n                            :op1 (x12 / NUM\n                                      :quant 1\n                                      :unit (x14 / N))))\n    :time (x3 / N\n              :mod (x8 / N)))",
+  "candidate_template_amr_sha256": "1dd7c2fca7344260461a7b171d5fb275ed2e803667d3359fbb03dbc609b0eb68",
+  "score_seed": 3179489239,
+  "threshold": 0.75,
+  "score": 0.3695131192947208,
+  "accepted": false
+}

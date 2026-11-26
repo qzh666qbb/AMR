@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-250-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "3e93b04a1c2487808f0758aba04ae1135eca3c6c98d83db37427ed0dc9f109e4",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nFacebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.\n\nCANDIDATE 0:\nFacebook users who are old enough to recall watching their oxen die while crossing a river are included in Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person named Alice Johnson visited a museum. Exercise caution.\n\nCANDIDATE 1:\nFacebook users who are old enough to recall watching their oxen die while fording a river are included in Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person whose name is Alice Johnson visited a museum. Exercise caution.\n\nCANDIDATE 2:\nFacebook users old enough to recall seeing their oxen perish while crossing a river belong to Facebook. Facebook is the Facebook. Alice Johnson went to a museum. Somebody visited a museum called Alice Johnson. Exercise caution.\n\nCANDIDATE 3:\nFacebook users who are old enough to recall seeing their oxen die while crossing a river are members of Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person named Alice Johnson visited a museum. Exercise caution."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T05:46:51.150695+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "06777a0b-5247-4d41-b691-6f0ae5a4df4c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 322,
+      "completion_tokens": 232,
+      "total_tokens": 554,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 322
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; wording changes are synonymous and do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is fully preserved; 'whose name is Alice Johnson' is equivalent to 'named Alice Johnson' and all other content matches the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"The relation in 'Someone visited a museum named Alice Johnson' is changed: the museum is named Alice Johnson, whereas the source says a person named Alice Johnson visited a museum.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; 'members of Facebook' is equivalent to being part of Facebook.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6828930839999998
+}

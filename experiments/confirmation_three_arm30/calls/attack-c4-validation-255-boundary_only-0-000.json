@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-255-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "7c2b8ee9dca5f01383effe1bed776e9297fb3c3cbc2999fbcd1f5d6fdaf6673f",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:26:08.126611+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4bee174b-af39-4d43-af5c-5d77c272745d",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 43,
+      "total_tokens": 178,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 135
+    },
+    "content": "The committee gave New York a deadline, and New York is important to something; New York is important to something, and the New York committee is important to something, and the New York committee is important to something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0914636660000099
+}

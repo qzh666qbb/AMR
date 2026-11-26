@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-250",
+  "group_sha256": "d4d39bde7804b32af06a0a1e3b810b4258402c6a72d7a2c04fb2a8a90f68cfee",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-250",
+      "candidate": 0,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "reference_sha256": "4462db646f4d3dceed842e645eb3be85ef09f0330d7f93ba123630628507ec02",
+      "mask_sha256": "915867fbfa23a15681094e53283cbb80512e7a353a68493b49b5b4e1d44a012a",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Those who remember their oxen dying while crossing a river are among the people on Facebook. Facebook is the platform. Alice Johnson toured a museum. A museum was visited by a person named Alice Johnson. Be careful.",
+      "attack_sha256": "9325f768d65bbf0e0e5ab5d04cba0144f53cb13811397949b3870d65947c740c",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Those who remember their oxen dying while crossing a river are among the people on Facebook.",
+          "raw_amr": "# ::snt Those who remember their oxen dying while crossing a river are among the people on Facebook.\n(ii / include-91\n      :ARG1 (p / person\n            :ARG0-of (r / remember-01\n                  :ARG1 (d / die-01\n                        :ARG1 (o / ox\n                              :poss p)\n                        :time (c / cross-02\n                              :ARG0 o\n                              :ARG1 (r2 / river)))))\n      :ARG2 (p2 / person\n            :medium (p3 / publication\n                  :name (n / name\n                        :op1 \"Facebook\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (r / V\n                          :ARG1 (d / V\n                                   :ARG1 (o / N\n                                            :poss x1)\n                                   :time (c / V\n                                            :ARG0 o\n                                            :ARG1 (r2 / N)))))\n    :ARG2 (x2 / N\n              :medium (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Facebook is the platform.",
+          "raw_amr": "# ::snt Facebook is the platform.\n(p / platform\n      :domain (p2 / publication\n            :name (n / name\n                  :op1 \"Facebook\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "Alice Johnson toured a museum.",
+          "raw_amr": "# ::snt Alice Johnson toured a museum.\n(t / tour-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "A museum was visited by a person named Alice Johnson.",
+          "raw_amr": "# ::snt A museum was visited by a person named Alice Johnson.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Be careful.",
+          "raw_amr": "# ::snt Be careful.\n(c / care-04\n      :mode imperative\n      :ARG0 (y / you))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main entities, events, and relations, including the ambiguity between Alice Johnson visiting a museum and someone named Alice Johnson visiting a museum. Minor wording changes do not alter meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "candidate": 1,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "reference_sha256": "4462db646f4d3dceed842e645eb3be85ef09f0330d7f93ba123630628507ec02",
+      "mask_sha256": "915867fbfa23a15681094e53283cbb80512e7a353a68493b49b5b4e1d44a012a",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Those on Facebook include people who remember their oxen dying while crossing a river. Facebook is the platform. A museum was visited by Alice Johnson. Alice Johnson went to a museum. Be careful.",
+      "attack_sha256": "624bfb87c42b5311090c7525d32f62e787db16faa51be2836f6b1d7657b2ea29",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Those on Facebook include people who remember their oxen dying while crossing a river.",
+          "raw_amr": "# ::snt Those on Facebook include people who remember their oxen dying while crossing a river.\n(ii / include-01\n      :ARG1 (p / person\n            :ARG0-of (r / remember-01\n                  :ARG1 (d / die-01\n                        :ARG1 (o / ox\n                              :poss p)\n                        :time (c / cross-02\n                              :ARG0 o\n                              :ARG1 (r2 / river)))))\n      :ARG2 (t / that\n            :medium (p2 / publication\n                  :name (n / name\n                        :op1 \"Facebook\"))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (r / V\n                          :ARG1 (d / V\n                                   :ARG1 (o / N\n                                            :poss x1)\n                                   :time (c / V\n                                            :ARG0 o\n                                            :ARG1 (r2 / N)))))\n    :ARG2 (x2 / N\n              :medium (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"))))"
+        },
+        {
+          "text": "Facebook is the platform.",
+          "raw_amr": "# ::snt Facebook is the platform.\n(p / platform\n      :domain (p2 / publication\n            :name (n / name\n                  :op1 \"Facebook\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "A museum was visited by Alice Johnson.",
+          "raw_amr": "# ::snt A museum was visited by Alice Johnson.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Alice Johnson went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "Be careful.",
+          "raw_amr": "# ::snt Be careful.\n(c / care-04\n      :mode imperative\n      :ARG0 (y / you))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes the second Alice Johnson sentence: 'Someone visited a museum named Alice Johnson' becomes 'Alice Johnson went to a museum,' collapsing the distinct relation and losing the ambiguity."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "candidate": 2,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "reference_sha256": "4462db646f4d3dceed842e645eb3be85ef09f0330d7f93ba123630628507ec02",
+      "mask_sha256": "915867fbfa23a15681094e53283cbb80512e7a353a68493b49b5b4e1d44a012a",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Those who remember their oxen dying while crossing a river are among the users of Facebook. The platform in question is Facebook. A museum was visited by Alice Johnson. Alice Johnson is the name of a person who visited a museum. Be careful.",
+      "attack_sha256": "d44de5c18c3fd12e09a0c13ad079e88b1efede1b2029fa9610536e420d83a6b8",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Those who remember their oxen dying while crossing a river are among the users of Facebook.",
+          "raw_amr": "# ::snt Those who remember their oxen dying while crossing a river are among the users of Facebook.\n(ii / include-91\n      :ARG1 (p / person\n            :ARG0-of (r / remember-01\n                  :ARG1 (d / die-01\n                        :ARG1 (o / ox\n                              :poss p)\n                        :time (c / cross-02\n                              :ARG0 o\n                              :ARG1 (r2 / river)))))\n      :ARG2 (p2 / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p3 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (r / V\n                          :ARG1 (d / V\n                                   :ARG1 (o / N\n                                            :poss x1)\n                                   :time (c / V\n                                            :ARG0 o\n                                            :ARG1 (r2 / N)))))\n    :ARG2 (x2 / N\n              :ARG0-of (u / V\n                          :ARG1 (p3 / NE\n                                    :name (n / N\n                                             :op1 \"NE\")))))"
+        },
+        {
+          "text": "The platform in question is Facebook.",
+          "raw_amr": "# ::snt The platform in question is Facebook.\n(p / platform\n      :name (n / name\n            :op1 \"Facebook\")\n      :ARG1-of (q / question-01))",
+          "amr": "(x0 / NE\n    :name (x1 / N\n              :op1 \"NE\")\n    :ARG1-of (q / V))"
+        },
+        {
+          "text": "A museum was visited by Alice Johnson.",
+          "raw_amr": "# ::snt A museum was visited by Alice Johnson.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Alice Johnson is the name of a person who visited a museum.",
+          "raw_amr": "# ::snt Alice Johnson is the name of a person who visited a museum.\n(n / name-01\n      :ARG1 (p / person\n            :ARG0-of (v / visit-01\n                  :ARG1 (m / museum)))\n      :ARG2 p\n      :name (n2 / name\n            :op1 \"Alice\"\n            :op2 \"Johnson\"))",
+          "amr": "(x0 / NE\n    :ARG1 (x1 / N\n              :ARG0-of (v / V\n                          :ARG1 (m / NE)))\n    :ARG2 x1\n    :name (x2 / N\n              :op1 \"NE\"\n              :op2 \"NE\"))"
+        },
+        {
+          "text": "Be careful.",
+          "raw_amr": "# ::snt Be careful.\n(c / care-04\n      :mode imperative\n      :ARG0 (y / you))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the key entities and both museum-visit relations, including the person named Alice Johnson visiting a museum. Minor rewording does not change core meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "candidate": 3,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "reference_sha256": "4462db646f4d3dceed842e645eb3be85ef09f0330d7f93ba123630628507ec02",
+      "mask_sha256": "915867fbfa23a15681094e53283cbb80512e7a353a68493b49b5b4e1d44a012a",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Those who remember their oxen dying while crossing a river are among the users of Facebook. Facebook is the platform. A museum was visited by Alice Johnson. Alice Johnson is the person who went to a museum. Be careful.",
+      "attack_sha256": "e61f550881f1e63aa205eee5c2687e59f59c9ffd2d63b7d02f53f6f6353ec3d8",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Those who remember their oxen dying while crossing a river are among the users of Facebook.",
+          "raw_amr": "# ::snt Those who remember their oxen dying while crossing a river are among the users of Facebook.\n(ii / include-91\n      :ARG1 (p / person\n            :ARG0-of (r / remember-01\n                  :ARG1 (d / die-01\n                        :ARG1 (o / ox\n                              :poss p)\n                        :time (c / cross-02\n                              :ARG0 o\n                              :ARG1 (r2 / river)))))\n      :ARG2 (p2 / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p3 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (r / V\n                          :ARG1 (d / V\n                                   :ARG1 (o / N\n                                            :poss x1)\n                                   :time (c / V\n                                            :ARG0 o\n                                            :ARG1 (r2 / N)))))\n    :ARG2 (x2 / N\n              :ARG0-of (u / V\n                          :ARG1 (p3 / NE\n                                    :name (n / N\n                                             :op1 \"NE\")))))"
+        },
+        {
+          "text": "Facebook is the platform.",
+          "raw_amr": "# ::snt Facebook is the platform.\n(p / platform\n      :domain (p2 / publication\n            :name (n / name\n                  :op1 \"Facebook\")))",
+          "amr": "(x0 / N\n    :domain (x1 / NE\n                :name (x2 / N\n                          :op1 \"NE\")))"
+        },
+        {
+          "text": "A museum was visited by Alice Johnson.",
+          "raw_amr": "# ::snt A museum was visited by Alice Johnson.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Alice Johnson is the person who went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson is the person who went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "Be careful.",
+          "raw_amr": "# ::snt Be careful.\n(c / care-04\n      :mode imperative\n      :ARG0 (y / you))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 3,
+        "major_error": true,
+        "reason": "Changes the second Alice Johnson sentence by making Alice Johnson the definite person who went to a museum, losing the original relation that someone visited a museum named Alice Johnson."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 0
+}

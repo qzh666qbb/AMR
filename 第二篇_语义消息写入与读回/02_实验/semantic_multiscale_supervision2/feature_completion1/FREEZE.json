@@ -1,0 +1,52 @@
+{
+  "graph_freeze_sha256": "3d97b1fc4bc27d48732ed9b53e94d3c400261f70697ba4e10753bc80b98b2bce",
+  "lemma_sha256": "60f52f5f04b51ee23a3e4a1b806b993d4a1185754984e90b0dacdc1953f462d4",
+  "lexical_model_sha256": "de47011023cd190412183a1be18781c49720186264a7e66734a6b417e49f019f",
+  "matcher": {
+    "max_states": 200000,
+    "partial_columns_released": false,
+    "views": [
+      "full",
+      "full",
+      "core"
+    ]
+  },
+  "packages": {
+    "numpy": "2.0.2",
+    "penman": "1.3.1",
+    "torch": "2.4.1"
+  },
+  "parent_freeze_sha256": "3f461ff42fc13174d34d8580fd29e23882cdede220a2e5a43b71656e57a06a6c",
+  "request_sha256": "3c4488ef14c62565e817563677d1aaca3ce886fcd75ded52cb2d27e74d565bc8",
+  "scope": "development; previously exposed test; not independent confirmation",
+  "source_sha256": {
+    "scripts/run_multiscale_transfer.py": "99031a2b905e51b7ab17f7e79e7d4a484dee312dff2fe0e81bc3527a618a4601",
+    "scripts/run_semantic_supervision_features_completion1.py": "5ed1f706c1146e5370060447f6c8726f20c5d5e0690b7b4c2bee755db0bb63b3",
+    "scripts/run_semantic_supervision_graph_completion1.py": "ee6b87eea987e8960102882026cc979d89429cbbb3832c4cf18e552ab01fa853",
+    "scripts/semantic_fact_raw_amr.py": "0736a7f93077234ee323de00dc4eeb87d7892a305de38c179a05fbe47bb2da5d",
+    "scripts/semantic_supervision_completion1_paths.py": "2c6ae7e87bc8917475a7f90bcfe5ae65ec6fafbb90a994e91e629b0eaac33fbc",
+    "scripts/test_semantic_supervision_features_completion1.py": "59e0f011ab0e11b3752ff13135269329678ce3727eecb09af7952cfc3ee97d41",
+    "src/core/semantic_fact_carrier.py": "8be7e04adca060f5f7cea90ad61737deaf3be6e61237d59e0422880cbe89e078",
+    "src/core/semantic_fact_core_matcher.py": "c107353a961eb7b3de0773d3dfcfd21f60ae7a918b225cd3f5fe0616530652cd",
+    "src/core/semantic_graph_fact_reader.py": "b82e5fd37e9c7b1cf7a0e846f5c5291263c7ac762ebaed6ba98cf5d02da0e30b",
+    "src/core/semantic_graph_fact_reader_v2.py": "c1babf68db725cf294c0b0ef73c074656d0d628663877a0e9919dd3d3e8065d2"
+  },
+  "template_rule": {
+    "candidate_kind": "human_confirmed_canonical_carrier",
+    "class_count": 4,
+    "conditions": [
+      "original"
+    ],
+    "eligibility": "complete_rule_core_and_reader_agrees_with_actual_human_symbol",
+    "graph_context_index": 2,
+    "no_evaluation_score_selection": true,
+    "per_class": 6,
+    "per_scene": 2,
+    "roles_read": [
+      "train"
+    ],
+    "scene_class_capacity": 1,
+    "tie_break": "SHA256(key,candidate_index); deterministic max-flow"
+  },
+  "version": "semantic-supervision-features-completion/v1"
+}

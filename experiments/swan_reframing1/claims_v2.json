@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "no_automatic_upgrade": true,
+  "claims": [
+    {
+      "id": "CL01",
+      "statement": "历史固定K=4攻击面",
+      "ceiling": "historical_support",
+      "primary_endpoint": {
+        "path": "experiments/planE_e2_joint250/feedback_audit.json",
+        "pointer": "/counts/valid_paragraphs",
+        "sha256": "5d84b6a3fe4c7ca0e7fd12e779c5d96bbabd7ddb1caf90af615c131f0113fb2c",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL02",
+      "statement": "历史反馈补救攻击面",
+      "ceiling": "historical_support",
+      "primary_endpoint": {
+        "path": "experiments/planE_e2_joint250/feedback_audit.json",
+        "pointer": "/counts/combined_successes_using_saved_flags",
+        "sha256": "5d84b6a3fe4c7ca0e7fd12e779c5d96bbabd7ddb1caf90af615c131f0113fb2c",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL03",
+      "statement": "短文本句界决策依赖",
+      "ceiling": "historical_support",
+      "primary_endpoint": {
+        "path": "experiments/confirmation_mechanism30/summary.json",
+        "pointer": "/punctuation_control/fixed_2_33",
+        "sha256": "ce4772da0f0d4225d485a76105995676b423d944a99e5bb4c7f3a03e90e5b3bf",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL04",
+      "statement": "正常长度N守恒检测下降",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/H2",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL05",
+      "statement": "真实T(R(s))匹配参与下降",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/M1",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL06",
+      "statement": "真实R(s)变化与匹配相关",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/M2",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL07",
+      "statement": "whole-graph主要因果路径",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/causal_normalization",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL08",
+      "statement": "独立条件FPR下精确跨度恢复",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/H3",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL09",
+      "statement": "人工D的图作用域敏感性",
+      "ceiling": "synthetic_scorer_diagnostic",
+      "primary_endpoint": {
+        "path": "experiments/swan_amr_composition_decomposition1/summary.json",
+        "pointer": "/primary/composition_matcher_dilution",
+        "sha256": "9d7e03fb6eb543813d860bfd51072eccf514ff8fa2e88405c31bed35bffaf29f",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL10",
+      "statement": "真实文本parser drift非必要",
+      "ceiling": "withdrawn",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/valid_no_drift_counterfactual",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL11",
+      "statement": "严格匹配的跨水印特异性",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/matched_cross_watermark",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL12",
+      "statement": "有效分割无关防御",
+      "ceiling": "unconfirmed",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/final_endpoints.json",
+        "pointer": "/new_defense_holdout",
+        "sha256": null,
+        "kind": "prospective_confirmatory"
+      }
+    },
+    {
+      "id": "CL13",
+      "statement": "所核查已有资产中联合合格数为零",
+      "ceiling": "bounded_absence",
+      "primary_endpoint": {
+        "path": "experiments/swan_positive_asset_audit1/summary.json",
+        "pointer": "/joint_qualifying_existing_documents",
+        "sha256": "f56e47ca7fb10fc3f6322f0fa0899945caf3bb44971100aa164771ac67f9989e",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL14",
+      "statement": "旧长度门直接过滤已观测达标候选",
+      "ceiling": "candidate_filtering",
+      "primary_endpoint": {
+        "path": "experiments/swan_length_gate_tradeoff1/summary.json",
+        "pointer": "/gate_effect/gate_rejected_threshold_passes",
+        "sha256": "b039f80635df1c2d926444c15d7411c7ebc375f0be20712c3c89058a84f20981",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL15",
+      "statement": "final1当前生成路线未达到pilot可行性门",
+      "ceiling": "historical_support",
+      "primary_endpoint": {
+        "path": "experiments/swan_count_neutral_final1/pilot_closure/audit.json",
+        "pointer": "/gate/passed",
+        "sha256": "eb7373f5c89673ab2f2e22b6518b97ef83365ab1926b3908b7eeb6a9229d825c",
+        "kind": "historical_saved"
+      }
+    },
+    {
+      "id": "CL16",
+      "statement": "source-anchored生成路线未达到pilot结构门",
+      "ceiling": "historical_support",
+      "primary_endpoint": {
+        "path": "experiments/swan_source_anchored1/pilot_closure/audit.json",
+        "pointer": "/gate/passed",
+        "sha256": "d29a283127d464dacdcf170a3f68168849b2c0b3fe7385383931861a1f08c2a2",
+        "kind": "historical_saved"
+      }
+    }
+  ]
+}

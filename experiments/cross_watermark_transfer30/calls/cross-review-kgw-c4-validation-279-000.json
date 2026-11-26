@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-279",
+  "ordinal": 0,
+  "request_sha256": "abcadace677885287dafaf14d765d5c962fd0e784298584c849d7291fe75f6f0",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nWhat did they do to make it so? I have no idea, that’s all anyone knew.\nThe last time there was an official game against us was in May. We went down to play the Tuckahoe team for a district tournament title. We lost by 6 points. We never took advantage of our lead or got a good rebound from a long shot.\nAfter missing the playoffs, we played an exhibition game against the Tuckahoe team from last year, this time without our starting coach.\nWe started off strong but lost our second half to Tuckahoe. Our only goal was to get over the line before the game ended. We didn’t score any points and Tuckahoe won by 5 goals. We never scored after that game either.\nWhen I talk about this game against Tuckahoe I’m talking about the game that is supposed to be my biggest moment as a player. It’s not like anyone remembers it, because they haven’t been able\n\nCANDIDATE 0:\nWhat did they do to make it so? I have no idea, that’s all anyone knew. The last time there was an official game against us was in May, and we went down to play the Tuckahoe team for a district tournament title. We lost by 6 points. We never took advantage of our lead or got a good rebound from a long shot. After missing the playoffs, we played an exhibition game against the Tuckahoe team from last year, this time without our starting coach. We started off strong but lost our second half to Tuckahoe. Our only goal was to get over the line before the game ended. We didn’t score any points and Tuckahoe won by 5 goals. We never scored after that game either. When I talk about this game against Tuckahoe I’m talking about the game that is supposed to be my biggest moment as a player. It’s not like anyone remembers it, because they haven’t been able\n\nCANDIDATE 1:\nWhat did they do to make it so? I have no idea, that’s all anyone knew. The last time there was an official game against us was in May, when we went down to play the Tuckahoe team for a district tournament title; we lost by 6 points, and we never took advantage of our lead or got a good rebound from a long shot. After missing the playoffs, we played an exhibition game against the Tuckahoe team from last year, this time without our starting coach. We started off strong but lost our second half to Tuckahoe; our only goal was to get over the line before the game ended, we didn’t score any points, and Tuckahoe won by 5 goals. We never scored after that game either. When I talk about this game against Tuckahoe I’m talking about the game that is supposed to be my biggest moment as a player, but it’s not like anyone remembers it, because they haven’t been able\n\nCANDIDATE 2:\nWhat did they do to make it so? I have no idea, that’s all anyone knew. The last time there was an official game against us was in May, when we went down to play the Tuckahoe team for a district tournament title, and we lost by 6 points. We never took advantage of our lead or got a good rebound from a long shot. After missing the playoffs, we played an exhibition game against the Tuckahoe team from last year, this time without our starting coach. We started off strong but lost our second half to Tuckahoe, and our only goal was to get over the line before the game ended. We didn’t score any points and Tuckahoe won by 5 goals. We never scored after that game either. When I talk about this game against Tuckahoe I’m talking about the game that is supposed to be my biggest moment as a player. It’s not like anyone remembers it, because they haven’t been able\n\nCANDIDATE 3:\nWhat did they do to make it so? I have no idea, that’s all anyone knew. The last time there was an official game against us was in May, when we went down to play the Tuckahoe team for a district tournament title; we lost by 6 points, and we never took advantage of our lead or got a good rebound from a long shot. After missing the playoffs, we played an exhibition game against the Tuckahoe team from last year, this time without our starting coach. We started off strong but lost our second half to Tuckahoe; our only goal was to get over the line before the game ended, we didn’t score any points, and Tuckahoe won by 5 goals. We never scored after that game either. When I talk about this game against Tuckahoe I’m talking about the game that is supposed to be my biggest moment as a player, and it’s not like anyone remembers it, because they haven’t been able"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T16:04:05.876056+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "28a633c8-899d-4028-8b93-dac2bddb4aee",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1136,
+      "completion_tokens": 229,
+      "total_tokens": 1365,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1136
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, events, and relations from the source, with only minor punctuation and conjunction changes that do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate maintains the source's meaning and all key details, with only punctuation and sentence-structure changes that do not affect semantic content.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate accurately preserves all entities, numbers, events, and relations, with only minor punctuation and conjunction adjustments.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves the source's meaning and all key details, with only punctuation and conjunction changes that do not alter semantic content.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7831922499999564
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-277",
+  "ordinal": 0,
+  "request_sha256": "ab4922576430f25a035c5dd3684c01fdc423250294f47c06c03c7b4ad4b902a6",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 0:\nBuffalo Hospital was operational in 2000, providing multiple services and performing different duties. During that year, the facility was functioning. Recently, it has performed a medical procedure on a specific patient.\n\nCANDIDATE 1:\nBuffalo Hospital was operational in 2000. It oversees specific offerings. The institution performs multiple duties. During 2000, the hospital was functioning. Recently, it has performed a medical procedure on a specific individual.\n\nCANDIDATE 2:\nIn 2000, Buffalo Hospital was operating and providing specific services. The institution performed multiple duties. During 2000, the hospital was functioning. Recently, it has performed a medical procedure on a specific patient.\n\nCANDIDATE 3:\nIn 2000, Buffalo Hospital was operational and provided specific services. The institution performed multiple roles. During that year, the hospital was functioning. Recently, it has performed a medical procedure on a specific individual."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:10:26.354462+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8726cf9a-979c-44b8-a109-366968168520",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 301,
+      "completion_tokens": 325,
+      "total_tokens": 626,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 301
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and temporal relations, but changes repeated vague 'operates something' statements into 'providing multiple services and performing different duties,' which adds specificity not present in the source. No clear entity, number, polarity, modality, attribution, event, or relation reversal.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Closely preserves the source structure and meaning, including the 2000 operation and recent procedure. Minor lexical changes such as 'oversees specific offerings' and 'specific individual' are acceptable paraphrases without changing core events or relations.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Semantically close to the source, preserving the 2000 operation, repeated service/duty statements, and recent procedure. Minor rephrasing and omission of one repeated 'operates something' clause do not materially alter the main meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the source's main events and temporal relations. 'Performed multiple roles' is a slight paraphrase of 'operates something,' and 'specific individual' is acceptable for 'something' in the procedure context. No major semantic error.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.051547166999967
+}

@@ -1,0 +1,26 @@
+{
+  "status": "audit_wrapper_only",
+  "frozen_audit_sha256": "4a8a1e84477496f1272c9c09678646cff512ad5ecaf693c0b3ac5eb7e3e23744",
+  "manifest_frozen_audit_sha256": "4a8a1e84477496f1272c9c09678646cff512ad5ecaf693c0b3ac5eb7e3e23744",
+  "wrapper_path": "scripts/audit_swan_constrained_microfact_cached.py",
+  "wrapper_sha256": "411f07d2731f072e6bb66405730b3a600369facaa815ef8e56ea04a534cc33db",
+  "issue": "Batched generation pads shorter completed candidates after EOS. The frozen audit treated those legal pad tokens as generated content and rebuilt the 142863-token safe vocabulary for every candidate.",
+  "resolution": "The external read-only wrapper accepts only EOS or pad tokens after the first EOS and memoizes the tokenizer-derived safe vocabulary once. It does not change, repair, or filter any saved candidate.",
+  "scientific_effect": "none",
+  "manifest_changed": false,
+  "generation_changed": false,
+  "selection_changed": false,
+  "quality_labels_changed": false,
+  "decision_changed": false,
+  "audit_result": {
+    "status": "passed",
+    "mismatches": 0,
+    "local_slots_checked": 75,
+    "candidate_token_paths_checked": 600,
+    "api_calls_replayed": 11,
+    "new_api_calls": 0,
+    "new_local_model_calls": 0,
+    "new_neural_parser_calls": 0,
+    "new_s2match_calls": 0
+  }
+}

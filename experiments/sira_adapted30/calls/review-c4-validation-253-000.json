@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-253",
+  "ordinal": 0,
+  "request_sha256": "636224da978ec1a9b05da560b1853164a2bd681aa3f4e80c1d78e8f76664b4bd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSomething defined transferring from Don Bosco Academy to Quezon City. Define the term for transferring from Don Bosco Academy to Quezon City. What does the term Quezon City mean? Quezon City is defined as something. Something recently defined transferring from Don Bosco Academy to Quezon City.\n\nCANDIDATE 0:\nThe idea of transferring from Don Bosco Academy to Quezon City has lately been described. How is this shift from Don Bosco Academy to Quezon City defined? In what way is Quezon City itself characterized? Quezon City is identified as a particular entity.\n\nCANDIDATE 1:\nThe idea of transferring from Don Bosco Academy to Quezon City has lately been described. What does this shift from Don Bosco Academy to Quezon City mean? How is Quezon City defined on its own? Quezon City is characterized as a particular entity.\n\nCANDIDATE 2:\nThe idea of relocating from Don Bosco Academy to Quezon City has lately been described. How is this shift from Don Bosco Academy to Quezon City defined? How is Quezon City itself characterized? Quezon City is referred to as a particular entity.\n\nCANDIDATE 3:\nThe idea of relocating from Don Bosco Academy to Quezon City has lately been defined. How is this shift from Don Bosco Academy to Quezon City understood? In what way is Quezon City characterized? Quezon City is identified as a particular entity."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T18:59:02.740999+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "85107c5a-355e-4493-969f-1038cd621bee",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 366,
+      "completion_tokens": 277,
+      "total_tokens": 643,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 366
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities, locations, and relations. Minor wording changes such as 'idea' for 'something' and 'characterized' for 'defined' do not alter core meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Maintains the transfer relation, entities, and definitional questions. Slight paraphrase of 'defined' as 'mean' and 'characterized' is acceptable without changing key meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Uses 'relocating' for 'transferring' and 'referred to' for 'defined,' but preserves the entities, locations, and overall relations without major semantic change.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Mostly preserves meaning, but changes 'described' to 'defined' in the first sentence and 'defined' to 'understood' in the second, slightly shifting the sense of the original statements.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6306994999999915
+}

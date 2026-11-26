@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-264-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "12d66568ae8a63bc275f8ba0541c4d5d1766ff5c1cab91abc690ed1c83e81ad1",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nJere Melo is remembered in Fort Bragg. Jere Melo is remembered in Fort Bragg. Consider the memorial service for Jere Melo. Jere Melo is remembered in 2007. Remember the memorial service for Jere Melo.\n\nCANDIDATE 0:\nJere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007—remember the memorial service for Jere Melo.\n\nCANDIDATE 1:\nJere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.\n\nCANDIDATE 2:\nJere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo.\n\nCANDIDATE 3:\nJere Melo is remembered in Fort Bragg, and Jere Melo is remembered in Fort Bragg; consider the memorial service for Jere Melo, and Jere Melo is remembered in 2007, so remember the memorial service for Jere Melo."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:33:04.745722+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6e6e8c8b-bf6f-4ce6-b855-b7ae82f13239",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 361,
+      "completion_tokens": 211,
+      "total_tokens": 572,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 361
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, numbers, events, and relations are preserved; punctuation changes do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Content is preserved, but replacing the dash with 'so' adds a causal relation not present in the source.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5367566249999527
+}

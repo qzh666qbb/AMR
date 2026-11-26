@@ -1,0 +1,4226 @@
+{
+  "prompt_id": "c4-validation-1638",
+  "source_sha256": "9c577e358608b1e5fe451bb22e0998c138d2c05183bfbed7dacb439775217c2c",
+  "input_plan_sha256": [
+    "6232c64bbfd2baa4bf7c59472c73e2c52bb7179dc84ca4a555977170c7cfecbe",
+    "1053c8051204e90ad3758a8a4ae0cf7c309da96d43a0a831e9bab303b8cae6c8"
+  ],
+  "input_plans": 60,
+  "prunable_plans": 11,
+  "candidates": [
+    {
+      "batch": 0,
+      "index": 0,
+      "plan": {
+        "evidence": "My first Patch Panel column was written just as Microsoft Windows 2000 was released.",
+        "object": "my first Patch Panel column was written",
+        "predicate": "was released just as",
+        "subject": "Microsoft Windows 2000"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft Windows 2000 was released just as my first Patch Panel column was written",
+          "body_sha256": "e356ce2b5e15b3b69ff5a8f82f435cd0f2c5a4affad2bb320f1c3154e22beb26",
+          "evidence": "My first Patch Panel column was written just as Microsoft Windows 2000 was released.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 1,
+      "plan": {
+        "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+        "object": "Release Candidate 2",
+        "predicate": "had been testing",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I had been testing Release Candidate 2",
+          "body_sha256": "556efe881ebbc16b79225b726e344582e06499f0c5dad61262419ee82ccaf7ef",
+          "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+          "span_locations": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 2,
+      "plan": {
+        "evidence": "A few weeks later, it was reported that Microsoft Corp. had left out some important information about the Kerberos security tool it had pre-announced and that I had described in my column.",
+        "object": "the Kerberos security tool",
+        "predicate": "had left out some important information about",
+        "subject": "Microsoft Corp"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft Corp had left out some important information about the Kerberos security tool",
+          "body_sha256": "77508d90b16aafc5d738135f01d93c74b0244df00bc45aac17929fb91e27015a",
+          "evidence": "A few weeks later, it was reported that Microsoft Corp. had left out some important information about the Kerberos security tool it had pre-announced and that I had described in my column.",
+          "span_locations": [
+            [
+              40,
+              54
+            ],
+            [
+              56,
+              101
+            ],
+            [
+              102,
+              128
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft Corp had left out some information.",
+          "text_sha256": "acb9d18e3d103101ee7ca211c82c9c86a1099be28c269bfe92ab766724a1899f",
+          "reason": null,
+          "root_token": "left",
+          "subject_head": "Corp",
+          "complement_head": "information",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "left",
+            "subject_tokens": [
+              "Corp"
+            ],
+            "complement_tokens": [
+              "information"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 3,
+      "plan": {
+        "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+        "object": "a widely used standard",
+        "predicate": "is",
+        "subject": "Kerberos"
+      },
+      "metrics": {
+        "base": {
+          "body": "Kerberos is a widely used standard",
+          "body_sha256": "b7ce91ca1db5edc477b27541af8f38b6a35467e670affe16efc4abb1905ec8ac",
+          "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              34
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 4,
+      "plan": {
+        "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+        "object": "Windows users",
+        "predicate": "were anticipating using it as an easier way to integrate",
+        "subject": "many systems administrators"
+      },
+      "metrics": {
+        "base": {
+          "body": "many systems administrators were anticipating using it as an easier way to integrate Windows users",
+          "body_sha256": "c778452a7ff04f3e2dba188b337e283596fad601b6b995b60945c4663645b2c4",
+          "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+          "span_locations": [
+            [
+              40,
+              67
+            ],
+            [
+              68,
+              124
+            ],
+            [
+              125,
+              138
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "mandatory_path_exceeds_word_budget",
+          "selected_units": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 5,
+      "plan": {
+        "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+        "object": "Win 2000 implements Kerberos",
+        "predicate": "quietly decided to alter the way",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft quietly decided to alter the way Win 2000 implements Kerberos",
+          "body_sha256": "6fb539a59a62ac50dbe20fd90a562662013a2b36e27dd093252f86aa4ca1ce86",
+          "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+          "span_locations": [
+            [
+              15,
+              24
+            ],
+            [
+              25,
+              57
+            ],
+            [
+              58,
+              86
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft quietly decided to alter the way Win 2000 Kerberos.",
+          "text_sha256": "19dc11525f2cb2f227496e8fa56fa1a88c50cf6e0d817708936e273fe5cb16b6",
+          "reason": null,
+          "root_token": "decided",
+          "subject_head": "Microsoft",
+          "complement_head": "Kerberos",
+          "mandatory_token_indices": [
+            0,
+            2,
+            3,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "decided",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "alter",
+              "way"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.07692307692307693,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 6,
+      "plan": {
+        "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+        "object": "a nondisclosure agreement document",
+        "predicate": "has made this file",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has made this file a nondisclosure agreement document",
+          "body_sha256": "f5f2450b152c7aced4f341515c465276156401dbfda1be2e6a07ced0baea6d74",
+          "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 7,
+      "plan": {
+        "evidence": "And because the company has challenged at least one Web site'www.slashdot.com'that posted information from the document, I'll leave the explanation for the reader to discover.",
+        "object": "www.slashdot.com",
+        "predicate": "has challenged at least one Web site",
+        "subject": "the company"
+      },
+      "metrics": {
+        "base": {
+          "body": "the company has challenged at least one Web site www.slashdot.com",
+          "body_sha256": "b86a71190389c5eecaa96ab9ca25aa3561f55a21443bbff8f674a5091244bff6",
+          "evidence": "And because the company has challenged at least one Web site'www.slashdot.com'that posted information from the document, I'll leave the explanation for the reader to discover.",
+          "span_locations": [
+            [
+              12,
+              23
+            ],
+            [
+              24,
+              60
+            ],
+            [
+              61,
+              77
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 8,
+      "plan": {
+        "evidence": "But, because of the NDA clause, I haven't read past the legal preface to this document.",
+        "object": "this document",
+        "predicate": "haven't read past the legal preface to",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I haven't read past the legal preface to this document",
+          "body_sha256": "990ce0d97e88773584f79e7ed5ac1fe28f4aa6d7d11205bbdcd86a4fda48fb6e",
+          "evidence": "But, because of the NDA clause, I haven't read past the legal preface to this document.",
+          "span_locations": [
+            [
+              32,
+              33
+            ],
+            [
+              34,
+              72
+            ],
+            [
+              73,
+              86
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 9,
+      "plan": {
+        "evidence": "Kerberos is an Internet Engineering Task Force standard for user authentication.",
+        "object": "user authentication",
+        "predicate": "is an Internet Engineering Task Force standard for",
+        "subject": "Kerberos"
+      },
+      "metrics": {
+        "base": {
+          "body": "Kerberos is an Internet Engineering Task Force standard for user authentication",
+          "body_sha256": "fa04cf4b3353c019014bcdce8d2cb8e0ba5d79d7a96aebcb2a3d58be482c8117",
+          "evidence": "Kerberos is an Internet Engineering Task Force standard for user authentication.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              59
+            ],
+            [
+              60,
+              79
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Kerberos is Internet Engineering Task Force standard.",
+          "text_sha256": "315ba5cbbd9143e16d1b6a6ea65546ccbe8cb82c4950a808eccde2c7563552cc",
+          "reason": null,
+          "root_token": "is",
+          "subject_head": "Kerberos",
+          "complement_head": "standard",
+          "mandatory_token_indices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "is",
+            "subject_tokens": [
+              "Kerberos"
+            ],
+            "complement_tokens": [
+              "standard"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.07692307692307693,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 10,
+      "plan": {
+        "evidence": "It operates by issuing tickets that let users access system services.",
+        "object": "system services",
+        "predicate": "operates by issuing tickets that let users access",
+        "subject": "It"
+      },
+      "metrics": {
+        "base": {
+          "body": "It operates by issuing tickets that let users access system services",
+          "body_sha256": "74e93c5dcacec6881c16a1e01ab417a603950c65f52a5dc4c6a0d27ffb9cec63",
+          "evidence": "It operates by issuing tickets that let users access system services.",
+          "span_locations": [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              52
+            ],
+            [
+              53,
+              68
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 11,
+      "plan": {
+        "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+        "object": "its Win 2000 Kerberos tickets",
+        "predicate": "has done is to use a proprietary privilege access certificate in",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has done is to use a proprietary privilege access certificate in its Win 2000 Kerberos tickets",
+          "body_sha256": "8c7d531b61d91a0076b5d32a7cec53cb251dfc646795d6bc1feddcb815f99b45",
+          "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 12,
+      "plan": {
+        "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+        "object": "a Kerberos ticket",
+        "predicate": "has placed a secure ID in the auth-data field portion of",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has placed a secure ID in the auth-data field portion of a Kerberos ticket",
+          "body_sha256": "6fe98246f6e969db4ddb9e5c5b97e9c5898ad1bc2e78642108e0f65738bee81d",
+          "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 13,
+      "plan": {
+        "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+        "object": "the auth-data field",
+        "predicate": "also put user identification data in",
+        "subject": "Other Kerberos implementations"
+      },
+      "metrics": {
+        "base": {
+          "body": "Other Kerberos implementations also put user identification data in the auth-data field",
+          "body_sha256": "4483db7df5578b59510ad821df496b1faf9e594fffe953a6bf22b88b2da4fcfb",
+          "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+          "span_locations": [
+            [
+              0,
+              30
+            ],
+            [
+              31,
+              67
+            ],
+            [
+              68,
+              87
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Other Kerberos implementations put user identification data.",
+          "text_sha256": "0fe12f66ac38bd3c620ddf6b47b5ee823160ac89ee450c4a462698f800e4bccc",
+          "reason": null,
+          "root_token": "put",
+          "subject_head": "implementations",
+          "complement_head": "data",
+          "mandatory_token_indices": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "put",
+            "subject_tokens": [
+              "implementations"
+            ],
+            "complement_tokens": [
+              "data"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.08333333333333333,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 14,
+      "plan": {
+        "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+        "object": "the data format",
+        "predicate": "disclose",
+        "subject": "most software makers"
+      },
+      "metrics": {
+        "base": {
+          "body": "most software makers disclose the data format",
+          "body_sha256": "629461409830596844aa58777cb948fe93c7109a74c252bd8394a057dc395510",
+          "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+          "span_locations": [
+            [
+              93,
+              113
+            ],
+            [
+              114,
+              122
+            ],
+            [
+              123,
+              138
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "most software makers disclose the data format.",
+          "text_sha256": "dd33e74b3a58152126ed8b9afa38ca6350669ab3d41b2a58a3bbf40000a8da38",
+          "reason": null,
+          "mode": "passthrough",
+          "root_token": "disclose",
+          "subject_head": null,
+          "complement_head": null,
+          "mandatory_token_indices": [],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "disclose",
+            "subject_tokens": [
+              "makers"
+            ],
+            "complement_tokens": [
+              "format"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.08333333333333333,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 15,
+      "plan": {
+        "evidence": "Microsoft hasn't made its data format publicly available except under the NDA.",
+        "object": "the NDA",
+        "predicate": "hasn't made its data format publicly available except under",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft hasn't made its data format publicly available except under the NDA",
+          "body_sha256": "709ffa4c8f4dc8c43aaaf27b17571548db7ab95af3a6a4a74affb48878a241e6",
+          "evidence": "Microsoft hasn't made its data format publicly available except under the NDA.",
+          "span_locations": [
+            [
+              0,
+              9
+            ],
+            [
+              10,
+              69
+            ],
+            [
+              70,
+              77
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft hasn't made available except under NDA.",
+          "text_sha256": "391a605d5ebf0c304b176baaf55bd2e2f9804b2f9c71f8e35a6f7974dbc68f45",
+          "reason": null,
+          "root_token": "made",
+          "subject_head": "Microsoft",
+          "complement_head": "NDA",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            9,
+            10,
+            12
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            7,
+            8,
+            9,
+            11
+          ],
+          "validation": {
+            "words": 7,
+            "root": "made",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "available",
+              "NDA"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.08333333333333333,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 16,
+      "plan": {
+        "evidence": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights.",
+        "object": "Microsoft's claim to intellectual property rights",
+        "predicate": "know of no workaround for this problem that wouldn't violate",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights",
+          "body_sha256": "d6266f68083437de1e5e56fa23301e9e608a32d2da58a44c44be98ab5a31be6e",
+          "evidence": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights.",
+          "span_locations": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              62
+            ],
+            [
+              63,
+              112
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 17,
+      "plan": {
+        "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+        "object": "the license",
+        "predicate": "don't license the PAC from Microsoft and live with whatever restrictions the company puts on",
+        "subject": "you"
+      },
+      "metrics": {
+        "base": {
+          "body": "you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license",
+          "body_sha256": "eabfa106c84487220e6e54ad54cd0a66f6fd87e9bb497b4c69bd1a65ad100101",
+          "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+          "span_locations": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              99
+            ],
+            [
+              100,
+              111
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": false,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 18,
+      "plan": {
+        "evidence": "If you do license the proprietary PAC from Microsoft, then just how open is the Kerberos standard?",
+        "object": "Microsoft",
+        "predicate": "do license the proprietary PAC from",
+        "subject": "you"
+      },
+      "metrics": {
+        "base": {
+          "body": "you do license the proprietary PAC from Microsoft",
+          "body_sha256": "0c7bda4b09929f50da69d0412c65f4230be83e23fa243f9e2d7aa300c45068ab",
+          "evidence": "If you do license the proprietary PAC from Microsoft, then just how open is the Kerberos standard?",
+          "span_locations": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              42
+            ],
+            [
+              43,
+              52
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": false,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 19,
+      "plan": {
+        "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+        "object": "other systems",
+        "predicate": "was opening up Windows networks to",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft was opening up Windows networks to other systems",
+          "body_sha256": "64d1b6d60c4606e57054c960aed9d287363a33b259dc48c11993586efc73375c",
+          "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+          "span_locations": [
+            [
+              31,
+              40
+            ],
+            [
+              41,
+              75
+            ],
+            [
+              76,
+              89
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 20,
+      "plan": {
+        "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+        "object": "the desktop PC world",
+        "predicate": "could be taking the same approach to the enterprise network world it has taken in",
+        "subject": "the company"
+      },
+      "metrics": {
+        "base": {
+          "body": "the company could be taking the same approach to the enterprise network world it has taken in the desktop PC world",
+          "body_sha256": "ecde41ca6d0a998daca0c8e6e2bd88655316e62dbc38f5a0bd73489ef3682fa2",
+          "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+          "span_locations": [
+            [
+              110,
+              121
+            ],
+            [
+              172,
+              253
+            ],
+            [
+              254,
+              274
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "the company could be taking approach has.",
+          "text_sha256": "1946c9edd8dbe482b1749a6a0e81774eefafdf926d044c330af2ebe06b341b2b",
+          "reason": null,
+          "root_token": "taking",
+          "subject_head": "company",
+          "complement_head": "approach",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            14
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            14
+          ],
+          "validation": {
+            "words": 7,
+            "root": "taking",
+            "subject_tokens": [
+              "company"
+            ],
+            "complement_tokens": [
+              "approach"
+            ],
+            "original_modals": [
+              "could"
+            ],
+            "final_modals": [
+              "could"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 21,
+      "plan": {
+        "evidence": "Of course, this may all be a misunderstanding that will blow over in a few days.",
+        "object": "a few days",
+        "predicate": "may all be a misunderstanding that will blow over in",
+        "subject": "this"
+      },
+      "metrics": {
+        "base": {
+          "body": "this may all be a misunderstanding that will blow over in a few days",
+          "body_sha256": "afae86835eca54a02ed31bf50c7e892e4f073dcaa4cee74966801c3fc08177da",
+          "evidence": "Of course, this may all be a misunderstanding that will blow over in a few days.",
+          "span_locations": [
+            [
+              11,
+              15
+            ],
+            [
+              16,
+              68
+            ],
+            [
+              69,
+              79
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 22,
+      "plan": {
+        "evidence": "But, without agreeing to that NDA, I can't be certain what Microsoft's position is and, of course, if I did agree, then I couldn't say anything here anyway.",
+        "object": "that NDA",
+        "predicate": "can't be certain what Microsoft's position is and without agreeing to",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I can't be certain what Microsoft's position is and without agreeing to that NDA",
+          "body_sha256": "4dadbc0aeb35be4ec5176373714a1a3bb53f842b0ad134da10fdab5909e2230f",
+          "evidence": "But, without agreeing to that NDA, I can't be certain what Microsoft's position is and, of course, if I did agree, then I couldn't say anything here anyway.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 23,
+      "plan": {
+        "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+        "object": "the Unix tent",
+        "predicate": "has gone one better than getting the camel's nose into",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has gone one better than getting the camel's nose into the Unix tent",
+          "body_sha256": "03ed478ac42854ab83bf7a446d19694ca5eac744cef7c619b038aeb38c28f7de",
+          "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+          "span_locations": [
+            [
+              37,
+              46
+            ],
+            [
+              47,
+              101
+            ],
+            [
+              102,
+              115
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft has gone better than getting camel's nose.",
+          "text_sha256": "968ac240302eb8ead43d7e15a9651a0e87c7369ddea83e1a0f9a0f57dc3507d6",
+          "reason": null,
+          "root_token": "gone",
+          "subject_head": "Microsoft",
+          "complement_head": "nose",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "validation": {
+            "words": 8,
+            "root": "gone",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "nose"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.08333333333333333,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 24,
+      "plan": {
+        "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+        "object": "free-lance writer",
+        "predicate": "is a computer consultant and",
+        "subject": "John McCormick"
+      },
+      "metrics": {
+        "base": {
+          "body": "John McCormick is a computer consultant and free-lance writer",
+          "body_sha256": "9df1c805c45eca99ef7f7ba16dd8986810a6580e122c0e20c1d5b49960adeb58",
+          "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 25,
+      "plan": {
+        "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+        "object": "the early 1960s",
+        "predicate": "has been working with computers since",
+        "subject": "John McCormick"
+      },
+      "metrics": {
+        "base": {
+          "body": "John McCormick has been working with computers since the early 1960s",
+          "body_sha256": "90a19001a9bb220dbebe2192da0d2abc7c66a9e1256077e96f87561f6804c014",
+          "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              61,
+              98
+            ],
+            [
+              99,
+              114
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "John McCormick has been working with computers.",
+          "text_sha256": "c02913f47bc08cd580217971276da8fe6d34c55593272e5195979178cc818921",
+          "reason": null,
+          "root_token": "working",
+          "subject_head": "McCormick",
+          "complement_head": "computers",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "working",
+            "subject_tokens": [
+              "McCormick"
+            ],
+            "complement_tokens": [
+              "computers"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 26,
+      "plan": {
+        "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+        "object": "www.slashdot.com",
+        "predicate": "has made this file a nondisclosure agreement document and because the company has challenged at least one Web site",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has made this file a nondisclosure agreement document and because the company has challenged at least one Web site www.slashdot.com",
+          "body_sha256": "b3f304594e79a679a568ffb805e2a1e057e375b58b530077b6e2f20d016537f6",
+          "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 27,
+      "plan": {
+        "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+        "object": "Windows access control lists",
+        "predicate": "has placed a secure ID that makes tickets valid only for",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists",
+          "body_sha256": "da0a0589d296e52489f4e345cb6ac3425d5e5ea6b8d08aa1807e11f274fad025",
+          "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+          "span_locations": [
+            [
+              53,
+              62
+            ],
+            [
+              63,
+              119
+            ],
+            [
+              120,
+              148
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 28,
+      "plan": {
+        "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+        "object": "a three-headed dog instead",
+        "predicate": "has gone one better than getting the camel's nose into the Unix tent and snuck in",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has gone one better than getting the camel's nose into the Unix tent and snuck in a three-headed dog instead",
+          "body_sha256": "a1d1ab9a328aebf3a269974011fc74402da25bc4a5696dd89d8e9dd4dc6e62f4",
+          "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 29,
+      "plan": {
+        "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+        "object": "Windows users",
+        "predicate": "is a widely used standard and many systems administrators were anticipating using it as an easier way to integrate",
+        "subject": "Kerberos"
+      },
+      "metrics": {
+        "base": {
+          "body": "Kerberos is a widely used standard and many systems administrators were anticipating using it as an easier way to integrate Windows users",
+          "body_sha256": "c0e1ef1708c04852fdaa5bf4cca93ed0b50bbd39863d899acd31f000f9d35034",
+          "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 0,
+      "plan": {
+        "evidence": "My first Patch Panel column was written just as Microsoft Windows 2000 was released.",
+        "object": "my first Patch Panel column was written",
+        "predicate": "was released as",
+        "subject": "Microsoft Windows 2000"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft Windows 2000 was released as my first Patch Panel column was written",
+          "body_sha256": "fcc93c9185ee593e7ea9aaa42e2c0157101944949746436181b75c8d728f3ded",
+          "evidence": "My first Patch Panel column was written just as Microsoft Windows 2000 was released.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 1,
+      "plan": {
+        "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+        "object": "Release Candidate 2",
+        "predicate": "had been testing",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I had been testing Release Candidate 2",
+          "body_sha256": "556efe881ebbc16b79225b726e344582e06499f0c5dad61262419ee82ccaf7ef",
+          "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+          "span_locations": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              18
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 2,
+      "plan": {
+        "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+        "object": "the shipping version of Win 2000 Professional",
+        "predicate": "had just enough time to install",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I had just enough time to install the shipping version of Win 2000 Professional",
+          "body_sha256": "b7cc8aeb48e4893dd9cbf79be196a62f9e22a7d27d7309240c97374b37fd0ebb",
+          "evidence": "I had been testing Release Candidate 2 and had just enough time to install the shipping version of Win 2000 Professional.",
+          "span_locations": [
+            [
+              0,
+              1
+            ],
+            [
+              43,
+              74
+            ],
+            [
+              75,
+              120
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 3,
+      "plan": {
+        "evidence": "A few weeks later, it was reported that Microsoft Corp. had left out some important information about the Kerberos security tool it had pre-announced and that I had described in my column.",
+        "object": "the Kerberos security tool",
+        "predicate": "had left out some important information about",
+        "subject": "Microsoft Corp"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft Corp had left out some important information about the Kerberos security tool",
+          "body_sha256": "77508d90b16aafc5d738135f01d93c74b0244df00bc45aac17929fb91e27015a",
+          "evidence": "A few weeks later, it was reported that Microsoft Corp. had left out some important information about the Kerberos security tool it had pre-announced and that I had described in my column.",
+          "span_locations": [
+            [
+              40,
+              54
+            ],
+            [
+              56,
+              101
+            ],
+            [
+              102,
+              128
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft Corp had left out some information.",
+          "text_sha256": "acb9d18e3d103101ee7ca211c82c9c86a1099be28c269bfe92ab766724a1899f",
+          "reason": null,
+          "root_token": "left",
+          "subject_head": "Corp",
+          "complement_head": "information",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "left",
+            "subject_tokens": [
+              "Corp"
+            ],
+            "complement_tokens": [
+              "information"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 4,
+      "plan": {
+        "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+        "object": "a widely used standard",
+        "predicate": "is",
+        "subject": "Kerberos"
+      },
+      "metrics": {
+        "base": {
+          "body": "Kerberos is a widely used standard",
+          "body_sha256": "b7ce91ca1db5edc477b27541af8f38b6a35467e670affe16efc4abb1905ec8ac",
+          "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              34
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 5,
+      "plan": {
+        "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+        "object": "an easier way to integrate Windows users",
+        "predicate": "were anticipating using it as",
+        "subject": "many systems administrators"
+      },
+      "metrics": {
+        "base": {
+          "body": "many systems administrators were anticipating using it as an easier way to integrate Windows users",
+          "body_sha256": "c778452a7ff04f3e2dba188b337e283596fad601b6b995b60945c4663645b2c4",
+          "evidence": "Kerberos is a widely used standard, and many systems administrators were anticipating using it as an easier way to integrate Windows users with others in enterprise-scale virtual private networks.",
+          "span_locations": [
+            [
+              40,
+              67
+            ],
+            [
+              68,
+              97
+            ],
+            [
+              98,
+              138
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "mandatory_path_exceeds_word_budget",
+          "selected_units": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 6,
+      "plan": {
+        "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+        "object": "Win 2000 implements Kerberos",
+        "predicate": "quietly decided to alter the way",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft quietly decided to alter the way Win 2000 implements Kerberos",
+          "body_sha256": "6fb539a59a62ac50dbe20fd90a562662013a2b36e27dd093252f86aa4ca1ce86",
+          "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+          "span_locations": [
+            [
+              15,
+              24
+            ],
+            [
+              25,
+              57
+            ],
+            [
+              58,
+              86
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft quietly decided to alter the way Win 2000 Kerberos.",
+          "text_sha256": "19dc11525f2cb2f227496e8fa56fa1a88c50cf6e0d817708936e273fe5cb16b6",
+          "reason": null,
+          "root_token": "decided",
+          "subject_head": "Microsoft",
+          "complement_head": "Kerberos",
+          "mandatory_token_indices": [
+            0,
+            2,
+            3,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "decided",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "alter",
+              "way"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 7,
+      "plan": {
+        "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+        "object": "Win 2000",
+        "predicate": "works with only",
+        "subject": "its version"
+      },
+      "metrics": {
+        "base": {
+          "body": "its version works with only Win 2000",
+          "body_sha256": "f5a6dfa5785c64b7d1f6e2c27e2c8b9fd8e98025222792570cc305170b0ff614",
+          "evidence": "But it appears Microsoft quietly decided to alter the way Win 2000 implements Kerberos so that its version works with only Win 2000, not with any of the Massachusetts Institute of Technology Kerberos-compliant systems out there.",
+          "span_locations": [
+            [
+              95,
+              106
+            ],
+            [
+              107,
+              122
+            ],
+            [
+              123,
+              131
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 8,
+      "plan": {
+        "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+        "object": "a nondisclosure agreement (NDA) document",
+        "predicate": "has made this file",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has made this file a nondisclosure agreement (NDA) document",
+          "body_sha256": "417ddbb2b2b989b300636a16851f771d3fc8ae6687f104f437a7f2886402ec2b",
+          "evidence": "I would like to share more details of Microsoft's explanation, which are available at www.microsoft.com/technet/security/kerberos/default.asp, but Microsoft has made this file a nondisclosure agreement (NDA) document.",
+          "span_locations": [
+            [
+              38,
+              47
+            ],
+            [
+              157,
+              175
+            ],
+            [
+              176,
+              216
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft has made this file a nondisclosure agreement NDA document.",
+          "text_sha256": "fdb8f9b7fab28df9f1c3d6ba64c4aa13e03736bd536719fe806899ca2636f29e",
+          "reason": null,
+          "mode": "passthrough",
+          "root_token": "made",
+          "subject_head": null,
+          "complement_head": null,
+          "mandatory_token_indices": [],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "validation": {
+            "words": 10,
+            "root": "made",
+            "subject_tokens": [
+              "Microsoft",
+              "file"
+            ],
+            "complement_tokens": [
+              "document"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.25,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 1,
+      "index": 9,
+      "plan": {
+        "evidence": "And because the company has challenged at least one Web site'www.slashdot.com'that posted information from the document, I'll leave the explanation for the reader to discover.",
+        "object": "www.slashdot.com",
+        "predicate": "has challenged at least one Web site",
+        "subject": "the company"
+      },
+      "metrics": {
+        "base": {
+          "body": "the company has challenged at least one Web site www.slashdot.com",
+          "body_sha256": "b86a71190389c5eecaa96ab9ca25aa3561f55a21443bbff8f674a5091244bff6",
+          "evidence": "And because the company has challenged at least one Web site'www.slashdot.com'that posted information from the document, I'll leave the explanation for the reader to discover.",
+          "span_locations": [
+            [
+              12,
+              23
+            ],
+            [
+              24,
+              60
+            ],
+            [
+              61,
+              77
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 10,
+      "plan": {
+        "evidence": "But, because of the NDA clause, I haven't read past the legal preface to this document.",
+        "object": "the legal preface to this document",
+        "predicate": "haven't read past",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I haven't read past the legal preface to this document",
+          "body_sha256": "990ce0d97e88773584f79e7ed5ac1fe28f4aa6d7d11205bbdcd86a4fda48fb6e",
+          "evidence": "But, because of the NDA clause, I haven't read past the legal preface to this document.",
+          "span_locations": [
+            [
+              32,
+              33
+            ],
+            [
+              34,
+              51
+            ],
+            [
+              52,
+              86
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 11,
+      "plan": {
+        "evidence": "My information comes from other sources, so I can share it.",
+        "object": "other sources",
+        "predicate": "comes from",
+        "subject": "My information"
+      },
+      "metrics": {
+        "base": {
+          "body": "My information comes from other sources",
+          "body_sha256": "6b6e73f280607a89e005c752c83472b052a4222c457d8e2a3d8b83e101b3bf35",
+          "evidence": "My information comes from other sources, so I can share it.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              26,
+              39
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 12,
+      "plan": {
+        "evidence": "Kerberos is an Internet Engineering Task Force standard for user authentication.",
+        "object": "an Internet Engineering Task Force standard for user authentication",
+        "predicate": "is",
+        "subject": "Kerberos"
+      },
+      "metrics": {
+        "base": {
+          "body": "Kerberos is an Internet Engineering Task Force standard for user authentication",
+          "body_sha256": "fa04cf4b3353c019014bcdce8d2cb8e0ba5d79d7a96aebcb2a3d58be482c8117",
+          "evidence": "Kerberos is an Internet Engineering Task Force standard for user authentication.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              79
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Kerberos is Internet Engineering Task Force standard.",
+          "text_sha256": "315ba5cbbd9143e16d1b6a6ea65546ccbe8cb82c4950a808eccde2c7563552cc",
+          "reason": null,
+          "root_token": "is",
+          "subject_head": "Kerberos",
+          "complement_head": "standard",
+          "mandatory_token_indices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "is",
+            "subject_tokens": [
+              "Kerberos"
+            ],
+            "complement_tokens": [
+              "standard"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 13,
+      "plan": {
+        "evidence": "It operates by issuing tickets that let users access system services.",
+        "object": "system services",
+        "predicate": "operates by issuing tickets that let users access",
+        "subject": "It"
+      },
+      "metrics": {
+        "base": {
+          "body": "It operates by issuing tickets that let users access system services",
+          "body_sha256": "74e93c5dcacec6881c16a1e01ab417a603950c65f52a5dc4c6a0d27ffb9cec63",
+          "evidence": "It operates by issuing tickets that let users access system services.",
+          "span_locations": [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              52
+            ],
+            [
+              53,
+              68
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 14,
+      "plan": {
+        "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+        "object": "a proprietary privilege access certificate (PAC)",
+        "predicate": "has done is to use",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has done is to use a proprietary privilege access certificate (PAC)",
+          "body_sha256": "2f5bca34b2eeed8853c82a3413906968a8da91eece426130b6a0f672c53e8267",
+          "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+          "span_locations": [
+            [
+              5,
+              14
+            ],
+            [
+              15,
+              33
+            ],
+            [
+              34,
+              82
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 15,
+      "plan": {
+        "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+        "object": "any other Kerberos implementation",
+        "predicate": "won't work with",
+        "subject": "they"
+      },
+      "metrics": {
+        "base": {
+          "body": "they won't work with any other Kerberos implementation",
+          "body_sha256": "740dd7ad07639396d2a5a889d89aae4c4f2afd35bf952ec4ecd3c22a0943fe34",
+          "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+          "span_locations": [
+            [
+              129,
+              133
+            ],
+            [
+              134,
+              149
+            ],
+            [
+              150,
+              183
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 16,
+      "plan": {
+        "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+        "object": "the standard Kerberos Version 5 specification",
+        "predicate": "are technically using",
+        "subject": "they"
+      },
+      "metrics": {
+        "base": {
+          "body": "they are technically using the standard Kerberos Version 5 specification",
+          "body_sha256": "90b9c1c67ffab6412116fe3fd5c6201ee67db2c89d5452c4a380289688638f47",
+          "evidence": "What Microsoft has done is to use a proprietary privilege access certificate (PAC) in its Win 2000 Kerberos tickets, which means they won't work with any other Kerberos implementation, even though they are technically using the standard Kerberos Version 5 specification.",
+          "span_locations": [
+            [
+              129,
+              133
+            ],
+            [
+              202,
+              223
+            ],
+            [
+              224,
+              269
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 17,
+      "plan": {
+        "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+        "object": "the auth-data field portion of a Kerberos ticket",
+        "predicate": "has placed a secure ID in",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has placed a secure ID in the auth-data field portion of a Kerberos ticket",
+          "body_sha256": "6fe98246f6e969db4ddb9e5c5b97e9c5898ad1bc2e78642108e0f65738bee81d",
+          "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 18,
+      "plan": {
+        "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+        "object": "Windows access control lists",
+        "predicate": "makes tickets valid only for",
+        "subject": "a secure ID"
+      },
+      "metrics": {
+        "base": {
+          "body": "a secure ID makes tickets valid only for Windows access control lists",
+          "body_sha256": "e5d4a5e81ca8252b6701934870591c113e01ad692bf6e8e1c877ca0195e3f7a3",
+          "evidence": "In the auth-data field portion of a Kerberos ticket, Microsoft has placed a secure ID that makes tickets valid only for Windows access control lists.",
+          "span_locations": [
+            [
+              74,
+              85
+            ],
+            [
+              91,
+              119
+            ],
+            [
+              120,
+              148
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "ID makes valid for Windows access control lists.",
+          "text_sha256": "25b1b4573583bf7d69d1acbb5d8e9a7653dfcf4e11a82367d80aa25a596a3094",
+          "reason": null,
+          "root_token": "makes",
+          "subject_head": "ID",
+          "complement_head": "lists",
+          "mandatory_token_indices": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "selected_units": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "validation": {
+            "words": 8,
+            "root": "makes",
+            "subject_tokens": [
+              "ID"
+            ],
+            "complement_tokens": [
+              "valid",
+              "lists"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 1,
+      "index": 19,
+      "plan": {
+        "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+        "object": "the auth-data field",
+        "predicate": "also put user identification data in",
+        "subject": "Other Kerberos implementations"
+      },
+      "metrics": {
+        "base": {
+          "body": "Other Kerberos implementations also put user identification data in the auth-data field",
+          "body_sha256": "4483db7df5578b59510ad821df496b1faf9e594fffe953a6bf22b88b2da4fcfb",
+          "evidence": "Other Kerberos implementations also put user identification data in the auth-data field, but most software makers disclose the data format.",
+          "span_locations": [
+            [
+              0,
+              30
+            ],
+            [
+              31,
+              67
+            ],
+            [
+              68,
+              87
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Other Kerberos implementations put user identification data.",
+          "text_sha256": "0fe12f66ac38bd3c620ddf6b47b5ee823160ac89ee450c4a462698f800e4bccc",
+          "reason": null,
+          "root_token": "put",
+          "subject_head": "implementations",
+          "complement_head": "data",
+          "mandatory_token_indices": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "put",
+            "subject_tokens": [
+              "implementations"
+            ],
+            "complement_tokens": [
+              "data"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 20,
+      "plan": {
+        "evidence": "Microsoft hasn't made its data format publicly available except under the NDA.",
+        "object": "the NDA",
+        "predicate": "hasn't made its data format publicly available except under",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft hasn't made its data format publicly available except under the NDA",
+          "body_sha256": "709ffa4c8f4dc8c43aaaf27b17571548db7ab95af3a6a4a74affb48878a241e6",
+          "evidence": "Microsoft hasn't made its data format publicly available except under the NDA.",
+          "span_locations": [
+            [
+              0,
+              9
+            ],
+            [
+              10,
+              69
+            ],
+            [
+              70,
+              77
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft hasn't made available except under NDA.",
+          "text_sha256": "391a605d5ebf0c304b176baaf55bd2e2f9804b2f9c71f8e35a6f7974dbc68f45",
+          "reason": null,
+          "root_token": "made",
+          "subject_head": "Microsoft",
+          "complement_head": "NDA",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            9,
+            10,
+            12
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            7,
+            8,
+            9,
+            11
+          ],
+          "validation": {
+            "words": 7,
+            "root": "made",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "available",
+              "NDA"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 21,
+      "plan": {
+        "evidence": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights.",
+        "object": "Microsoft's claim to intellectual property rights",
+        "predicate": "know of no workaround for this problem that wouldn't violate",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights",
+          "body_sha256": "d6266f68083437de1e5e56fa23301e9e608a32d2da58a44c44be98ab5a31be6e",
+          "evidence": "I know of no workaround for this problem that wouldn't violate Microsoft's claim to intellectual property rights.",
+          "span_locations": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              62
+            ],
+            [
+              63,
+              112
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 22,
+      "plan": {
+        "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+        "object": "the license",
+        "predicate": "don't license the PAC from Microsoft and live with whatever restrictions the company puts on",
+        "subject": "you"
+      },
+      "metrics": {
+        "base": {
+          "body": "you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license",
+          "body_sha256": "eabfa106c84487220e6e54ad54cd0a66f6fd87e9bb497b4c69bd1a65ad100101",
+          "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+          "span_locations": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              99
+            ],
+            [
+              100,
+              111
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": false,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 23,
+      "plan": {
+        "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+        "object": "existing Unix networks",
+        "predicate": "integrate Win 2000 with",
+        "subject": "you"
+      },
+      "metrics": {
+        "base": {
+          "body": "you integrate Win 2000 with existing Unix networks",
+          "body_sha256": "514a0d81683249efd67fcd186e55d051831f763a006435e18889332f3718ecfa",
+          "evidence": "If you don't license the PAC from Microsoft and live with whatever restrictions the company puts on the license, then how do you integrate Win 2000 with existing Unix networks?",
+          "span_locations": [
+            [
+              3,
+              6
+            ],
+            [
+              129,
+              152
+            ],
+            [
+              153,
+              175
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": false,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 24,
+      "plan": {
+        "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+        "object": "Windows networks to other systems",
+        "predicate": "once appeared that Microsoft was opening up",
+        "subject": "it"
+      },
+      "metrics": {
+        "base": {
+          "body": "it once appeared that Microsoft was opening up Windows networks to other systems",
+          "body_sha256": "f683ff27731e0f41a06fda40c42f749f9d8cfdc96e31748824f3b92e4022ae58",
+          "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+          "span_locations": [
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              55
+            ],
+            [
+              56,
+              89
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": false
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 25,
+      "plan": {
+        "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+        "object": "the enterprise network world",
+        "predicate": "could be taking the same approach to",
+        "subject": "the company"
+      },
+      "metrics": {
+        "base": {
+          "body": "the company could be taking the same approach to the enterprise network world",
+          "body_sha256": "c41bc9aef25a6426710869fb982d6aaa31c7726e96c8d3f33bb10b497a763ef1",
+          "evidence": "Although it once appeared that Microsoft was opening up Windows networks to other systems, it now looks as if the company, with a few minor tweaks of widespread standards, could be taking the same approach to the enterprise network world it has taken in the desktop PC world.",
+          "span_locations": [
+            [
+              110,
+              121
+            ],
+            [
+              172,
+              208
+            ],
+            [
+              209,
+              237
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "the company could be taking the approach.",
+          "text_sha256": "d7196cc87880eedceeada0662600464b59961e3d3e5e8c03033027f43ff1d2d2",
+          "reason": null,
+          "root_token": "taking",
+          "subject_head": "company",
+          "complement_head": "approach",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "taking",
+            "subject_tokens": [
+              "company"
+            ],
+            "complement_tokens": [
+              "approach"
+            ],
+            "original_modals": [
+              "could"
+            ],
+            "final_modals": [
+              "could"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 26,
+      "plan": {
+        "evidence": "Of course, this may all be a misunderstanding that will blow over in a few days.",
+        "object": "a few days",
+        "predicate": "may all be a misunderstanding that will blow over in",
+        "subject": "this"
+      },
+      "metrics": {
+        "base": {
+          "body": "this may all be a misunderstanding that will blow over in a few days",
+          "body_sha256": "afae86835eca54a02ed31bf50c7e892e4f073dcaa4cee74966801c3fc08177da",
+          "evidence": "Of course, this may all be a misunderstanding that will blow over in a few days.",
+          "span_locations": [
+            [
+              11,
+              15
+            ],
+            [
+              16,
+              68
+            ],
+            [
+              69,
+              79
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 27,
+      "plan": {
+        "evidence": "But, without agreeing to that NDA, I can't be certain what Microsoft's position is and, of course, if I did agree, then I couldn't say anything here anyway.",
+        "object": "Microsoft's position is",
+        "predicate": "can't be certain what",
+        "subject": "I"
+      },
+      "metrics": {
+        "base": {
+          "body": "I can't be certain what Microsoft's position is",
+          "body_sha256": "7db43b2f44b48d581876d9f7692fefa6beee11ad33622b4ff23bb52da3a44c4e",
+          "evidence": "But, without agreeing to that NDA, I can't be certain what Microsoft's position is and, of course, if I did agree, then I couldn't say anything here anyway.",
+          "span_locations": [
+            [
+              35,
+              36
+            ],
+            [
+              37,
+              58
+            ],
+            [
+              59,
+              82
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": false,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 28,
+      "plan": {
+        "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+        "object": "the Unix tent",
+        "predicate": "has gone one better than getting the camel's nose into",
+        "subject": "Microsoft"
+      },
+      "metrics": {
+        "base": {
+          "body": "Microsoft has gone one better than getting the camel's nose into the Unix tent",
+          "body_sha256": "03ed478ac42854ab83bf7a446d19694ca5eac744cef7c619b038aeb38c28f7de",
+          "evidence": "Just a guess off the top of my head: Microsoft has gone one better than getting the camel's nose into the Unix tent'it snuck in a three-headed dog instead.",
+          "span_locations": [
+            [
+              37,
+              46
+            ],
+            [
+              47,
+              101
+            ],
+            [
+              102,
+              115
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Microsoft has gone better than getting camel's nose.",
+          "text_sha256": "968ac240302eb8ead43d7e15a9651a0e87c7369ddea83e1a0f9a0f57dc3507d6",
+          "reason": null,
+          "root_token": "gone",
+          "subject_head": "Microsoft",
+          "complement_head": "nose",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "validation": {
+            "words": 8,
+            "root": "gone",
+            "subject_tokens": [
+              "Microsoft"
+            ],
+            "complement_tokens": [
+              "nose"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 29,
+      "plan": {
+        "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+        "object": "the early 1960s",
+        "predicate": "has been working with computers since",
+        "subject": "John McCormick"
+      },
+      "metrics": {
+        "base": {
+          "body": "John McCormick has been working with computers since the early 1960s",
+          "body_sha256": "90a19001a9bb220dbebe2192da0d2abc7c66a9e1256077e96f87561f6804c014",
+          "evidence": "John McCormick, a computer consultant and free-lance writer, has been working with computers since the early 1960s.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              61,
+              98
+            ],
+            [
+              99,
+              114
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "John McCormick has been working with computers.",
+          "text_sha256": "c02913f47bc08cd580217971276da8fe6d34c55593272e5195979178cc818921",
+          "reason": null,
+          "root_token": "working",
+          "subject_head": "McCormick",
+          "complement_head": "computers",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "working",
+            "subject_tokens": [
+              "McCormick"
+            ],
+            "complement_tokens": [
+              "computers"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    }
+  ],
+  "facts": [
+    "Microsoft Corp had left out some information.",
+    "Microsoft quietly decided to alter the way Win 2000 Kerberos.",
+    "Kerberos is Internet Engineering Task Force standard.",
+    "Other Kerberos implementations put user identification data.",
+    "most software makers disclose the data format.",
+    "Microsoft hasn't made available except under NDA.",
+    "the company could be taking approach has.",
+    "Microsoft has gone better than getting camel's nose.",
+    "John McCormick has been working with computers.",
+    "Microsoft has made this file a nondisclosure agreement NDA document.",
+    "ID makes valid for Windows access control lists."
+  ],
+  "passage": "Microsoft Corp had left out some information. Microsoft quietly decided to alter the way Win 2000 Kerberos. Kerberos is Internet Engineering Task Force standard. Other Kerberos implementations put user identification data. most software makers disclose the data format. Microsoft hasn't made available except under NDA. the company could be taking approach has. Microsoft has gone better than getting camel's nose. John McCormick has been working with computers. Microsoft has made this file a nondisclosure agreement NDA document. ID makes valid for Windows access control lists.",
+  "passage_sha256": "0d4bc7b3ebc914d974eb1a14840eb06ac89f7c4a3bc4cfc4f8188cc9b8814d20",
+  "structure": {
+    "fact_count": 11,
+    "words": 85,
+    "fact_words": [
+      7,
+      10,
+      7,
+      7,
+      7,
+      7,
+      7,
+      8,
+      7,
+      10,
+      8
+    ],
+    "checks": {
+      "exact_fact_count": false,
+      "all_fact_structure": true,
+      "total_word_bounds": false,
+      "joined_sentence_count": false,
+      "normalized_unique": true
+    },
+    "pass": false
+  },
+  "selection": {
+    "selected_facts": 11,
+    "required_facts": 15,
+    "pass": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-09-16T14:16:32.271270+00:00",
+  "status": "local_preparation_complete_remote_execution_unauthorized",
+  "execution_authorized": false,
+  "completed": {
+    "protocol_frozen": true,
+    "prior_identity_snapshot_frozen": true,
+    "all_35_sources_frozen": true,
+    "pilot_main_membership_frozen": true,
+    "local_dependency_hashes_frozen": true,
+    "upstream_source_hashes_frozen": true,
+    "parser_and_tokenizer_hashes_frozen": true
+  },
+  "pending": {
+    "explicit_paid_budget_authorization": true,
+    "returned_model_identity_probe": true,
+    "model_probe_json": true,
+    "remote_generation": true
+  },
+  "package_state": {
+    "not_installed": [
+      "datasets"
+    ],
+    "interpretation": "Recorded environment state, not authorization to install or invoke any remote model."
+  },
+  "cohorts": {
+    "pilot": 5,
+    "main": 30
+  },
+  "requested_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+  "returned_model": null,
+  "region": "us-east-1",
+  "hashes": {
+    "protocol_sha256": "d85c5de2f44306abf780ab44869c8f19300439c8ecd2d728e70100680c1223a1",
+    "asset_audit_manifest_sha256": "8a721bb460911f5092e439f7d9fd154615417b2d9eb95ce4ba3895dc10667669",
+    "prior_identity_snapshot_sha256": "aae9d11b523f31829267979f9db2b23de93c760f435538661dc3cd6d0d19a947",
+    "runtime_sha256": "04d9b453e5a377ec0d9f0b8f78f7eebbf94d31898a9b4bb9eb90810f431d44cc",
+    "source_manifest_sha256": "b049d4e4ad97285959d602f978d3fff0247ae0195a99ccce1a652ac4fb8a80bd",
+    "allocation_journal_sha256": "9ca7bca869c95a97ff99e843c1e2e0a748cbd819382897050756fc4c45f76368"
+  },
+  "resource_counts": {
+    "public_dataset_http_requests": 1,
+    "paid_api_calls": 0,
+    "model_probe_calls": 0,
+    "generation_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  },
+  "next_valid_transition": "Explicit paid-budget authorization, then one model identity probe; generation remains blocked until that probe is frozen."
+}

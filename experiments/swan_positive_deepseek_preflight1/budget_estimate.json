@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "status": "estimated_remote_unauthorized",
+  "manifest_sha256": "349a5177b2de986e1f5b576dc0f6c3bb169ba291be3befd0c221254b9a63b9d1",
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "retrieved_at": "2026-09-17",
+    "model": "deepseek-flash",
+    "model_version": "DeepSeek-V4.1-Flash",
+    "peak_cache_miss_input_usd_per_million": 0.3,
+    "peak_output_usd_per_million": 1.2,
+    "assumption": "Peak pricing and all prompt tokens billed as cache misses."
+  },
+  "method": {
+    "input_token_bound": "Exact serialized request UTF-8 bytes plus 1,024 tokens",
+    "output_token_bound": "Full requested max_tokens",
+    "probe_calls": 1,
+    "generation_calls": 50,
+    "total_calls": 51,
+    "largest_official_template_used_for_each_source": true
+  },
+  "probe_reserve": {
+    "request_body_bytes": 177,
+    "input_token_bound": 1201,
+    "output_token_bound": 16,
+    "peak_all_cache_miss_cost_usd": 0.0003795
+  },
+  "generation_reserves": [
+    {
+      "allocation_id": "pilot-000",
+      "request_body_bytes": 2489,
+      "input_token_bound": 3513,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0011139,
+      "calls_reserved": 10
+    },
+    {
+      "allocation_id": "pilot-001",
+      "request_body_bytes": 2579,
+      "input_token_bound": 3603,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0011409,
+      "calls_reserved": 10
+    },
+    {
+      "allocation_id": "pilot-002",
+      "request_body_bytes": 2491,
+      "input_token_bound": 3515,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0011145,
+      "calls_reserved": 10
+    },
+    {
+      "allocation_id": "pilot-003",
+      "request_body_bytes": 2548,
+      "input_token_bound": 3572,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.0011316,
+      "calls_reserved": 10
+    },
+    {
+      "allocation_id": "pilot-004",
+      "request_body_bytes": 2546,
+      "input_token_bound": 3570,
+      "output_token_bound": 50,
+      "peak_all_cache_miss_cost_usd": 0.001131,
+      "calls_reserved": 10
+    }
+  ],
+  "conservative_total_bound_usd": 0.056698,
+  "recommended_authorization": {
+    "max_cost_usd": 0.08,
+    "max_model_calls": 51,
+    "contingency": "25 percent, rounded up to one cent"
+  },
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0
+  }
+}

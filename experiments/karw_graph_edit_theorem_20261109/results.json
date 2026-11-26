@@ -1,0 +1,1560 @@
+{
+  "meta": {
+    "experiment": "karw_graph_edit_theorem_matrix",
+    "date": "2026-11-09",
+    "repo": "/private/tmp/karw_repo",
+    "seed": 20261109,
+    "n_paths": 180,
+    "n_triples": 180,
+    "n_drugs": 150,
+    "n_diseases": 34,
+    "python": "3.9.6",
+    "sha256": {
+      "carrier_paths_wikidata_medical.json": "7dfccddf26118071cc8627728b00f5dcb515fc005233404d7f6bec77bb71527d",
+      "wikidata_medical_triples.json": "8d19ab5a1796ea5269300b14e7927d90551187f9e0f31a6f0955293cc7b67da1",
+      "path_watermark.py": "fa8f9a6fabdb13cb57364f9dabd1900b41ca558268b565fdb9ddabacb5360222"
+    },
+    "score_equivalence_check": true,
+    "runtime_sec": 2.157
+  },
+  "protocol": {
+    "part1": "文本级 Δ：三种文档构造（短语全拼 / 仅完整句 / 180 条联合文档）",
+    "part2": "λ：5 类编辑；解析理想式 + 实测校准；报告 own / margin / max-over-paths",
+    "part3": "真实二部 KG 上的最小割 κ、边不相交路径数、witness 重验",
+    "part4": "r_cert 与 r_attack 的 gap：gap==1 记为 tight，gap>1 保守，gap<=0 失效",
+    "bit": "catalog 全部 bit=0，只测路径身份，不测比特恢复",
+    "not_a_rerun": "不是 KARW 主线复跑，不产生 WDR/TPR 结论"
+  },
+  "part1_path_delta": {
+    "phrase_concat": {
+      "delta_hist": {
+        "0": 4,
+        "3": 169,
+        "8": 6,
+        "10": 1
+      },
+      "delta_stats": {
+        "n": 180,
+        "mean": 3.138889,
+        "p50": 3.0,
+        "p95": 3.0,
+        "max": 10.0,
+        "min": 0.0
+      },
+      "n_nonpositive": 4,
+      "nonpositive_rate": 0.022222,
+      "example_nonpositive": [
+        {
+          "path": "armodafinil|treats|multiple sclerosis",
+          "delta": 0,
+          "s_true": 10,
+          "strongest_competitor": "modafinil|treats|multiple sclerosis",
+          "s_competitor": 10
+        },
+        {
+          "path": "(+)-pseudoephedrine|treats|asthma",
+          "delta": 0,
+          "s_true": 10,
+          "strongest_competitor": "(−)-ephedrine|treats|asthma",
+          "s_competitor": 10
+        },
+        {
+          "path": "dihydrocodeine|treats|cough",
+          "delta": 0,
+          "s_true": 10,
+          "strongest_competitor": "codeine|treats|cough",
+          "s_competitor": 10
+        },
+        {
+          "path": "lamivudine/zidovudine|treats|HIV/AIDS",
+          "delta": 0,
+          "s_true": 10,
+          "strongest_competitor": "zidovudine|treats|HIV/AIDS",
+          "s_competitor": 10
+        }
+      ],
+      "example_top": [
+        {
+          "path": "azathioprine|treats|Crohn's disease",
+          "delta": 3,
+          "competitor": "natalizumab|treats|Crohn's disease"
+        },
+        {
+          "path": "tenofovir disoproxil|treats|HIV/AIDS",
+          "delta": 3,
+          "competitor": "abacavir|treats|HIV/AIDS"
+        },
+        {
+          "path": "azathioprine|treats|myasthenia gravis",
+          "delta": 3,
+          "competitor": "neostigmine|treats|myasthenia gravis"
+        },
+        {
+          "path": "geriatrics|treats|Parkinson's disease",
+          "delta": 3,
+          "competitor": "(6S)-rotigotine|treats|Parkinson's disease"
+        },
+        {
+          "path": "azathioprine|treats|ulcerative colitis",
+          "delta": 3,
+          "competitor": "etanercept|treats|ulcerative colitis"
+        }
+      ]
+    },
+    "sentence_only": {
+      "delta_hist": {
+        "0": 4,
+        "2": 169,
+        "3": 6,
+        "4": 1
+      },
+      "delta_stats": {
+        "n": 180,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "max": 4.0,
+        "min": 0.0
+      },
+      "n_nonpositive": 4,
+      "nonpositive_rate": 0.022222,
+      "example_nonpositive": [
+        {
+          "path": "armodafinil|treats|multiple sclerosis",
+          "delta": 0,
+          "s_true": 4,
+          "strongest_competitor": "modafinil|treats|multiple sclerosis",
+          "s_competitor": 4
+        },
+        {
+          "path": "(+)-pseudoephedrine|treats|asthma",
+          "delta": 0,
+          "s_true": 4,
+          "strongest_competitor": "(−)-ephedrine|treats|asthma",
+          "s_competitor": 4
+        },
+        {
+          "path": "dihydrocodeine|treats|cough",
+          "delta": 0,
+          "s_true": 4,
+          "strongest_competitor": "codeine|treats|cough",
+          "s_competitor": 4
+        },
+        {
+          "path": "lamivudine/zidovudine|treats|HIV/AIDS",
+          "delta": 0,
+          "s_true": 4,
+          "strongest_competitor": "zidovudine|treats|HIV/AIDS",
+          "s_competitor": 4
+        }
+      ],
+      "example_top": [
+        {
+          "path": "azathioprine|treats|Crohn's disease",
+          "delta": 2,
+          "competitor": "natalizumab|treats|Crohn's disease"
+        },
+        {
+          "path": "tenofovir disoproxil|treats|HIV/AIDS",
+          "delta": 2,
+          "competitor": "abacavir|treats|HIV/AIDS"
+        },
+        {
+          "path": "azathioprine|treats|myasthenia gravis",
+          "delta": 2,
+          "competitor": "neostigmine|treats|myasthenia gravis"
+        },
+        {
+          "path": "geriatrics|treats|Parkinson's disease",
+          "delta": 2,
+          "competitor": "(6S)-rotigotine|treats|Parkinson's disease"
+        },
+        {
+          "path": "azathioprine|treats|ulcerative colitis",
+          "delta": 2,
+          "competitor": "etanercept|treats|ulcerative colitis"
+        }
+      ]
+    },
+    "joint_document": {
+      "delta_hist": {
+        "-141": 1,
+        "-139": 4,
+        "-137": 2,
+        "-134": 7,
+        "-132": 2,
+        "-130": 1,
+        "-128": 1,
+        "-127": 9,
+        "-126": 1,
+        "-125": 4,
+        "-121": 1,
+        "-120": 6,
+        "-119": 1,
+        "-118": 1,
+        "-116": 1,
+        "-113": 10,
+        "-106": 2,
+        "-104": 1,
+        "-102": 1,
+        "-100": 1,
+        "-99": 6,
+        "-98": 7,
+        "-95": 1,
+        "-92": 9,
+        "-90": 6,
+        "-89": 1,
+        "-85": 7,
+        "-83": 1,
+        "-81": 1,
+        "-78": 5,
+        "-76": 3,
+        "-74": 1,
+        "-73": 1,
+        "-57": 22,
+        "-55": 2,
+        "-53": 1,
+        "-50": 20,
+        "-49": 1,
+        "-48": 7,
+        "-47": 1,
+        "-8": 14,
+        "-6": 2,
+        "-4": 1,
+        "-3": 1,
+        "-2": 1,
+        "2": 1
+      },
+      "delta_stats": {
+        "n": 180,
+        "mean": -79.877778,
+        "p50": -85.0,
+        "p95": -8.0,
+        "max": 2.0,
+        "min": -141.0
+      },
+      "n_nonpositive": 179,
+      "nonpositive_rate": 0.994444,
+      "example_nonpositive": [
+        {
+          "path": "azathioprine|treats|Crohn's disease",
+          "delta": -126,
+          "s_true": 25,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "tenofovir disoproxil|treats|HIV/AIDS",
+          "delta": -48,
+          "s_true": 103,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "azathioprine|treats|myasthenia gravis",
+          "delta": -98,
+          "s_true": 53,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "geriatrics|treats|Parkinson's disease",
+          "delta": -57,
+          "s_true": 94,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "azathioprine|treats|ulcerative colitis",
+          "delta": -49,
+          "s_true": 102,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "azathioprine|treats|systemic lupus erythematosus",
+          "delta": -119,
+          "s_true": 32,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "corticotropin|treats|multiple sclerosis",
+          "delta": -8,
+          "s_true": 143,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        },
+        {
+          "path": "tenofovir disoproxil|treats|hepatitis B",
+          "delta": -125,
+          "s_true": 26,
+          "strongest_competitor": "azathioprine|treats|multiple sclerosis",
+          "s_competitor": 151
+        }
+      ],
+      "example_top": [
+        {
+          "path": "azathioprine|treats|Crohn's disease",
+          "delta": -126,
+          "competitor": "azathioprine|treats|multiple sclerosis"
+        },
+        {
+          "path": "tenofovir disoproxil|treats|HIV/AIDS",
+          "delta": -48,
+          "competitor": "azathioprine|treats|multiple sclerosis"
+        },
+        {
+          "path": "azathioprine|treats|myasthenia gravis",
+          "delta": -98,
+          "competitor": "azathioprine|treats|multiple sclerosis"
+        },
+        {
+          "path": "geriatrics|treats|Parkinson's disease",
+          "delta": -57,
+          "competitor": "azathioprine|treats|multiple sclerosis"
+        },
+        {
+          "path": "azathioprine|treats|ulcerative colitis",
+          "delta": -49,
+          "competitor": "azathioprine|treats|multiple sclerosis"
+        }
+      ]
+    }
+  },
+  "part2_lambda": {
+    "per_op": {
+      "drop_slot_0": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": 4.0,
+          "p50": 4.0,
+          "p95": 4.0,
+          "max": 4.0,
+          "min": 4.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 4.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 4.0,
+          "p50": 4.0,
+          "p95": 4.0,
+          "max": 4.0,
+          "min": 4.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 4.0,
+          "p50": 4.0,
+          "p95": 4.0,
+          "max": 4.0,
+          "min": 4.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "drop_slot_1": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 0.944444,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "drop_slot_2": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 0.038889,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 1.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0,
+          "min": 1.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "drop_slot_3": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 0.077778,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 2.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "drop_slot_4": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 0.077778,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 2.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 2.0,
+          "max": 2.0,
+          "min": 2.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "rewrite_relation": {
+        "n_obs": 360,
+        "lambda_own": {
+          "n": 360,
+          "mean": 3.0,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 3.0
+        },
+        "lambda_margin": {
+          "n": 360,
+          "mean": 1.055556,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 3.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 360,
+          "mean": 3.0,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 3.0
+        },
+        "ideal_formula_value": {
+          "n": 360,
+          "mean": 3.0,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 3.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "rewrite_head": {
+        "n_obs": 540,
+        "lambda_own": {
+          "n": 540,
+          "mean": 2.972222,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 0.0
+        },
+        "lambda_margin": {
+          "n": 540,
+          "mean": 2.931481,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 6.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 540,
+          "mean": 2.998148,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 2.0
+        },
+        "ideal_formula_value": {
+          "n": 540,
+          "mean": 3.0,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 3.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 0.990741,
+        "inflation_ratio_mean": 0.990741,
+        "rank_flip_or_tie_rate": 0.953704,
+        "rank_strict_loss_rate": 0.02963,
+        "mismatch_examples": [
+          {
+            "path": "modafinil|treats|fatigue",
+            "arg": "'armodafinil'",
+            "predicted": 3,
+            "observed_lambda_own": 0
+          },
+          {
+            "path": "codeine|treats|cough",
+            "arg": "'dihydrocodeine'",
+            "predicted": 3,
+            "observed_lambda_own": 0
+          },
+          {
+            "path": "modafinil|treats|multiple sclerosis",
+            "arg": "'armodafinil'",
+            "predicted": 3,
+            "observed_lambda_own": 0
+          },
+          {
+            "path": "zidovudine|treats|HIV/AIDS",
+            "arg": "'lamivudine/zidovudine'",
+            "predicted": 3,
+            "observed_lambda_own": 0
+          }
+        ]
+      },
+      "rewrite_tail": {
+        "n_obs": 540,
+        "lambda_own": {
+          "n": 540,
+          "mean": 7.985185,
+          "p50": 8.0,
+          "p95": 8.0,
+          "max": 8.0,
+          "min": 4.0
+        },
+        "lambda_margin": {
+          "n": 540,
+          "mean": 1.264815,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 16.0,
+          "min": 0.0
+        },
+        "lambda_max_over_paths": {
+          "n": 540,
+          "mean": 7.996296,
+          "p50": 8.0,
+          "p95": 8.0,
+          "max": 8.0,
+          "min": 7.0
+        },
+        "ideal_formula_value": {
+          "n": 540,
+          "mean": 8.0,
+          "p50": 8.0,
+          "p95": 8.0,
+          "max": 8.0,
+          "min": 8.0
+        },
+        "ideal_vs": "lambda_own",
+        "ideal_exact_match_rate": 0.996296,
+        "inflation_ratio_mean": 0.998148,
+        "rank_flip_or_tie_rate": 0.055556,
+        "rank_strict_loss_rate": 0.001852,
+        "mismatch_examples": [
+          {
+            "path": "nandrolone|treats|anemia",
+            "arg": "'autoimmune hemolytic anemia'",
+            "predicted": 8,
+            "observed_lambda_own": 4
+          },
+          {
+            "path": "deferasirox|treats|anemia",
+            "arg": "'autoimmune hemolytic anemia'",
+            "predicted": 8,
+            "observed_lambda_own": 4
+          }
+        ]
+      },
+      "insert_competitor": {
+        "n_obs": 180,
+        "lambda_own": {
+          "n": 180,
+          "mean": -6.794444,
+          "p50": -7.0,
+          "p95": -7.0,
+          "max": 0.0,
+          "min": -7.0
+        },
+        "lambda_margin": {
+          "n": 180,
+          "mean": 3.205556,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 10.0,
+          "min": 3.0
+        },
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 10.0,
+          "p50": 10.0,
+          "p95": 10.0,
+          "max": 10.0,
+          "min": 10.0
+        },
+        "ideal_formula_value": {
+          "n": 180,
+          "mean": 10.0,
+          "p50": 10.0,
+          "p95": 10.0,
+          "max": 10.0,
+          "min": 10.0
+        },
+        "ideal_vs": "lambda_max_over_paths",
+        "ideal_exact_match_rate": 1.0,
+        "inflation_ratio_mean": 1.0,
+        "rank_flip_or_tie_rate": 1.0,
+        "rank_strict_loss_rate": 0.022222,
+        "mismatch_examples": []
+      }
+    },
+    "per_family": {
+      "delete": {
+        "n_obs": 900,
+        "lambda_max_over_paths": {
+          "n": 900,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p95": 4.0,
+          "max": 4.0,
+          "min": 1.0
+        },
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0
+      },
+      "rewrite_relation": {
+        "n_obs": 360,
+        "lambda_max_over_paths": {
+          "n": 360,
+          "mean": 3.0,
+          "p50": 3.0,
+          "p95": 3.0,
+          "max": 3.0,
+          "min": 3.0
+        },
+        "rank_flip_or_tie_rate": 0.022222,
+        "rank_strict_loss_rate": 0.0
+      },
+      "rewrite_entity": {
+        "n_obs": 1080,
+        "lambda_max_over_paths": {
+          "n": 1080,
+          "mean": 5.497222,
+          "p50": 5.0,
+          "p95": 8.0,
+          "max": 8.0,
+          "min": 2.0
+        },
+        "rank_flip_or_tie_rate": 0.50463,
+        "rank_strict_loss_rate": 0.015741
+      },
+      "insert": {
+        "n_obs": 180,
+        "lambda_max_over_paths": {
+          "n": 180,
+          "mean": 10.0,
+          "p50": 10.0,
+          "p95": 10.0,
+          "max": 10.0,
+          "min": 10.0
+        },
+        "rank_flip_or_tie_rate": 1.0,
+        "rank_strict_loss_rate": 0.022222
+      }
+    },
+    "example_path": {
+      "path_id": "azathioprine|treats|Crohn's disease",
+      "baseline_score": 10,
+      "baseline_competitor": "natalizumab|treats|Crohn's disease",
+      "baseline_competitor_score": 7,
+      "margin_before": 3,
+      "per_edit": [
+        {
+          "edit": "drop_slot_0",
+          "arg": "0",
+          "s_true_after": 6,
+          "s_comp_after": 5,
+          "lambda_own": 4,
+          "lambda_margin": 2,
+          "flipped": false
+        },
+        {
+          "edit": "drop_slot_1",
+          "arg": "1",
+          "s_true_after": 9,
+          "s_comp_after": 7,
+          "lambda_own": 1,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "drop_slot_2",
+          "arg": "2",
+          "s_true_after": 9,
+          "s_comp_after": 6,
+          "lambda_own": 1,
+          "lambda_margin": 0,
+          "flipped": false
+        },
+        {
+          "edit": "drop_slot_3",
+          "arg": "3",
+          "s_true_after": 8,
+          "s_comp_after": 5,
+          "lambda_own": 2,
+          "lambda_margin": 0,
+          "flipped": false
+        },
+        {
+          "edit": "drop_slot_4",
+          "arg": "4",
+          "s_true_after": 8,
+          "s_comp_after": 5,
+          "lambda_own": 2,
+          "lambda_margin": 0,
+          "flipped": false
+        },
+        {
+          "edit": "rewrite_relation",
+          "arg": "'is associated with'",
+          "s_true_after": 7,
+          "s_comp_after": 5,
+          "lambda_own": 3,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "rewrite_relation",
+          "arg": "'may treat'",
+          "s_true_after": 7,
+          "s_comp_after": 5,
+          "lambda_own": 3,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "rewrite_head",
+          "arg": "'olanzapine'",
+          "s_true_after": 7,
+          "s_comp_after": 7,
+          "lambda_own": 3,
+          "lambda_margin": 3,
+          "flipped": true
+        },
+        {
+          "edit": "rewrite_head",
+          "arg": "'theophylline'",
+          "s_true_after": 7,
+          "s_comp_after": 7,
+          "lambda_own": 3,
+          "lambda_margin": 3,
+          "flipped": true
+        },
+        {
+          "edit": "rewrite_head",
+          "arg": "'clarithromycin'",
+          "s_true_after": 7,
+          "s_comp_after": 7,
+          "lambda_own": 3,
+          "lambda_margin": 3,
+          "flipped": true
+        },
+        {
+          "edit": "rewrite_tail",
+          "arg": "\"Parkinson's disease\"",
+          "s_true_after": 2,
+          "s_comp_after": 0,
+          "lambda_own": 8,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "rewrite_tail",
+          "arg": "\"Alzheimer's disease\"",
+          "s_true_after": 2,
+          "s_comp_after": 0,
+          "lambda_own": 8,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "rewrite_tail",
+          "arg": "'amnesia'",
+          "s_true_after": 2,
+          "s_comp_after": 0,
+          "lambda_own": 8,
+          "lambda_margin": 1,
+          "flipped": false
+        },
+        {
+          "edit": "insert_competitor",
+          "arg": "natalizumab|treats|Crohn's disease",
+          "s_true_after": 17,
+          "s_comp_after": 17,
+          "lambda_own": -7,
+          "lambda_margin": 3,
+          "flipped": true
+        }
+      ]
+    }
+  },
+  "part3_kappa": {
+    "disease_anchor": {
+      "n_anchors": 34,
+      "kappa_hist": {
+        "1": 7,
+        "2": 6,
+        "3": 5,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 1,
+        "8": 2,
+        "9": 1,
+        "10": 1,
+        "13": 2,
+        "14": 2,
+        "20": 1
+      },
+      "kappa_stats": {
+        "n": 34,
+        "mean": 5.294118,
+        "p50": 3.0,
+        "p95": 14.0,
+        "max": 20.0,
+        "min": 1.0
+      },
+      "n_kappa_eq_1": 7,
+      "frac_kappa_eq_1": 0.205882,
+      "all_kappa_equals_degree": true,
+      "all_witness_verified": true,
+      "top_kappa": [
+        {
+          "anchor": "multiple sclerosis",
+          "kappa": 20,
+          "degree": 20,
+          "kappa_equals_degree": true,
+          "witness_size": 20,
+          "witness_edges": [
+            "corticotropin->multiple sclerosis",
+            "hydroxocobalamin->multiple sclerosis",
+            "azathioprine->multiple sclerosis",
+            "gabapentin->multiple sclerosis",
+            "cladribine->multiple sclerosis",
+            "betamethasone->multiple sclerosis",
+            "(RS)-cyclophosphamide->multiple sclerosis",
+            "methylprednisolone->multiple sclerosis",
+            "natalizumab->multiple sclerosis",
+            "dalfampridine->multiple sclerosis",
+            "cyanocobalamin->multiple sclerosis",
+            "mitoxantrone->multiple sclerosis",
+            "modafinil->multiple sclerosis",
+            "alemtuzumab->multiple sclerosis",
+            "fingolimod->multiple sclerosis",
+            "daclizumab->multiple sclerosis",
+            "(RS)-baclofen->multiple sclerosis",
+            "armodafinil->multiple sclerosis",
+            "dimethyl fumarate->multiple sclerosis",
+            "dantrolene->multiple sclerosis"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "HIV/AIDS",
+          "kappa": 14,
+          "degree": 14,
+          "kappa_equals_degree": true,
+          "witness_size": 14,
+          "witness_edges": [
+            "tenofovir disoproxil->HIV/AIDS",
+            "abacavir->HIV/AIDS",
+            "maraviroc->HIV/AIDS",
+            "raltegravir->HIV/AIDS",
+            "efavirenz->HIV/AIDS",
+            "lamivudine->HIV/AIDS",
+            "delavirdine->HIV/AIDS",
+            "zidovudine->HIV/AIDS",
+            "didanosine->HIV/AIDS",
+            "ritonavir->HIV/AIDS",
+            "amprenavir->HIV/AIDS",
+            "lopinavir->HIV/AIDS",
+            "lamivudine/zidovudine->HIV/AIDS",
+            "nevirapine->HIV/AIDS"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "staphylococcal infection",
+          "kappa": 14,
+          "degree": 14,
+          "kappa_equals_degree": true,
+          "witness_size": 14,
+          "witness_edges": [
+            "lomefloxacin->staphylococcal infection",
+            "erythromycin->staphylococcal infection",
+            "azithromycin->staphylococcal infection",
+            "ampicillin->staphylococcal infection",
+            "methicillin->staphylococcal infection",
+            "cefixime->staphylococcal infection",
+            "clarithromycin->staphylococcal infection",
+            "ceftaroline fosamil->staphylococcal infection",
+            "ciprofloxacin->staphylococcal infection",
+            "cephalexin->staphylococcal infection",
+            "linezolid->staphylococcal infection",
+            "DL-ofloxacin->staphylococcal infection",
+            "cefazolin->staphylococcal infection",
+            "cefaclor->staphylococcal infection"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "Parkinson's disease",
+          "kappa": 13,
+          "degree": 13,
+          "kappa_equals_degree": true,
+          "witness_size": 13,
+          "witness_edges": [
+            "geriatrics->Parkinson's disease",
+            "(6S)-rotigotine->Parkinson's disease",
+            "levodopa->Parkinson's disease",
+            "entacapone->Parkinson's disease",
+            "(±)-deprenyl->Parkinson's disease",
+            "amantadine->Parkinson's disease",
+            "bromocriptine->Parkinson's disease",
+            "tolcapone->Parkinson's disease",
+            "clozapine->Parkinson's disease",
+            "zonisamide->Parkinson's disease",
+            "budipine->Parkinson's disease",
+            "apomorphine->Parkinson's disease",
+            "cabergoline->Parkinson's disease"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "ulcerative colitis",
+          "kappa": 13,
+          "degree": 13,
+          "kappa_equals_degree": true,
+          "witness_size": 13,
+          "witness_edges": [
+            "azathioprine->ulcerative colitis",
+            "etanercept->ulcerative colitis",
+            "infliximab->ulcerative colitis",
+            "betamethasone->ulcerative colitis",
+            "olsalazine->ulcerative colitis",
+            "balsalazide->ulcerative colitis",
+            "adalimumab->ulcerative colitis",
+            "tacrolimus->ulcerative colitis",
+            "sulfasalazine->ulcerative colitis",
+            "cortisol->ulcerative colitis",
+            "prednisone->ulcerative colitis",
+            "golimumab->ulcerative colitis",
+            "tofacitinib->ulcerative colitis"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "asthma",
+          "kappa": 10,
+          "degree": 10,
+          "kappa_equals_degree": true,
+          "witness_size": 10,
+          "witness_edges": [
+            "halothane->asthma",
+            "(RS)-clenbuterol->asthma",
+            "zileuton->asthma",
+            "(−)-ephedrine->asthma",
+            "clopidogrel->asthma",
+            "rac-salbutamol->asthma",
+            "betamethasone->asthma",
+            "(+)-pseudoephedrine->asthma",
+            "theophylline->asthma",
+            "montelukast->asthma"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "mental disorder",
+          "kappa": 9,
+          "degree": 9,
+          "kappa_equals_degree": true,
+          "witness_size": 9,
+          "witness_edges": [
+            "(S)-duloxetine->mental disorder",
+            "olanzapine->mental disorder",
+            "aripiprazole->mental disorder",
+            "haloperidol->mental disorder",
+            "clozapine->mental disorder",
+            "psychotherapy->mental disorder",
+            "lamotrigine->mental disorder",
+            "risperidone->mental disorder",
+            "sertraline->mental disorder"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "cough",
+          "kappa": 8,
+          "degree": 8,
+          "kappa_equals_degree": true,
+          "witness_size": 8,
+          "witness_edges": [
+            "cocaine->cough",
+            "codeine->cough",
+            "bromhexine->cough",
+            "dextromethorphan->cough",
+            "pentoxyverine->cough",
+            "hydrocodone->cough",
+            "hydromorphone->cough",
+            "dihydrocodeine->cough"
+          ],
+          "witness_verified_disconnect": true
+        }
+      ]
+    },
+    "drug_anchor": {
+      "n_anchors": 150,
+      "kappa_hist": {
+        "1": 128,
+        "2": 17,
+        "3": 3,
+        "4": 1,
+        "5": 1
+      },
+      "kappa_stats": {
+        "n": 150,
+        "mean": 1.2,
+        "p50": 1.0,
+        "p95": 2.0,
+        "max": 5.0,
+        "min": 1.0
+      },
+      "n_kappa_eq_1": 128,
+      "frac_kappa_eq_1": 0.853333,
+      "all_kappa_equals_degree": true,
+      "all_witness_verified": true,
+      "top_kappa": [
+        {
+          "anchor": "azathioprine",
+          "kappa": 5,
+          "degree": 5,
+          "kappa_equals_degree": true,
+          "witness_size": 5,
+          "witness_edges": [
+            "azathioprine->Crohn's disease",
+            "azathioprine->myasthenia gravis",
+            "azathioprine->ulcerative colitis",
+            "azathioprine->systemic lupus erythematosus",
+            "azathioprine->multiple sclerosis"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "(RS)-cyclophosphamide",
+          "kappa": 4,
+          "degree": 4,
+          "kappa_equals_degree": true,
+          "witness_size": 4,
+          "witness_edges": [
+            "(RS)-cyclophosphamide->systemic lupus erythematosus",
+            "(RS)-cyclophosphamide->multiple sclerosis",
+            "(RS)-cyclophosphamide->myasthenia gravis",
+            "(RS)-cyclophosphamide->autoimmune hemolytic anemia"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "betamethasone",
+          "kappa": 3,
+          "degree": 3,
+          "kappa_equals_degree": true,
+          "witness_size": 3,
+          "witness_edges": [
+            "betamethasone->ulcerative colitis",
+            "betamethasone->multiple sclerosis",
+            "betamethasone->asthma"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "risperidone",
+          "kappa": 3,
+          "degree": 3,
+          "kappa_equals_degree": true,
+          "witness_size": 3,
+          "witness_edges": [
+            "risperidone->intermittent explosive disorder",
+            "risperidone->Alzheimer's disease",
+            "risperidone->mental disorder"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "rituximab",
+          "kappa": 3,
+          "degree": 3,
+          "kappa_equals_degree": true,
+          "witness_size": 3,
+          "witness_edges": [
+            "rituximab->myasthenia gravis",
+            "rituximab->autoimmune hemolytic anemia",
+            "rituximab->leukemia"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "(+)-pseudoephedrine",
+          "kappa": 2,
+          "degree": 2,
+          "kappa_equals_degree": true,
+          "witness_size": 2,
+          "witness_edges": [
+            "(+)-pseudoephedrine->common cold",
+            "(+)-pseudoephedrine->asthma"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "N-acetyl-L-cysteine",
+          "kappa": 2,
+          "degree": 2,
+          "kappa_equals_degree": true,
+          "witness_size": 2,
+          "witness_edges": [
+            "N-acetyl-L-cysteine->pneumonia",
+            "N-acetyl-L-cysteine->bronchiectasis"
+          ],
+          "witness_verified_disconnect": true
+        },
+        {
+          "anchor": "amantadine",
+          "kappa": 2,
+          "degree": 2,
+          "kappa_equals_degree": true,
+          "witness_size": 2,
+          "witness_edges": [
+            "amantadine->influenza",
+            "amantadine->Parkinson's disease"
+          ],
+          "witness_verified_disconnect": true
+        }
+      ]
+    },
+    "note": "二部星形结构下 κ = 锚点度 = 边不相交路径数；witness = 全部关联边，删后重验 maxflow=0"
+  },
+  "part4_tightness": {
+    "cut_model": {
+      "n_anchors": 184,
+      "r_cert_hist": {
+        "0": 135,
+        "1": 23,
+        "2": 8,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "12": 2,
+        "13": 2,
+        "19": 1
+      },
+      "r_cert_zero_rate": 0.733696,
+      "gap_hist": {
+        "1": 184
+      },
+      "tight_rate": 1.0,
+      "witness_found_rate": 1.0,
+      "note": "构造性 tight：witness 由最小割直接给出并重验断连，不是搜索发现的"
+    },
+    "dominate_model": {
+      "disease_anchor": {
+        "n_anchors_with_redundancy": 27,
+        "r_attack_dominate_hist": {
+          "2": 6,
+          "3": 5,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 2,
+          "9": 1,
+          "10": 1,
+          "13": 2,
+          "14": 2,
+          "20": 1
+        },
+        "gap_hist": {
+          "1": 27
+        },
+        "tight_rate_gap_eq_1": 1.0,
+        "violated_rate_gap_le_0": 0.0,
+        "conservative_rate_gap_gt_1": 0.0,
+        "example_low_gap": [
+          {
+            "anchor": "Crohn's disease",
+            "kappa": 2,
+            "weights_sorted": [
+              17,
+              17
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 2,
+            "gap": 1,
+            "total_mass": 34
+          },
+          {
+            "anchor": "HIV/AIDS",
+            "kappa": 14,
+            "weights_sorted": [
+              104,
+              103,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101,
+              101
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 13,
+            "r_attack_dominate": 14,
+            "gap": 1,
+            "total_mass": 1419
+          },
+          {
+            "anchor": "myasthenia gravis",
+            "kappa": 6,
+            "weights_sorted": [
+              45,
+              45,
+              45,
+              45,
+              45,
+              45
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 5,
+            "r_attack_dominate": 6,
+            "gap": 1,
+            "total_mass": 270
+          },
+          {
+            "anchor": "Parkinson's disease",
+            "kappa": 13,
+            "weights_sorted": [
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 12,
+            "r_attack_dominate": 13,
+            "gap": 1,
+            "total_mass": 1222
+          },
+          {
+            "anchor": "ulcerative colitis",
+            "kappa": 13,
+            "weights_sorted": [
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94,
+              94
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 12,
+            "r_attack_dominate": 13,
+            "gap": 1,
+            "total_mass": 1222
+          },
+          {
+            "anchor": "systemic lupus erythematosus",
+            "kappa": 3,
+            "weights_sorted": [
+              24,
+              24,
+              24
+            ],
+            "out_of_group_max": 2,
+            "r_cert_cut": 2,
+            "r_attack_dominate": 3,
+            "gap": 1,
+            "total_mass": 72
+          }
+        ]
+      },
+      "drug_anchor": {
+        "n_anchors_with_redundancy": 22,
+        "r_attack_dominate_hist": {
+          "1": 1,
+          "2": 16,
+          "3": 3,
+          "4": 1,
+          "5": 1
+        },
+        "gap_hist": {
+          "0": 1,
+          "1": 21
+        },
+        "tight_rate_gap_eq_1": 0.954545,
+        "violated_rate_gap_le_0": 0.045455,
+        "conservative_rate_gap_gt_1": 0.0,
+        "example_low_gap": [
+          {
+            "anchor": "(+)-pseudoephedrine",
+            "kappa": 2,
+            "weights_sorted": [
+              12,
+              12
+            ],
+            "out_of_group_max": 12,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 1,
+            "gap": 0,
+            "total_mass": 24
+          },
+          {
+            "anchor": "azathioprine",
+            "kappa": 5,
+            "weights_sorted": [
+              18,
+              18,
+              18,
+              18,
+              18
+            ],
+            "out_of_group_max": 7,
+            "r_cert_cut": 4,
+            "r_attack_dominate": 5,
+            "gap": 1,
+            "total_mass": 90
+          },
+          {
+            "anchor": "tenofovir disoproxil",
+            "kappa": 2,
+            "weights_sorted": [
+              12,
+              12
+            ],
+            "out_of_group_max": 7,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 2,
+            "gap": 1,
+            "total_mass": 24
+          },
+          {
+            "anchor": "erythromycin",
+            "kappa": 2,
+            "weights_sorted": [
+              12,
+              12
+            ],
+            "out_of_group_max": 7,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 2,
+            "gap": 1,
+            "total_mass": 24
+          },
+          {
+            "anchor": "amantadine",
+            "kappa": 2,
+            "weights_sorted": [
+              12,
+              12
+            ],
+            "out_of_group_max": 7,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 2,
+            "gap": 1,
+            "total_mass": 24
+          },
+          {
+            "anchor": "memantine",
+            "kappa": 2,
+            "weights_sorted": [
+              12,
+              12
+            ],
+            "out_of_group_max": 7,
+            "r_cert_cut": 1,
+            "r_attack_dominate": 2,
+            "gap": 1,
+            "total_mass": 24
+          }
+        ]
+      },
+      "note": "通道=同一锚点下的载体组；攻击者按权重降序删载体，直到剩余质量 <= 组外最强干扰项"
+    },
+    "margin_model": {
+      "lambda_global_used": 10.0,
+      "r_cert_hist": {
+        "0": 180
+      },
+      "r_attack_hist": {
+        "1": 176
+      },
+      "n_baseline_fail": 4,
+      "n_attack_not_found_depth1": 0,
+      "n_scored_for_tightness": 176,
+      "gap_hist": {
+        "1": 176
+      },
+      "tight_rate_gap_eq_1": 1.0,
+      "violated_rate_gap_le_0": 0.0,
+      "conservative_rate_gap_gt_1": 0.0,
+      "note": "r_attack 只搜索到深度 1；None 表示单次编辑不足以翻转，未展开深度 2"
+    }
+  }
+}

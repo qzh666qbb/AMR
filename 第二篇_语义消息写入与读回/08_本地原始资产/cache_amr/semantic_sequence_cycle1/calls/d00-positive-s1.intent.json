@@ -1,0 +1,26 @@
+{
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA fictional account of planning a removable awning for an outdoor pottery stall. Participants: Alda Ashford and Ashford Alda Marlow. Names may be used in full or shortened when the required structure calls for fewer name parts. Invent concrete details. Natural statements, direct questions and requests are all allowed; no uniform tense or narrator framing is imposed.\n\nPRECEDING TEXT\nCould Ashford Alda fit a lightweight removable awning over the pottery stall before Saturday?\n\nWrite sentence 2 of eight. Continue the account naturally. Use a genuine information-seeking question; do not answer its unknown information. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nRealize the following normalized AMR structure. V is a predicate, N a concept, NE a named entity, and ADJ an adjective. X specifically means amr-unknown: an unknown answer in a question, never just an unspecified ordinary object. Its role determines what is unknown. A :polarity X node asks whether the proposition is true; it is not :polarity -. Preserve role direction, embedded events, topic/domain/purpose distinctions and repeated-variable coreference. A :name node with op1/op2/op3 belongs to ONE entity with that many name parts. Keep :mode imperative and :polite + when present. Do not convert questions or requests into past-tense assertions. Do not wrap the target in 'someone asked/said' or print graph variables.\nRequired name-part counts: [].\nTARGET\n(x0 / V\n    :ARG1 (x1 / N\n              :mod (x3 / N))\n    :ARG2 (x2 / X))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "3555e04a88d7839cf7f93a84f7e376cb7b90f363f77766433b165b7c3fa4d118"
+}

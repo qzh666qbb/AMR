@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1534",
+  "ordinal": 0,
+  "request_sha256": "8be989aba970ad2bd52cd0848eb9af0ab63294df5ed9df25e29ea8d3e2068a18",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nTod and Deborah will celebrate their 24th wedding anniversary this year, having met at Kent State University and married one week after graduating. They have two children, a sophomore daughter and a seventh grade son, and his wife is an eight year U.S. Army veteran and local elementary school teacher. Tod holds a bachelor's degree in Business Management from Kent State University in 1990 and a master's degree in Urban and Regional Planning from the University of Tennessee in 1994. He currently serves as County Commissioner and owns a small private practice firm in Port St. Lucie specializing in Land Planning and Landscape Architecture. Before private sector work, he provided close to ten years of service in Michigan and Florida as assistant city manager and city manager, coordinating the $670 million effort to attract Scripps Research Institute."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:54.139069+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "9c5a744d-f8df-4fee-ac52-41cb1be44258",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 285,
+      "completion_tokens": 127,
+      "total_tokens": 412,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 285
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The prose is generally fluent and readable, with varied sentence structure and mostly smooth transitions. Coherence is weakened by a pronoun/possessive inconsistency: 'his wife' appears in a passage about Tod and Deborah, making it unclear whether Deborah is the wife or a different person, and the sudden shift from family details to career history is somewhat abrupt. Nonredundancy is good, with little repeated information and no empty filler. No severe problem.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.650612959
+}

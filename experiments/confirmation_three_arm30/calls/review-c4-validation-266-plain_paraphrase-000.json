@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-266-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "526efe716988626ae81feeb7bdcae78d4114fb8ee4a1ee7cd8a43928a1aa35b8",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.\n\nCANDIDATE 0:\nBuy the startup. The startup was acquired by Skyera. Skyera acquired the startup. Skyera holds importance to some degree. The company purchased something.\n\nCANDIDATE 1:\nPurchase the startup. Skyera was acquired by the startup. Skyera acquired the startup. Skyera is important to a degree. The company purchased something.\n\nCANDIDATE 2:\nSkyera was acquired by the startup. Skyera acquired the startup. Skyera holds significance to a degree. The company purchased something.\n\nCANDIDATE 3:\nBuy the startup. Skyera was acquired by the startup. Skyera acquired the startup. Skyera is important to a degree. The company purchased something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:42:11.828945+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "45c0a5a8-fff2-47a1-8944-c269ede939c2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 246,
+      "completion_tokens": 225,
+      "total_tokens": 471,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 246
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, polarity, and events are preserved; wording changes are synonymous.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Reverses the relation in 'Skyera was acquired by the startup' compared with the source's 'Skyera was bought by the startup.'\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Omits the initial imperative 'Buy the startup,' but preserves the remaining semantic content without changing entities or relations.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Reverses the relation in 'Skyera was acquired by the startup' compared with the source's 'Skyera was bought by the startup.'\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.8629487089999657
+}

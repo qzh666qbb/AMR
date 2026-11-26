@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_source_acquisition",
+  "scope": "implementation_detail_only",
+  "claim_or_gate_change": false,
+  "details": {
+    "watermarked_source_order": "Scan C4 RealNews train shards from shard 6 in increasing shard and row order; select the first 250 nonempty records not present in the frozen prior-identity snapshot.",
+    "control_start": "Begin at the shard immediately after the final shard used for watermarked sources, ensuring disjoint train shards.",
+    "control_passage": "Use the shortest sentence prefix with 8..20 units and 100..220 whitespace words. Every included sentence must have 5..50 words, terminal punctuation, no list marker, and a unique normalized identity.",
+    "source_prompt": "Use SWAN utils.text_utils.extract_prompt_from_text(text, 32).",
+    "prior_overlap": "Conservatively scan source-like fields in prior experiment manifests, source/prompt/record/candidate/preparation files.",
+    "network_failure": "No partial allocation is frozen. A retry rescans the same immutable dataset revision from the same starting shard; at most three acquisition attempts."
+  }
+}

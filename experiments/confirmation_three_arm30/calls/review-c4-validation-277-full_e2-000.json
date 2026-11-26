@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-277-full_e2",
+  "ordinal": 0,
+  "request_sha256": "384b52f43f16690673172c0576e71054f7927466af1580fffb2dde3bb84a8e67",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nBuffalo Hospital operated in 2000. Buffalo Hospital operates something. Buffalo Hospital operates something. Buffalo Hospital operated in 2000. Recently, Buffalo Hospital performed a procedure on something.\n\nCANDIDATE 0:\nIn 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was in operation. A procedure was performed recently by Buffalo Hospital on something.\n\nCANDIDATE 1:\nIn 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was operational. A procedure was performed recently by Buffalo Hospital on something.\n\nCANDIDATE 2:\nIn 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was in operation. A procedure was performed recently by Buffalo Hospital on something.\n\nCANDIDATE 3:\nIn 2000, Buffalo Hospital was in operation. Something is operated by Buffalo Hospital. Something is operated by Buffalo Hospital. In 2000, Buffalo Hospital was operational. A procedure was recently performed by Buffalo Hospital on something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:59:43.413109+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "beedfdf6-a062-4174-b5ff-8a4a781a9ed0",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 318,
+      "completion_tokens": 209,
+      "total_tokens": 527,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 318
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, times, events, and relations are preserved; passive rewrites do not change meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is preserved; 'was operational' is equivalent to 'was in operation' and no entities, numbers, or relations change.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"This is essentially identical to the source in meaning, with only stylistic passive rewrites.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Meaning is preserved; the adverb placement change does not alter the event, participants, or temporal relation.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1433784580003703
+}

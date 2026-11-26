@@ -1,0 +1,43 @@
+{
+  "scope": "style-c4-validation-4299",
+  "ordinal": 0,
+  "request_sha256": "ef7ca200ac899b7c474b036d6545e46048e115dc3c2c1597d10aac9424ec2331",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nI'm counting my heart out for you. The votes I am finding are few. They're talking of the chads that we might eat up. I hope this ends before we all get beat up. Some blacks or a wandering Jew. There aren't enough new hanging chads to suit me. I hope the Cubans don't show up to shoot me. Still, I'm counting my heart out for you. I’m counting my heart out for you. They’re talking of the chads that we might eat up. There aren’t enough new hanging chads to suit me. I hope the Cubans don’t show up to shoot me."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T09:36:53.715187+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "3be00313-e876-46d2-bfa1-eea2f68a1668",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 281,
+      "completion_tokens": 111,
+      "total_tokens": 392,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 281
+    },
+    "content": "{\"type\":\"json_object\",\"fluency\":3,\"coherence\":2,\"nonredundancy\":1,\"severe_problem\":true,\"reason\":\"The passage is largely repetitive, restating the same lines ('counting my heart out for you,' 'chads that we might eat up,' 'hanging chads,' 'Cubans...shoot me') with little development. While individual sentences are mostly grammatical, the overall text is a disconnected, repetitive sequence with no clear interpretable progression, meeting the threshold for severe problem.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5742577079999993
+}

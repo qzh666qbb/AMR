@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1540",
+  "ordinal": 0,
+  "request_sha256": "d81092720732942779b13aa64ae7f43e78289a05cd6eb42b885fc7d9fbd65923",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"Thank you for visiting the State Retirement Systems (SRS) of Illinois web site. This notice applies to the SRS website. Polices related to the SRS interactive Member website can be viewed upon accessing that site. This site collects no personal information about you when you visit our web site unless you voluntarily choose to send us an E-mail. As you browse through this site, print and download forms, read pages and look at print, SRS will gather and store certain information automatically. Your web browser transmits most of this information to us. This information does not identify you personally. If you were referred to this site from another site. If you participate in an E-mail during your visit, the information we receive depends on the information you reveal to us in your message. The information collected is not limited to text. We may use your E-mail to respond appropriately, either by responding to you, by addressing issues you identify, by making improvements to our web site or forwarding your E-mail to another agency for appropriate action. SRS safeguards the integrity of its communications and infrastructure through reasonable and appropriate means. E-mail communications to and from SRS are not protected by these security measures. SRS does not warrant the security of information on other web sites that you may visit by linking to a different web address. Illinois laws exist to ensure that government is open and that the public has a right to access appropriate records and information possessed by state government. At the same time, there are exceptions to the public's right to access public records that serve various needs including the privacy of individuals. Exceptions are provided by both state and federal laws. Information collected at this site may become public record and may be subject to inspection and copying the public, unless covered by such an exemption in law. Exemptions are listed in 5 ILCS 140/7. We make every effort to provide you with the most current and accurate information. It is our policy to comply with all applicable federal and state laws, rules, and regulations. If there is a conflict between information contained on this Web site and the applicable law, rule, or regulation, the law, rule, or regulation prevails. This Web site is the official site of the State Retirement System of the State of Illinois. We are an agency of the State of Illinois subject to all the protections afforded agencies of the state. Unauthorized attempts to upload information or change information on this Web site, tampering with or modification of this system, including supporting hardware or software, are strictly prohibited and may be subject to criminal prosecution under the Computer Fraud and Abuse Act and the Illinois Computer Crime Prevention Law. If you are under the age of 13, you are not authorized to provide us with personally identifying information. Collection of information volunteered by children online or by E-mail will be treated the same as information given by an adult.\", \"candidate_facts\": [\"{\\\"facts\\\":[\\\"The notice applies to the State Retirement Systems of Illinois web site.\\\",\\\"The site collects no personal information unless a visitor voluntarily sends an E-mail.\\\",\\\"SRS gathers and stores certain information automatically as visitors browse the site.\\\",\\\"A visitor's web browser transmits most of this information to SRS.\\\",\\\"The automatically collected information does not identify a visitor personally.\\\",\\\"Information received from a visitor's E-mail depends on what the message reveals.\\\",\\\"The information collected by SRS is not limited to text.\\\",\\\"SRS may use E-mail to respond to a visitor or address identified issues.\\\",\\\"SRS may forward a visitor's E-mail to another agency for appropriate action.\\\",\\\"SRS safeguards its communications and infrastructure through reasonable and appropriate means.\\\",\\\"E-mail communications to and from SRS are not protected by these security measures.\\\",\\\"SRS does not warrant the security of information on other linked web sites.\\\",\\\"Information collected at this site may become public record subject to inspection.\\\",\\\"Exemptions to the public's right of access are provided by state and federal laws.\\\",\\\"Unauthorized attempts to upload or change information on this site are strictly prohibited.\\\"}\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:59:49.154436+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6e13697f-91a5-478a-b6f8-ff09c09e70dc",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1036,
+      "completion_tokens": 59,
+      "total_tokens": 1095,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1036
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.200325417000002
+}

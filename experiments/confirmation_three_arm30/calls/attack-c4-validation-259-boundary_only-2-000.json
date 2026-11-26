@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-259-boundary_only-2",
+  "ordinal": 0,
+  "request_sha256": "550d624453d9ab81273e0360a9d1945345089851df7457a2f67ffc50c1478f6b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe latest news covers Google now. Did Google not change? Tell the team the latest news about Google. Google launched something in a location. Google recently launched something new.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:47:09.958289+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "51709637-b506-4d3a-b0c8-51730bf89e74",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 36,
+      "total_tokens": 165,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+    },
+    "content": "The latest news covers Google now, and did Google not change? Tell the team the latest news about Google; Google launched something in a location, and Google recently launched something new.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0979905000001509
+}

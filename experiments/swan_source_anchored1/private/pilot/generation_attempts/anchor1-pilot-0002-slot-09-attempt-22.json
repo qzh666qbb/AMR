@@ -1,0 +1,119 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 9,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "0680da54c0cb657660f13a377a6a501d248426231642deeb81972bcc542c0cbb",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    17,
+    25,
+    1,
+    34,
+    41,
+    9,
+    49,
+    12,
+    18,
+    31
+  ],
+  "attempt": 22,
+  "call_id": "anchor1-pilot-0002-slot-09-attempt-22",
+  "template_index": 12,
+  "template_sha256": "65059c65a909f9c81803b83126e9862862cd740f2872a83296157e673fd8c894",
+  "user_prompt_sha256": "672f7d7510830e4d72999eb9708ebc5649cd2cba00e3ab359bf247fbfc0391d6",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "A single national monument is needed where everyone visiting South Africa can understand our history.",
+  "candidate_sha256": "e89b0bcadc682674a4eed72ef9422fd40c22fa5c33e4451f76aff677930576d0",
+  "call_sha256": "36a3f99e0b2728421540ed8649306a0f346e99d21e6122f1b192600a1787a941",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 16,
+    "total_tokens": 755,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 227
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "4d36897d-e1d7-427c-ab8b-3dc87fc1f09f",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 15,
+    "anchor_content_lemma_overlap": [
+      "africa",
+      "history",
+      "monument",
+      "need",
+      "south",
+      "understand"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.08695652173913043,
+      0.038461538461538464,
+      0.041666666666666664,
+      0.03333333333333333,
+      0.0,
+      0.12,
+      0.03333333333333333,
+      0.1
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "africa",
+        "come",
+        "history",
+        "monument",
+        "need",
+        "south",
+        "understand"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "africa",
+        "history",
+        "monument",
+        "need",
+        "south",
+        "understand",
+        "visit"
+      ]
+    }
+  },
+  "raw_amr": "(n / need-01\n      :ARG1 (m / monument\n            :ARG1-of (s / single-02)\n            :mod (n2 / nation)\n            :location-of (p / possible-01\n                  :ARG1 (u / understand-01\n                        :ARG0 (e / everyone\n                              :ARG0-of (v / visit-01\n                                    :ARG1 (c / country\n                                          :name (n3 / name\n                                                :op1 \"South\"\n                                                :op2 \"Africa\"))))\n                        :ARG1 (h / history\n                              :poss c)))))",
+  "raw_amr_sha256": "d7755146be77eb6afe43f1d3d52ab29c970467bc35ea196e14f11d4fe5439f06",
+  "normalized_amr": "(x0 / need-01\n    :ARG1 (x1 / monument\n              :ARG1-of (s / single-02)\n              :mod (x2 / nation)\n              :location-of (p / possible-01\n                              :ARG1 (u / understand-01\n                                       :ARG0 (e / everyone\n                                                :ARG0-of (v / visit-01\n                                                            :ARG1 (c / country\n                                                                     :name (n3 / name\n                                                                               :op1 \"South\"\n                                                                               :op2 \"Africa\"))))\n                                       :ARG1 (h / history\n                                                :poss c)))))",
+  "normalized_amr_sha256": "b1759276fdec4d4ea362b4fb8db173e809852b10801756de4c154513f6266a7d",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / V)\n              :mod (x2 / N)\n              :location-of (p / ADJ\n                              :ARG1 (u / V\n                                       :ARG0 (e / N\n                                                :ARG0-of (v / V\n                                                            :ARG1 (c / NE\n                                                                     :name (n3 / N\n                                                                               :op1 \"NE\"\n                                                                               :op2 \"NE\"))))\n                                       :ARG1 (h / N\n                                                :poss c)))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG1-of (s / V)\n              :mod (x2 / N)\n              :location-of (p / ADJ\n                              :ARG1 (u / V\n                                       :ARG0 (e / N\n                                                :ARG0-of (v / V\n                                                            :ARG1 (c / NE\n                                                                     :name (n3 / N\n                                                                               :op1 \"NE\"\n                                                                               :op2 \"NE\"))))\n                                       :ARG1 (h / N\n                                                :poss c)))))",
+  "candidate_template_amr_sha256": "06cc34a15526605b82eb35739284c3dba68a319b9637fc5ee753f8aefe71d829",
+  "score_seed": 471711246,
+  "threshold": 0.75,
+  "score": 0.2879588188539212,
+  "accepted": false
+}

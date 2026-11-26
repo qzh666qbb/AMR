@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-278-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "56afe655251519412829a65219fdc0ccb11197e7c1569df157655f5852e12a8b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nA daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T16:05:41.773777+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "a81d2640-6ac6-4969-8b56-6979494c57d4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 42,
+      "total_tokens": 177,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 135
+    },
+    "content": "A daughter of Mick Foley is Noelle Foley, and Noelle Foley is important to Mick Foley; Noelle Foley talks today, Mick Foley discusses something, and one daughter of Mick Foley is Noelle Foley.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7771339170003557
+}

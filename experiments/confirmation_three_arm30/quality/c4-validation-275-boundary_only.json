@@ -1,0 +1,122 @@
+{
+  "group_sha256": "b606f22a94675677793b9e5fb1fc0568cd6aa346f17f51f5216637f77c4487cc",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-275",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "attack": "Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, and Peter Higgs is a scientific legend, as Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, and Peter Higgs is a scientific legend, as Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.",
+          "raw_amr": "# ::snt Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, and Peter Higgs is a scientific legend, as Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.\n(m / multi-sentence\n      :snt1 (l / legend\n            :mod (s / science)\n            :domain (p / person\n                  :name (n / name\n                        :op1 \"Peter\"\n                        :op2 \"Higgs\")))\n      :snt2 (e / explain-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (a / and\n                  :op1 (t / topic\n                        :topic (p2 / person\n                              :name (n2 / name\n                                    :op1 \"Higgs\")))\n                  :op2 (l2 / legend\n                        :mod (s2 / science)\n                        :domain p))\n            :ARG2 p2\n            :ARG1-of (c / cause-01\n                  :ARG0 (a2 / and\n                        :op1 (r / renown-01\n                              :ARG1 (s3 / scientist\n                                    :domain p2)\n                              :degree (e2 / extent\n                                    :mod (t2 / that)))\n                        :op2 l2))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :mod (x4 / N)\n              :domain (x3 / NE\n                          :name (x8 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\")))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :op1 (x9 / N\n                                 :topic (x7 / NE\n                                            :name (x11 / N\n                                                       :op1 \"NE\")))\n                        :op2 (x10 / N\n                                  :mod (x12 / N)\n                                  :domain x3))\n              :ARG2 x7\n              :ARG1-of (c / V\n                          :ARG0 (a2 / N\n                                    :op1 (r / ADJ\n                                            :ARG1 (s3 / NE\n                                                      :domain x7)\n                                            :degree (e2 / N\n                                                        :mod (t2 / N)))\n                                    :op2 x10))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; only punctuation/conjunction changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "attack": "Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, since Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent—Peter Higgs is a scientific legend.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, since Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent—Peter Higgs is a scientific legend.",
+          "raw_amr": "# ::snt Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, since Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent—Peter Higgs is a scientific legend.\n(m / multi-sentence\n      :snt1 (l / legend\n            :mod (s / science)\n            :domain (p / person\n                  :name (n / name\n                        :op1 \"Peter\"\n                        :op2 \"Higgs\")))\n      :snt2 (e / explain-01\n            :mode imperative\n            :ARG0 (y / you)\n            :ARG1 (t / topic\n                  :topic (p2 / person\n                        :name (n2 / name\n                              :op1 \"Higgs\")))\n            :ARG2 p2\n            :ARG1-of (c / cause-01\n                  :ARG0 (a / and\n                        :op1 (l2 / legend\n                              :mod (s2 / science)\n                              :domain p)\n                        :op2 (r / renown-01\n                              :ARG1 p2\n                              :ARG2 (s3 / scientist)\n                              :degree (e2 / extent\n                                    :mod (t2 / that)))))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :mod (x4 / N)\n              :domain (x3 / NE\n                          :name (x8 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\")))\n    :snt2 (x2 / V\n              :mode imperative\n              :ARG0 (x5 / N)\n              :ARG1 (x6 / N\n                        :topic (x7 / NE\n                                   :name (x9 / N\n                                             :op1 \"NE\")))\n              :ARG2 x7\n              :ARG1-of (c / V\n                          :ARG0 (a / N\n                                   :op1 (l2 / N\n                                            :mod (s2 / N)\n                                            :domain x3)\n                                   :op2 (r / ADJ\n                                           :ARG1 x7\n                                           :ARG2 (s3 / NE)\n                                           :degree (e2 / N\n                                                       :mod (t2 / N)))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves entities and claims, but changes the relation between clauses by adding 'since', implying causality not present in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "attack": "Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent; Peter Higgs is a scientific legend.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent; Peter Higgs is a scientific legend.",
+          "raw_amr": "# ::snt Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent; Peter Higgs is a scientific legend.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (l / legend\n                  :mod (s / science)\n                  :domain (p / person\n                        :name (n / name\n                              :op1 \"Peter\"\n                              :op2 \"Higgs\")))\n            :op2 (e / explain-01\n                  :ARG1 (t / topic\n                        :topic (p2 / person\n                              :name (n2 / name\n                                    :op1 \"Higgs\")))\n                  :ARG2 p))\n      :snt2 (a2 / and\n            :op1 (l2 / legend\n                  :mod (s2 / science)\n                  :domain p)\n            :op2 (r / renown-01\n                  :ARG1 (s3 / scientist\n                        :domain p)\n                  :degree (e2 / extent\n                        :mod (t2 / that))))\n      :snt3 (l3 / legend\n            :mod (s4 / science)\n            :domain p))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x4 / N\n                       :mod (x10 / N)\n                       :domain (x8 / NE\n                                   :name (x15 / N\n                                              :op1 \"NE\"\n                                              :op2 \"NE\")))\n              :op2 (x5 / V\n                       :ARG1 (x11 / N\n                                  :topic (x16 / NE\n                                              :name (x18 / N\n                                                         :op1 \"NE\")))\n                       :ARG2 x8))\n    :snt2 (x2 / N\n              :op1 (x6 / N\n                       :mod (x12 / N)\n                       :domain x8)\n              :op2 (x7 / ADJ\n                       :ARG1 (x13 / NE\n                                  :domain x8)\n                       :degree (x14 / N\n                                    :mod (x17 / N))))\n    :snt3 (x3 / N\n              :mod (x9 / N)\n              :domain x8))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; only punctuation/conjunction changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-275",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Peter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.",
+      "source_sha256": "e865334dde91ec2f1afa577bf84579bd0c49fa6b96fd3ac39412410b3b1a12d2",
+      "attack": "Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.",
+          "raw_amr": "# ::snt Peter Higgs is a scientific legend, and explain the topic of Higgs to Peter; Peter Higgs is a scientific legend, and Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (l / legend\n                  :mod (s / science)\n                  :domain (p / person\n                        :name (n / name\n                              :op1 \"Peter\"\n                              :op2 \"Higgs\")))\n            :op2 (e / explain-01\n                  :ARG1 (t / topic\n                        :topic (p2 / person\n                              :name (n2 / name\n                                    :op1 \"Higgs\")))\n                  :ARG2 p))\n      :snt2 (a2 / and\n            :op1 (l2 / legend\n                  :mod (s2 / science)\n                  :domain p)\n            :op2 (r / renown-01\n                  :ARG1 (s3 / scientist\n                        :domain p)\n                  :degree (e2 / extent\n                        :mod (t2 / that)))\n            :op3 (l3 / legend\n                  :mod (s4 / science)\n                  :domain p)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / N\n                       :mod (x9 / N)\n                       :domain (x8 / NE\n                                   :name (x15 / N\n                                              :op1 \"NE\"\n                                              :op2 \"NE\")))\n              :op2 (x4 / V\n                       :ARG1 (x10 / N\n                                  :topic (x16 / NE\n                                              :name (x18 / N\n                                                         :op1 \"NE\")))\n                       :ARG2 x8))\n    :snt2 (x2 / N\n              :op1 (x5 / N\n                       :mod (x11 / N)\n                       :domain x8)\n              :op2 (x6 / ADJ\n                       :ARG1 (x12 / NE\n                                  :domain x8)\n                       :degree (x13 / N\n                                    :mod (x17 / N)))\n              :op3 (x7 / N\n                       :mod (x14 / N)\n                       :domain x8)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all source content and relations; only punctuation/conjunction changes."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

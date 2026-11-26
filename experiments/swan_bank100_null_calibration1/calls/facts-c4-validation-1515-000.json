@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1515",
+  "ordinal": 0,
+  "request_sha256": "ef4815ec022856a5ea17036d595c2c49307849bc3dbf61aeb6a20ece7dc1ca23",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nReports that army has entered northern city, near oil refinery where troops have been under siege by ISIL for months. Iraqi military forces have reached the centre of the northern oil city of Beiji to try to break a siege by the Islamic State in Iraq and the Levant (ISIL) on the country's biggest refinery, a colonel and a witness have told the Reuters news agency. The armed ISIL group captured Beiji city in June during a lightning advance through northern Iraq. Since then, they have surrounded the oil refinery and halted its production while a detachment of government troops has held out for months under siege inside it. A military colonel told the Reuters news agency on Sunday that Iraqi troops entered the a city of about 200,000 people from the south and west, and took over the al-Tamim neighbourhood and city centre. ISIL had placed bombs along roads in Beiji and deployed snipers to keep government forces from advancing, tactics used in other cities held by the group. \"There are IEDs [improvised explosive devices] and snipers that are slowing down the advance, but the presence of the air force has facilitated the process of dismantling the IEDs in order to push forward,\" said the colonel. \"The areas taken so far are 6km away from Beiji's refinery,\" he added. He said 12 fighters had been killed. Beiji resident Sultan al-Janabi told Reuters by telephone from his house that clashes had been raging since the advance, the first time security forces had reached the city centre since launching a new encirclement strategy at the end of last month. \"Violent confrontations are taking place in Beiji right now. I've been hearing continuous fire and loud bangs,\" said Janabi. ISIL has captured large swathes of land in Iraq and Syria, declaring what it calls a cross-border Islamic \"caliphate\" and committing several atrocities in the process. The US-led coalition's fighter jets have been bombing the group's targets in Iraq and Syria, supporting the ground struggle carried out by the central government and Kurdish forces. On Saturday, US-led air strikes targeted a gathering of ISIL leaders in Iraq near the al-Qaim border crossing between Iraq and Syria. ISIL considers Shia Muslims, Christians and members of other religions to be heretics and frequently attacks them.\n\nCANDIDATE:\nIraqi military forces have reached the centre of Beiji, a northern oil city, to try to break an ISIL siege on Iraq's biggest refinery, according to a colonel and a witness cited by Reuters. ISIL captured Beiji in June during a lightning advance through northern Iraq, then surrounded the refinery and halted production while a government troop detachment held out under siege inside. A colonel told Reuters on Sunday that Iraqi troops entered the city of about 200,000 people from the south and west, taking the al-Tamim neighbourhood and city centre. ISIL had placed bombs on roads and deployed snipers to slow the advance, but the colonel said the air force helped dismantle IEDs, and the areas taken so far are 6km from the refinery. Resident Sultan al-Janabi told Reuters by telephone that violent clashes had raged since the advance, the first time security forces reached the city centre since a new encirclement strategy began late last month."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:31.217461+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "fe41404a-990b-49e6-af47-56e88f967854",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 819,
+      "completion_tokens": 32,
+      "total_tokens": 851,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 819
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.2359333330000055
+}

@@ -1,0 +1,938 @@
+{
+  "audit_mode": "score_blind_provenance_and_capacity",
+  "audit_stage": "WP2-v11-R0",
+  "candidates": [
+    {
+      "candidate_id": "semstamp_c4_lsh_pegasus",
+      "diagnostic_readiness": "go",
+      "domain": "c4_realnewslike",
+      "evidence": [
+        "SemStamp README.md:70-81",
+        "detection.py:16-26"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 0,
+        "fresh_unique_positive": 0,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 0,
+        "usable_fresh_unique_positive": 0
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 1000,
+        "positive_unique": 1000
+      },
+      "in_scope": true,
+      "method": "lsh",
+      "model": "semstamp_c4_sbert",
+      "null_asset": "semstamp_human_c4",
+      "parameters": {
+        "detection_mode": "lsh",
+        "lmbd": 0.25,
+        "sp_dim": 3
+      },
+      "positive_asset": "semstamp_positive_c4_pegasus",
+      "provenance_class": "exact_readme_command",
+      "provenance_rank": 1,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "semstamp"
+    },
+    {
+      "candidate_id": "semstamp_c4_lsh_gpt35",
+      "diagnostic_readiness": "go",
+      "domain": "c4_realnewslike",
+      "evidence": [
+        "SemStamp README.md:81",
+        "git tree at pinned data revision"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 0,
+        "fresh_unique_positive": 249,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 0,
+        "usable_fresh_unique_positive": 249
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 1000,
+        "positive_unique": 736
+      },
+      "in_scope": true,
+      "method": "lsh",
+      "model": "semstamp_c4_sbert",
+      "null_asset": "semstamp_human_c4",
+      "parameters": {
+        "detection_mode": "lsh",
+        "lmbd": 0.25,
+        "sp_dim": 3
+      },
+      "positive_asset": "semstamp_positive_c4_gpt35",
+      "provenance_class": "tracked_release_asset_no_exact_readme_command",
+      "provenance_rank": 2,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 985,
+        "positive_unique": 985
+      },
+      "system": "semstamp"
+    },
+    {
+      "candidate_id": "semstamp_booksum_lsh_pegasus",
+      "diagnostic_readiness": "stop",
+      "domain": "booksum",
+      "evidence": [
+        "SemStamp README.md:81,100",
+        "git tree at pinned data revision"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 993,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 993,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 0,
+        "positive_unique": 0
+      },
+      "in_scope": true,
+      "method": "lsh",
+      "model": "semstamp_booksum_sbert",
+      "null_asset": "semstamp_human_booksum",
+      "parameters": {
+        "detection_mode": "lsh",
+        "lmbd": 0.25,
+        "sp_dim": 3
+      },
+      "positive_asset": "semstamp_positive_booksum_pegasus",
+      "provenance_class": "readme_named_model_and_tracked_release_assets",
+      "provenance_rank": 3,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 993,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "semstamp"
+    },
+    {
+      "candidate_id": "simmark_c4_cosine",
+      "diagnostic_readiness": "go",
+      "domain": "c4_realnewslike",
+      "evidence": [
+        "SimMark README.md:59-69,91-107",
+        "detection.py:46-57"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 0,
+        "fresh_unique_positive": 0,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 0,
+        "usable_fresh_unique_positive": 0
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 1000,
+        "positive_unique": 1000
+      },
+      "in_scope": true,
+      "method": "cosine",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_c4",
+      "parameters": {
+        "K": 250,
+        "a": 0.68,
+        "b": 0.76,
+        "use_pca": false
+      },
+      "positive_asset": "simmark_positive_c4_cosine",
+      "provenance_class": "exact_readme_command",
+      "provenance_rank": 1,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    },
+    {
+      "candidate_id": "simmark_booksum_cosine",
+      "diagnostic_readiness": "go",
+      "domain": "booksum",
+      "evidence": [
+        "SimMark README.md:81-107",
+        "git tree at pinned revision"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 1000,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 1000,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 0,
+        "positive_unique": 0
+      },
+      "in_scope": true,
+      "method": "cosine",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_booksum",
+      "parameters": {
+        "K": 250,
+        "a": 0.68,
+        "b": 0.76,
+        "use_pca": false
+      },
+      "positive_asset": "simmark_positive_booksum_cosine",
+      "provenance_class": "readme_parameter_table_and_tracked_clean_asset",
+      "provenance_rank": 2,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    },
+    {
+      "candidate_id": "simmark_tifu_cosine",
+      "diagnostic_readiness": "go",
+      "domain": "reddit_tifu",
+      "evidence": [
+        "SimMark README.md:81,91-107",
+        "git tree at pinned revision"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 1000,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 1000,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 0,
+        "positive_unique": 0
+      },
+      "in_scope": true,
+      "method": "cosine",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_tifu",
+      "parameters": {
+        "K": 250,
+        "a": 0.68,
+        "b": 0.76,
+        "use_pca": false
+      },
+      "positive_asset": "simmark_positive_tifu_cosine",
+      "provenance_class": "readme_parameter_table_and_tracked_clean_asset",
+      "provenance_rank": 3,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    },
+    {
+      "candidate_id": "simmark_c4_euclidean_pca",
+      "diagnostic_readiness": "stop",
+      "domain": "c4_realnewslike",
+      "evidence": [
+        "SimMark README.md:59-69,91-107"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 0,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 0,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 1000,
+        "positive_unique": 0
+      },
+      "in_scope": false,
+      "method": "euclidean_pca",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_c4",
+      "parameters": {
+        "K": 250,
+        "a": 0.28,
+        "b": 0.36,
+        "use_pca": true
+      },
+      "positive_asset": "simmark_positive_c4_euclidean",
+      "provenance_class": "exact_readme_command_different_detector_variant",
+      "provenance_rank": 4,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    },
+    {
+      "candidate_id": "simmark_booksum_euclidean",
+      "diagnostic_readiness": "stop",
+      "domain": "booksum",
+      "evidence": [
+        "SimMark README.md:81-107"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 1000,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 1000,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 0,
+        "positive_unique": 0
+      },
+      "in_scope": false,
+      "method": "euclidean",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_booksum",
+      "parameters": {
+        "K": 250,
+        "a": 0.4,
+        "b": 0.55,
+        "use_pca": false
+      },
+      "positive_asset": "simmark_positive_booksum_euclidean",
+      "provenance_class": "readme_parameter_table_different_detector_variant",
+      "provenance_rank": 5,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    },
+    {
+      "candidate_id": "simmark_tifu_euclidean_pca",
+      "diagnostic_readiness": "stop",
+      "domain": "reddit_tifu",
+      "evidence": [
+        "SimMark README.md:81,91-107"
+      ],
+      "fresh_capacity": {
+        "fresh_cross_role_overlap": 0,
+        "fresh_unique_null": 1000,
+        "fresh_unique_positive": 1000,
+        "required_unique_null": 2000,
+        "required_unique_positive": 1000,
+        "target_capacity_pass": false,
+        "usable_fresh_unique_null": 1000,
+        "usable_fresh_unique_positive": 1000
+      },
+      "fresh_confirmation_readiness": "stop",
+      "historical_overlap": {
+        "null_unique": 0,
+        "positive_unique": 0
+      },
+      "in_scope": false,
+      "method": "euclidean_pca",
+      "model": "simmark_instructor_large",
+      "null_asset": "simmark_human_tifu",
+      "parameters": {
+        "K": 250,
+        "a": 0.28,
+        "b": 0.36,
+        "use_pca": true
+      },
+      "positive_asset": "simmark_positive_tifu_euclidean",
+      "provenance_class": "readme_parameter_table_different_detector_variant",
+      "provenance_rank": 6,
+      "published_asset_counts": {
+        "cross_role_overlap": 0,
+        "null_rows": 1000,
+        "null_unique": 1000,
+        "positive_rows": 1000,
+        "positive_unique": 1000
+      },
+      "system": "simmark"
+    }
+  ],
+  "created_on": "2026-09-25",
+  "datasets": {
+    "semstamp_human_booksum": {
+      "arrow_sha256": "148014c76f56aca5287be632b31fe7357174af2eedcb94518635636f8e53b0d1",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 7,
+      "path": "original-booksum-texts/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "semstamp_data",
+      "role": "null",
+      "rows": 1000,
+      "unique_raw_sha256": 993
+    },
+    "semstamp_human_c4": {
+      "arrow_sha256": "4691bd0fd46de9b59f9e3bba1d91f2a8c55928d66bb170226bddef1b16a1c164",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "original-c4-texts/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "semstamp_data",
+      "role": "null",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "semstamp_positive_booksum_gpt35": {
+      "arrow_sha256": "51ef0a34fe5b3cb6a897ece530e9732378b890091b2c2fbf303d8ac19bd3db10",
+      "columns": [
+        "text",
+        "para_text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "booksum-semstamp-gpt3.5-bigram=False-cleaned/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "list": 500
+      },
+      "repository": "semstamp_data",
+      "role": "positive",
+      "rows": 500,
+      "unique_raw_sha256": 500
+    },
+    "semstamp_positive_booksum_pegasus": {
+      "arrow_sha256": "f18caeb07c11fe0e187241d919c95f853ef718c8f267a06663d22df2153f482d",
+      "columns": [
+        "text",
+        "para_text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "booksum-semstamp-pegasus-parrot/-pegasus-num_beams=25-bigram=False-cleaned/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "list": 1000
+      },
+      "repository": "semstamp_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "semstamp_positive_c4_gpt35": {
+      "arrow_sha256": "dc4fcc12ac90b81de459adc6824bf442edb6ffc7eeaae41e36fb54915d188b5d",
+      "columns": [
+        "text",
+        "para_text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "c4-semstamp-gpt3.5-bigram=False-cleaned/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "list": 985
+      },
+      "repository": "semstamp_data",
+      "role": "positive",
+      "rows": 985,
+      "unique_raw_sha256": 985
+    },
+    "semstamp_positive_c4_pegasus": {
+      "arrow_sha256": "acd569ff39d90103d7ea592a3476f42c244f106df7d4506421386b21b20efe05",
+      "columns": [
+        "text",
+        "para_text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "c4-semstamp-pegasus-parrot/semstamp-pegasus-bigram=False/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "list": 1000
+      },
+      "repository": "semstamp_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_human_booksum": {
+      "arrow_sha256": "db03f515afcab2f728c386bf19d7d847ef1093bf1ad1c58f9fad2020e338917b",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "human/booksum/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "null",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_human_c4": {
+      "arrow_sha256": "cf9ab0793956127b2df045f5a33b996711e18d0712040365d85bce18c53f387c",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "human/c4/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "null",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_human_tifu": {
+      "arrow_sha256": "98ae6ab7744390541a9d4d58b53fea029e6a83285beefebd22c663e368bc9ef6",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "human/tifu/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "null",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_booksum_cosine": {
+      "arrow_sha256": "1dd630def2fa3cc4f5284d722bb3a6750339df333dfed5d23260184bbccecbe7",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/booksum/booksum-cosine/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_booksum_euclidean": {
+      "arrow_sha256": "003941ec0ceec4861bd64f91bde332edf9d6c4dd408cbe63778506738841732b",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/booksum/booksum-euclidean/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_c4_cosine": {
+      "arrow_sha256": "89e5c1bac3d103db6a370471aaf84258a9c66b594dcdb08a6a6f8d327c3047d7",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/c4/c4-cosine/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_c4_euclidean": {
+      "arrow_sha256": "1d1ecf892620e247b6af5d49eb18feeee04bbcddc8cfb05c39dfa0f7cb029c83",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/c4/c4-euclidean-pca/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_tifu_cosine": {
+      "arrow_sha256": "774b70605ecf8f3e8bd2e748ef80e5d251f3774a83ea65499770442858612dcb",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/tifu/tifu-cosine/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    },
+    "simmark_positive_tifu_euclidean": {
+      "arrow_sha256": "4b6ca755932fa133f1a172ecd99addb1e1714191d904cfc17b51b070e7174af3",
+      "columns": [
+        "text"
+      ],
+      "contains_raw_text": false,
+      "duplicate_rows": 0,
+      "path": "watermarked/tifu/tifu-euclidean-pca/data-00000-of-00001.arrow",
+      "raw_field_type_counts": {
+        "string": 1000
+      },
+      "repository": "simmark_code_and_data",
+      "role": "positive",
+      "rows": 1000,
+      "unique_raw_sha256": 1000
+    }
+  },
+  "decision": {
+    "r1_r2_existing_release_diagnostics": "go",
+    "r4_fresh_confirmation": "stop",
+    "reason_codes": [
+      "published_c4_assets_fully_observed",
+      "no_in_scope_official_pair_has_2000_fresh_unique_nulls",
+      "semstamp_booksum_model_not_pinned_or_materialized"
+    ],
+    "required_next_action": "separate an exploratory R1/R2 protocol from a new score-blind data acquisition protocol; do not reuse any historical identity for R4",
+    "status": "partial_go_diagnostic_only",
+    "umbrella_confirmatory_protocol_freeze": "stop"
+  },
+  "gates": {
+    "diagnostic_readiness": {
+      "semstamp": true,
+      "simmark": true
+    },
+    "fresh_confirmation_readiness": {
+      "semstamp": false,
+      "simmark": false
+    },
+    "repository_identity": "pass",
+    "source_identity": "pass"
+  },
+  "historical_manifests": {
+    "semstamp": {
+      "cohort_counts": {
+        "certificate_calibration": 400,
+        "detector_fit": 200,
+        "independent_test": 400,
+        "positive": 1000
+      },
+      "confirmation_reuse_policy": "all manifest identities count as observed, including pre-score exclusions",
+      "contains_raw_text": false,
+      "relative_path": "experiments/certified_resegmentation_wp2_v3_readiness1/system/semstamp_v3_readiness_rows.jsonl",
+      "role_counts": {
+        "null": 1000,
+        "positive": 1000
+      },
+      "rows": 2000,
+      "sha256": "fbda89650be020c396df2d4995b4c372069b612890086dc265d0edfe3e1f1218",
+      "unique_raw_sha256": 2000
+    },
+    "simmark": {
+      "cohort_counts": {
+        "certificate_calibration": 400,
+        "detector_fit": 200,
+        "independent_test": 400,
+        "positive": 1000
+      },
+      "confirmation_reuse_policy": "all manifest identities count as observed, including pre-score exclusions",
+      "contains_raw_text": false,
+      "relative_path": "experiments/certified_resegmentation_wp2_v3_readiness1/system/simmark_v3_readiness_rows.jsonl",
+      "role_counts": {
+        "null": 1000,
+        "positive": 1000
+      },
+      "rows": 2000,
+      "sha256": "cdc7140b774b5dc5f4e1c30c719f3cc65f36f6974190eaea20555f87f09aa668",
+      "unique_raw_sha256": 2000
+    }
+  },
+  "models": {
+    "semstamp_booksum_sbert": {
+      "present": false,
+      "ready": false,
+      "relative_path": null,
+      "repository": "AbeHou/SemStamp-booksum-sbert",
+      "revision": null,
+      "weights": {}
+    },
+    "semstamp_c4_sbert": {
+      "present": true,
+      "ready": true,
+      "relative_path": "models/semstamp-c4-sbert-a77dce8530e1",
+      "repository": "AbeHou/SemStamp-c4-sbert",
+      "revision": "a77dce8530e100ac1101981e4be390546c1cb282",
+      "weights": {
+        "pytorch_model.bin": {
+          "expected_sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee",
+          "present": true,
+          "sha256": "f23f44b44fcad45f2f6178c3936ac7c7d8b16b09b3b70a0043b61c4a6a2e9dee",
+          "sha256_matches": true
+        }
+      }
+    },
+    "simmark_instructor_large": {
+      "present": true,
+      "ready": true,
+      "relative_path": "models/instructor-large-54e5ffb8d484",
+      "repository": "hkunlp/instructor-large",
+      "revision": "54e5ffb8d484de506e59443b07dc819fb15c7233",
+      "weights": {
+        "2_Dense/pytorch_model.bin": {
+          "expected_sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc",
+          "present": true,
+          "sha256": "a6e82cba0876dacbadccdea565c9e19e29848d994d23968bd1343b8f0f762bdc",
+          "sha256_matches": true
+        },
+        "pytorch_model.bin": {
+          "expected_sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+          "present": true,
+          "sha256": "fb7f63752cf10103be938bc50dfad0b6fa1e63bc67b963471fc827838d9bbb41",
+          "sha256_matches": true
+        }
+      }
+    }
+  },
+  "published_c4_historical_coverage": {
+    "semstamp": {
+      "fresh_null_unique": 0,
+      "fresh_positive_unique": 0,
+      "observed_null_unique": 1000,
+      "observed_positive_unique": 1000,
+      "published_null_unique": 1000,
+      "published_positive_unique": 1000
+    },
+    "simmark": {
+      "fresh_null_unique": 0,
+      "fresh_positive_unique": 0,
+      "observed_null_unique": 1000,
+      "observed_positive_unique": 1000,
+      "published_null_unique": 1000,
+      "published_positive_unique": 1000
+    }
+  },
+  "published_reference_outputs": {
+    "semstamp_c4_lsh_pegasus": {
+      "contains_numerical_oracle": false,
+      "relative_path": "c4-semstamp-pegasus-parrot/semstamp-pegasus-bigram=False",
+      "repository": "semstamp_data",
+      "tracked_detector_output_paths": []
+    },
+    "simmark_c4_cosine_distribution": {
+      "contains_numerical_oracle": false,
+      "relative_path": "watermarked/c4/c4-cosine/mode=last_token-cluster_size=50-distribution.txt",
+      "repository": "simmark_code_and_data",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "simmark_c4_cosine_results": {
+      "contains_numerical_oracle": false,
+      "relative_path": "watermarked/c4/c4-cosine/results.txt",
+      "repository": "simmark_code_and_data",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    }
+  },
+  "repositories": {
+    "semstamp_code": {
+      "expected_origin": "https://github.com/bohanhou14/SemStamp.git",
+      "expected_revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "origin": "https://github.com/bohanhou14/SemStamp.git",
+      "origin_matches": true,
+      "relative_path": "repos/SemStamp",
+      "revision": "97db73d11fd80f376a02b0a604d500627622f7e6",
+      "revision_matches": true,
+      "worktree_clean": true
+    },
+    "semstamp_data": {
+      "expected_origin": "https://github.com/abehou/semstamp-data.git",
+      "expected_revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+      "origin": "https://github.com/abehou/semstamp-data.git",
+      "origin_matches": true,
+      "relative_path": "repos/semstamp-data",
+      "revision": "bd6e948de2a6fc30f7670dfad347c2b79e252687",
+      "revision_matches": true,
+      "worktree_clean": true
+    },
+    "simmark_code_and_data": {
+      "expected_origin": "https://github.com/DabiriAghdam/SimMark.git",
+      "expected_revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+      "origin": "https://github.com/DabiriAghdam/SimMark.git",
+      "origin_matches": true,
+      "relative_path": "repos/SimMark",
+      "revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+      "revision_matches": true,
+      "worktree_clean": true
+    }
+  },
+  "schema_version": 1,
+  "score_blind_attestation": {
+    "detector_imports": 0,
+    "detector_model_loads": 0,
+    "detector_score_reads": 0,
+    "detector_scores_computed": 0,
+    "operations": [
+      "git identity and source hashing",
+      "Arrow schema and text identity hashing",
+      "manifest identity set comparison",
+      "duplicate and overlap counting"
+    ],
+    "raw_text_emitted": false
+  },
+  "selected_overlaps": [
+    {
+      "intersection": 750,
+      "left": "simmark_human_c4",
+      "right": "semstamp_human_c4"
+    },
+    {
+      "intersection": 518,
+      "left": "simmark_human_booksum",
+      "right": "semstamp_human_booksum"
+    },
+    {
+      "intersection": 736,
+      "left": "semstamp_positive_c4_pegasus",
+      "right": "semstamp_positive_c4_gpt35"
+    },
+    {
+      "intersection": 500,
+      "left": "semstamp_positive_booksum_pegasus",
+      "right": "semstamp_positive_booksum_gpt35"
+    }
+  ],
+  "source_files": {
+    "semstamp_detection": {
+      "expected_sha256": "146d81abb5ede8b3e4d7822a1b720521aee217c75356f12bf102e301f0b8096b",
+      "relative_path": "detection.py",
+      "repository": "semstamp_code",
+      "sha256": "146d81abb5ede8b3e4d7822a1b720521aee217c75356f12bf102e301f0b8096b",
+      "sha256_matches": true
+    },
+    "semstamp_lsh_model": {
+      "expected_sha256": "5e8735e0bd2b8530035b1a9b7951c5f1b002ab875bb706066be5b5925896963a",
+      "relative_path": "sbert_lsh_model.py",
+      "repository": "semstamp_code",
+      "sha256": "5e8735e0bd2b8530035b1a9b7951c5f1b002ab875bb706066be5b5925896963a",
+      "sha256_matches": true
+    },
+    "semstamp_mask": {
+      "expected_sha256": "5fe536616f8d4845cd7d19eddc622b055380dd9364499ce03d4e0b6a5dde2a65",
+      "relative_path": "sampling_lsh_utils.py",
+      "repository": "semstamp_code",
+      "sha256": "5fe536616f8d4845cd7d19eddc622b055380dd9364499ce03d4e0b6a5dde2a65",
+      "sha256_matches": true
+    },
+    "semstamp_readme": {
+      "expected_sha256": "42892e7abf69a3d30d4d572672a1b787b76254a8af11a001c43f07fd4ed15c3b",
+      "relative_path": "README.md",
+      "repository": "semstamp_code",
+      "sha256": "42892e7abf69a3d30d4d572672a1b787b76254a8af11a001c43f07fd4ed15c3b",
+      "sha256_matches": true
+    },
+    "semstamp_statistic": {
+      "expected_sha256": "2ab984bc838cb36db5213398dcd162ddc6625500d9d52eb2cff813f74bb2d9cd",
+      "relative_path": "detection_utils.py",
+      "repository": "semstamp_code",
+      "sha256": "2ab984bc838cb36db5213398dcd162ddc6625500d9d52eb2cff813f74bb2d9cd",
+      "sha256_matches": true
+    },
+    "simmark_detection": {
+      "expected_sha256": "f54c907d9534c50b6e403cdadafcd88dd98eec6b5b2659a7a9d09029f726bd79",
+      "relative_path": "detection.py",
+      "repository": "simmark_code_and_data",
+      "sha256": "f54c907d9534c50b6e403cdadafcd88dd98eec6b5b2659a7a9d09029f726bd79",
+      "sha256_matches": true
+    },
+    "simmark_pca": {
+      "expected_sha256": "9fc91b35549cf4a67968100351a9f433075ac732197997c9960d6122a9e6214b",
+      "relative_path": "pca_model_16.pkl",
+      "repository": "simmark_code_and_data",
+      "sha256": "9fc91b35549cf4a67968100351a9f433075ac732197997c9960d6122a9e6214b",
+      "sha256_matches": true
+    },
+    "simmark_readme": {
+      "expected_sha256": "898ba58aec57766acae25050884f4a3dde33a9d4cf18b3c32a3a9d39ec49f3fd",
+      "relative_path": "README.md",
+      "repository": "simmark_code_and_data",
+      "sha256": "898ba58aec57766acae25050884f4a3dde33a9d4cf18b3c32a3a9d39ec49f3fd",
+      "sha256_matches": true
+    },
+    "simmark_sampling": {
+      "expected_sha256": "b3529f0bad5776ec2077f3fe2cef96685909cc2adbdd9b1ed8b736ff4ce45261",
+      "relative_path": "sampling.py",
+      "repository": "simmark_code_and_data",
+      "sha256": "b3529f0bad5776ec2077f3fe2cef96685909cc2adbdd9b1ed8b736ff4ce45261",
+      "sha256_matches": true
+    }
+  },
+  "target_confirmation_capacity": {
+    "calibration_null": 1000,
+    "clean_positive": 1000,
+    "independent_test_null": 1000
+  }
+}

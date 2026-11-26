@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-09-18T05:33:38.245600+00:00",
+  "status": "frozen_remote_unauthorized",
+  "workflow": "swan_positive_deepseek_length_confirmation3",
+  "source_manifest_sha256": "7a658ded2865a5bf871461177e97dd18ee581634d8f08928209315ef5e0966f2",
+  "prior_identity_snapshot_sha256": "497bf6cb04820977b7a1866ba045c472af5b6ce0f667768fc68c9c3c5d3bbbc2",
+  "protocol_sha256": "193f4f7ed2e7d9aa6cf4c7a3ff6efd2a335b509d605078ded6d1b8b7033ca479",
+  "backend": {
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "model_requested": "deepseek-flash",
+    "required_model_returned": "deepseek-flash",
+    "thinking": "disabled",
+    "not_official_claude_equivalent": true
+  },
+  "generation": {
+    "official_swan_commit": "2ca0c2071c8d0c6bb3739b2b2bcfb34cfe63eb2a",
+    "official_base_prompt_and_parser": true,
+    "prompt_modification": "Append the frozen 7-12-word, one-sentence instruction.",
+    "documents": {
+      "pilot": 5,
+      "main": 30
+    },
+    "slots_per_document": 16,
+    "max_trials_per_slot": 128,
+    "max_templates_per_slot": 26,
+    "retries_per_template": 5,
+    "schedule_capacity": 130,
+    "s2match_threshold": 0.75,
+    "max_new_tokens": 50,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "early_stop_failed_document": true,
+    "fallback_is_never_accepted": true,
+    "uncertain_call_policy": {
+      "retry_same_call": false,
+      "current_document": "operational_failure",
+      "later_preallocated_documents_continue": true,
+      "authorization_accounting": "full_request_reserve"
+    },
+    "candidate_acceptance_gate": {
+      "word_range": [
+        7,
+        12
+      ],
+      "single_sentence": true,
+      "terminal_punctuation": true,
+      "s2match_only_after_gate": true
+    }
+  },
+  "quality": {
+    "word_range": [
+      100,
+      220
+    ],
+    "implied_word_range_from_accepted_slots": [
+      112,
+      192
+    ],
+    "exact_sentence_units": 16,
+    "all_slots_accepted": true,
+    "amr_leakage_forbidden": true,
+    "independent_blind_reviewers": 2,
+    "minimum_rating_each_dimension": 4
+  },
+  "gates": {
+    "pilot_to_main": "At least one of five pilot documents passes injection, structure, leakage, and both blind human reviews.",
+    "no_source_replacement": true,
+    "no_parameter_change_after_any_output": true,
+    "main_requires_separate_authorization": true,
+    "no_detection_before_quality_freeze": true,
+    "prior_pilot_outputs_excluded_from_all_denominators": true
+  },
+  "source_counts": {
+    "pilot": 5,
+    "main": 30
+  },
+  "dependencies": {
+    "scripts/run_swan_positive_deepseek_length_confirmation3.py": "bb49dca298c382b1da5e3a30fe944e6394cb2e763cae78bac771dce9f86e6077",
+    "experiments/swan_positive_deepseek_length_confirmation3/protocol.md": "193f4f7ed2e7d9aa6cf4c7a3ff6efd2a335b509d605078ded6d1b8b7033ca479",
+    "scripts/run_swan_positive_collection.py": "4c337dcc3e42c9ee991eabad09cf9cee83edd984c3307cd2647537975d234afd",
+    "third_party/SWAN_official_2ca0c207_clean/injection/injection_amr_utils.py": "a9465e8e8cb7e1e9560179bcd8395e9b3b12bca307b8192bcd64e7dee0726f4f",
+    "third_party/SWAN_official_2ca0c207_clean/amr_bank/banks/amr_bank_50.json": "f0a88c1af73d12078586d10ef68804c12ed5b79cabc07c9f6c2a34bb084ef5a4",
+    "third_party/SWAN_official_2ca0c207_clean/amr_bank/artifacts/normalized_amr_examples.json": "b741531e08b464d667fb70bfb3a564539e4fa82bb246c4fbb459108b47262de2",
+    "third_party/swan_s2match_runtime_711a231d/provenance.json": "01ae9f4b40c86b0588c7e31f8e5b2f6ab481c7be7cfbe7530e64d206e3bffdec",
+    "models/model_parse_xfm_bart_large-v0_1_0/pytorch_model.bin": "d9bdcde696e63224ba56853469689d2e22e64c324eedee6e48348e806eedd45b",
+    "models/bart-large-tokenizer/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "vectors/glove.6B.100d.txt": "95dde4dfd627ab26608d33e76d1195ec059734bd29089ea52cadb08d07c64544",
+    ".nltk_data/corpora/propbank.zip": "320eee3cd06a15b5daac578d494ae109dc2414d9ea941bf9cc514796b6b1547a",
+    ".nltk_data/tokenizers/punkt_tab/english/ortho_context.tab": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c"
+  },
+  "packages": {
+    "amrlib": "0.8.0",
+    "nltk": "3.9.1",
+    "numpy": "2.0.2",
+    "penman": "1.3.1",
+    "requests": "2.32.5",
+    "scipy": "1.13.1",
+    "spacy": "3.8.2",
+    "torch": "2.4.1",
+    "transformers": "4.45.2"
+  },
+  "resource_counts": {
+    "deepseek_calls": 0,
+    "bedrock_calls": 0,
+    "parser_calls": 0,
+    "s2match_calls": 0,
+    "detector_calls": 0,
+    "attack_calls": 0
+  }
+}

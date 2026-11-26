@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1513",
+  "ordinal": 0,
+  "request_sha256": "90d7242830a66f021b3693866d5bbd3420f86ed109977b9d7f10d10947beef97",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nSanta arrives by boat at Nick’s Cove Restaurant, Oyster Bar & Cottages on Sunday, Dec. 6, pulling his boat up to the property’s picturesque Boat Shack. The annual event serves as both a food drive for the Marin Food Bank and a kick-off to the season alongside the water. Following his arrival, visitors can enjoy visit time with Santa, gratis cocoa, treats, and professional snapshots, plus for-sale winter cocktails and menu specials. Attendees are encouraged to bring a canned good donation, which also nets a discount on the non-gratis goodies of the day. Santa will be on the water and then in the house from 3 to 5 o’clock, while the restaurant keeps serving from 11 in the morning through 9 at night."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:24.325188+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "576eef39-3324-4b78-b49a-7d670bd1697f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 285,
+      "completion_tokens": 59,
+      "total_tokens": 344,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 285
+    },
+    "content": "{\"fluency\": 5, \"coherence\": 5, \"nonredundancy\": 5, \"severe_problem\": false, \"reason\": \"The passage is fluent, well-connected, and free of redundancy, with clear temporal and causal links between events.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9428113330000087
+}

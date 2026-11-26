@@ -1,0 +1,5025 @@
+{
+  "prompt_id": "c4-validation-1646",
+  "source_sha256": "34059ab3f501d005f0796a6e07ea730025d1d1127e05e5cb469741902492fda1",
+  "input_plan_sha256": [
+    "0fb696b96cae20e78dcb98ed84cb692ad7803fbdfc1356af9d7a9284fd4f7b1c",
+    "ee04a4fcdcd28fad039cf0b8553418f036857768b9395d5ca08e94f8b1ea386a"
+  ],
+  "input_plans": 60,
+  "prunable_plans": 14,
+  "candidates": [
+    {
+      "batch": 0,
+      "index": 0,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "older Americans",
+        "predicate": "is when the nation honors",
+        "subject": "The month of May"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month of May is when the nation honors older Americans",
+          "body_sha256": "0d8dbaa9143fe2daed766df7866df5f026e8e0cf635ab8ede7d17239b6875e62",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": [
+            [
+              0,
+              16
+            ],
+            [
+              17,
+              42
+            ],
+            [
+              43,
+              58
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month is nation honors older Americans.",
+          "text_sha256": "8d270cf4756e00def88add30a39063ea329ffe18d40e07abc6f015b5e137dd39",
+          "reason": "pruned_validation_failed",
+          "root_token": "is",
+          "subject_head": "month",
+          "complement_head": "Americans",
+          "mandatory_token_indices": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 7,
+            "root": "is",
+            "subject_tokens": [
+              "month",
+              "nation"
+            ],
+            "complement_tokens": [
+              "honors",
+              "Americans"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 1,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "older adults continue to bring",
+        "predicate": "recognizes the value that",
+        "subject": "the theme for 2012"
+      },
+      "metrics": {
+        "base": {
+          "body": "the theme for 2012 recognizes the value that older adults continue to bring",
+          "body_sha256": "6c4b12267ab0f3e39db042ed22d875521de0f74d53c697e78c4f64f5ae8160e5",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": [
+            [
+              63,
+              81
+            ],
+            [
+              107,
+              132
+            ],
+            [
+              133,
+              163
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "the theme for 2012 recognizes the value to.",
+          "text_sha256": "03c28e68557bcce5a8e16785de631c21c9daa7f949c1401c6fdd5f4fe8ee0ac8",
+          "reason": null,
+          "root_token": "recognizes",
+          "subject_head": "theme",
+          "complement_head": "value",
+          "mandatory_token_indices": [
+            1,
+            4,
+            6,
+            11
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            11
+          ],
+          "validation": {
+            "words": 8,
+            "root": "recognizes",
+            "subject_tokens": [
+              "theme"
+            ],
+            "complement_tokens": [
+              "2012",
+              "value"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 2,
+      "plan": {
+        "evidence": "Throughout May, Fulton County will shine the spotlight on the important role older adults play in our community.",
+        "object": "the important role older adults play",
+        "predicate": "will shine the spotlight on",
+        "subject": "Fulton County"
+      },
+      "metrics": {
+        "base": {
+          "body": "Fulton County will shine the spotlight on the important role older adults play",
+          "body_sha256": "ba60db5b48a3ef85512933e958565943ffe175ad33d7ba594f153d0f74194611",
+          "evidence": "Throughout May, Fulton County will shine the spotlight on the important role older adults play in our community.",
+          "span_locations": [
+            [
+              16,
+              29
+            ],
+            [
+              30,
+              57
+            ],
+            [
+              58,
+              94
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 3,
+      "plan": {
+        "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+        "object": "when the Fulton County Board of Commissioners issues",
+        "predicate": "officially begins May 2",
+        "subject": "The celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The celebration officially begins May 2 when the Fulton County Board of Commissioners issues",
+          "body_sha256": "ca1b5725dd91f50861719df7e2fae2a59b9b08a50b809d7825d463f01ffd15f9",
+          "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+          "span_locations": [
+            [
+              0,
+              15
+            ],
+            [
+              16,
+              39
+            ],
+            [
+              41,
+              93
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The celebration begins Board of Commissioners issues.",
+          "text_sha256": "209035076da34be3cb595c28736e6ffe5b07573844ceda5e4af0e028c901ba26",
+          "reason": "pruned_validation_failed",
+          "root_token": "begins",
+          "subject_head": "celebration",
+          "complement_head": "Commissioners",
+          "mandatory_token_indices": [
+            1,
+            3,
+            10,
+            11,
+            12,
+            13
+          ],
+          "selected_units": [
+            0,
+            1,
+            3,
+            10,
+            11,
+            12,
+            13
+          ],
+          "validation": {
+            "words": 7,
+            "root": "begins",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "Commissioners",
+              "issues"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 4,
+      "plan": {
+        "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+        "object": "senior adults living in Fulton County",
+        "predicate": "issues a proclamation honoring",
+        "subject": "the Fulton County Board of Commissioners"
+      },
+      "metrics": {
+        "base": {
+          "body": "the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County",
+          "body_sha256": "5251e1944757aa73fcf7b7834d7e40cb03565e090c041ef51d9cce1a570e7932",
+          "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+          "span_locations": [
+            [
+              46,
+              86
+            ],
+            [
+              87,
+              117
+            ],
+            [
+              118,
+              155
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "the Fulton County Board issues a proclamation.",
+          "text_sha256": "374d0c195d8471f3582a6918bd6484dc65c7dec9097e8380da719dd6cf513ebb",
+          "reason": null,
+          "root_token": "issues",
+          "subject_head": "Board",
+          "complement_head": "proclamation",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            6,
+            8
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 7,
+            "root": "issues",
+            "subject_tokens": [
+              "Board"
+            ],
+            "complement_tokens": [
+              "proclamation"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 5,
+      "plan": {
+        "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+        "object": "12:10 p.m. at Turner Field",
+        "predicate": "continues on May 3, 2012, at",
+        "subject": "The observance"
+      },
+      "metrics": {
+        "base": {
+          "body": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field",
+          "body_sha256": "23aaef2fbdfde0c9f8ea257c7ae83a310c312dc3e3921aaa124ff8a460bc37c3",
+          "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              43
+            ],
+            [
+              44,
+              70
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 6,
+      "plan": {
+        "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+        "object": "the Philadelphia Phillies",
+        "predicate": "will take on",
+        "subject": "The Atlanta Braves"
+      },
+      "metrics": {
+        "base": {
+          "body": "The Atlanta Braves will take on the Philadelphia Phillies",
+          "body_sha256": "8862b44f078afda3180db23fed23ee4ea3237af16d564cb2d8b7590229e5e652",
+          "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              18
+            ],
+            [
+              19,
+              31
+            ],
+            [
+              32,
+              57
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The Atlanta Braves will take on the Philadelphia Phillies.",
+          "text_sha256": "6aa310cfefa8d477c51e98a5f9014a8433d6adbd719c5415eb6f08d71bc85251",
+          "reason": null,
+          "mode": "passthrough",
+          "root_token": "take",
+          "subject_head": null,
+          "complement_head": null,
+          "mandatory_token_indices": [],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "take",
+            "subject_tokens": [
+              "Braves"
+            ],
+            "complement_tokens": [
+              "Phillies"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 7,
+      "plan": {
+        "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+        "object": "the donation of 200 tickets",
+        "predicate": "honor Fulton County Seniors through",
+        "subject": "The Atlanta Braves"
+      },
+      "metrics": {
+        "base": {
+          "body": "The Atlanta Braves honor Fulton County Seniors through the donation of 200 tickets",
+          "body_sha256": "3235bf8a0307767314ac20e67e96c1dc493f512e8307513678882b407fcd5113",
+          "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              18
+            ],
+            [
+              66,
+              101
+            ],
+            [
+              102,
+              129
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "compiled_input_missing_subject_or_complement",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 8,
+      "plan": {
+        "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+        "object": "the game on WNNX 100.5 NN 680",
+        "predicate": "can also listen to",
+        "subject": "Seniors"
+      },
+      "metrics": {
+        "base": {
+          "body": "Seniors can also listen to the game on WNNX 100.5 NN 680",
+          "body_sha256": "245bb8dba62726fac7fd532f7c2d6fb279da7672565b39ad844138e8a5c269e7",
+          "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+          "span_locations": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              26
+            ],
+            [
+              27,
+              56
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 9,
+      "plan": {
+        "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+        "object": "multipurpose facility participants",
+        "predicate": "will distribute tickets through raffles for",
+        "subject": "County staff"
+      },
+      "metrics": {
+        "base": {
+          "body": "County staff will distribute tickets through raffles for multipurpose facility participants",
+          "body_sha256": "a6832fa40e5163d1409c1e5a94e1140c9557c48a61b8f19696353301c41e7d5f",
+          "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              56
+            ],
+            [
+              57,
+              91
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "County staff will distribute tickets through raffles multipurpose facility participants.",
+          "text_sha256": "f01bc483419b7c379dea1b3be85314273a7f421a8943f8c9ab8c0636db84fa6e",
+          "reason": null,
+          "root_token": "distribute",
+          "subject_head": "staff",
+          "complement_head": "tickets",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "distribute",
+            "subject_tokens": [
+              "staff"
+            ],
+            "complement_tokens": [
+              "tickets",
+              "raffles"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.07142857142857142,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 10,
+      "plan": {
+        "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+        "object": "the “Reach Out, Be our Guest Program",
+        "predicate": "are a part of",
+        "subject": "The tickets"
+      },
+      "metrics": {
+        "base": {
+          "body": "The tickets are a part of the “Reach Out, Be our Guest Program",
+          "body_sha256": "4df25b9c0aea54a56cc025f6072309fe3c6b90bb5a092f0c30594fa282545499",
+          "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+          "span_locations": [
+            [
+              0,
+              11
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              26,
+              62
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The tickets are a part of the Reach Out,.",
+          "text_sha256": "8cdd6d94865b19c5017f32174a63674f1e208afac13871483119c4f60f00a299",
+          "reason": null,
+          "root_token": "are",
+          "subject_head": "tickets",
+          "complement_head": "part",
+          "mandatory_token_indices": [
+            1,
+            2,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "are",
+            "subject_tokens": [
+              "tickets"
+            ],
+            "complement_tokens": [
+              "part",
+              "Out"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.07692307692307693,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 11,
+      "plan": {
+        "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+        "object": "the “Reach Out, Be Our Guest Program”",
+        "predicate": "who have contributed to",
+        "subject": "Braves players"
+      },
+      "metrics": {
+        "base": {
+          "body": "Braves players who have contributed to the “Reach Out, Be Our Guest Program”",
+          "body_sha256": "5e16d2b22cd56067192f13dbe0426118ec21d22bbf1a24caa6b36ee694e7f354",
+          "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              38
+            ],
+            [
+              39,
+              76
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 12,
+      "plan": {
+        "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+        "object": "Michael Bourn and Martin Prado",
+        "predicate": "include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel,",
+        "subject": "Braves players"
+      },
+      "metrics": {
+        "base": {
+          "body": "Braves players include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado",
+          "body_sha256": "7a8861cbd5baec3f3ceb745ecee7d2cf1d4cf484b0d8834458624c202c7c7d11",
+          "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              77,
+              140
+            ],
+            [
+              141,
+              171
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 13,
+      "plan": {
+        "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+        "object": "the total Fulton county population",
+        "predicate": "making up 19.3% of",
+        "subject": "With a population of 177,755 persons age 55 years or older"
+      },
+      "metrics": {
+        "base": {
+          "body": "With a population of 177,755 persons age 55 years or older making up 19.3% of the total Fulton county population",
+          "body_sha256": "43834593fd403fedc9862eae7c3839ffdaf3e8e4ea1154c3223eda1c30ea2bd8",
+          "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+          "span_locations": [
+            [
+              0,
+              58
+            ],
+            [
+              60,
+              78
+            ],
+            [
+              79,
+              113
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 14,
+      "plan": {
+        "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+        "object": "most vibrant groups in the population",
+        "predicate": "represent one of the fastest growing and",
+        "subject": "older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "older adults represent one of the fastest growing and most vibrant groups in the population",
+          "body_sha256": "5a6aa2bc66cbddf11a1031110f1f887c4bd1d1ec1cd343cc5d32e03410376036",
+          "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+          "span_locations": [
+            [
+              115,
+              127
+            ],
+            [
+              128,
+              168
+            ],
+            [
+              169,
+              206
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "older adults represent one of the groups.",
+          "text_sha256": "9b03b2cd117e238338a6b05582c7b647ba0d23e538826675b717bd35f560b3ec",
+          "reason": null,
+          "root_token": "represent",
+          "subject_head": "adults",
+          "complement_head": "groups",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            11
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            11
+          ],
+          "validation": {
+            "words": 7,
+            "root": "represent",
+            "subject_tokens": [
+              "adults"
+            ],
+            "complement_tokens": [
+              "one",
+              "groups"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 15,
+      "plan": {
+        "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+        "object": "many communities that have increased efforts",
+        "predicate": "reach retirement age, Fulton County is among",
+        "subject": "large numbers of baby-boomers"
+      },
+      "metrics": {
+        "base": {
+          "body": "large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts",
+          "body_sha256": "344f905cc5747207725dc572067fe561b4362d2fa2b8ecaf0f6b696fb8353381",
+          "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+          "span_locations": [
+            [
+              3,
+              32
+            ],
+            [
+              33,
+              77
+            ],
+            [
+              78,
+              122
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Fulton County is among communities that have increased efforts.",
+          "text_sha256": "bb5a93eaea3002f7a97bef365b4bf2187a831da09055c86d4dde75549ea2ed7d",
+          "reason": null,
+          "root_token": "is",
+          "subject_head": "County",
+          "complement_head": "efforts",
+          "mandatory_token_indices": [
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "selected_units": [
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "validation": {
+            "words": 9,
+            "root": "is",
+            "subject_tokens": [
+              "County",
+              "that"
+            ],
+            "complement_tokens": [
+              "communities",
+              "efforts"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.2222222222222222,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 16,
+      "plan": {
+        "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+        "object": "meaningful opportunities for older adults",
+        "predicate": "is among many communities that have increased efforts to provide",
+        "subject": "Fulton County"
+      },
+      "metrics": {
+        "base": {
+          "body": "Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults",
+          "body_sha256": "dc040b52e79a7d500fba0c2be5def226db68d23d324917f4859d1bfede029f80",
+          "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+          "span_locations": [
+            [
+              55,
+              68
+            ],
+            [
+              69,
+              133
+            ],
+            [
+              134,
+              175
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Fulton County is among communities that have increased efforts to.",
+          "text_sha256": "e39b4cc383c35fd959519245393dbb3cfd4e662ef312d91f4073c51cb3785f2b",
+          "reason": null,
+          "root_token": "is",
+          "subject_head": "County",
+          "complement_head": "efforts",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "is",
+            "subject_tokens": [
+              "County",
+              "that"
+            ],
+            "complement_tokens": [
+              "communities",
+              "efforts"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 17,
+      "plan": {
+        "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+        "object": "an ever-growing percentage of participants",
+        "predicate": "show that people over age 60 account for",
+        "subject": "Current trends"
+      },
+      "metrics": {
+        "base": {
+          "body": "Current trends show that people over age 60 account for an ever-growing percentage of participants",
+          "body_sha256": "5d18aebdce6d7a04b8e7da11a83477cf849e98f21fc2bcb65e3eff45fc39fed0",
+          "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              55
+            ],
+            [
+              56,
+              98
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Current trends show account for an percentage.",
+          "text_sha256": "d3a9172085c83424e19f4ebaebb17d291a2fd9b3219d20b174a6923dc40ef919",
+          "reason": null,
+          "root_token": "show",
+          "subject_head": "trends",
+          "complement_head": "percentage",
+          "mandatory_token_indices": [
+            1,
+            2,
+            8,
+            9,
+            14
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            8,
+            9,
+            10,
+            12
+          ],
+          "validation": {
+            "words": 7,
+            "root": "show",
+            "subject_tokens": [
+              "trends"
+            ],
+            "complement_tokens": [
+              "account",
+              "percentage"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 18,
+      "plan": {
+        "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+        "object": "community service positions, faith-based organizations, online social networking",
+        "predicate": "account for an ever-growing percentage of participants in",
+        "subject": "people over age 60"
+      },
+      "metrics": {
+        "base": {
+          "body": "people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking",
+          "body_sha256": "199604f94dedd06ef138e870725947d4de68f511b1ae324570a0c03c3817c0fe",
+          "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+          "span_locations": [
+            [
+              25,
+              43
+            ],
+            [
+              44,
+              101
+            ],
+            [
+              102,
+              182
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "compiled_input_has_no_verbal_root",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 19,
+      "plan": {
+        "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+        "object": "healthy aging",
+        "predicate": "has proven benefits that support",
+        "subject": "Lifelong participation in social, creative, and physical activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging",
+          "body_sha256": "ff8de515a69860a09aad9548204526b8544a77d71f0f1c3e03f5c4f7a8b6cc50",
+          "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+          "span_locations": [
+            [
+              0,
+              67
+            ],
+            [
+              68,
+              100
+            ],
+            [
+              101,
+              114
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Lifelong participation in social, activities has proven benefits.",
+          "text_sha256": "d88783b1fd2afa3288d0b7c31339325110e02b0005f6a72a103cedbf8b0710e7",
+          "reason": null,
+          "root_token": "proven",
+          "subject_head": "participation",
+          "complement_head": "benefits",
+          "mandatory_token_indices": [
+            1,
+            10,
+            11,
+            12
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 8,
+            "root": "proven",
+            "subject_tokens": [
+              "activities"
+            ],
+            "complement_tokens": [
+              "benefits"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 20,
+      "plan": {
+        "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+        "object": "healthy and vibrant communities",
+        "predicate": "have built and continue to build",
+        "subject": "Older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "Older adults have built and continue to build healthy and vibrant communities",
+          "body_sha256": "6b8df9510d13c3835b16dc2e2d2ea6d78f14d614462883e779c2be7d13636354",
+          "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              45
+            ],
+            [
+              46,
+              77
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "adults have built continue to build communities.",
+          "text_sha256": "49c4cb27e30532fd489cfc284b78c1874de3e0548e13df1da16c59acafbd97fb",
+          "reason": null,
+          "root_token": "built",
+          "subject_head": "adults",
+          "complement_head": "communities",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11
+          ],
+          "selected_units": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11
+          ],
+          "validation": {
+            "words": 7,
+            "root": "built",
+            "subject_tokens": [
+              "adults"
+            ],
+            "complement_tokens": [
+              "build",
+              "communities"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.1111111111111111,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 21,
+      "plan": {
+        "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+        "object": "“thank you” to a generation",
+        "predicate": "is one of many opportunities to say",
+        "subject": "May 2012"
+      },
+      "metrics": {
+        "base": {
+          "body": "May 2012 is one of many opportunities to say “thank you” to a generation",
+          "body_sha256": "24e16d8325aa35f6db5676b6e51f7c6d27d793e23116d44ba8f047e958ae1ec6",
+          "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              44
+            ],
+            [
+              45,
+              72
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 22,
+      "plan": {
+        "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+        "object": "the community",
+        "predicate": "has enriched the lives of",
+        "subject": "a generation"
+      },
+      "metrics": {
+        "base": {
+          "body": "a generation has enriched the lives of the community",
+          "body_sha256": "e4a289ca9f7340d7d2d4488332ec3af6956559584ab6f98f22f56e628ca8c6ac",
+          "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+          "span_locations": [
+            [
+              60,
+              72
+            ],
+            [
+              78,
+              103
+            ],
+            [
+              104,
+              117
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "a generation has enriched the lives of the community.",
+          "text_sha256": "7a8eac59a596b1aff63c0de82c205f5938363bb399afeab0e961b11247244122",
+          "reason": null,
+          "mode": "passthrough",
+          "root_token": "enriched",
+          "subject_head": null,
+          "complement_head": null,
+          "mandatory_token_indices": [],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "enriched",
+            "subject_tokens": [
+              "generation"
+            ],
+            "complement_tokens": [
+              "lives",
+              "community"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 23,
+      "plan": {
+        "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+        "object": "the four senior multipurpose facilities",
+        "predicate": "will also feature events at",
+        "subject": "The month-long celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month-long celebration will also feature events at the four senior multipurpose facilities",
+          "body_sha256": "bf6f1dc7f101b6261930174e8ead117b8137c41a2feac37c11596ee5569510d6",
+          "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              26
+            ],
+            [
+              27,
+              54
+            ],
+            [
+              55,
+              94
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month-long celebration will also feature events.",
+          "text_sha256": "2f637e981cc4cbe2ff41d92a2b86542781612854c0d5b8155273d369388f8c1e",
+          "reason": null,
+          "root_token": "feature",
+          "subject_head": "celebration",
+          "complement_head": "events",
+          "mandatory_token_indices": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "feature",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "events"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.09090909090909091,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 24,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "those who provide volunteer services",
+        "predicate": "include appreciation luncheons to express thanks to",
+        "subject": "Activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Activities include appreciation luncheons to express thanks to those who provide volunteer services",
+          "body_sha256": "6b606a459a5861b534d5924b8cd93ab4031af91529399587c2f5745432241c1a",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": [
+            [
+              0,
+              10
+            ],
+            [
+              11,
+              62
+            ],
+            [
+              63,
+              99
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 25,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "the services and resources provided",
+        "predicate": "introduce the surrounding community to",
+        "subject": "Community Days"
+      },
+      "metrics": {
+        "base": {
+          "body": "Community Days introduce the surrounding community to the services and resources provided",
+          "body_sha256": "3c4f6b9b5598893c4a62fc187683fef78f79cdc016b7889a32dfaf3033c8670c",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": [
+            [
+              119,
+              133
+            ],
+            [
+              137,
+              175
+            ],
+            [
+              176,
+              211
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Community Days introduce the surrounding community to the services.",
+          "text_sha256": "e32e2bd9163b1e05311218557e6eff2ead813e43785561d282620c95ade3d43c",
+          "reason": null,
+          "root_token": "introduce",
+          "subject_head": "Days",
+          "complement_head": "community",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "introduce",
+            "subject_tokens": [
+              "Days"
+            ],
+            "complement_tokens": [
+              "community",
+              "services"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.125,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 0,
+      "index": 26,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "Mother’s Day celebrations, fashion shows",
+        "predicate": "provide services and resources and host",
+        "subject": "Fulton County Senior Multipurpose Facilities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Fulton County Senior Multipurpose Facilities provide services and resources and host Mother’s Day celebrations, fashion shows",
+          "body_sha256": "7fc423ab51ca6b424f6dad2fc79366a130733010ccb8cd033ae3f808e83a28d4",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 27,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "Never Too Old to Play",
+        "predicate": "is",
+        "subject": "The theme for 2012"
+      },
+      "metrics": {
+        "base": {
+          "body": "The theme for 2012 is Never Too Old to Play",
+          "body_sha256": "5209ed7e473f4c02ecb6cdb6edcdb948c0aa47a7672b7753370ad9ba878eed35",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 28,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "social and faith groups, service organizations",
+        "predicate": "bring value to our communities through spirited participation in",
+        "subject": "older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "older adults bring value to our communities through spirited participation in social and faith groups, service organizations",
+          "body_sha256": "620f0a2572b023fbf1a1acbd0a4ec02b2695e382191604dec5df7458b3b71ce0",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 0,
+      "index": 29,
+      "plan": {
+        "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+        "object": "SPSO (Television)",
+        "predicate": "can tune in to",
+        "subject": "Seniors"
+      },
+      "metrics": {
+        "base": {
+          "body": "Seniors can tune in to SPSO (Television)",
+          "body_sha256": "f09c4aed5c070486e7ca4bf28a39154aef08d1bec9406c7d6712f283571a5606",
+          "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 0,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "older Americans",
+        "predicate": "is when the nation honors",
+        "subject": "The month of May"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month of May is when the nation honors older Americans",
+          "body_sha256": "0d8dbaa9143fe2daed766df7866df5f026e8e0cf635ab8ede7d17239b6875e62",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": [
+            [
+              0,
+              16
+            ],
+            [
+              17,
+              42
+            ],
+            [
+              43,
+              58
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month is nation honors older Americans.",
+          "text_sha256": "8d270cf4756e00def88add30a39063ea329ffe18d40e07abc6f015b5e137dd39",
+          "reason": "pruned_validation_failed",
+          "root_token": "is",
+          "subject_head": "month",
+          "complement_head": "Americans",
+          "mandatory_token_indices": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 7,
+            "root": "is",
+            "subject_tokens": [
+              "month",
+              "nation"
+            ],
+            "complement_tokens": [
+              "honors",
+              "Americans"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.1111111111111111,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 1,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "older adults continue to bring",
+        "predicate": "recognizes the value that",
+        "subject": "the theme for 2012"
+      },
+      "metrics": {
+        "base": {
+          "body": "the theme for 2012 recognizes the value that older adults continue to bring",
+          "body_sha256": "6c4b12267ab0f3e39db042ed22d875521de0f74d53c697e78c4f64f5ae8160e5",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": [
+            [
+              63,
+              81
+            ],
+            [
+              107,
+              132
+            ],
+            [
+              133,
+              163
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "the theme for 2012 recognizes the value to.",
+          "text_sha256": "03c28e68557bcce5a8e16785de631c21c9daa7f949c1401c6fdd5f4fe8ee0ac8",
+          "reason": null,
+          "root_token": "recognizes",
+          "subject_head": "theme",
+          "complement_head": "value",
+          "mandatory_token_indices": [
+            1,
+            4,
+            6,
+            11
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            11
+          ],
+          "validation": {
+            "words": 8,
+            "root": "recognizes",
+            "subject_tokens": [
+              "theme"
+            ],
+            "complement_tokens": [
+              "2012",
+              "value"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 2,
+      "plan": {
+        "evidence": "Throughout May, Fulton County will shine the spotlight on the important role older adults play in our community.",
+        "object": "the important role older adults play",
+        "predicate": "Fulton County will shine the spotlight on",
+        "subject": "Throughout May"
+      },
+      "metrics": {
+        "base": {
+          "body": "Throughout May Fulton County will shine the spotlight on the important role older adults play",
+          "body_sha256": "e9a337c7ac0175cb185f7399df45939db222a8b8243961e51a05d489a3285912",
+          "evidence": "Throughout May, Fulton County will shine the spotlight on the important role older adults play in our community.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              16,
+              57
+            ],
+            [
+              58,
+              94
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "May Fulton County will shine the spotlight.",
+          "text_sha256": "8a0036829614757c5a000961dc85b64b18d14030917df4ada1259b350e193e67",
+          "reason": null,
+          "root_token": "shine",
+          "subject_head": "County",
+          "complement_head": "spotlight",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "selected_units": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "validation": {
+            "words": 7,
+            "root": "shine",
+            "subject_tokens": [
+              "County"
+            ],
+            "complement_tokens": [
+              "spotlight"
+            ],
+            "original_modals": [
+              "may",
+              "will"
+            ],
+            "final_modals": [
+              "may",
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 0.2222222222222222,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": true
+      },
+      "selected": true,
+      "selection_reason": "eligible_in_fixed_order"
+    },
+    {
+      "batch": 1,
+      "index": 3,
+      "plan": {
+        "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+        "object": "when the Fulton County Board of Commissioners issues a proclamation",
+        "predicate": "officially begins May 2",
+        "subject": "The celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The celebration officially begins May 2 when the Fulton County Board of Commissioners issues a proclamation",
+          "body_sha256": "7a0ad347fab2f0959d486a201da401a2d743a222094daf0e6d2ac10efe6202a4",
+          "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+          "span_locations": [
+            [
+              0,
+              15
+            ],
+            [
+              16,
+              39
+            ],
+            [
+              41,
+              108
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "celebration begins Fulton County Board issues proclamation.",
+          "text_sha256": "3f1624d59a023f854e65c235f36bba883816b41ac97c1ac69255fd249f805a0d",
+          "reason": "pruned_validation_failed",
+          "root_token": "begins",
+          "subject_head": "celebration",
+          "complement_head": "proclamation",
+          "mandatory_token_indices": [
+            1,
+            3,
+            8,
+            9,
+            10,
+            13,
+            15
+          ],
+          "selected_units": [
+            1,
+            3,
+            8,
+            9,
+            10,
+            13,
+            15
+          ],
+          "validation": {
+            "words": 7,
+            "root": "begins",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "proclamation"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.7142857142857143,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 4,
+      "plan": {
+        "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+        "object": "12:10 p.m. at Turner Field",
+        "predicate": "continues on May 3, 2012, at",
+        "subject": "The observance"
+      },
+      "metrics": {
+        "base": {
+          "body": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field",
+          "body_sha256": "23aaef2fbdfde0c9f8ea257c7ae83a310c312dc3e3921aaa124ff8a460bc37c3",
+          "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              43
+            ],
+            [
+              44,
+              70
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 5,
+      "plan": {
+        "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+        "object": "Fulton County Seniors",
+        "predicate": "will take on the Philadelphia Phillies as they honor",
+        "subject": "The Atlanta Braves"
+      },
+      "metrics": {
+        "base": {
+          "body": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors",
+          "body_sha256": "584e32e523bd2329b0e523bb41253981549a207b8f7c28425ebca319d9296748",
+          "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              18
+            ],
+            [
+              19,
+              71
+            ],
+            [
+              72,
+              93
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Atlanta Braves will take on Philadelphia Phillies.",
+          "text_sha256": "67eef1a4ef92c2dfc0c8e2c0efda50ffdd5370d8b74c8c63dda4b450a16600a9",
+          "reason": null,
+          "root_token": "take",
+          "subject_head": "Braves",
+          "complement_head": "Phillies",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "selected_units": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 7,
+            "root": "take",
+            "subject_tokens": [
+              "Braves"
+            ],
+            "complement_tokens": [
+              "Phillies"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 6,
+      "plan": {
+        "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+        "object": "200 tickets to senior multipurpose facilities",
+        "predicate": "will take on the Philadelphia Phillies through the donation of",
+        "subject": "The Atlanta Braves"
+      },
+      "metrics": {
+        "base": {
+          "body": "The Atlanta Braves will take on the Philadelphia Phillies through the donation of 200 tickets to senior multipurpose facilities",
+          "body_sha256": "c3a98622c4b7990fb123a32af1e7e06a41d791c4cf431a7ad9f02dd94bd96901",
+          "evidence": "The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 7,
+      "plan": {
+        "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+        "object": "WNNX 100.5 NN 680",
+        "predicate": "can also listen to the game on",
+        "subject": "Seniors"
+      },
+      "metrics": {
+        "base": {
+          "body": "Seniors can also listen to the game on WNNX 100.5 NN 680",
+          "body_sha256": "245bb8dba62726fac7fd532f7c2d6fb279da7672565b39ad844138e8a5c269e7",
+          "evidence": "Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).",
+          "span_locations": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              38
+            ],
+            [
+              39,
+              56
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 8,
+      "plan": {
+        "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+        "object": "multipurpose facility participants",
+        "predicate": "will distribute tickets through raffles for",
+        "subject": "County staff"
+      },
+      "metrics": {
+        "base": {
+          "body": "County staff will distribute tickets through raffles for multipurpose facility participants",
+          "body_sha256": "a6832fa40e5163d1409c1e5a94e1140c9557c48a61b8f19696353301c41e7d5f",
+          "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              56
+            ],
+            [
+              57,
+              91
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "County staff will distribute tickets through raffles multipurpose facility participants.",
+          "text_sha256": "f01bc483419b7c379dea1b3be85314273a7f421a8943f8c9ab8c0636db84fa6e",
+          "reason": null,
+          "root_token": "distribute",
+          "subject_head": "staff",
+          "complement_head": "tickets",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "distribute",
+            "subject_tokens": [
+              "staff"
+            ],
+            "complement_tokens": [
+              "tickets",
+              "raffles"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 9,
+      "plan": {
+        "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+        "object": "the “Reach Out, Be our Guest Program",
+        "predicate": "are a part of",
+        "subject": "The tickets"
+      },
+      "metrics": {
+        "base": {
+          "body": "The tickets are a part of the “Reach Out, Be our Guest Program",
+          "body_sha256": "4df25b9c0aea54a56cc025f6072309fe3c6b90bb5a092f0c30594fa282545499",
+          "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+          "span_locations": [
+            [
+              0,
+              11
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              26,
+              62
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The tickets are a part of the Reach Out,.",
+          "text_sha256": "8cdd6d94865b19c5017f32174a63674f1e208afac13871483119c4f60f00a299",
+          "reason": null,
+          "root_token": "are",
+          "subject_head": "tickets",
+          "complement_head": "part",
+          "mandatory_token_indices": [
+            1,
+            2,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "are",
+            "subject_tokens": [
+              "tickets"
+            ],
+            "complement_tokens": [
+              "part",
+              "Out"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 10,
+      "plan": {
+        "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+        "object": "Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado",
+        "predicate": "include",
+        "subject": "Braves players who have contributed to the “Reach Out, Be Our Guest Program”"
+      },
+      "metrics": {
+        "base": {
+          "body": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado",
+          "body_sha256": "12ac8e23895711aa6d64cb90925441248934b811b878966f5e6a9def22bf45a5",
+          "evidence": "Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.",
+          "span_locations": [
+            [
+              0,
+              76
+            ],
+            [
+              77,
+              84
+            ],
+            [
+              85,
+              171
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 11,
+      "plan": {
+        "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+        "object": "the total Fulton county population",
+        "predicate": "making up 19.3% of",
+        "subject": "With a population of 177,755 persons age 55 years or older"
+      },
+      "metrics": {
+        "base": {
+          "body": "With a population of 177,755 persons age 55 years or older making up 19.3% of the total Fulton county population",
+          "body_sha256": "43834593fd403fedc9862eae7c3839ffdaf3e8e4ea1154c3223eda1c30ea2bd8",
+          "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+          "span_locations": [
+            [
+              0,
+              58
+            ],
+            [
+              60,
+              78
+            ],
+            [
+              79,
+              113
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 12,
+      "plan": {
+        "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+        "object": "the population",
+        "predicate": "represent one of the fastest growing and most vibrant groups in",
+        "subject": "older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "older adults represent one of the fastest growing and most vibrant groups in the population",
+          "body_sha256": "5a6aa2bc66cbddf11a1031110f1f887c4bd1d1ec1cd343cc5d32e03410376036",
+          "evidence": "With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population.",
+          "span_locations": [
+            [
+              115,
+              127
+            ],
+            [
+              128,
+              191
+            ],
+            [
+              192,
+              206
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "older adults represent one of the groups.",
+          "text_sha256": "9b03b2cd117e238338a6b05582c7b647ba0d23e538826675b717bd35f560b3ec",
+          "reason": null,
+          "root_token": "represent",
+          "subject_head": "adults",
+          "complement_head": "groups",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            4,
+            11
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            11
+          ],
+          "validation": {
+            "words": 7,
+            "root": "represent",
+            "subject_tokens": [
+              "adults"
+            ],
+            "complement_tokens": [
+              "one",
+              "groups"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 13,
+      "plan": {
+        "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+        "object": "meaningful opportunities for older adults",
+        "predicate": "Fulton County is among many communities that have increased efforts to provide",
+        "subject": "As large numbers of baby-boomers reach retirement age"
+      },
+      "metrics": {
+        "base": {
+          "body": "As large numbers of baby-boomers reach retirement age Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults",
+          "body_sha256": "c54e5b476957d9eec788af847c4545219440e0a1ed890ee3aad585a4581babb2",
+          "evidence": "As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults—many of whom remain physically and socially active through their 80s and beyond.",
+          "span_locations": [
+            [
+              0,
+              53
+            ],
+            [
+              55,
+              133
+            ],
+            [
+              134,
+              175
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "mandatory_path_exceeds_word_budget",
+          "selected_units": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 14,
+      "plan": {
+        "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+        "object": "community service positions, faith-based organizations, online social networking",
+        "predicate": "account for an ever-growing percentage of participants in",
+        "subject": "Current trends show that people over age 60"
+      },
+      "metrics": {
+        "base": {
+          "body": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking",
+          "body_sha256": "097c962594af9791f05e398acec3df2d4e5b6722251a712eae908cb15a9952ed",
+          "evidence": "Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups.",
+          "span_locations": [
+            [
+              0,
+              43
+            ],
+            [
+              44,
+              101
+            ],
+            [
+              102,
+              182
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Current trends show account for an percentage.",
+          "text_sha256": "d3a9172085c83424e19f4ebaebb17d291a2fd9b3219d20b174a6923dc40ef919",
+          "reason": null,
+          "root_token": "show",
+          "subject_head": "trends",
+          "complement_head": "percentage",
+          "mandatory_token_indices": [
+            1,
+            2,
+            8,
+            9,
+            14
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            8,
+            9,
+            10,
+            12
+          ],
+          "validation": {
+            "words": 7,
+            "root": "show",
+            "subject_tokens": [
+              "trends"
+            ],
+            "complement_tokens": [
+              "account",
+              "percentage"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 15,
+      "plan": {
+        "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+        "object": "healthy aging",
+        "predicate": "has proven benefits that support",
+        "subject": "Lifelong participation in social, creative, and physical activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging",
+          "body_sha256": "ff8de515a69860a09aad9548204526b8544a77d71f0f1c3e03f5c4f7a8b6cc50",
+          "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+          "span_locations": [
+            [
+              0,
+              67
+            ],
+            [
+              68,
+              100
+            ],
+            [
+              101,
+              114
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Lifelong participation in social, activities has proven benefits.",
+          "text_sha256": "d88783b1fd2afa3288d0b7c31339325110e02b0005f6a72a103cedbf8b0710e7",
+          "reason": null,
+          "root_token": "proven",
+          "subject_head": "participation",
+          "complement_head": "benefits",
+          "mandatory_token_indices": [
+            1,
+            10,
+            11,
+            12
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 8,
+            "root": "proven",
+            "subject_tokens": [
+              "activities"
+            ],
+            "complement_tokens": [
+              "benefits"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 16,
+      "plan": {
+        "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+        "object": "all of us to enjoy",
+        "predicate": "have built and continue to build healthy and vibrant communities for",
+        "subject": "Older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy",
+          "body_sha256": "1c1f103fd798164e3fc1d436471434231c1d80d22a3d417d01ff5ad4a4e5d1b2",
+          "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              81
+            ],
+            [
+              82,
+              100
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "adults have built continue to build communities to.",
+          "text_sha256": "c34899cbfa93d6f99a64c98ecc7a18ee21db82888e354807b1dcf890823a8ed5",
+          "reason": null,
+          "root_token": "built",
+          "subject_head": "adults",
+          "complement_head": "communities",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11,
+            16
+          ],
+          "selected_units": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11,
+            16
+          ],
+          "validation": {
+            "words": 8,
+            "root": "built",
+            "subject_tokens": [
+              "adults"
+            ],
+            "complement_tokens": [
+              "build",
+              "communities"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 17,
+      "plan": {
+        "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+        "object": "“thank you” to a generation",
+        "predicate": "is one of many opportunities to say",
+        "subject": "May 2012"
+      },
+      "metrics": {
+        "base": {
+          "body": "May 2012 is one of many opportunities to say “thank you” to a generation",
+          "body_sha256": "24e16d8325aa35f6db5676b6e51f7c6d27d793e23116d44ba8f047e958ae1ec6",
+          "evidence": "May 2012 is one of many opportunities to say “thank you” to a generation that has enriched the lives of the community.",
+          "span_locations": [
+            [
+              0,
+              8
+            ],
+            [
+              9,
+              44
+            ],
+            [
+              45,
+              72
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": false,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 18,
+      "plan": {
+        "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+        "object": "the four senior multipurpose facilities",
+        "predicate": "will also feature events at",
+        "subject": "The month-long celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month-long celebration will also feature events at the four senior multipurpose facilities",
+          "body_sha256": "bf6f1dc7f101b6261930174e8ead117b8137c41a2feac37c11596ee5569510d6",
+          "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              26
+            ],
+            [
+              27,
+              54
+            ],
+            [
+              55,
+              94
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month-long celebration will also feature events.",
+          "text_sha256": "2f637e981cc4cbe2ff41d92a2b86542781612854c0d5b8155273d369388f8c1e",
+          "reason": null,
+          "root_token": "feature",
+          "subject_head": "celebration",
+          "complement_head": "events",
+          "mandatory_token_indices": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "feature",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "events"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 19,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "volunteer services at the facilities",
+        "predicate": "include appreciation luncheons to express thanks to those who provide",
+        "subject": "Activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities",
+          "body_sha256": "c62b90f9bb71a7c137925f0881c96970077276ec346f57dcb8cc6c464c49c872",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": [
+            [
+              0,
+              10
+            ],
+            [
+              11,
+              80
+            ],
+            [
+              81,
+              117
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 20,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "Fulton County Senior Multipurpose Facilities",
+        "predicate": "introduce the surrounding community to the services and resources provided by",
+        "subject": "Community Days"
+      },
+      "metrics": {
+        "base": {
+          "body": "Community Days introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities",
+          "body_sha256": "a22b79e03c1f9a9904e40e257dd7da480dc87befd66607c7ec5451718a114f23",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": [
+            [
+              119,
+              133
+            ],
+            [
+              137,
+              214
+            ],
+            [
+              215,
+              259
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": null,
+          "reason": "insufficient_safe_dependency_units",
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 21,
+      "plan": {
+        "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+        "object": "health and fitness activities",
+        "predicate": "include Mother’s Day celebrations, fashion shows and",
+        "subject": "Activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Activities include Mother’s Day celebrations, fashion shows and health and fitness activities",
+          "body_sha256": "d080a0c03ee16f90491af6ff3deaeae2af8b18a74ac79e339f0a44f7f7938e18",
+          "evidence": "Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother’s Day celebrations, fashion shows and health and fitness activities.",
+          "span_locations": null,
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": false,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 22,
+      "plan": {
+        "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+        "object": "older Americans",
+        "predicate": "is when the nation honors",
+        "subject": "The month of May"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month of May is when the nation honors older Americans",
+          "body_sha256": "0d8dbaa9143fe2daed766df7866df5f026e8e0cf635ab8ede7d17239b6875e62",
+          "evidence": "The month of May is when the nation honors older Americans and the theme for 2012 —Never Too Old to Play!— recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities.",
+          "span_locations": [
+            [
+              0,
+              16
+            ],
+            [
+              17,
+              42
+            ],
+            [
+              43,
+              58
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month is nation honors older Americans.",
+          "text_sha256": "8d270cf4756e00def88add30a39063ea329ffe18d40e07abc6f015b5e137dd39",
+          "reason": "pruned_validation_failed",
+          "root_token": "is",
+          "subject_head": "month",
+          "complement_head": "Americans",
+          "mandatory_token_indices": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ],
+          "selected_units": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 7,
+            "root": "is",
+            "subject_tokens": [
+              "month",
+              "nation"
+            ],
+            "complement_tokens": [
+              "honors",
+              "Americans"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.1111111111111111,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 23,
+      "plan": {
+        "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+        "object": "when the Fulton County Board of Commissioners issues a proclamation",
+        "predicate": "officially begins May 2",
+        "subject": "The celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The celebration officially begins May 2 when the Fulton County Board of Commissioners issues a proclamation",
+          "body_sha256": "7a0ad347fab2f0959d486a201da401a2d743a222094daf0e6d2ac10efe6202a4",
+          "evidence": "The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County.",
+          "span_locations": [
+            [
+              0,
+              15
+            ],
+            [
+              16,
+              39
+            ],
+            [
+              41,
+              108
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "celebration begins Fulton County Board issues proclamation.",
+          "text_sha256": "3f1624d59a023f854e65c235f36bba883816b41ac97c1ac69255fd249f805a0d",
+          "reason": "pruned_validation_failed",
+          "root_token": "begins",
+          "subject_head": "celebration",
+          "complement_head": "proclamation",
+          "mandatory_token_indices": [
+            1,
+            3,
+            8,
+            9,
+            10,
+            13,
+            15
+          ],
+          "selected_units": [
+            1,
+            3,
+            8,
+            9,
+            10,
+            13,
+            15
+          ],
+          "validation": {
+            "words": 7,
+            "root": "begins",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "proclamation"
+            ],
+            "original_modals": [
+              "may"
+            ],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": false
+            },
+            "pass": false
+          }
+        },
+        "maximum_prior_jaccard": 0.7142857142857143,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": false,
+          "normalized_unique": true,
+          "prior_jaccard": true
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 24,
+      "plan": {
+        "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+        "object": "12:10 p.m. at Turner Field",
+        "predicate": "continues on May 3, 2012, at",
+        "subject": "The observance"
+      },
+      "metrics": {
+        "base": {
+          "body": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field",
+          "body_sha256": "23aaef2fbdfde0c9f8ea257c7ae83a310c312dc3e3921aaa124ff8a460bc37c3",
+          "evidence": "The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field.",
+          "span_locations": [
+            [
+              0,
+              14
+            ],
+            [
+              15,
+              43
+            ],
+            [
+              44,
+              70
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": false,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": false
+        },
+        "pruning": {
+          "text": null,
+          "reason": "base_plan_rejected",
+          "selected_units": [],
+          "validation": null
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": false,
+          "dependency_prune": false,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 25,
+      "plan": {
+        "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+        "object": "multipurpose facility participants",
+        "predicate": "will distribute tickets through raffles for",
+        "subject": "County staff"
+      },
+      "metrics": {
+        "base": {
+          "body": "County staff will distribute tickets through raffles for multipurpose facility participants",
+          "body_sha256": "a6832fa40e5163d1409c1e5a94e1140c9557c48a61b8f19696353301c41e7d5f",
+          "evidence": "County staff will distribute tickets through raffles for multipurpose facility participants.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              56
+            ],
+            [
+              57,
+              91
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "County staff will distribute tickets through raffles multipurpose facility participants.",
+          "text_sha256": "f01bc483419b7c379dea1b3be85314273a7f421a8943f8c9ab8c0636db84fa6e",
+          "reason": null,
+          "root_token": "distribute",
+          "subject_head": "staff",
+          "complement_head": "tickets",
+          "mandatory_token_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 10,
+            "root": "distribute",
+            "subject_tokens": [
+              "staff"
+            ],
+            "complement_tokens": [
+              "tickets",
+              "raffles"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 26,
+      "plan": {
+        "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+        "object": "the “Reach Out, Be our Guest Program",
+        "predicate": "are a part of",
+        "subject": "The tickets"
+      },
+      "metrics": {
+        "base": {
+          "body": "The tickets are a part of the “Reach Out, Be our Guest Program",
+          "body_sha256": "4df25b9c0aea54a56cc025f6072309fe3c6b90bb5a092f0c30594fa282545499",
+          "evidence": "The tickets are a part of the “Reach Out, Be our Guest Program.",
+          "span_locations": [
+            [
+              0,
+              11
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              26,
+              62
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The tickets are a part of the Reach Out,.",
+          "text_sha256": "8cdd6d94865b19c5017f32174a63674f1e208afac13871483119c4f60f00a299",
+          "reason": null,
+          "root_token": "are",
+          "subject_head": "tickets",
+          "complement_head": "part",
+          "mandatory_token_indices": [
+            1,
+            2,
+            4
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "validation": {
+            "words": 9,
+            "root": "are",
+            "subject_tokens": [
+              "tickets"
+            ],
+            "complement_tokens": [
+              "part",
+              "Out"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 27,
+      "plan": {
+        "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+        "object": "healthy aging",
+        "predicate": "has proven benefits that support",
+        "subject": "Lifelong participation in social, creative, and physical activities"
+      },
+      "metrics": {
+        "base": {
+          "body": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging",
+          "body_sha256": "ff8de515a69860a09aad9548204526b8544a77d71f0f1c3e03f5c4f7a8b6cc50",
+          "evidence": "Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging.",
+          "span_locations": [
+            [
+              0,
+              67
+            ],
+            [
+              68,
+              100
+            ],
+            [
+              101,
+              114
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "Lifelong participation in social, activities has proven benefits.",
+          "text_sha256": "d88783b1fd2afa3288d0b7c31339325110e02b0005f6a72a103cedbf8b0710e7",
+          "reason": null,
+          "root_token": "proven",
+          "subject_head": "participation",
+          "complement_head": "benefits",
+          "mandatory_token_indices": [
+            1,
+            10,
+            11,
+            12
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "validation": {
+            "words": 8,
+            "root": "proven",
+            "subject_tokens": [
+              "activities"
+            ],
+            "complement_tokens": [
+              "benefits"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 28,
+      "plan": {
+        "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+        "object": "all of us to enjoy",
+        "predicate": "have built and continue to build healthy and vibrant communities for",
+        "subject": "Older adults"
+      },
+      "metrics": {
+        "base": {
+          "body": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy",
+          "body_sha256": "1c1f103fd798164e3fc1d436471434231c1d80d22a3d417d01ff5ad4a4e5d1b2",
+          "evidence": "Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy.",
+          "span_locations": [
+            [
+              0,
+              12
+            ],
+            [
+              13,
+              81
+            ],
+            [
+              82,
+              100
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "adults have built continue to build communities to.",
+          "text_sha256": "c34899cbfa93d6f99a64c98ecc7a18ee21db82888e354807b1dcf890823a8ed5",
+          "reason": null,
+          "root_token": "built",
+          "subject_head": "adults",
+          "complement_head": "communities",
+          "mandatory_token_indices": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11,
+            16
+          ],
+          "selected_units": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11,
+            16
+          ],
+          "validation": {
+            "words": 8,
+            "root": "built",
+            "subject_tokens": [
+              "adults"
+            ],
+            "complement_tokens": [
+              "build",
+              "communities"
+            ],
+            "original_modals": [],
+            "final_modals": [],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": true,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    },
+    {
+      "batch": 1,
+      "index": 29,
+      "plan": {
+        "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+        "object": "the four senior multipurpose facilities",
+        "predicate": "will also feature events at",
+        "subject": "The month-long celebration"
+      },
+      "metrics": {
+        "base": {
+          "body": "The month-long celebration will also feature events at the four senior multipurpose facilities",
+          "body_sha256": "bf6f1dc7f101b6261930174e8ead117b8137c41a2feac37c11596ee5569510d6",
+          "evidence": "The month-long celebration will also feature events at the four senior multipurpose facilities.",
+          "span_locations": [
+            [
+              0,
+              26
+            ],
+            [
+              27,
+              54
+            ],
+            [
+              55,
+              94
+            ]
+          ],
+          "checks": {
+            "evidence_in_source": true,
+            "ordered_nonoverlapping_spans": true,
+            "span_punctuation": true,
+            "span_boundaries": true,
+            "resolved_subject": true,
+            "not_question_evidence": true,
+            "not_initial_conditional_clause": true
+          },
+          "pass": true
+        },
+        "pruning": {
+          "text": "The month-long celebration will also feature events.",
+          "text_sha256": "2f637e981cc4cbe2ff41d92a2b86542781612854c0d5b8155273d369388f8c1e",
+          "reason": null,
+          "root_token": "feature",
+          "subject_head": "celebration",
+          "complement_head": "events",
+          "mandatory_token_indices": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "selected_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "validation": {
+            "words": 7,
+            "root": "feature",
+            "subject_tokens": [
+              "celebration"
+            ],
+            "complement_tokens": [
+              "events"
+            ],
+            "original_modals": [
+              "will"
+            ],
+            "final_modals": [
+              "will"
+            ],
+            "checks": {
+              "word_bounds": true,
+              "one_terminal_period": true,
+              "one_sentence": true,
+              "verbal_root": true,
+              "explicit_subject": true,
+              "resolved_subject": true,
+              "object_or_complement": true,
+              "negation_preserved": true,
+              "modals_preserved": true
+            },
+            "pass": true
+          }
+        },
+        "maximum_prior_jaccard": 1.0,
+        "checks": {
+          "base_plan": true,
+          "dependency_prune": true,
+          "normalized_unique": false,
+          "prior_jaccard": false
+        },
+        "eligible": false
+      },
+      "selected": false,
+      "selection_reason": "pruner_rejected"
+    }
+  ],
+  "facts": [
+    "the theme for 2012 recognizes the value to.",
+    "the Fulton County Board issues a proclamation.",
+    "The Atlanta Braves will take on the Philadelphia Phillies.",
+    "County staff will distribute tickets through raffles multipurpose facility participants.",
+    "The tickets are a part of the Reach Out,.",
+    "older adults represent one of the groups.",
+    "Fulton County is among communities that have increased efforts.",
+    "Current trends show account for an percentage.",
+    "Lifelong participation in social, activities has proven benefits.",
+    "adults have built continue to build communities.",
+    "a generation has enriched the lives of the community.",
+    "The month-long celebration will also feature events.",
+    "Community Days introduce the surrounding community to the services.",
+    "May Fulton County will shine the spotlight."
+  ],
+  "passage": "the theme for 2012 recognizes the value to. the Fulton County Board issues a proclamation. The Atlanta Braves will take on the Philadelphia Phillies. County staff will distribute tickets through raffles multipurpose facility participants. The tickets are a part of the Reach Out,. older adults represent one of the groups. Fulton County is among communities that have increased efforts. Current trends show account for an percentage. Lifelong participation in social, activities has proven benefits. adults have built continue to build communities. a generation has enriched the lives of the community. The month-long celebration will also feature events. Community Days introduce the surrounding community to the services. May Fulton County will shine the spotlight.",
+  "passage_sha256": "6fc51914935ab928ef854dbd6a0b5d9bf90c2e9b2787b6fad482243a6cf73abf",
+  "structure": {
+    "fact_count": 14,
+    "words": 113,
+    "fact_words": [
+      8,
+      7,
+      9,
+      10,
+      9,
+      7,
+      9,
+      7,
+      8,
+      7,
+      9,
+      7,
+      9,
+      7
+    ],
+    "checks": {
+      "exact_fact_count": false,
+      "all_fact_structure": true,
+      "total_word_bounds": true,
+      "joined_sentence_count": false,
+      "normalized_unique": true
+    },
+    "pass": false
+  },
+  "selection": {
+    "selected_facts": 14,
+    "required_facts": 15,
+    "pass": false
+  }
+}

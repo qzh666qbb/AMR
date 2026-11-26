@@ -1,0 +1,31 @@
+{
+  "status": "recorded_without_relabeling",
+  "observations": [
+    {
+      "kind": "surface_gate_false_positive",
+      "affected_prompt_ids": [
+        "c4-validation-290",
+        "c4-validation-295"
+      ],
+      "cause": "The ASCII-only token normalization maps the abbreviation U.S. to us and therefore triggers the first/second-person check.",
+      "decision_impact": "none",
+      "reason": "Both outputs independently fail the frozen 7-10 word-per-fact gate; c4-validation-290 also exceeds the total-word bound and fails style."
+    },
+    {
+      "kind": "review_schema_alias",
+      "affected_prompt_ids": [
+        "c4-validation-294"
+      ],
+      "cause": "The grounding review returned candidate_claim and source_evidence while the decoder required claim and evidence.",
+      "decision_impact": "none",
+      "reason": "The saved review marks all_atomic=false, while the generated output independently fails the frozen structure and style gates."
+    }
+  ],
+  "artifact_sha256": {
+    "generated_c4_validation_290": "81a8eb691b3d208565b736c8ea49048c16b69215d05fd6e4ae3b6c52e88e3cd8",
+    "generated_c4_validation_295": "dbaef9fc7072274cf757363bc6a9eea51b586c5723cc87e2bf0a9da32b68a692",
+    "review_c4_validation_294": "b6f531d5260c315bcae6edd315c2bfa04e1130fd1d983cb25500f82806ee5383",
+    "summary": "452c6255cf25740718716a90370c027a42f7060e5008a651f0f20bb266c88aa6"
+  },
+  "policy": "Do not modify the frozen runner, saved labels, document denominator, or continuation decision."
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1496",
+  "ordinal": 0,
+  "request_sha256": "01943299ca5b191464dce5ce8d922a3801623eb563ee71b9c3b0be05d93ac5fd",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nSteven Goode questioned his romance with Kimberly Kisselovich after his mother sent a cryptic video message during the shopping task. Her warning not to let history repeat itself left Steven worried, so he asked the Diary Room when it was recorded while Kimberly fretted. Ash Harrison, Helen Wood and Winston Showan gossiped about Kimberly's potential relationship status, with Winston wondering whether she dates Hugh Hefner. Steven later admitted in bed that he is falling in love with Kimberly but complained she should have been more honest about her past. Kimberly said she had been in a relationship before entering the house, though on a break for the summer, and later felt like a horrible person."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:36:55.433422+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "43aef7f5-6dfa-4f74-aead-f57b795a3b30",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 76,
+      "total_tokens": 332,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 256
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 4, \"nonredundancy\": 4, \"severe_problem\": false, \"reason\": \"The passage is generally fluent and coherent, with a clear narrative flow connecting the events. It is mostly nonredundant, though some details could be more tightly integrated. No severe problems.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1942214170000085
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-254-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "f11fa1ca86063fcdb197abc10bb0f38c7095870a76e83d099b3b3cb75237e431",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe question concerns Alice Smith. The question concerns a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\n\nCANDIDATE 0:\nThe question pertains to Alice Smith. The question pertains to a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\n\nCANDIDATE 1:\nThe question pertains to Alice Smith. The question pertains to a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\n\nCANDIDATE 2:\nThe question concerns Alice Smith. The question pertains to a concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith. Alice, question the concept by Alice Smith.\n\nCANDIDATE 3:\nThe query pertains to Alice Smith. The query pertains to a concept by Alice Smith. Alice, query the concept by Alice Smith. Alice, query the concept by Alice Smith. Alice, query the concept by Alice Smith."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:21:08.767346+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d7c27c50-7b9f-4886-968f-df034bd7f9ae",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 312,
+      "completion_tokens": 258,
+      "total_tokens": 570,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 312
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The rewrite preserves all entities, relations, and events. 'Pertains to' is a valid synonym for 'concerns' and does not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0; all entities, relations, and events are preserved with synonymous phrasing.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Only the second sentence uses 'pertains to' instead of 'concerns'; all entities, relations, and events remain unchanged.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Replaces 'question' with 'query' throughout. While 'query' is a near-synonym, it slightly shifts the framing from a question to a query, but no entities, numbers, polarity, modality, attribution, events, or relations are changed.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.191836041999977
+}

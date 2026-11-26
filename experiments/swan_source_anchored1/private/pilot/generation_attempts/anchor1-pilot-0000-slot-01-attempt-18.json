@@ -1,0 +1,115 @@
+{
+  "allocation_id": "anchor1-pilot-0000",
+  "slot": 1,
+  "source_sha256": "9ee4b68dc58867e8a06e7ebfe1af4d0df15dcc4d4e8f2d363901dd3966b800a4",
+  "context_sha256": "05c493113038054651ada7ad2dd577e59106070e7929cb713f9286a94d78b9e7",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    21,
+    22,
+    11,
+    43,
+    3,
+    12,
+    44,
+    42,
+    7
+  ],
+  "attempt": 18,
+  "call_id": "anchor1-pilot-0000-slot-01-attempt-18",
+  "template_index": 12,
+  "template_sha256": "65059c65a909f9c81803b83126e9862862cd740f2872a83296157e673fd8c894",
+  "user_prompt_sha256": "52970e4633907896411875bd90d147d98b6f415ea711f6e2cf197c076b3b49dc",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Almost all major government agencies have their own public-relations staff, often as a stand-alone department with a director.",
+  "candidate_sha256": "0181e49f33f85619d5f9c2f3f8ac7e8dd6fafbbec841c34f0667118959146dff",
+  "call_sha256": "1fe7f11b85befb47dc54ed542811042361c0fb9fc963ff61d137492330b66e10",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 23,
+    "total_tokens": 802,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 523
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "91ed8639-9437-48f8-a4d5-a69d212b28df",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 18,
+    "anchor_content_lemma_overlap": [
+      "agency",
+      "department",
+      "director",
+      "government",
+      "relation",
+      "staff",
+      "stand"
+    ],
+    "prior_token_jaccard": [
+      0.09090909090909091
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "case",
+        "department",
+        "director",
+        "government",
+        "medium",
+        "relation",
+        "staff",
+        "stand",
+        "support"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "agency",
+        "department",
+        "director",
+        "government",
+        "relation",
+        "staff",
+        "stand"
+      ]
+    }
+  },
+  "raw_amr": "(h / have-03\n      :ARG0 (a / agency\n            :poss (g / government-organization\n                  :ARG0-of (g2 / govern-01))\n            :ARG1-of (m / major-02)\n            :mod (a2 / all\n                  :mod (a3 / almost)))\n      :ARG1 (s / staff-01\n            :ARG0 a\n            :ARG1 (r / relation-03\n                  :ARG1 (p / public-02)))\n      :manner (h2 / have-03\n            :ARG0 a\n            :ARG1 (d / department\n                  :mod (s2 / stand-alone)\n                  :ARG0-of (h3 / have-org-role-91\n                        :ARG2 (d2 / director)))\n            :frequency (o / often)))",
+  "raw_amr_sha256": "fd4a1b399a332b38651a0c9322de07d429014b68db7e6dd83b3185af782ad55c",
+  "normalized_amr": "(x0 / have-03\n    :ARG0 (x1 / agency\n              :poss (x5 / government-organization\n                        :ARG0-of (g2 / govern-01))\n              :ARG1-of (m / major-02)\n              :mod (x4 / all\n                       :mod (x9 / almost)))\n    :ARG1 (x2 / staff-01\n              :ARG0 x1\n              :ARG1 (x6 / relation-03\n                        :ARG1 (x10 / public-02)))\n    :manner (x3 / have-03\n                :ARG0 x1\n                :ARG1 (x7 / department\n                          :mod (x11 / stand-alone)\n                          :ARG0-of (h3 / have-org-role-91\n                                       :ARG2 (d2 / director)))\n                :frequency (x8 / often)))",
+  "normalized_amr_sha256": "971b738f2896723d55a5d16ba9edd07f1bea761c77ac3fa25b63986f69e33f24",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N\n              :poss (x5 / N\n                        :ARG0-of (g2 / V))\n              :ARG1-of (m / V)\n              :mod (x4 / N\n                       :mod (x9 / N)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x6 / N\n                        :ARG1 (x10 / N)))\n    :manner (x3 / V\n                :ARG0 x1\n                :ARG1 (x7 / NE\n                          :mod (x11 / V)\n                          :ARG0-of (h3 / V\n                                       :ARG2 (d2 / N)))\n                :frequency (x8 / N)))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N\n              :poss (x5 / N\n                        :ARG0-of (g2 / V))\n              :ARG1-of (m / V)\n              :mod (x4 / N\n                       :mod (x9 / N)))\n    :ARG1 (x2 / V\n              :ARG0 x1\n              :ARG1 (x6 / N\n                        :ARG1 (x10 / N)))\n    :manner (x3 / V\n                :ARG0 x1\n                :ARG1 (x7 / NE\n                          :mod (x11 / V)\n                          :ARG0-of (h3 / V\n                                       :ARG2 (d2 / N)))\n                :frequency (x8 / N)))",
+  "candidate_template_amr_sha256": "3dcea4f8dd3f7fc42bb34b27198b316e11147d01ccc82b01ad8509a5074d68ce",
+  "score_seed": 4240102411,
+  "threshold": 0.75,
+  "score": 0.17080982498738334,
+  "accepted": false
+}

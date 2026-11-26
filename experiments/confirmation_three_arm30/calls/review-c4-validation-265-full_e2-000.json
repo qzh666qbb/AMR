@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-265-full_e2",
+  "ordinal": 0,
+  "request_sha256": "ca4982b35871c7d051f9a456f4546520a4f8dfbf8adc2c9e5bdbaa2438b13c4c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nA person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.\n\nCANDIDATE 0:\nAn object is used by a person. Clarithromycin is a macrolide antibiotic. An infection is treated by clarithromycin. An infection is treated by clarithromycin immediately. Clarithromycin is a macrolide antibiotic.\n\nCANDIDATE 1:\nAn object is used by a person. Clarithromycin is a macrolide antibiotic. An infection is treated by clarithromycin. An infection is treated immediately by clarithromycin. Clarithromycin is a macrolide antibiotic.\n\nCANDIDATE 2:\nAn object is used by a person. Clarithromycin is a macrolide antibiotic. An infection is treated by clarithromycin. An infection is treated by clarithromycin immediately. Clarithromycin is a macrolide antibiotic.\n\nCANDIDATE 3:\nAn immediate treatment of an infection is achieved through the use of an object by a person, and that object is the macrolide antibiotic Clarithromycin; the macrolide antibiotic in question is Clarithromycin."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:38:43.162248+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "e4d66b24-4117-4b89-bec6-9dfa02bcbc47",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 316,
+      "completion_tokens": 209,
+      "total_tokens": 525,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 316
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and the immediacy modifier are preserved; only voice changes.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, relations, and the immediacy modifier are preserved; only voice and adverb placement change.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical semantic content to the source with only passive voice rewrites.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the relation by making the person's use of the object the means of immediate treatment, and omits the separate statement that Clarithromycin treats an infection.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.4899881250000817
+}

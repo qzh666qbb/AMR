@@ -1,0 +1,119 @@
+{
+  "status": "frozen_before_power_computation",
+  "created_at": "2026-09-15T11:53:04.147311+00:00",
+  "protocol": {
+    "workflow": "swan_partial_coverage_detector_power_audit",
+    "denominator": 12,
+    "target_probabilities": [
+      0.8,
+      0.9,
+      0.98,
+      1.0
+    ],
+    "minimum_documents": 3,
+    "fixed_primary": {
+      "bank": "bank50 historical reference",
+      "lambda": 0.25,
+      "threshold": 2.33,
+      "strict_greater_than": true
+    },
+    "calibrated_sensitivity": {
+      "bank": "bank100",
+      "lambda": 0.10655737704918032,
+      "threshold": 2.1265867503525167,
+      "strict_greater_than": true,
+      "cannot_authorize_injection": true
+    },
+    "no_api_parser_s2match_injection_detection_or_attack": true
+  },
+  "inputs": {
+    "quality_documents": [
+      {
+        "prompt_id": "c4-train-00002-00000014",
+        "short_slots": 4
+      },
+      {
+        "prompt_id": "c4-train-00002-00000017",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000035",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000047",
+        "short_slots": 0
+      },
+      {
+        "prompt_id": "c4-train-00002-00000064",
+        "short_slots": 5
+      },
+      {
+        "prompt_id": "c4-train-00002-00000071",
+        "short_slots": 6
+      },
+      {
+        "prompt_id": "c4-train-00002-00000075",
+        "short_slots": 1
+      },
+      {
+        "prompt_id": "c4-train-00002-00000088",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000092",
+        "short_slots": 1
+      },
+      {
+        "prompt_id": "c4-train-00002-00000110",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000116",
+        "short_slots": 3
+      },
+      {
+        "prompt_id": "c4-train-00002-00000136",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000150",
+        "short_slots": 2
+      },
+      {
+        "prompt_id": "c4-train-00002-00000176",
+        "short_slots": 1
+      }
+    ],
+    "quality_document_count": 14,
+    "quality_manifest_sha256": "f2d1ea804d595d4db9e1208638864d9acc2e8c7016ccbb8e318c5b353848aaf8",
+    "oracle_original_units": 150,
+    "oracle_original_green": 147,
+    "oracle_target_green_rate": 0.98,
+    "calibrated_lambda": 0.10655737704918032,
+    "calibrated_threshold": 2.1265867503525167,
+    "calibration_human_test_fpr": 0.03,
+    "calibration_machine_quality_documents": 13,
+    "calibration_machine_quality_gate": 18
+  },
+  "dependencies": {
+    "experiments/swan_bank100_null_calibration1/audit.json": "cee7dbe53616822dd9a42970a723f6cc60572b6f514c930af00c7a8d852fce0e",
+    "experiments/swan_bank100_null_calibration1/manifest.json": "61ec14e2f432fce87259a224e355b176ef5d41a9359195dfdaf67812926aecb7",
+    "experiments/swan_bank100_null_calibration1/protocol.md": "2b027fb1cec39e0725007abfaa0101f5f4ac8f69e0570d63cf010b26754d1b2e",
+    "experiments/swan_bank100_null_calibration1/recovery_verification.json": "8a94dbdc24aab957aa29fded6ea8a84e3acb2af8ccc07a35ccef9d4e554da49f",
+    "experiments/swan_bank100_null_calibration1/summary.json": "946f16625b5c5122fb24520f99f87b0fbe320c7d3578ccaf81ca4925d695ad3f",
+    "experiments/swan_oracle_composition1/audit.json": "25a955f08aa797f039366ca794d8188238ce79f44fecb14b1b589e13d28f1f92",
+    "experiments/swan_oracle_composition1/manifest.json": "063474923c4d274ecee6b4bf03aee16dd50cd4e3d9ac24b3fc4673ddad15948b",
+    "experiments/swan_oracle_composition1/protocol.md": "53d07e36ff33a04b1f0b3a267f19e6377da3ca672cc42aee2c5c7b9f77fe3009",
+    "experiments/swan_oracle_composition1/recovery_verification.json": "cac9e23cf237a5d1727797a5c93da63e2b66cda4ead2ecf9635d36bb1d69e353",
+    "experiments/swan_oracle_composition1/summary.json": "af7ad93a20f2c1c3db094168c00ab866e2f08f5bab49e84734c364bcdc0b414e",
+    "experiments/swan_partial_coverage_power1/protocol.md": "220cb84ea30410c8d6964a98d36b8fe01f2c396ccadadc0054d3d4eee38520e9",
+    "experiments/swan_quality_first_windows4/audit.json": "ad4d6198899ff2e0a7afcab5cb282d4b358eecbf6f729a61543eb6041cef217b",
+    "experiments/swan_quality_first_windows4/manifest.json": "f2d1ea804d595d4db9e1208638864d9acc2e8c7016ccbb8e318c5b353848aaf8",
+    "experiments/swan_quality_first_windows4/protocol.md": "0af8adbbc1f8f6168dc088b8e653f7e460fc585acdae05a7860fde3d16c61f7c",
+    "experiments/swan_quality_first_windows4/recovery_verification.json": "128b845c7f082ce843f9741a50cec80b94bfa1bf3fdf21d727060a180fa4d4f9",
+    "experiments/swan_quality_first_windows4/summary.json": "6152abf3548e95d89dd6442eeea4cc376ff250419caf833efe07121d48572094",
+    "scripts/audit_swan_partial_coverage_power.py": "d24ce5b90e48a5401758113af028faab5e5b76cefc4c82e26b105a951198d493",
+    "scripts/run_swan_partial_coverage_power.py": "a271a697d9fc8087615d6c9881b62d30a9240e321ca7c5bacdc6206b16ed531b"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "prompt_id": "c4-validation-276",
+  "pair_index": 0,
+  "source_slots": [
+    0,
+    1
+  ],
+  "manifest_sha256": "9fde56f2fca625a536d404dbdffdcd600105879dc8b37ef75c5ff0167124480c",
+  "composed_raw_amr": "(m / multi-sentence\n    :snt1 (a3 / read-01\n        :mode imperative\n        :ARG0 (a4 / you)\n        :ARG1 (a0 / article\n            :topic (a2 / person\n                :name (a1 / name\n                    :op1 \"Philip\"\n                    :op2 \"Roth\"))))\n    :snt2 (b0 / change-01\n        :ARG0 (b4 / person\n            :name (b2 / name\n                :op1 \"Philip\"\n                :op2 \"Roth\"))\n        :ARG1 (b6 / something)\n        :ARG2 (b1 / entry\n            :medium (b5 / publication\n                :name (b3 / name\n                    :op1 \"Wikipedia\")))))",
+  "composed_amr": "(x0 / N\n    :snt1 (x1 / V\n              :mode imperative\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :topic (x8 / NE\n                                   :name (x11 / N\n                                              :op1 \"NE\"\n                                              :op2 \"NE\"))))\n    :snt2 (x2 / V\n              :ARG0 (x5 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :ARG1 (x6 / N)\n              :ARG2 (x7 / N\n                        :medium (x10 / NE\n                                     :name (x12 / N\n                                                :op1 \"NE\")))))",
+  "reparsed_amr": "(x0 / N\n    :snt1 (x3 / V\n              :mode imperative\n              :ARG0 (x6 / N)\n              :ARG1 (x7 / N\n                        :topic (x8 / NE\n                                   :name (x10 / N\n                                              :op1 \"NE\"\n                                              :op2 \"NE\"))))\n    :snt2 (x4 / V\n              :ARG0 x8)\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :medium (x5 / NE\n                          :name (x9 / N\n                                    :op1 \"NE\"))))",
+  "triple_counts": {
+    "original_sum": 28,
+    "composition": 31,
+    "reparse": 26
+  },
+  "bank": {
+    "composition_scores": [
+      0.32230932203232876,
+      0.4583333333333333,
+      0.2670162429363209,
+      0.13722847903488103,
+      0.3538298186819879,
+      0.4513762170920316,
+      0.13722847903488103,
+      0.27352883422745067,
+      0.27352883422745067,
+      0.3381040489627884,
+      0.280367055083137,
+      0.5106382978723405,
+      0.23627390264937123,
+      0.31463529055536854,
+      0.25641025641025644,
+      0.48979591836734687,
+      0.4800000000000001,
+      0.23036705508313698,
+      0.18036705508313697,
+      0.31463529055536854,
+      0.4800000000000001,
+      0.21052631578947367,
+      0.4,
+      0.18499185136731996,
+      0.22474834642257266,
+      0.34146341463414637,
+      0.31463529055536854,
+      0.25641025641025644,
+      0.2670162429363209,
+      0.3538298186819879,
+      0.23627390264937123,
+      0.31463529055536854,
+      0.18986005798224945,
+      0.36225433817441616,
+      0.30033368643921543,
+      0.4242936440665096,
+      0.39124277734830637,
+      0.4782608695652174,
+      0.2,
+      0.32230932203232876,
+      0.25641025641025644,
+      0.3255813953488372,
+      0.39124277734830637,
+      0.6181818181818182,
+      0.3073181907750111,
+      0.44000000000000006,
+      0.18036705508313697,
+      0.3333333333333333,
+      0.3825484934072329,
+      0.4836392125692809
+    ],
+    "composition_max": 0.6181818181818182,
+    "composition_green": false,
+    "saved_original_max": [
+      0.9285714285714286,
+      0.7647058823529412
+    ],
+    "saved_original_green": [
+      true,
+      true
+    ],
+    "saved_reparse_max": 0.6399999999999999,
+    "saved_reparse_green": false
+  },
+  "targets": [
+    {
+      "slot": 0,
+      "text_sha256": "4933d3f4cf8980d41af488b2e6337b411c85b07a05eb96c9d259de837f1fb3a6",
+      "raw_amr_sha256": "da218fc2ca67360d6d2521acdfe6624b55237f9ed9b78c07755726ea9c0f94a8",
+      "amr_sha256": "07ad483cfd559b26aded44f105d07fe87f54dcda969107dfb99b54eca5596b70",
+      "chosen_template_sha256": "ab8d2103952edcef233865646f4ab08d81602f2abd711597eefde868f3ba6fe0",
+      "chosen_template_index": 37,
+      "accepted": true,
+      "saved_target_score": 0.888888888888889,
+      "saved_bank_max": 0.9285714285714286,
+      "scores": {
+        "original": {
+          "observations": [
+            0.888888888888889,
+            0.888888888888889,
+            0.888888888888889,
+            0.888888888888889,
+            0.888888888888889
+          ],
+          "median": 0.888888888888889
+        },
+        "composition": {
+          "observations": [
+            0.4782608695652174,
+            0.4782608695652174,
+            0.4782608695652174,
+            0.4782608695652174,
+            0.4782608695652174
+          ],
+          "median": 0.4782608695652174
+        },
+        "reparse": {
+          "observations": [
+            0.5365853658536585,
+            0.5365853658536585,
+            0.5365853658536585,
+            0.5365853658536585,
+            0.5365853658536585
+          ],
+          "median": 0.5365853658536585
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "text_sha256": "cd2a9516677d23331c28eda7f222a68b55c84bc33bd5206e84f8bb70d50f268b",
+      "raw_amr_sha256": "24201349aede99ed1a5046c4fb35699cddda9519a76d43c23d23ece31eab4a93",
+      "amr_sha256": "5079b38204690be50ff215adbf4b552098f3038a8f62a86f0de4b0846ea28359",
+      "chosen_template_sha256": "466ff62480d750c4d241a6f67f49383ad56b5061d531387a70947aabbb9abdfb",
+      "chosen_template_index": 4,
+      "accepted": false,
+      "saved_target_score": 0.5433815072616243,
+      "saved_bank_max": 0.7647058823529412,
+      "scores": {
+        "original": {
+          "observations": [
+            0.5433815072616243,
+            0.5433815072616243,
+            0.5433815072616243,
+            0.5433815072616243,
+            0.5433815072616243
+          ],
+          "median": 0.5433815072616243
+        },
+        "composition": {
+          "observations": [
+            0.3538298186819879,
+            0.3538298186819879,
+            0.3538298186819879,
+            0.3538298186819879,
+            0.3538298186819879
+          ],
+          "median": 0.3538298186819879
+        },
+        "reparse": {
+          "observations": [
+            0.40038637377172315,
+            0.40038637377172315,
+            0.40038637377172315,
+            0.40038637377172315,
+            0.40038637377172315
+          ],
+          "median": 0.40038637377172315
+        }
+      }
+    }
+  ],
+  "composition_reparse_similarity": {
+    "observations": [
+      0.7796610169491525,
+      0.7796610169491525,
+      0.7796610169491525,
+      0.8135593220338982,
+      0.8135593220338982
+    ],
+    "median": 0.7796610169491525
+  },
+  "new_s2match_observations": 85,
+  "elapsed_seconds": 0.28337958299999855
+}

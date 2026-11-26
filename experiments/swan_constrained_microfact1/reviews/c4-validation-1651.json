@@ -1,0 +1,72 @@
+{
+  "prompt_id": "c4-validation-1651",
+  "source_sha256": "627d358643d7178cf10e37d735562fe14aed4bbc14fac735e887cce53682e4f1",
+  "passage_sha256": "93d5ea78ef7daf33cb4d2e063e5bfdc29d3904afe570159cfe4c025ce194ce7e",
+  "runtime_sha256": "0c52c4fc7c514640f396fd5cd64fac7ebecca4c4e39bf2caf8cf389788e7d263",
+  "style_request_sha256": "91ef2cedd3e5b02799809421dccbc7fea35ed988a1ceabda901f7bf97c327e93",
+  "grounding_request_sha256": "becae10997823550d77f2d17ad5f3857bb5235ad49bc44a0d56fae209ed4219d",
+  "style_response": {
+    "id": "8ffa3dc9-ef15-4b4b-9ba4-b38aaaf4511b",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 314,
+      "completion_tokens": 74,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 314
+    },
+    "content": "{\"fluency\": 1, \"coherence\": 1, \"nonredundancy\": 1, \"severe_problem\": true, \"reason\": \"The passage consists almost entirely of the same sentence repeated many times with minor variations, plus two truncated fragments. It is largely repetitive, incoherent, and nonsensical as standalone prose.\"}",
+    "finish_reason": "stop"
+  },
+  "grounding_response": {
+    "id": "22f27aec-1edb-4c73-bc75-fa749b18ec5f",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1005,
+      "completion_tokens": 130,
+      "total_tokens": 1135,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1005
+    },
+    "content": "{\"faithfulness\": 1, \"atomicity\": 2, \"self_containment\": 2, \"unsupported_claim\": true, \"contradiction\": true, \"duplicate_fact\": true, \"issues\": [\"unsupported\", \"contradicts source\", \"duplicate\", \"incomplete\", \"wrong actor\"], \"reason\": \"All candidate facts are unsupported: SOURCE states the U.S. withdrew from the nuclear deal, not Russia or the USSR. The facts are also near-duplicates, some are incomplete fragments, and they contradict the source by attributing withdrawal to the wrong country.\"}",
+    "finish_reason": "stop"
+  },
+  "style": {
+    "fluency": 1,
+    "coherence": 1,
+    "nonredundancy": 1,
+    "severe_problem": true,
+    "reason": "The passage consists almost entirely of the same sentence repeated many times with minor variations, plus two truncated fragments. It is largely repetitive, incoherent, and nonsensical as standalone prose."
+  },
+  "grounding": {
+    "faithfulness": 1,
+    "atomicity": 2,
+    "self_containment": 2,
+    "unsupported_claim": true,
+    "contradiction": true,
+    "duplicate_fact": true,
+    "issues": [
+      "unsupported",
+      "contradicts source",
+      "duplicate",
+      "incomplete",
+      "wrong actor"
+    ],
+    "reason": "All candidate facts are unsupported: SOURCE states the U.S. withdrew from the nuclear deal, not Russia or the USSR. The facts are also near-duplicates, some are incomplete fragments, and they contradict the source by attributing withdrawal to the wrong country."
+  },
+  "decode_errors": {},
+  "gates": {
+    "structure": false,
+    "selection": false,
+    "style": false,
+    "facts": false,
+    "atomicity": false
+  },
+  "quality_pass": false
+}

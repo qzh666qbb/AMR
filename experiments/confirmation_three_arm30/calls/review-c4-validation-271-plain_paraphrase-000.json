@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-271-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "76dedc7360975d0087ee5de503422396b5e5d3b863a4c89177eea25776dc5713",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThe United Kingdom is an idea about one European Union. The United Kingdom leaving the European Union means something. The United Kingdom proposes an idea. The United Kingdom leaving the European Union means something. An idea about the European Union.\n\nCANDIDATE 0:\nThe United Kingdom represents a concept regarding a single European Union. The United Kingdom's departure from the European Union signifies something. The United Kingdom puts forward a concept. The United Kingdom's exit from the European Union signifies something. A concept concerning the European Union.\n\nCANDIDATE 1:\nThe United Kingdom represents a concept regarding a single European Union. The United Kingdom's departure from the European Union signifies something. The United Kingdom puts forward a concept. The United Kingdom exiting the European Union signifies something. A concept concerning the European Union.\n\nCANDIDATE 2:\nThe UK represents a notion regarding a single European Union. The UK’s exit from the European Union signifies something. The UK puts forward a notion. The UK’s departure from the European Union signifies something. A notion concerning the European Union.\n\nCANDIDATE 3:\nThe UK represents a notion regarding a single EU. The UK’s departure from the EU signifies something. The UK puts forward a concept. The UK exiting the EU signifies something. A notion concerning the EU."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:20:39.375932+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f84ed09e-56ba-4813-90f1-aecd7b47f202",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 331,
+      "completion_tokens": 217,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 331
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved; wording changes are synonymous and do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Semantic content is fully preserved; minor grammatical variation in 'exiting' does not change meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Abbreviations and synonym substitutions preserve all entities, events, and relations without semantic change.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Meaning is largely preserved, but 'concept' in one sentence differs slightly from the repeated 'notion' used elsewhere, introducing minor lexical inconsistency without changing core semantics.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.1419214590000593
+}

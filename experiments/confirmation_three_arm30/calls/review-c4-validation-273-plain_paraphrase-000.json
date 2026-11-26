@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-273-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "a138e46dcac2fb47f4d77f601812bf1a95cf44683de7587edb81bef24c0fd785",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDoes Deerfield Beach not exist? Deerfield Beach means something to someone. Consider the beach. Consider the beach. Someone named the beach Deerfield Beach.\n\nCANDIDATE 0:\nDoes Deerfield Beach not exist? Deerfield Beach signifies something to somebody. Think about the beach. Think about the beach. Somebody gave the beach the name Deerfield Beach.\n\nCANDIDATE 1:\nIs it not the case that Deerfield Beach does not exist? Deerfield Beach signifies something to someone. Think about the beach. Think about the beach. A person gave the beach the name Deerfield Beach.\n\nCANDIDATE 2:\nIs it not the case that Deerfield Beach does not exist? To someone, Deerfield Beach holds meaning. Think about the beach. Think about the beach. An individual gave the beach the name Deerfield Beach.\n\nCANDIDATE 3:\nIs it not the case that Deerfield Beach does not exist? Deerfield Beach holds significance for someone. Think about the beach. Think about the beach. An individual gave the beach the name Deerfield Beach."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:32:24.707245+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "ae61d07d-1a7d-4264-89f3-64441c8465b0",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 289,
+      "completion_tokens": 270,
+      "total_tokens": 559,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 289
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves the rhetorical question, the claim that Deerfield Beach means something to someone, the repeated beach consideration, and the naming event without changing entities, polarity, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', which reverses the polarity of the question.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', reversing the polarity of the question.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the initial question from 'Does Deerfield Beach not exist?' to 'Is it not the case that Deerfield Beach does not exist?', reversing the polarity of the question.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5493980000001102
+}

@@ -1,0 +1,170 @@
+{
+  "scope": "Frozen E4 ablation attacked documents (amr_guided / no_amr, 50 each) and the same 250 human references rescored under two 25-template subsets of the public 50-template SWAN bank",
+  "threshold": 2.33,
+  "source_bank_size": 50,
+  "target_bank_size": 25,
+  "target_bank_overlap": 14,
+  "bank_definitions": {
+    "first25": "first 25 templates of the ordered public 50-template bank",
+    "random25": "random.Random(20260725).sample of 25 templates from the same bank"
+  },
+  "arms": {
+    "amr_guided": {
+      "source_bank50": {
+        "n_human": 250,
+        "n_machine": 50,
+        "mean_human_z": -0.8261782999266291,
+        "mean_machine_z": 3.5759866288018842,
+        "median_machine_z": 3.8729833462074166,
+        "auroc_recomputed": 0.99516,
+        "machine_escape": 3,
+        "machine_escape_rate": 0.06,
+        "machine_escape_rate_ci95": [
+          0.012548587835333858,
+          0.16548194660377374
+        ],
+        "human_false_positive": 1,
+        "human_false_positive_rate": 0.004,
+        "auroc_csv": 0.995,
+        "tpr_at_fpr1_csv": 0.94,
+        "tpr_at_fpr5_csv": 0.98
+      },
+      "target_banks": {
+        "first25": {
+          "n_human": 250,
+          "n_machine": 50,
+          "mean_human_z": -0.9170643091176292,
+          "mean_machine_z": 3.32811569464461,
+          "median_machine_z": 3.8729833462074166,
+          "auroc_recomputed": 0.99564,
+          "machine_escape": 4,
+          "machine_escape_rate": 0.08,
+          "machine_escape_rate_ci95": [
+            0.022227963654929524,
+            0.19234278359596307
+          ],
+          "human_false_positive": 1,
+          "human_false_positive_rate": 0.004,
+          "auroc_csv": 0.996,
+          "tpr_at_fpr1_csv": 0.92,
+          "tpr_at_fpr5_csv": 0.98,
+          "paired_mean_delta_z": -0.24787093415727462,
+          "paired_median_delta_z": 0.0,
+          "paired_min_delta_z": -2.065591117977289,
+          "paired_max_delta_z": 0.0,
+          "spearman_with_source": 0.6463800640000873,
+          "threshold_flips": 1,
+          "pointwise_le_source_count": 50
+        },
+        "random25": {
+          "n_human": 250,
+          "n_machine": 50,
+          "mean_human_z": -0.9418514025333565,
+          "mean_machine_z": 3.452051161723247,
+          "median_machine_z": 3.8729833462074166,
+          "auroc_recomputed": 0.99308,
+          "machine_escape": 4,
+          "machine_escape_rate": 0.08,
+          "machine_escape_rate_ci95": [
+            0.022227963654929524,
+            0.19234278359596307
+          ],
+          "human_false_positive": 1,
+          "human_false_positive_rate": 0.004,
+          "auroc_csv": 0.993,
+          "tpr_at_fpr1_csv": 0.92,
+          "tpr_at_fpr5_csv": 0.96,
+          "paired_mean_delta_z": -0.12393546707863733,
+          "paired_median_delta_z": 0.0,
+          "paired_min_delta_z": -2.065591117977289,
+          "paired_max_delta_z": 0.0,
+          "spearman_with_source": 0.843508063895192,
+          "threshold_flips": 1,
+          "pointwise_le_source_count": 50
+        }
+      }
+    },
+    "no_amr": {
+      "source_bank50": {
+        "n_human": 250,
+        "n_machine": 50,
+        "mean_human_z": -0.8303094821625836,
+        "mean_machine_z": 3.627338628131997,
+        "median_machine_z": 3.8729833462074166,
+        "auroc_recomputed": 0.9994,
+        "machine_escape": 2,
+        "machine_escape_rate": 0.04,
+        "machine_escape_rate_ci95": [
+          0.004881433426164311,
+          0.13713762560396797
+        ],
+        "human_false_positive": 1,
+        "human_false_positive_rate": 0.004,
+        "auroc_csv": 0.999,
+        "tpr_at_fpr1_csv": 0.96,
+        "tpr_at_fpr5_csv": 1.0
+      },
+      "target_banks": {
+        "first25": {
+          "n_human": 250,
+          "n_machine": 50,
+          "mean_human_z": -0.9170643091176292,
+          "mean_machine_z": 3.338155871615177,
+          "median_machine_z": 3.8729833462074166,
+          "auroc_recomputed": 0.99892,
+          "machine_escape": 5,
+          "machine_escape_rate": 0.1,
+          "machine_escape_rate_ci95": [
+            0.03327509358902267,
+            0.21813536643420278
+          ],
+          "human_false_positive": 1,
+          "human_false_positive_rate": 0.004,
+          "auroc_csv": 0.999,
+          "tpr_at_fpr1_csv": 0.9,
+          "tpr_at_fpr5_csv": 1.0,
+          "paired_mean_delta_z": -0.28918275651682035,
+          "paired_median_delta_z": 0.0,
+          "paired_min_delta_z": -2.065591117977289,
+          "paired_max_delta_z": 0.0,
+          "spearman_with_source": 0.6613846439751048,
+          "threshold_flips": 3,
+          "pointwise_le_source_count": 50
+        },
+        "random25": {
+          "n_human": 250,
+          "n_machine": 50,
+          "mean_human_z": -0.9418514025333565,
+          "mean_machine_z": 3.5034031610533605,
+          "median_machine_z": 3.8729833462074166,
+          "auroc_recomputed": 0.99912,
+          "machine_escape": 4,
+          "machine_escape_rate": 0.08,
+          "machine_escape_rate_ci95": [
+            0.022227963654929524,
+            0.19234278359596307
+          ],
+          "human_false_positive": 1,
+          "human_false_positive_rate": 0.004,
+          "auroc_csv": 0.999,
+          "tpr_at_fpr1_csv": 0.92,
+          "tpr_at_fpr5_csv": 1.0,
+          "paired_mean_delta_z": -0.12393546707863731,
+          "paired_median_delta_z": 0.0,
+          "paired_min_delta_z": -1.0327955589886444,
+          "paired_max_delta_z": 0.0,
+          "spearman_with_source": 0.8388682105983085,
+          "threshold_flips": 2,
+          "pointwise_le_source_count": 50
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Both target banks are subsets of the source bank, not independently constructed secret banks.",
+    "The attacked documents are the weak E4 ablation arms; the strict feedback-driven attack is audited separately in planE_transfer_strict30.",
+    "Scores under a subset bank are pointwise <= source-bank scores (removing templates cannot raise a best match), so transfer can only look marginally easier for the attacker.",
+    "n=50 attacked documents per arm; escape-rate confidence intervals are wide.",
+    "No watermark documents were re-embedded for the target banks; this is a detector-side rescore, not a full re-generation threat model."
+  ]
+}

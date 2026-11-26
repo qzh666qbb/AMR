@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1646",
+  "ordinal": 0,
+  "request_sha256": "91042c1ac8d7877e1431df1cc342034a053f6e12693f996c1e091b50105a4989",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate CANDIDATE against SOURCE using only source-relative support. The candidate contains 15 numbered-by-position sentences but no visible numbering. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail lacks source support and contradiction true if any detail conflicts with SOURCE. Mark all_atomic true only if every sentence expresses one main factual proposition. Mark all_self_contained true only if every sentence has explicit referents and can be understood without unresolved cross-sentence pronouns. Return duplicate_pairs as pairs of zero-based sentence indices that repeat the same claim. For every factual, atomicity or reference problem, add an issue with zero-based index, candidate claim, source evidence (empty if absent), and reason. Return JSON only with keys faithfulness, unsupported_claim, contradiction, all_atomic, all_self_contained, duplicate_pairs, issues.\n\nINPUT_JSON:\n{\"source\": \"The month of May is when the nation honors older Americans and the theme for 2012 \\u2014Never Too Old to Play!\\u2014 recognizes the value that older adults continue to bring to our communities through spirited participation in social and faith groups, service organizations, and other activities. Throughout May, Fulton County will shine the spotlight on the important role older adults play in our community. The celebration officially begins May 2, when the Fulton County Board of Commissioners issues a proclamation honoring senior adults living in Fulton County. The observance continues on May 3, 2012, at 12:10 p.m. at Turner Field. The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities. Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television). County staff will distribute tickets through raffles for multipurpose facility participants. The tickets are a part of the \\u201cReach Out, Be our Guest Program. Braves players who have contributed to the \\u201cReach Out, Be Our Guest Program\\u201d include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado. With a population of 177,755 persons age 55 years or older, making up 19.3% of the total Fulton county population, older adults represent one of the fastest growing and most vibrant groups in the population. As large numbers of baby-boomers reach retirement age, Fulton County is among many communities that have increased efforts to provide meaningful opportunities for older adults\\u2014many of whom remain physically and socially active through their 80s and beyond. Current trends show that people over age 60 account for an ever-growing percentage of participants in community service positions, faith-based organizations, online social networking as well as arts and recreational groups. Lifelong participation in social, creative, and physical activities has proven benefits that support healthy aging. Older adults have built and continue to build healthy and vibrant communities for all of us to enjoy. May 2012 is one of many opportunities to say \\u201cthank you\\u201d to a generation that has enriched the lives of the community. The month-long celebration will also feature events at the four senior multipurpose facilities. Activities include appreciation luncheons to express thanks to those who provide volunteer services at the facilities, Community Days to introduce the surrounding community to the services and resources provided by Fulton County Senior Multipurpose Facilities, Mother\\u2019s Day celebrations, fashion shows and health and fitness activities.\", \"candidate_facts\": [\"May is the month when the nation honors older Americans.\", \"Fulton County celebrates older adults throughout May with special events.\", \"Fulton County's 2012 celebration began May 2 with a proclamation honoring senior adults.\", \"The 2012 theme Never Too Old to Play recognizes older adults' community contributions.\", \"Fulton County's 2012 celebration continues May 3 at Turner Field.\", \"The Atlanta Braves donated 200 tickets to Fulton County Seniors.\", \"Fulton County staff distribute game tickets through raffles for multipurpose facility participants.\", \"The Atlanta Braves will play the Philadelphia Phillies on May 3, 2012.\", \"Seniors can listen to the May 3 game on WNNX 100.5.\", \"Fulton County's older population includes 177,755 persons age 55 or older.\", \"Fulton County's older adults make up 19.3 percent of its total population.\", \"The 2012 observance at Turner Field begins at 12:10 p.m.\", \"The tickets are part of the Reach Out, Be Our Guest Program.\", \"Braves players Tim Hudson and Chipper Jones contributed to the Reach Out, Be Our Guest Program.\", \"Brian McCann contributed to the Reach Out, Be Our Guest Program.\"]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1800,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:19:02.763578+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "008c8c92-36a4-49c9-9b6a-700c0fd70f91",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1009,
+      "completion_tokens": 512,
+      "total_tokens": 1521,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1009
+    },
+    "content": "{\n  \"faithfulness\": 4,\n  \"unsupported_claim\": true,\n  \"contradiction\": false,\n  \"all_atomic\": true,\n  \"all_self_contained\": true,\n  \"duplicate_pairs\": [],\n  \"issues\": [\n    {\n      \"index\": 5,\n      \"candidate_claim\": \"The Atlanta Braves donated 200 tickets to Fulton County Seniors.\",\n      \"source_evidence\": \"The Atlanta Braves will take on the Philadelphia Phillies as they honor Fulton County Seniors through the donation of 200 tickets to senior multipurpose facilities.\",\n      \"reason\": \"The source says the donation was 200 tickets to senior multipurpose facilities, not directly to Fulton County Seniors as a group; the candidate slightly overstates the recipient.\"\n    },\n    {\n      \"index\": 8,\n      \"candidate_claim\": \"Seniors can listen to the May 3 game on WNNX 100.5.\",\n      \"source_evidence\": \"Seniors can also listen to the game on WNNX 100.5 NN 680 or tune in to SPSO (Television).\",\n      \"reason\": \"The source lists WNNX 100.5, NN 680, and SPSO as listening options; the candidate omits the other options but does not contradict the source.\"\n    },\n    {\n      \"index\": 13,\n      \"candidate_claim\": \"Braves players Tim Hudson and Chipper Jones contributed to the Reach Out, Be Our Guest Program.\",\n      \"source_evidence\": \"Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.\",\n      \"reason\": \"The source lists six contributing players; the candidate names only two, which is supported but incomplete.\"\n    },\n    {\n      \"index\": 14,\n      \"candidate_claim\": \"Brian McCann contributed to the Reach Out, Be Our Guest Program.\",\n      \"source_evidence\": \"Braves players who have contributed to the “Reach Out, Be Our Guest Program” include Tim Hudson, Chipper Jones, Brian McCann, Craig Kimbrel, Michael Bourn and Martin Prado.\",\n      \"reason\": \"This repeats part of the same list already partially stated in sentence 13, creating redundancy rather than a new independent fact.\"\n    }\n  ]\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.7709858329999975
+}

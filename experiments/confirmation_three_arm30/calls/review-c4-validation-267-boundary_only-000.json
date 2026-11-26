@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-267-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "28396fbd87fb715e8e9f3613aa71afd0a01d00eae91ff5947839e41e25dc5bc2",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nLook at the coastal campus. A device observes something. Look at the coastal campus. The coastal campus is about the University of Delaware. Look at the coastal campus.\n\nCANDIDATE 0:\nLook at the coastal campus; a device observes something. Look at the coastal campus, which is about the University of Delaware. Look at the coastal campus.\n\nCANDIDATE 1:\nLooking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus.\n\nCANDIDATE 2:\nLook at the coastal campus, where a device observes something, and look at the coastal campus; the coastal campus is about the University of Delaware, so look at the coastal campus.\n\nCANDIDATE 3:\nLooking at the coastal campus, a device observes something; looking at the coastal campus, the coastal campus is about the University of Delaware, and looking at the coastal campus."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:47:52.249726+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f13377c5-3026-4761-83f5-92641453daf2",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 263,
+      "completion_tokens": 223,
+      "total_tokens": 486,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 263
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all entities, events, relations, and repeated instructions; only punctuation and a relative clause change.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Most content is preserved, but the final imperative 'Look at the coastal campus' is changed into a fragment coordinated with 'looking,' weakening the directive.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the main entities and events, but adds a causal 'so' relation not present in the source.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 3,\n    \"major_error\": false,\n    \"reason\": \"Same as candidate 1: content mostly preserved, but the final imperative is changed into a fragment rather than a directive.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.9762928329998886
+}

@@ -1,0 +1,161 @@
+{
+  "prompt_id": "c4-validation-266",
+  "group_sha256": "080a6b81126a54a445c79d975f0f270b3604441ac494bd26228461d083a10b2e",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-266",
+      "candidate": 0,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "reference_sha256": "6481d420eef702906dc7f7a53493086a10562cb11e51068e262c65e816e9a296",
+      "mask_sha256": "dc2ddac22174f4960e8d67dea4839fbb438391dd01f767181bee31a4d5145048",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Skyera acquired the startup, and Skyera is important, and the company made a purchase.",
+      "attack_sha256": "5820b7d7395779c82e8c6209d9b2181c3bdc36ec407a2830fed2af259ea30afd",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Skyera acquired the startup, and Skyera is important, and the company made a purchase.",
+          "raw_amr": "# ::snt Skyera acquired the startup, and Skyera is important, and the company made a purchase.\n(a / and\n      :op1 (a2 / acquire-01\n            :ARG0 (c / company\n                  :name (n / name\n                        :op1 \"Skyera\"))\n            :ARG1 (s / startup))\n      :op2 (ii / important-01\n            :ARG1 c)\n      :op3 (p / purchase-01\n            :ARG0 c))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x6 / N\n                                 :op1 \"NE\"))\n             :ARG1 (x5 / V))\n    :op2 (x2 / ADJ\n             :ARG1 x4)\n    :op3 (x3 / V\n             :ARG0 x4))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main events and relations: Skyera acquired the startup, Skyera is important, and the company made a purchase. Slight loss of the source's ambiguity about who bought whom in one sentence, but no changed entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "candidate": 1,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "reference_sha256": "6481d420eef702906dc7f7a53493086a10562cb11e51068e262c65e816e9a296",
+      "mask_sha256": "dc2ddac22174f4960e8d67dea4839fbb438391dd01f767181bee31a4d5145048",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "By acquiring the startup, Skyera took over the emerging business. Skyera is significant, and the company made an acquisition.",
+      "attack_sha256": "8643f3a9b8f3bac8c31308d378cc3e193e4b6571abd724d6a976d31d914d4ae2",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "By acquiring the startup, Skyera took over the emerging business.",
+          "raw_amr": "# ::snt By acquiring the startup, Skyera took over the emerging business.\n(t / take-over-12\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (b / business\n            :ARG0-of (e / emerge-02))\n      :manner (a / acquire-01\n            :ARG0 c\n            :ARG1 (s / startup)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0-of (e / V))\n    :manner (x3 / V\n                :ARG0 x1\n                :ARG1 (x5 / V)))"
+        },
+        {
+          "text": "Skyera is significant, and the company made an acquisition.",
+          "raw_amr": "# ::snt Skyera is significant, and the company made an acquisition.\n(a / and\n      :op1 (s / significant-02\n            :ARG1 (c / company\n                  :name (n / name\n                        :op1 \"Skyera\")))\n      :op2 (a2 / acquire-01\n            :ARG0 c))",
+          "amr": "(x0 / N\n    :op1 (x1 / ADJ\n             :ARG1 (x3 / NE\n                       :name (x4 / N\n                                 :op1 \"NE\")))\n    :op2 (x2 / V\n             :ARG0 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning: Skyera acquired the startup, Skyera is significant, and the company made an acquisition. Adds 'emerging business' as a descriptor, but this does not materially change the entities, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "candidate": 2,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "reference_sha256": "6481d420eef702906dc7f7a53493086a10562cb11e51068e262c65e816e9a296",
+      "mask_sha256": "dc2ddac22174f4960e8d67dea4839fbb438391dd01f767181bee31a4d5145048",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Skyera, a company of some significance, bought the startup. The emerging business was taken over by Skyera. Skyera carried out the acquisition.",
+      "attack_sha256": "18fec4b3f71e97606911c55526854e735984023872b137ae3732d91ea46a6f14",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Skyera, a company of some significance, bought the startup.",
+          "raw_amr": "# ::snt Skyera, a company of some significance, bought the startup.\n(b / buy-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\")\n            :ARG1-of (s / significant-02\n                  :mod (s2 / some)))\n      :ARG1 (s3 / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\")\n              :ARG1-of (s / ADJ\n                          :mod (s2 / N)))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "The emerging business was taken over by Skyera.",
+          "raw_amr": "# ::snt The emerging business was taken over by Skyera.\n(t / take-over-12\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (b / business\n            :ARG0-of (e / emerge-02)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0-of (e / V)))"
+        },
+        {
+          "text": "Skyera carried out the acquisition.",
+          "raw_amr": "# ::snt Skyera carried out the acquisition.\n(a / acquire-01\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main events and relations, including Skyera buying the startup and being significant. The passive construction and added descriptor 'emerging business' do not alter the core meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-266",
+      "candidate": 3,
+      "source": "Buy the startup. Skyera was bought by the startup. Skyera bought the startup. Skyera is significant to an extent. The company bought something.",
+      "source_sha256": "ea8273f43d77ff65dbfd852e17fe56ae4f83be6d4327130e41981474ec864689",
+      "reference_sha256": "6481d420eef702906dc7f7a53493086a10562cb11e51068e262c65e816e9a296",
+      "mask_sha256": "dc2ddac22174f4960e8d67dea4839fbb438391dd01f767181bee31a4d5145048",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "Skyera took over the startup. Skyera is significant. The company made an acquisition.",
+      "attack_sha256": "a6a3f013cc9a7ab9d759e42c41d4821f2dc050706e415f93b5b704b19862bdb1",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Skyera took over the startup.",
+          "raw_amr": "# ::snt Skyera took over the startup.\n(t / take-over-12\n      :ARG0 (c / company\n            :name (n / name\n                  :op1 \"Skyera\"))\n      :ARG1 (s / startup))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V))"
+        },
+        {
+          "text": "Skyera is significant.",
+          "raw_amr": "# ::snt Skyera is significant.\n(s / significant-02\n      :ARG1 (f / facility\n            :name (n / name\n                  :op1 \"Skyera\")))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x2 / N\n                        :op1 \"NE\")))"
+        },
+        {
+          "text": "The company made an acquisition.",
+          "raw_amr": "# ::snt The company made an acquisition.\n(a / acquire-01\n      :ARG0 (c / company))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N))"
+        }
+      ],
+      "surface": {
+        "length_ok": false,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core events and relations: Skyera took over the startup, Skyera is significant, and the company made an acquisition. No major semantic changes to entities, events, or relations."
+      },
+      "quality_valid": false
+    }
+  ],
+  "no_feedback_candidate": 1
+}

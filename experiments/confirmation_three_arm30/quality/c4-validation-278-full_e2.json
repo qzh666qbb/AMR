@@ -1,0 +1,162 @@
+{
+  "group_sha256": "0b83fdc0f203521454aa8cb99816e05e4b88d219fbba73699b70359f44e1f3c6",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-278",
+      "arm": "full_e2",
+      "candidate": 0,
+      "source": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "source_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "attack": "Noelle Foley, one of Mick Foley's daughters, holds significance for him. Today, she is speaking. Something is discussed by Mick Foley. Mick Foley has a daughter: Noelle Foley.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Noelle Foley, one of Mick Foley's daughters, holds significance for him.",
+          "raw_amr": "# ::snt Noelle Foley, one of Mick Foley's daughters, holds significance for him.\n(s / significant-02\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\")\n            :ARG1-of (ii / include-91\n                  :ARG2 (p2 / person\n                        :ARG0-of (h / have-rel-role-91\n                              :ARG1 (p3 / person\n                                    :name (n2 / name\n                                          :op1 \"Mick\"\n                                          :op2 \"Foley\"))\n                              :ARG2 (d / daughter)))))\n      :ARG2 p3)",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG1-of (ii / V\n                           :ARG2 (p2 / N\n                                     :ARG0-of (h / N\n                                                 :ARG1 (x2 / NE\n                                                           :name (x4 / N\n                                                                     :op1 \"NE\"\n                                                                     :op2 \"NE\"))\n                                                 :ARG2 (d / NE)))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "Today, she is speaking.",
+          "raw_amr": "# ::snt Today, she is speaking.\n(s / speak-01\n      :ARG0 (s2 / she)\n      :time (t / today))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :time (x2 / N))"
+        },
+        {
+          "text": "Something is discussed by Mick Foley.",
+          "raw_amr": "# ::snt Something is discussed by Mick Foley.\n(d / discuss-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Mick Foley has a daughter: Noelle Foley.",
+          "raw_amr": "# ::snt Mick Foley has a daughter: Noelle Foley.\n(h / have-rel-role-91\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\"))\n      :ARG1 (p2 / person\n            :name (n2 / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG2 (d / daughter))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x3 / NE))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, relations, events, and polarity; only rephrases and omits the redundant final sentence without changing meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-278",
+      "arm": "full_e2",
+      "candidate": 1,
+      "source": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "source_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "attack": "To Mick Foley, Noelle Foley—one of his daughters—holds importance; that same Noelle Foley is speaking today, while something is being discussed by Mick Foley, and Mick Foley’s daughter Noelle Foley is one among his daughters.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "To Mick Foley, Noelle Foley—one of his daughters—holds importance; that same Noelle Foley is speaking today, while something is being discussed by Mick Foley, and Mick Foley’s daughter Noelle Foley is one among his daughters.",
+          "raw_amr": "# ::snt To Mick Foley, Noelle Foley—one of his daughters—holds importance; that same Noelle Foley is speaking today, while something is being discussed by Mick Foley, and Mick Foley’s daughter Noelle Foley is one among his daughters.\n(o / opine-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG1 (h / hold-01\n            :ARG0 (p2 / person\n                  :name (n2 / name\n                        :op1 \"Noelle\"\n                        :op2 \"Foley\")\n                  :ARG1-of (ii / include-91\n                        :ARG2 (p3 / person\n                              :ARG0-of (h2 / have-rel-role-91\n                                    :ARG1 p\n                                    :ARG2 (d / daughter)))))\n            :ARG1 (ii2 / important-01\n                  :ARG1 p2)\n            :ARG1-of (c / cause-01\n                  :ARG0 (a / and\n                        :op1 (s / speak-01\n                              :ARG0 p2\n                              :time (t / today)\n                              :time (d2 / discuss-01\n                                    :ARG0 p\n                                    :ARG1 (s2 / something)))\n                        :op2 (ii3 / include-91\n                              :ARG1 (p4 / person\n                                    :name (n3 / name\n                                          :op1 \"Noelle\"\n                                          :op2 \"Foley\")\n                                    :ARG0-of (h3 / have-rel-role-91\n                                          :ARG1 p\n                                          :ARG2 (d3 / daughter)))\n                              :ARG2 (p5 / person\n                                    :ARG0-of (h4 / have-rel-role-91\n                                          :ARG1 p\n                                          :ARG2 (d4 / daughter))))))))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG0 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\")\n                        :ARG1-of (ii / V\n                                     :ARG2 (p3 / N\n                                               :ARG0-of (h2 / N\n                                                            :ARG1 x1\n                                                            :ARG2 (d / NE)))))\n              :ARG1 (x5 / ADJ\n                        :ARG1 x4)\n              :ARG1-of (c / V\n                          :ARG0 (a / N\n                                   :op1 (s / V\n                                           :ARG0 x4\n                                           :time (t / N)\n                                           :time (d2 / V\n                                                     :ARG0 x1\n                                                     :ARG1 (s2 / N)))\n                                   :op2 (ii3 / V\n                                             :ARG1 (p4 / NE\n                                                       :name (n3 / N\n                                                                 :op1 \"NE\"\n                                                                 :op2 \"NE\")\n                                                       :ARG0-of (h3 / N\n                                                                    :ARG1 x1\n                                                                    :ARG2 (d3 / NE)))\n                                             :ARG2 (p5 / N\n                                                       :ARG0-of (h4 / N\n                                                                    :ARG1 x1\n                                                                    :ARG2 (d4 / NE))))))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves core meaning but adds 'one among his daughters,' which slightly changes the relation from a specific daughter to one of multiple daughters, though this is already implied in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-278",
+      "arm": "full_e2",
+      "candidate": 2,
+      "source": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "source_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "attack": "Noelle Foley, one of Mick Foley’s daughters, holds significance for Mick Foley. Today, Noelle Foley speaks, and Mick Foley talks about something. Mick Foley has a daughter who is Noelle Foley.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Noelle Foley, one of Mick Foley’s daughters, holds significance for Mick Foley.",
+          "raw_amr": "# ::snt Noelle Foley, one of Mick Foley’s daughters, holds significance for Mick Foley.\n(s / significant-02\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\")\n            :ARG1-of (ii / include-91\n                  :ARG2 (p2 / person\n                        :ARG0-of (h / have-rel-role-91\n                              :ARG1 (p3 / person\n                                    :name (n2 / name\n                                          :op1 \"Mick\"\n                                          :op2 \"Foley\"))\n                              :ARG2 (d / daughter)))))\n      :ARG2 p3)",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG1-of (ii / V\n                           :ARG2 (p2 / N\n                                     :ARG0-of (h / N\n                                                 :ARG1 (x2 / NE\n                                                           :name (x4 / N\n                                                                     :op1 \"NE\"\n                                                                     :op2 \"NE\"))\n                                                 :ARG2 (d / NE)))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "Today, Noelle Foley speaks, and Mick Foley talks about something.",
+          "raw_amr": "# ::snt Today, Noelle Foley speaks, and Mick Foley talks about something.\n(a / and\n      :op1 (s / speak-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Noelle\"\n                        :op2 \"Foley\")))\n      :op2 (t / talk-01\n            :ARG0 (p2 / person\n                  :name (n2 / name\n                        :op1 \"Mick\"\n                        :op2 \"Foley\"))\n            :ARG1 (s2 / something))\n      :time (t2 / today))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x4 / NE\n                       :name (x7 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\")))\n    :op2 (x2 / V\n             :ARG0 (x5 / NE\n                       :name (x8 / N\n                                 :op1 \"NE\"\n                                 :op2 \"NE\"))\n             :ARG1 (x6 / N))\n    :time (x3 / N))"
+        },
+        {
+          "text": "Mick Foley has a daughter who is Noelle Foley.",
+          "raw_amr": "# ::snt Mick Foley has a daughter who is Noelle Foley.\n(h / have-rel-role-91\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\"))\n      :ARG1 (p2 / person\n            :name (n2 / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG2 (d / daughter))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x3 / NE))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Faithfully preserves all entities, relations, events, and polarity; wording changes are semantically equivalent."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-278",
+      "arm": "full_e2",
+      "candidate": 3,
+      "source": "A daughter of Mick Foley is Noelle Foley. Noelle Foley is important to Mick Foley. Noelle Foley talks today. Mick Foley discusses something. One daughter of Mick Foley is Noelle Foley.",
+      "source_sha256": "b89cf32c5978562a11b756c393af64bdad20972920659f16272a232da8356f80",
+      "attack": "Noelle Foley, one of Mick Foley's daughters, holds significance for him. Today, she is speaking. Something is discussed by Mick Foley. Mick Foley has a daughter: Noelle Foley.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Noelle Foley, one of Mick Foley's daughters, holds significance for him.",
+          "raw_amr": "# ::snt Noelle Foley, one of Mick Foley's daughters, holds significance for him.\n(s / significant-02\n      :ARG1 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\")\n            :ARG1-of (ii / include-91\n                  :ARG2 (p2 / person\n                        :ARG0-of (h / have-rel-role-91\n                              :ARG1 (p3 / person\n                                    :name (n2 / name\n                                          :op1 \"Mick\"\n                                          :op2 \"Foley\"))\n                              :ARG2 (d / daughter)))))\n      :ARG2 p3)",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")\n              :ARG1-of (ii / V\n                           :ARG2 (p2 / N\n                                     :ARG0-of (h / N\n                                                 :ARG1 (x2 / NE\n                                                           :name (x4 / N\n                                                                     :op1 \"NE\"\n                                                                     :op2 \"NE\"))\n                                                 :ARG2 (d / NE)))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "Today, she is speaking.",
+          "raw_amr": "# ::snt Today, she is speaking.\n(s / speak-01\n      :ARG0 (s2 / she)\n      :time (t / today))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :time (x2 / N))"
+        },
+        {
+          "text": "Something is discussed by Mick Foley.",
+          "raw_amr": "# ::snt Something is discussed by Mick Foley.\n(d / discuss-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG1 (s / something))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N))"
+        },
+        {
+          "text": "Mick Foley has a daughter: Noelle Foley.",
+          "raw_amr": "# ::snt Mick Foley has a daughter: Noelle Foley.\n(h / have-rel-role-91\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Noelle\"\n                  :op2 \"Foley\"))\n      :ARG1 (p2 / person\n            :name (n2 / name\n                  :op1 \"Mick\"\n                  :op2 \"Foley\"))\n      :ARG2 (d / daughter))",
+          "amr": "(x0 / N\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE\n              :name (x5 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x3 / NE))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, relations, events, and polarity; only omits the redundant final source sentence without meaning loss."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

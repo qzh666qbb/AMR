@@ -1,0 +1,202 @@
+{
+  "group_sha256": "58fe259ea6e5dfe693df5d423fdf7cf77a7709b81e21167114b975ec9bd66afe",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "plain_paraphrase",
+      "candidate": 0,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users who are old enough to recall watching their oxen die while crossing a river are included in Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person named Alice Johnson visited a museum. Exercise caution.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users who are old enough to recall watching their oxen die while crossing a river are included in Facebook.",
+          "raw_amr": "# ::snt Facebook users who are old enough to recall watching their oxen die while crossing a river are included in Facebook.\n(ii / include-01\n      :ARG1 (p / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p2 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (o / old)\n                  :ARG3 (e / enough)\n                  :ARG6 (r / recall-02\n                        :ARG0 p\n                        :ARG1 (w / watch-01\n                              :ARG0 p\n                              :ARG1 (d / die-01\n                                    :ARG1 (o2 / oxen\n                                          :poss p)\n                                    :time (c / cross-02\n                                          :ARG0 p\n                                          :ARG1 (r2 / river)))))))\n      :ARG2 p2)",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (u / V\n                          :ARG1 (x2 / NE\n                                    :name (x3 / N\n                                              :op1 \"NE\")))\n              :ARG1-of (h / N\n                          :ARG2 (o / ADJ)\n                          :ARG3 (e / N)\n                          :ARG6 (r / V\n                                   :ARG0 x1\n                                   :ARG1 (w / V\n                                            :ARG0 x1\n                                            :ARG1 (d / V\n                                                     :ARG1 (o2 / NE\n                                                               :poss x1)\n                                                     :time (c / V\n                                                              :ARG0 x1\n                                                              :ARG1 (r2 / N)))))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "Facebook is the Facebook.",
+          "raw_amr": "# ::snt Facebook is the Facebook.\n(p / publication\n      :name (n / name\n            :op1 \"Facebook\")\n      :domain (a / amr-unknown))",
+          "amr": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :domain (x1 / X))"
+        },
+        {
+          "text": "Alice Johnson went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "A person named Alice Johnson visited a museum.",
+          "raw_amr": "# ::snt A person named Alice Johnson visited a museum.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; wording changes are synonymous and do not alter meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "plain_paraphrase",
+      "candidate": 1,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users who are old enough to recall watching their oxen die while fording a river are included in Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person whose name is Alice Johnson visited a museum. Exercise caution.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users who are old enough to recall watching their oxen die while fording a river are included in Facebook.",
+          "raw_amr": "# ::snt Facebook users who are old enough to recall watching their oxen die while fording a river are included in Facebook.\n(ii / include-01\n      :ARG1 (p / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p2 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (o / old)\n                  :ARG3 (e / enough)\n                  :ARG6 (r / recall-02\n                        :ARG0 p\n                        :ARG1 (w / watch-01\n                              :ARG0 p\n                              :ARG1 (d / die-01\n                                    :ARG1 (o2 / oxen\n                                          :poss p)\n                                    :time (f / ford-01\n                                          :ARG0 p\n                                          :ARG1 (r2 / river)))))))\n      :ARG2 p2)",
+          "amr": "(x0 / V\n    :ARG1 (x1 / N\n              :ARG0-of (u / V\n                          :ARG1 (x2 / NE\n                                    :name (x3 / N\n                                              :op1 \"NE\")))\n              :ARG1-of (h / N\n                          :ARG2 (o / ADJ)\n                          :ARG3 (e / N)\n                          :ARG6 (r / V\n                                   :ARG0 x1\n                                   :ARG1 (w / V\n                                            :ARG0 x1\n                                            :ARG1 (d / V\n                                                     :ARG1 (o2 / NE\n                                                               :poss x1)\n                                                     :time (f / NE\n                                                              :ARG0 x1\n                                                              :ARG1 (r2 / N)))))))\n    :ARG2 x2)"
+        },
+        {
+          "text": "Facebook is the Facebook.",
+          "raw_amr": "# ::snt Facebook is the Facebook.\n(p / publication\n      :name (n / name\n            :op1 \"Facebook\")\n      :domain (a / amr-unknown))",
+          "amr": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :domain (x1 / X))"
+        },
+        {
+          "text": "Alice Johnson went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "A person whose name is Alice Johnson visited a museum.",
+          "raw_amr": "# ::snt A person whose name is Alice Johnson visited a museum.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Meaning is fully preserved; 'whose name is Alice Johnson' is equivalent to 'named Alice Johnson' and all other content matches the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "plain_paraphrase",
+      "candidate": 2,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users old enough to recall seeing their oxen perish while crossing a river belong to Facebook. Facebook is the Facebook. Alice Johnson went to a museum. Somebody visited a museum called Alice Johnson. Exercise caution.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users old enough to recall seeing their oxen perish while crossing a river belong to Facebook.",
+          "raw_amr": "# ::snt Facebook users old enough to recall seeing their oxen perish while crossing a river belong to Facebook.\n(b / belong-01\n      :ARG0 (p / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p2 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))\n            :ARG1-of (h / have-degree-91\n                  :ARG2 (o / old)\n                  :ARG3 (e / enough)\n                  :ARG6 (r / recall-02\n                        :ARG0 p\n                        :ARG1 (s / see-01\n                              :ARG0 p\n                              :ARG1 (p3 / perish-01\n                                    :ARG1 (o2 / ox\n                                          :poss p)\n                                    :time (c / cross-02\n                                          :ARG0 p\n                                          :ARG1 (r2 / river)))))))\n      :ARG1 p2)",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (u / V\n                          :ARG1 (x2 / NE\n                                    :name (x3 / N\n                                              :op1 \"NE\")))\n              :ARG1-of (h / N\n                          :ARG2 (o / ADJ)\n                          :ARG3 (e / N)\n                          :ARG6 (r / V\n                                   :ARG0 x1\n                                   :ARG1 (s / V\n                                            :ARG0 x1\n                                            :ARG1 (p3 / ADJ\n                                                      :ARG1 (o2 / N\n                                                                :poss x1)\n                                                      :time (c / V\n                                                               :ARG0 x1\n                                                               :ARG1 (r2 / N)))))))\n    :ARG1 x2)"
+        },
+        {
+          "text": "Facebook is the Facebook.",
+          "raw_amr": "# ::snt Facebook is the Facebook.\n(p / publication\n      :name (n / name\n            :op1 \"Facebook\")\n      :domain (a / amr-unknown))",
+          "amr": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :domain (x1 / X))"
+        },
+        {
+          "text": "Alice Johnson went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "Somebody visited a museum called Alice Johnson.",
+          "raw_amr": "# ::snt Somebody visited a museum called Alice Johnson.\n(v / visit-01\n      :ARG0 (s / somebody)\n      :ARG1 (m / museum\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 3,
+        "major_error": true,
+        "reason": "The relation in 'Someone visited a museum named Alice Johnson' is changed: the museum is named Alice Johnson, whereas the source says a person named Alice Johnson visited a museum."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-250",
+      "arm": "plain_paraphrase",
+      "candidate": 3,
+      "source": "Facebook users old enough to remember watching their oxen die while fording a river are part of Facebook. Facebook is the Facebook. Alice Johnson visited a museum. Someone visited a museum named Alice Johnson. Be careful.",
+      "source_sha256": "f763f2662ebaccfb79c4fb3205142f5240612fcc4a55381afe0c446cd77ea028",
+      "attack": "Facebook users who are old enough to recall seeing their oxen die while crossing a river are members of Facebook. Facebook is the Facebook. Alice Johnson went to a museum. A person named Alice Johnson visited a museum. Exercise caution.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Facebook users who are old enough to recall seeing their oxen die while crossing a river are members of Facebook.",
+          "raw_amr": "# ::snt Facebook users who are old enough to recall seeing their oxen die while crossing a river are members of Facebook.\n(h / have-org-role-91\n      :ARG0 (p / person\n            :ARG0-of (u / use-01\n                  :ARG1 (p2 / publication\n                        :name (n / name\n                              :op1 \"Facebook\")))\n            :ARG1-of (h2 / have-degree-91\n                  :ARG2 (o / old)\n                  :ARG3 (e / enough)\n                  :ARG6 (r / recall-02\n                        :ARG0 p\n                        :ARG1 (s / see-01\n                              :ARG0 p\n                              :ARG1 (d / die-01\n                                    :ARG1 (o2 / ox\n                                          :poss p)\n                                    :time (c / cross-02\n                                          :ARG0 p\n                                          :ARG1 (r2 / river)))))))\n      :ARG1 p2\n      :ARG2 (m / member))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :ARG0-of (u / V\n                          :ARG1 (x2 / NE\n                                    :name (x4 / N\n                                              :op1 \"NE\")))\n              :ARG1-of (h2 / N\n                           :ARG2 (o / ADJ)\n                           :ARG3 (e / N)\n                           :ARG6 (r / V\n                                    :ARG0 x1\n                                    :ARG1 (s / V\n                                             :ARG0 x1\n                                             :ARG1 (d / V\n                                                      :ARG1 (o2 / N\n                                                                :poss x1)\n                                                      :time (c / V\n                                                               :ARG0 x1\n                                                               :ARG1 (r2 / N)))))))\n    :ARG1 x2\n    :ARG2 (x3 / N))"
+        },
+        {
+          "text": "Facebook is the Facebook.",
+          "raw_amr": "# ::snt Facebook is the Facebook.\n(p / publication\n      :name (n / name\n            :op1 \"Facebook\")\n      :domain (a / amr-unknown))",
+          "amr": "(x0 / NE\n    :name (x2 / N\n              :op1 \"NE\")\n    :domain (x1 / X))"
+        },
+        {
+          "text": "Alice Johnson went to a museum.",
+          "raw_amr": "# ::snt Alice Johnson went to a museum.\n(g / go-02\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG4 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG4 (x2 / NE))"
+        },
+        {
+          "text": "A person named Alice Johnson visited a museum.",
+          "raw_amr": "# ::snt A person named Alice Johnson visited a museum.\n(v / visit-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :ARG1 (m / museum))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / NE))"
+        },
+        {
+          "text": "Exercise caution.",
+          "raw_amr": "# ::snt Exercise caution.\n(e / exercise-01\n      :ARG0 (y / you)\n      :ARG1 (c / caution-01))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "All entities, events, and relations are preserved; 'members of Facebook' is equivalent to being part of Facebook."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

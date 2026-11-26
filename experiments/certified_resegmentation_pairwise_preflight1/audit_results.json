@@ -1,0 +1,794 @@
+{
+  "additive_degeneracy_checks": {
+    "all_possible_first_span_scores": 0,
+    "case_count": 1000,
+    "pair_score": "q(h,i,j)=s(i,j)",
+    "seed": 22092026,
+    "shared_normalization": "unit_count",
+    "status": "pass"
+  },
+  "environment": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.9.6"
+  },
+  "execution_attestation": {
+    "amr_parser_calls": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "llm_judge_calls": 0,
+    "model_downloads": 0,
+    "provider_api_calls": 0,
+    "s2match_calls": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "random_small_instances": {
+    "case_count": 2000,
+    "oracle_threat_members_checked": 8456,
+    "random_positive_normalization": true,
+    "seed": 20260922,
+    "status": "pass",
+    "tied_pair_scores": true,
+    "token_count_range": [
+      2,
+      12
+    ]
+  },
+  "schema_version": 1,
+  "scope": "WP1b synthetic adjacent-pair detector correctness and CPU complexity only",
+  "source_sha256": {
+    "experiments/certified_resegmentation_pairwise_preflight1/PROTOCOL.md": "a25fd30871bada5b621c8572d18449afa28c9d6d3bab94c596074e3a2dccfd2b",
+    "scripts/audit_certified_resegmentation_pairwise.py": "2001d07cd57e479eab57f621a4aa7b64b468e2cc2b572cf5131b48d73c3cef74",
+    "scripts/certified_resegmentation.py": "770cbf45e6e200fe3ee6d10de39a534dfb71900955e951cd9be9c1c288c3fef0",
+    "scripts/test_certified_resegmentation.py": "fd9b9ab5ce72c1dd5626704d9d25410b7708c375925515f50b54600e2c79c7c0",
+    "scripts/test_certified_resegmentation_pairwise.py": "c9e4f1a61db6137559b60720dcf0d08bf0454dd8d31729f74659395c8a63383f"
+  },
+  "status": "pass",
+  "synthetic_normal_length_benchmarks": {
+    "performance_gate": {
+      "maximum_observed_seconds": 0.8054416660000001,
+      "passed": true,
+      "per_run_limit_seconds": 10.0,
+      "token_count": 300
+    },
+    "records": [
+      {
+        "max_unit_words": 35,
+        "min_unit_words": 5,
+        "pair_score_precompute_seconds": 0.03566249999999993,
+        "precomputed_pair_score_count": 58621,
+        "radii": [
+          {
+            "elapsed_seconds": 0.028508416000000203,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 0,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": 1.0,
+              "certified_positive": true,
+              "certified_score": 1.0,
+              "edge_count": 4,
+              "exact_move_histogram": {
+                "0": 1
+              },
+              "max_realized_moves": 0,
+              "normalization": 4,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80
+              ],
+              "original_is_worst_case": true,
+              "original_positive": true,
+              "original_score": 1.0,
+              "peak_layer_states": 1,
+              "reachable_state_count": 5,
+              "requested_radius": 0,
+              "singleton_threat_set": true,
+              "threat_set_size": 1,
+              "threshold": 0.0,
+              "token_count": 100,
+              "transitions_evaluated": 4,
+              "unit_count": 5,
+              "worst_boundaries": [
+                20,
+                40,
+                60,
+                80
+              ],
+              "worst_case_drop": 0.0
+            }
+          },
+          {
+            "elapsed_seconds": 0.029349583000000123,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 1,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -37.25,
+              "certified_positive": false,
+              "certified_score": -37.25,
+              "edge_count": 4,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 120
+              },
+              "max_realized_moves": 1,
+              "normalization": 4,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 1.0,
+              "peak_layer_states": 86,
+              "reachable_state_count": 294,
+              "requested_radius": 1,
+              "singleton_threat_set": false,
+              "threat_set_size": 121,
+              "threshold": 0.0,
+              "token_count": 100,
+              "transitions_evaluated": 372,
+              "unit_count": 5,
+              "worst_boundaries": [
+                20,
+                26,
+                60,
+                80
+              ],
+              "worst_case_drop": 38.25
+            }
+          },
+          {
+            "elapsed_seconds": 0.05171254199999975,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 2,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -44.75,
+              "certified_positive": false,
+              "certified_score": -44.75,
+              "edge_count": 4,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 120,
+                "2": 5406
+              },
+              "max_realized_moves": 2,
+              "normalization": 4,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 1.0,
+              "peak_layer_states": 1124,
+              "reachable_state_count": 2984,
+              "requested_radius": 2,
+              "singleton_threat_set": false,
+              "threat_set_size": 5527,
+              "threshold": 0.0,
+              "token_count": 100,
+              "transitions_evaluated": 8235,
+              "unit_count": 5,
+              "worst_boundaries": [
+                20,
+                45,
+                80,
+                91
+              ],
+              "worst_case_drop": 45.75
+            }
+          },
+          {
+            "elapsed_seconds": 0.08112812500000022,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 3,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -48.0,
+              "certified_positive": false,
+              "certified_score": -48.0,
+              "edge_count": 4,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 120,
+                "2": 5406,
+                "3": 88712
+              },
+              "max_realized_moves": 3,
+              "normalization": 4,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 1.0,
+              "peak_layer_states": 2612,
+              "reachable_state_count": 5463,
+              "requested_radius": 3,
+              "singleton_threat_set": false,
+              "threat_set_size": 94239,
+              "threshold": 0.0,
+              "token_count": 100,
+              "transitions_evaluated": 54809,
+              "unit_count": 5,
+              "worst_boundaries": [
+                26,
+                53,
+                80,
+                90
+              ],
+              "worst_case_drop": 49.0
+            }
+          }
+        ],
+        "token_count": 100,
+        "unit_count": 5
+      },
+      {
+        "max_unit_words": 35,
+        "min_unit_words": 5,
+        "pair_score_precompute_seconds": 0.11574804100000025,
+        "precomputed_pair_score_count": 154721,
+        "radii": [
+          {
+            "elapsed_seconds": 0.10577116699999989,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 0,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": 6.777777777777778,
+              "certified_positive": true,
+              "certified_score": 6.777777777777778,
+              "edge_count": 9,
+              "exact_move_histogram": {
+                "0": 1
+              },
+              "max_realized_moves": 0,
+              "normalization": 9,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "original_is_worst_case": true,
+              "original_positive": true,
+              "original_score": 6.777777777777778,
+              "peak_layer_states": 1,
+              "reachable_state_count": 10,
+              "requested_radius": 0,
+              "singleton_threat_set": true,
+              "threat_set_size": 1,
+              "threshold": 0.0,
+              "token_count": 200,
+              "transitions_evaluated": 9,
+              "unit_count": 10,
+              "worst_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "worst_case_drop": 0.0
+            }
+          },
+          {
+            "elapsed_seconds": 0.11378425000000014,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 1,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -10.222222222222221,
+              "certified_positive": false,
+              "certified_score": -10.222222222222221,
+              "edge_count": 9,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 270
+              },
+              "max_realized_moves": 1,
+              "normalization": 9,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 6.777777777777778,
+              "peak_layer_states": 86,
+              "reachable_state_count": 724,
+              "requested_radius": 1,
+              "singleton_threat_set": false,
+              "threat_set_size": 271,
+              "threshold": 0.0,
+              "token_count": 200,
+              "transitions_evaluated": 1062,
+              "unit_count": 10,
+              "worst_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                106,
+                140,
+                160,
+                180
+              ],
+              "worst_case_drop": 17.0
+            }
+          },
+          {
+            "elapsed_seconds": 0.19292175,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 2,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -27.22222222222222,
+              "certified_positive": false,
+              "certified_score": -27.22222222222222,
+              "edge_count": 9,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 270,
+                "2": 37256
+              },
+              "max_realized_moves": 2,
+              "normalization": 9,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 6.777777777777778,
+              "peak_layer_states": 1171,
+              "reachable_state_count": 8827,
+              "requested_radius": 2,
+              "singleton_threat_set": false,
+              "threat_set_size": 37527,
+              "threshold": 0.0,
+              "token_count": 200,
+              "transitions_evaluated": 29650,
+              "unit_count": 10,
+              "worst_boundaries": [
+                20,
+                26,
+                60,
+                80,
+                100,
+                106,
+                140,
+                160,
+                180
+              ],
+              "worst_case_drop": 34.0
+            }
+          },
+          {
+            "elapsed_seconds": 0.42107345799999996,
+            "performance_gate_passed": null,
+            "performance_gate_seconds": null,
+            "radius": 3,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -40.77777777777778,
+              "certified_positive": false,
+              "certified_score": -40.77777777777778,
+              "edge_count": 9,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 270,
+                "2": 37256,
+                "3": 2964122
+              },
+              "max_realized_moves": 3,
+              "normalization": 9,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180
+              ],
+              "original_is_worst_case": false,
+              "original_positive": true,
+              "original_score": 6.777777777777778,
+              "peak_layer_states": 3496,
+              "reachable_state_count": 22497,
+              "requested_radius": 3,
+              "singleton_threat_set": false,
+              "threat_set_size": 3001649,
+              "threshold": 0.0,
+              "token_count": 200,
+              "transitions_evaluated": 250057,
+              "unit_count": 10,
+              "worst_boundaries": [
+                20,
+                26,
+                60,
+                80,
+                100,
+                106,
+                140,
+                160,
+                172
+              ],
+              "worst_case_drop": 47.55555555555556
+            }
+          }
+        ],
+        "token_count": 200,
+        "unit_count": 10
+      },
+      {
+        "max_unit_words": 35,
+        "min_unit_words": 5,
+        "pair_score_precompute_seconds": 0.23867179100000024,
+        "precomputed_pair_score_count": 250821,
+        "radii": [
+          {
+            "elapsed_seconds": 0.24388020799999977,
+            "performance_gate_passed": true,
+            "performance_gate_seconds": 10.0,
+            "radius": 0,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -1.0714285714285714,
+              "certified_positive": false,
+              "certified_score": -1.0714285714285714,
+              "edge_count": 14,
+              "exact_move_histogram": {
+                "0": 1
+              },
+              "max_realized_moves": 0,
+              "normalization": 14,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "original_is_worst_case": true,
+              "original_positive": false,
+              "original_score": -1.0714285714285714,
+              "peak_layer_states": 1,
+              "reachable_state_count": 15,
+              "requested_radius": 0,
+              "singleton_threat_set": true,
+              "threat_set_size": 1,
+              "threshold": 0.0,
+              "token_count": 300,
+              "transitions_evaluated": 14,
+              "unit_count": 15,
+              "worst_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "worst_case_drop": 0.0
+            }
+          },
+          {
+            "elapsed_seconds": 0.25524879099999964,
+            "performance_gate_passed": true,
+            "performance_gate_seconds": 10.0,
+            "radius": 1,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -12.0,
+              "certified_positive": false,
+              "certified_score": -12.0,
+              "edge_count": 14,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 420
+              },
+              "max_realized_moves": 1,
+              "normalization": 14,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "original_is_worst_case": false,
+              "original_positive": false,
+              "original_score": -1.0714285714285714,
+              "peak_layer_states": 86,
+              "reachable_state_count": 1154,
+              "requested_radius": 1,
+              "singleton_threat_set": false,
+              "threat_set_size": 421,
+              "threshold": 0.0,
+              "token_count": 300,
+              "transitions_evaluated": 1752,
+              "unit_count": 15,
+              "worst_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                106,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "worst_case_drop": 10.928571428571429
+            }
+          },
+          {
+            "elapsed_seconds": 0.3891372080000002,
+            "performance_gate_passed": true,
+            "performance_gate_seconds": 10.0,
+            "radius": 2,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -22.928571428571427,
+              "certified_positive": false,
+              "certified_score": -22.928571428571427,
+              "edge_count": 14,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 420,
+                "2": 97656
+              },
+              "max_realized_moves": 2,
+              "normalization": 14,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "original_is_worst_case": false,
+              "original_positive": false,
+              "original_score": -1.0714285714285714,
+              "peak_layer_states": 1171,
+              "reachable_state_count": 14682,
+              "requested_radius": 2,
+              "singleton_threat_set": false,
+              "threat_set_size": 98077,
+              "threshold": 0.0,
+              "token_count": 300,
+              "transitions_evaluated": 51145,
+              "unit_count": 15,
+              "worst_boundaries": [
+                20,
+                26,
+                60,
+                80,
+                100,
+                106,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "worst_case_drop": 21.857142857142854
+            }
+          },
+          {
+            "elapsed_seconds": 0.8054416660000001,
+            "performance_gate_passed": true,
+            "performance_gate_seconds": 10.0,
+            "radius": 3,
+            "result": {
+              "algorithm": "exact_pairwise_edge_state_dynamic_program",
+              "budget_reaches_requested_radius": true,
+              "certificate_margin": -32.92857142857143,
+              "certified_positive": false,
+              "certified_score": -32.92857142857143,
+              "edge_count": 14,
+              "exact_move_histogram": {
+                "0": 1,
+                "1": 420,
+                "2": 97656,
+                "3": 14508432
+              },
+              "max_realized_moves": 3,
+              "normalization": 14,
+              "original_boundaries": [
+                20,
+                40,
+                60,
+                80,
+                100,
+                120,
+                140,
+                160,
+                180,
+                200,
+                220,
+                240,
+                260,
+                280
+              ],
+              "original_is_worst_case": false,
+              "original_positive": false,
+              "original_score": -1.0714285714285714,
+              "peak_layer_states": 3496,
+              "reachable_state_count": 39977,
+              "requested_radius": 3,
+              "singleton_threat_set": false,
+              "threat_set_size": 14606509,
+              "threshold": 0.0,
+              "token_count": 300,
+              "transitions_evaluated": 449337,
+              "unit_count": 15,
+              "worst_boundaries": [
+                20,
+                26,
+                60,
+                80,
+                100,
+                120,
+                149,
+                180,
+                200,
+                220,
+                240,
+                252,
+                260,
+                280
+              ],
+              "worst_case_drop": 31.857142857142858
+            }
+          }
+        ],
+        "token_count": 300,
+        "unit_count": 15
+      }
+    ]
+  },
+  "systematic_small_instances": {
+    "all_legal_multi_unit_original_partitions": true,
+    "all_max_unit_words_up_to": 4,
+    "all_min_unit_words": [
+      1,
+      2,
+      3
+    ],
+    "all_radii_for_each_original": true,
+    "configuration_count": 1326,
+    "dp_oracle_comparisons": 5669,
+    "lattice_variants": [
+      "all_internal_gaps",
+      "original_plus_parity_gaps",
+      "original_boundaries_only"
+    ],
+    "oracle_threat_members_checked": 31038,
+    "status": "pass",
+    "token_count_range": [
+      2,
+      8
+    ]
+  },
+  "total_elapsed_seconds": 5.162471291,
+  "vacuity_interpretation": {
+    "implemented": [
+      "threat_set_size",
+      "exact_move_histogram",
+      "max_realized_moves",
+      "singleton_threat_set",
+      "budget_reaches_requested_radius",
+      "original_is_worst_case",
+      "worst_case_drop",
+      "certificate_margin",
+      "reachable_state_count",
+      "transitions_evaluated",
+      "peak_layer_states"
+    ],
+    "real_detector_nonvacuity_tested": false
+  }
+}

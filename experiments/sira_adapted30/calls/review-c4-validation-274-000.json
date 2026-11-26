@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-274",
+  "ordinal": 0,
+  "request_sha256": "9e38e7c3f7b91a8d912d24f5e524f88e4cb4a123aa961f7dfc4fd14ef2d5b349",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nDustin Dewayne Anders died. Tell Dustin Dewayne Anders about the topic. Dustin Dewayne Anders is the name of something. Dustin Dewayne Anders discussed something. Dustin Dewayne Anders discussed something.\n\nCANDIDATE 0:\nDustin Dewayne Anders has died. This message is to inform Dustin Dewayne Anders about the topic. Dustin Dewayne Anders functions as a name for an entity. Dustin Dewayne Anders discussed an issue. Dustin Dewayne Anders discussed an issue.\n\nCANDIDATE 1:\nDustin Dewayne Anders has died. Let Dustin Dewayne Anders know about the topic. Dustin Dewayne Anders is a name for a thing. Dustin Dewayne Anders discussed an issue. Dustin Dewayne Anders discussed an issue.\n\nCANDIDATE 2:\nDustin Dewayne Anders has died. Let Dustin Dewayne Anders know about this topic. Dustin Dewayne Anders is a name for a being. Dustin Dewayne Anders discussed an issue. Dustin Dewayne Anders discussed an issue.\n\nCANDIDATE 3:\nDustin Dewayne Anders has died. The subject was communicated to Dustin Dewayne Anders. Dustin Dewayne Anders functions as a label for a being. Dustin Dewayne Anders discussed an issue. Dustin Dewayne Anders discussed an issue."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T19:09:01.170473+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5b37d4e5-73b2-48ac-958e-a6c2e47ec95c",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 340,
+      "completion_tokens": 299,
+      "total_tokens": 639,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 340
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves the death, the instruction to inform Dustin Dewayne Anders about the topic, the name relation, and the two discussion events. Minor wording changes only; no changed entities, numbers, polarity, modality, attribution, events, or relations.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Preserves all core propositions and events. 'Let ... know' is a minor paraphrase of 'Tell ... about,' and 'thing' instead of unspecified 'something' does not materially change the relation.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 3,\n    \"major_error\": true,\n    \"reason\": \"Mostly preserves the source, but changes 'something' to 'a being,' which alters the entity/type relation by specifying a being rather than an unspecified thing.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 2,\n    \"major_error\": true,\n    \"reason\": \"Changes the directive 'Tell Dustin Dewayne Anders about the topic' into 'The subject was communicated to Dustin Dewayne Anders,' reversing the relation/attribution and losing the imperative modality. Also changes 'something' to 'a being.'\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6748574169999983
+}

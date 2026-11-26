@@ -1,0 +1,45 @@
+{
+  "version": "formal-continuation-monitor/v3",
+  "started_at_unix": 1793695564.2357922,
+  "status_at_verification": "watching",
+  "local_pid": 25169,
+  "watcher_shell_command_id": "15ba5578712d4dd32f64e0e7ead17952",
+  "notification_shell_command_id": "03abc93793d52c72755a463bddc10f8c",
+  "notification_after_unix": 1793695554.4409611,
+  "interval_seconds_after_query": 45,
+  "expiry": null,
+  "stop_condition": "all six machine metric jobs pass terminal, receipt and payload SHA checks",
+  "notify_on": [
+    "audited_metrics_available",
+    "all_machine_metrics_audited",
+    "experiment_attention_required",
+    "three_consecutive_observation_errors",
+    "monitor_unresponsive"
+  ],
+  "notification_listener_returns_after_one_event": true,
+  "main_watcher_continues_after_intermediate_notifications": true,
+  "tests": {
+    "synthetic_only": true,
+    "passed": 7,
+    "covers": [
+      "phase transitions continue",
+      "query errors alert and recover",
+      "missing receipt or metrics cannot publish completion",
+      "failure and pause notifications",
+      "changed result invalidates success receipt",
+      "blocked job does not stop monitoring other jobs",
+      "notification listener ignores routine phase changes"
+    ]
+  },
+  "first_snapshot_export_files_verified": 41,
+  "source_sha256": {
+    "collect_swan_formal2.py": "e5dcbfec3e934101194b8db323422ce6a500bcde886558530395d11b88c80e9a",
+    "swan_successors2_snapshot.py": "da0651de3f70eb763b919457d0a674a4e5f4558e85e63911109c7514997ee50f",
+    "swan_formal2_snapshot.py": "92307c0e0951e3319678295ef8b4da183b5c76fa1a9ebbe165f84db0c1e61170",
+    "test_collect_swan_formal2.py": "db4b4b72356f67b5a9f9dbc11fbfb7a0565e9c8fa889776d056c6e0b7e4c9e30"
+  },
+  "experiment_workers_changed": false,
+  "scientific_inputs_or_budgets_changed": false,
+  "scientific_closure": false,
+  "human_A2_and_quality_pending": true
+}

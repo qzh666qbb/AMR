@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-24T16:28:32.766421+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Write natural fictional English for a controlled research study. Output only the requested prose, without title, list or explanation.",
+        "role": "system"
+      },
+      {
+        "content": "SCENARIO\nA natural fictional account of packing woven screens for an outdoor reading. Use varied concrete details, questions and requests.\nPRECEDING TEXT\nBefore we roll the woven willow screens into the van, could you tell me what kind of latch holds each folding panel open? Hazel, please tell me which panel hinges let you lock each screen flat against the wind.\nWrite sentence 3 of eight. Use a genuine information-seeking question; do not answer its unknown information. Aim for 12 to 22 whitespace-separated words in one sentence. This is a soft length target; preserve the required meaning if more words are needed. Use complete one-, two-, or three-part names as needed from the supplied participants. Do not replace a two-part name with two separate people. \nAvailable participants and full-name constraints:\nEntity x1, name node x3: exactly 1 name parts, 'Owen'. This is one person; use the full name when naming this entity.\nRealize TARGET exactly as meaning in natural English. V is a predicate, N a concept, NE a named entity, ADJ an adjective. Each X is amr-unknown, an unknown answer, not an unnamed ordinary object. Use its exact incoming role to decide what the question asks. :polarity X is a yes/no question. A question about an embedded action must remain about that action; do not replace it with a question about the main action. Preserve ARG role direction, topic/domain/purpose and nested predicates. Repeated variables refer to the same entity. A name with multiple ops belongs to one person. Use all name parts assigned above. Keep imperative and explicit politeness if specified. Do not insert 'someone asked/said' wrappers or name graph variables.\nUnknown-role contract: [':time'].\nTARGET\n(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :time (x2 / X))",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "286149587b6221154d0a4aa49174159eca7bf76f00d9ef096272c7b220b1411b"
+}

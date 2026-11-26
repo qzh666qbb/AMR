@@ -1,0 +1,126 @@
+{
+  "allocation_id": "anchor1-pilot-0006",
+  "slot": 9,
+  "source_sha256": "5ff038b0660ac66b5f648fb6c1450065985a52379df7d39f60aac7ef32294a84",
+  "context_sha256": "0b3e1686212e6f7f2206ce51be95d1c2b5fc635b9dcf6fdd4175f8bd0ef6b8d3",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    20,
+    1,
+    6,
+    8,
+    31,
+    32,
+    36,
+    20,
+    24,
+    14
+  ],
+  "attempt": 7,
+  "call_id": "anchor1-pilot-0006-slot-09-attempt-07",
+  "template_index": 6,
+  "template_sha256": "bb55866e640f38de4686e5edd00379ce929a64176ae988a2abfd73ff72377334",
+  "user_prompt_sha256": "3d496c479abf153e7c1638b487b293a08a33a6d609617aee4f18436e5f505b2f",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Fans might not want to linger around the pay window another couple of hours just to cash in a ticket.",
+  "candidate_sha256": "ee866c32b964b0001f8b99fc1f852dbffdafc371f99f059f1dc2ad47f281ba35",
+  "call_sha256": "c14c8881d6c48d207e27b7f7783bec4a9e76807f76b84124291f109722363295",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 767,
+    "completion_tokens": 22,
+    "total_tokens": 789,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 255
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "37059757-e7e6-4df0-8114-ce9e8c76c440",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 20,
+    "anchor_content_lemma_overlap": [
+      "cash",
+      "couple",
+      "fan",
+      "hour",
+      "linger",
+      "pay",
+      "ticket",
+      "want",
+      "window"
+    ],
+    "prior_token_jaccard": [
+      0.0,
+      0.0625,
+      0.07142857142857142,
+      0.07142857142857142,
+      0.030303030303030304,
+      0.0,
+      0.03333333333333333,
+      0.03125,
+      0.06451612903225806
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cash",
+        "couple",
+        "fan",
+        "hour",
+        "linger",
+        "pay",
+        "ticket",
+        "want",
+        "window"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "cash",
+        "couple",
+        "fan",
+        "hour",
+        "linger",
+        "pay",
+        "ticket",
+        "want",
+        "window"
+      ]
+    }
+  },
+  "raw_amr": "(p / possible-01\n      :ARG1 (w / want-01\n            :polarity -\n            :ARG0 (f / fan)\n            :ARG1 (l / linger-01\n                  :ARG1 f\n                  :ARG2 (a / around\n                        :op1 (w2 / window\n                              :mod (p2 / pay-01)))\n                  :duration (c / couple\n                        :op1 (t / temporal-quantity\n                              :quant 1\n                              :unit (h / hour))\n                        :mod (m / more))\n                  :purpose (c2 / cash-in-03\n                        :ARG0 f\n                        :ARG1 (t2 / ticket)\n                        :mod (j / just)))))",
+  "raw_amr_sha256": "cf43f58c88f0867d3b333c47f51d6914e2fc97005c7e4e65ee9842bf17c7713e",
+  "normalized_amr": "(x0 / possible-01\n    :ARG1 (x1 / want-01\n              :polarity -\n              :ARG0 (x2 / fan)\n              :ARG1 (x3 / linger-01\n                        :ARG1 x2\n                        :ARG2 (x4 / around\n                                  :op1 (x7 / window\n                                           :mod (x12 / pay-01)))\n                        :duration (x5 / couple\n                                      :op1 (x9 / temporal-quantity\n                                               :quant 1\n                                               :unit (x13 / hour))\n                                      :mod (x8 / more))\n                        :purpose (x6 / cash-in-03\n                                     :ARG0 x2\n                                     :ARG1 (x10 / ticket)\n                                     :mod (x11 / just)))))",
+  "normalized_amr_sha256": "73cfe7bed30bc0cfd0f73c7ff5ed2cb82a5eb07cad367640f4d530870aa6567b",
+  "candidate_template_before_final_normalization": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :polarity -\n              :ARG0 (x2 / N)\n              :ARG1 (x3 / V\n                        :ARG1 x2\n                        :ARG2 (x4 / N\n                                  :op1 (x7 / N\n                                           :mod (x12 / V)))\n                        :duration (x5 / N\n                                      :op1 (x9 / NUM\n                                               :quant 1\n                                               :unit (x13 / N))\n                                      :mod (x8 / N))\n                        :purpose (x6 / N\n                                     :ARG0 x2\n                                     :ARG1 (x10 / N)\n                                     :mod (x11 / N)))))",
+  "candidate_template_amr": "(x0 / ADJ\n    :ARG1 (x1 / V\n              :polarity -\n              :ARG0 (x2 / N)\n              :ARG1 (x3 / V\n                        :ARG1 x2\n                        :ARG2 (x4 / N\n                                  :op1 (x7 / N\n                                           :mod (x12 / V)))\n                        :duration (x5 / N\n                                      :op1 (x9 / NUM\n                                               :quant 1\n                                               :unit (x13 / N))\n                                      :mod (x8 / N))\n                        :purpose (x6 / N\n                                     :ARG0 x2\n                                     :ARG1 (x10 / N)\n                                     :mod (x11 / N)))))",
+  "candidate_template_amr_sha256": "012500fbceac1264297996af97779b2b78ee335f1276fc1f9bc739c8eed60be1",
+  "score_seed": 1995696329,
+  "threshold": 0.75,
+  "score": 0.15789473684210525,
+  "accepted": false
+}

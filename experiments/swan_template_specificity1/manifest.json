@@ -1,0 +1,405 @@
+{
+  "status": "frozen_before_new_statistic_development",
+  "created_at": "2026-09-15T16:33:22.977905+00:00",
+  "protocol": {
+    "workflow": "swan_template_specificity_preflight",
+    "features": [
+      "local_f1",
+      "coverage",
+      "balanced_min"
+    ],
+    "top_k": [
+      1,
+      2,
+      4
+    ],
+    "grid": [
+      {
+        "feature": "local_f1",
+        "top_k": 1
+      },
+      {
+        "feature": "local_f1",
+        "top_k": 2
+      },
+      {
+        "feature": "local_f1",
+        "top_k": 4
+      },
+      {
+        "feature": "coverage",
+        "top_k": 1
+      },
+      {
+        "feature": "coverage",
+        "top_k": 2
+      },
+      {
+        "feature": "coverage",
+        "top_k": 4
+      },
+      {
+        "feature": "balanced_min",
+        "top_k": 1
+      },
+      {
+        "feature": "balanced_min",
+        "top_k": 2
+      },
+      {
+        "feature": "balanced_min",
+        "top_k": 4
+      }
+    ],
+    "template_count": 50,
+    "calibration_documents": 250,
+    "tail_probability": "min(1, (1 + count(reference >= score)) / 250)",
+    "calibration_scoring": "leave_one_out",
+    "statistic": "sum_top_k_negative_natural_log_tail_p",
+    "detection_comparison": "strict_greater_than",
+    "calibration_max_false_positives": 2,
+    "development_min_detections_original_and_reparse": 8,
+    "test_max_false_positives": 5,
+    "holdout_min_detections_original_and_reparse": 12,
+    "quality_valid_attack_sentence_min_detections": 18,
+    "attack_representations": [
+      "sentence",
+      "clause"
+    ],
+    "new_api_calls": 0,
+    "new_parser_calls": 0,
+    "new_s2match_calls_before_lock": 0
+  },
+  "development_ids": [
+    "c4-validation-250",
+    "c4-validation-251",
+    "c4-validation-252",
+    "c4-validation-253",
+    "c4-validation-254",
+    "c4-validation-255",
+    "c4-validation-256",
+    "c4-validation-257",
+    "c4-validation-258",
+    "c4-validation-259",
+    "c4-validation-260",
+    "c4-validation-261",
+    "c4-validation-262",
+    "c4-validation-263",
+    "c4-validation-264"
+  ],
+  "holdout_ids": [
+    "c4-validation-265",
+    "c4-validation-266",
+    "c4-validation-267",
+    "c4-validation-268",
+    "c4-validation-269",
+    "c4-validation-270",
+    "c4-validation-271",
+    "c4-validation-272",
+    "c4-validation-273",
+    "c4-validation-274",
+    "c4-validation-275",
+    "c4-validation-276",
+    "c4-validation-277",
+    "c4-validation-278",
+    "c4-validation-279"
+  ],
+  "source_checkpoint_inventory": {
+    "human_calibration:sentence": {
+      "count": 250,
+      "aggregate_sha256": "e9a6c7bc288b8097a6c6082c9a94b9bcca93c57e4353c60e79bddc0c31bbffea"
+    },
+    "human_test:sentence": {
+      "count": 250,
+      "aggregate_sha256": "f631ba6c8391d074e1751ba8fd044bcb98c681982968129c034ee640f1c0b31f"
+    },
+    "positive_development:composition": {
+      "count": 15,
+      "aggregate_sha256": "1a523b3225059afe94c27e1ac16a4a86c34aac7fb41ff2258f28fe7534c9f40b"
+    },
+    "positive_development:original": {
+      "count": 15,
+      "aggregate_sha256": "35fa0d8c2e533cc0c4cec98bb126e03b06f7fdaf8c088b2b11d5acd7018c8180"
+    },
+    "positive_development:reparse": {
+      "count": 15,
+      "aggregate_sha256": "3468bdf266788dec3920e5b6608f61a1377853feff12f9f308fefa6dc2be123c"
+    },
+    "positive_holdout:composition": {
+      "count": 15,
+      "aggregate_sha256": "96d2fef8648c6a7f36767f3704a00846743b5ea7f86c437cc53194fc4d9f8b1a"
+    },
+    "positive_holdout:original": {
+      "count": 15,
+      "aggregate_sha256": "8f5f709e887e471a87153a649770e5384b0e131578fa63385fec889bc60f7015"
+    },
+    "positive_holdout:reparse": {
+      "count": 15,
+      "aggregate_sha256": "9959bcbc01b3861c7724ce8f20327b98a695d1a2abf1cab2417c2d932e79fb89"
+    }
+  },
+  "attack_inventory": [
+    {
+      "document_id": "attack-100",
+      "path": "experiments/segmentation_intervention/detected/attack-100.json",
+      "sha256": "f6cbcad82ae4a7cfbe1045934a132d653f9c7e0b7f678b9779258c0017c06448",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-101",
+      "path": "experiments/segmentation_intervention/detected/attack-101.json",
+      "sha256": "fefbcbfacef2a94157a60c37cd8e7c8588835121455f50e524ad5bdc62f21643",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-109",
+      "path": "experiments/segmentation_intervention/detected/attack-109.json",
+      "sha256": "10a63993a19d7a38363cae68ccbcd96932c036c43889a09a18e440c245d24844",
+      "quality_valid": true,
+      "historical_sentence_z": 1.6666666666666667,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-11",
+      "path": "experiments/segmentation_intervention/detected/attack-11.json",
+      "sha256": "6c129ab2f32849495e963fcab9478051ed8d50312bf61dc81e8ef0a616e02064",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-115",
+      "path": "experiments/segmentation_intervention/detected/attack-115.json",
+      "sha256": "e14b6b9b4297050fea213f229831b8631cf6767e382d526c8b7d89ce582b05c8",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-123",
+      "path": "experiments/segmentation_intervention/detected/attack-123.json",
+      "sha256": "fc8216e2792da505c158ed7c63a0fabd6727813334c831f01d4e550455049df4",
+      "quality_valid": true,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-128",
+      "path": "experiments/segmentation_intervention/detected/attack-128.json",
+      "sha256": "ef19a25ac16c6d99df541a4f9065171f0beabbd823ecfce75ddf4f7308b41e9f",
+      "quality_valid": true,
+      "historical_sentence_z": -1.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-13",
+      "path": "experiments/segmentation_intervention/detected/attack-13.json",
+      "sha256": "329391a602eada85ee3e234986b7d3ecc911e5452b275ea2614c19a90cf55c88",
+      "quality_valid": true,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-146",
+      "path": "experiments/segmentation_intervention/detected/attack-146.json",
+      "sha256": "73b9090f49a60fe50761889466f70332020eaea0ef5f7cb37c1d10195fe2eb9a",
+      "quality_valid": false,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-148",
+      "path": "experiments/segmentation_intervention/detected/attack-148.json",
+      "sha256": "054d40ae62c5937479c6a96d0c04574ec00a3ad334aa7a270684d494fa4aa07d",
+      "quality_valid": true,
+      "historical_sentence_z": 0.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-152",
+      "path": "experiments/segmentation_intervention/detected/attack-152.json",
+      "sha256": "f953520d3f6b498cba9e5b410fab0e4325fa1de45c4d97b780515aa5115c02dc",
+      "quality_valid": false,
+      "historical_sentence_z": -1.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-16",
+      "path": "experiments/segmentation_intervention/detected/attack-16.json",
+      "sha256": "27f5c68840fcf5a060e22240d3c5c411923b5432064a7526479d855eb28912ec",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-179",
+      "path": "experiments/segmentation_intervention/detected/attack-179.json",
+      "sha256": "a9b35b3b1c1877434cb3380e18597008116906f05b0ace8dafe45953f299e0c6",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-19",
+      "path": "experiments/segmentation_intervention/detected/attack-19.json",
+      "sha256": "b307c4a5a53d519117826b74cbef9ae26d81d1b0d835e3c0ba2a26f9e1ecc39b",
+      "quality_valid": true,
+      "historical_sentence_z": -1.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-193",
+      "path": "experiments/segmentation_intervention/detected/attack-193.json",
+      "sha256": "99ad113cadb0be23639d3367cfe6a7a84d321b25c4456385cc4e720f2ec882ff",
+      "quality_valid": true,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-216",
+      "path": "experiments/segmentation_intervention/detected/attack-216.json",
+      "sha256": "5ee7b6c418b456f8544b00bb591a832f170c3cc307aae20aa6e100e00e33319c",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-218",
+      "path": "experiments/segmentation_intervention/detected/attack-218.json",
+      "sha256": "8ec80a858136cf29e2cbe44f62fea8fb87ece63d0cb88e2f0944c49c9ec4e77f",
+      "quality_valid": false,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-225",
+      "path": "experiments/segmentation_intervention/detected/attack-225.json",
+      "sha256": "c3b30f9c788beaa7709b69c09d4f407d72b86e7a503d8d87f67ff6f9405014af",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-232",
+      "path": "experiments/segmentation_intervention/detected/attack-232.json",
+      "sha256": "92e0521d59376d511974c6fc3e3cb21b6f0551b7f4dc642c3931166d7f170b10",
+      "quality_valid": true,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-244",
+      "path": "experiments/segmentation_intervention/detected/attack-244.json",
+      "sha256": "b240a31c69cc04fd8c07bf13cde0da0066bdabe260b0e831a964583c6dd02bf7",
+      "quality_valid": true,
+      "historical_sentence_z": 3.8729833462074166,
+      "historically_successful": false
+    },
+    {
+      "document_id": "attack-247",
+      "path": "experiments/segmentation_intervention/detected/attack-247.json",
+      "sha256": "b4283d4ca66a94f6013831a0dc324e315de51ac296ed5924b178ead252f01ba4",
+      "quality_valid": false,
+      "historical_sentence_z": -1.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-25",
+      "path": "experiments/segmentation_intervention/detected/attack-25.json",
+      "sha256": "8bf241a29b98df7d3a69e120d33970123738f542516e739c14e7990c514b4192",
+      "quality_valid": true,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-31",
+      "path": "experiments/segmentation_intervention/detected/attack-31.json",
+      "sha256": "382f57c68d38939e54a937b8a5ccfd7594af97e8c795d222ce5269f69be9c810",
+      "quality_valid": true,
+      "historical_sentence_z": 0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-46",
+      "path": "experiments/segmentation_intervention/detected/attack-46.json",
+      "sha256": "f92a66e6d1c79b572bb8c4608c075957031e35a6a3e8653572e776f42f6d00d6",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-69",
+      "path": "experiments/segmentation_intervention/detected/attack-69.json",
+      "sha256": "578fc0b9825b869257f54f8a229e9a4ba8bc0f548c51371332c99a0a6962eff7",
+      "quality_valid": false,
+      "historical_sentence_z": -0.8164965809277261,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-79",
+      "path": "experiments/segmentation_intervention/detected/attack-79.json",
+      "sha256": "a5e4996d1cf01b40bec42974306f2307cc30c3a0701391f9c67162e0c8556871",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-82",
+      "path": "experiments/segmentation_intervention/detected/attack-82.json",
+      "sha256": "568f5154f9bbc5b82a103a9105669b217f5cf755e462a81f5482a3ab42a58f75",
+      "quality_valid": false,
+      "historical_sentence_z": 1.7320508075688774,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-85",
+      "path": "experiments/segmentation_intervention/detected/attack-85.json",
+      "sha256": "27ea36c602cf1c322bb80ca0128916d71cfc727da0041f8ffdfc7c9218322d19",
+      "quality_valid": true,
+      "historical_sentence_z": -1.0,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-95",
+      "path": "experiments/segmentation_intervention/detected/attack-95.json",
+      "sha256": "33e731e9f8d67727984009d6a0a1cb7695fe13cc7d2dfb0ea3bdb5bf8047feb3",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    },
+    {
+      "document_id": "attack-97",
+      "path": "experiments/segmentation_intervention/detected/attack-97.json",
+      "sha256": "f1ded1941da947715e27800627d4112fb2f91c3671dc0d3439250a5c5fa2c0f1",
+      "quality_valid": true,
+      "historical_sentence_z": -0.5773502691896258,
+      "historically_successful": true
+    }
+  ],
+  "dependencies": {
+    "scripts/run_swan_template_specificity.py": "11c16f9cfd2cd43215fe0f1f2fdc05a51204f8b661cc0522a9947c65f3524d84",
+    "scripts/audit_swan_template_specificity.py": "8c37bcc8de39cfed8c26a0288952aa04eba94902794c28e23206009ccd19f44c",
+    "experiments/swan_template_specificity1/protocol.md": "024601fef1afcc78b3c4f1ea5a8c5c623cf11bc6c5e68327b17e95c73bb34aeb",
+    "scripts/run_swan_local_multi_instance.py": "d30307fc0fa2cd88640f77298fdcf5b89b2a6655e17b09181150af7cefcaebb5",
+    "scripts/audit_swan_local_multi_instance.py": "34d6215769ddfe2bc7a7ec1f8e56e2e382131c1405b6b9137b47be6fa3103328",
+    "experiments/swan_local_multi_instance2/manifest.json": "b8c3e48ef5cbe48ca72425ac17e66dff32b4de2c66b734a580d1a12684370fd2",
+    "experiments/swan_local_multi_instance2/summary.json": "7dfb8214b8f73cbdd70f26fdb2447bf97d7bf57bde4f581d4c69e2128c73fbc8",
+    "experiments/swan_local_multi_instance2/audit.json": "7846b1bca11a5f265070becbe225c2b404a37dad453077110eb3f3285118d2b7",
+    "experiments/swan_local_multi_instance2/recovery_verification.json": "1f69ad4038eb5d117f3940ea61f74970d9bf1f95a5dd3fdc0563f41acdc7e83b",
+    "experiments/segmentation_intervention/manifest.json": "aed94414b39b8cc6d03a58f1ee331d53cdbb01beaa821e083b0d3b2b95fb41ad",
+    "experiments/segmentation_intervention/summary.json": "be4bbe1580ff80ab95ae26c8d92d9b94e377e60a6768fc2946627cec1e7e54b5",
+    "third_party/SWAN/amr_bank/banks/amr_bank_50.json": "f0a88c1af73d12078586d10ef68804c12ed5b79cabc07c9f6c2a34bb084ef5a4",
+    "vectors/glove.6B.100d.txt": "95dde4dfd627ab26608d33e76d1195ec059734bd29089ea52cadb08d07c64544",
+    "third_party/SWAN/utils/s2match_patch.py": "0a58a75ba190516c23146bcd1cbd4bbaeb62c58d080edc2491ee9819e64c6781",
+    "third_party/SWAN/amr-metric-suite/py3-Smatch-and-S2match/smatch/s2match.py": "6537611b61dd3d58eddfa4c471afa03b1473987fc10362288615433dd7e941b2",
+    "third_party/SWAN/amr-metric-suite/py3-Smatch-and-S2match/smatch/amr_py3.py": "d1242041a57e4182fa07f3c1cdff75d7ecd569cf0d2c147fba492949054f0b41"
+  },
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "api_url": "https://api.deepseek.com/chat/completions",
+  "authorization": "User explicitly requested 24 positive plus 24 paired unwatermarked new texts.",
+  "automatic_retries": 0,
+  "carrier_length_instruction": "Write exactly one complete, natural English sentence, aiming for 12 to 22 whitespace-separated words. This is a writing target, not permission to omit required meaning. End with sentence-final punctuation.",
+  "carrier_requests": 384,
+  "chain_contract": "Each arm conditions only on its own retained prior completions.",
+  "completed_request_cap": 432,
+  "dispatch_cap": 432,
+  "freeze_scope": "Generation only. W/E1/C model revisions and runtime must pass separate pre-inference readiness.",
+  "frozen_at": "2026-10-22T18:01:31.264204+00:00",
+  "frozen_sha256": {
+    "experiments/semantic_sequence_stage1_design1/PROTOCOL.md": "906231877fe40d2a11f99aeeed1cbb60ed74a047ecdbb83acf8c37e20db75f6d",
+    "experiments/semantic_sequence_stage1_run2/FREEZE_1A.json": "1d8b5f551c0a87bd950e45c8a192e8fe4b6a911eb98f5923ee0567bf7ac4541c",
+    "experiments/semantic_sequence_stage1_run2/STAGE1A_RESULTS.json": "7a56ca3523caaeb9eba7b0d419f44eff820615ba519355a6f0eb82c0a5ff78d5",
+    "experiments/semantic_sequence_stage1_run2/SYMBOL_MAP.json": "4dcee642e5d280831d6e7f126663472d1a1c59da2198f8b54066796325fb8ce6",
+    "experiments/semantic_sequence_stage1_run2/private/ASSIGNMENTS.jsonl": "2dc8f8690157b02154e29429bbdcafa3d7f82bd7210569b541f723cb729342e8",
+    "experiments/semantic_sequence_stage1_run2/private/PROMPTS.jsonl": "777784c86d751ec58d7ad49239e845fbce1f38f57395159de20773128db9a5ff",
+    "experiments/swan_multiview_development1/dataset5/documents.json": "9dd48a022b5c2b047c74e6192fbca0752437743316461bcd8c040dbb7b4d6927",
+    "experiments/swan_multiview_development1/dataset5_paired_neg/documents.json": "1716e87cb5126af1a53163beb8158d9f8176a05c67586157eadbd098af5b8551",
+    "scripts/run_semantic_sequence_stage1b.py": "b3d017549843dba801b597648c34674b588aa6488128ce9c9bc130f6f0a3721a",
+    "third_party/SWAN_official_2ca0c207_clean/amr_bank/banks/amr_bank_100.json": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777"
+  },
+  "generation_parameters": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "gpu_cap_hours": 12,
+  "implementation_refinements": [
+    "12-22 whitespace words is a prompt target; failures are retained, not screened.",
+    "No few-shot source sentences; only abstract target graph is supplied to positives.",
+    "Conservative at-most-once dispatch; uncertain dispatch completion permanently halts generation.",
+    "Provider requests use one identical parameter configuration, including paraphrases.",
+    "Merge changes terminal .!? to a comma at the four paired boundaries; split adds a period at floor(n/2).",
+    "Insert picks two distinct paired-negative slots and two distinct original-document gaps."
+  ],
+  "pair_workers": 4,
+  "pairs": 24,
+  "paraphrase_requests": 48,
+  "provider_revision": "Alias only; immutable snapshot not exposed. Actual response model/fingerprint recorded per call.",
+  "python": "3.9.6 (default, Apr 17 2026, 18:15:52) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "requests_version": "2.32.5",
+  "schema": "semantic-sequence-stage1b-freeze/v1",
+  "seed": 20261023,
+  "system_prompt": "You write coherent fictional English prose for a controlled research study. Follow the requested output format. Output only the requested prose, without a title, a list, quotation marks around the answer, or commentary.",
+  "template_indexing": "zero based; bank[index].normalized_template_amr",
+  "timeout_connect_seconds": 15,
+  "timeout_read_seconds": 180,
+  "wall_clock_cap_seconds": 86400
+}

@@ -1,0 +1,387 @@
+{
+  "quality_sha256": "c40bcfc1e8cbedd6ef515299fe80943f7486edeee77e21d984dbdcb11531dd76",
+  "prompt_id": "c4-validation-269",
+  "arm": "boundary_only",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-269",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "attack": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+          "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, numbers, events, and relations from the source, including the instruction to answer the call center."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+            "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))",
+            "bank_scores": [
+              0.21314003553750774,
+              0.3478260869565218,
+              0.24150289211627746,
+              0.08838444412416066,
+              0.23772940942696064,
+              0.31198062063713944,
+              0.08838444412416066,
+              0.21314003553750774,
+              0.21314003553750774,
+              0.2121212121212121,
+              0.1510603639889423,
+              0.2647058823529412,
+              0.15357803672209133,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.34285714285714286,
+              0.3380281690140845,
+              0.11827347874304062,
+              0.085486593497139,
+              0.20975686037024568,
+              0.3098591549295775,
+              0.12228274920890642,
+              0.23052548792917396,
+              0.08691137005542464,
+              0.24539810005363677,
+              0.1935483870967742,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.20975686037024568,
+              0.2064794094269606,
+              0.15357803672209133,
+              0.17801082862421394,
+              0.12228274920890642,
+              0.20975686037024568,
+              0.20330280312808427,
+              0.29879834089190815,
+              0.2340720338973151,
+              0.23880597014925373,
+              0.11827347874304062,
+              0.21314003553750774,
+              0.16666666666666669,
+              0.1875,
+              0.20330280312808427,
+              0.4210526315789474,
+              0.23772940942696064,
+              0.3380281690140845,
+              0.1510603639889423,
+              0.1904761904761905,
+              0.24242424242424243,
+              0.3074591623670359
+            ],
+            "score": 0.4210526315789474
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "attack": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+          "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, numbers, events, and relations from the source, including the instruction to answer the call center."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+            "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))",
+            "bank_scores": [
+              0.21314003553750774,
+              0.3478260869565218,
+              0.24150289211627746,
+              0.08838444412416066,
+              0.23772940942696064,
+              0.31198062063713944,
+              0.08838444412416066,
+              0.21314003553750774,
+              0.21314003553750774,
+              0.2121212121212121,
+              0.1510603639889423,
+              0.2647058823529412,
+              0.15357803672209133,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.331638317190364,
+              0.3380281690140845,
+              0.11827347874304062,
+              0.085486593497139,
+              0.20975686037024568,
+              0.3098591549295775,
+              0.12228274920890642,
+              0.24242424242424243,
+              0.08691137005542464,
+              0.24539810005363677,
+              0.1935483870967742,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.20975686037024568,
+              0.2064794094269606,
+              0.15357803672209133,
+              0.17801082862421394,
+              0.12228274920890642,
+              0.20975686037024568,
+              0.20330280312808427,
+              0.29879834089190815,
+              0.2340720338973151,
+              0.26865671641791045,
+              0.13114754098360656,
+              0.21314003553750774,
+              0.16666666666666669,
+              0.1875,
+              0.20330280312808427,
+              0.4210526315789474,
+              0.23772940942696064,
+              0.3380281690140845,
+              0.1510603639889423,
+              0.1904761904761905,
+              0.24242424242424243,
+              0.3074591623670359
+            ],
+            "score": 0.4210526315789474
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "attack": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+          "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, numbers, events, and relations from the source, including the instruction to answer the call center."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+            "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))",
+            "bank_scores": [
+              0.21314003553750774,
+              0.3478260869565218,
+              0.24150289211627746,
+              0.08838444412416066,
+              0.23772940942696064,
+              0.31198062063713944,
+              0.08838444412416066,
+              0.21314003553750774,
+              0.21314003553750774,
+              0.2121212121212121,
+              0.1510603639889423,
+              0.2647058823529412,
+              0.15357803672209133,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.34285714285714286,
+              0.3269673549764152,
+              0.11827347874304062,
+              0.085486593497139,
+              0.20975686037024568,
+              0.3098591549295775,
+              0.12228274920890642,
+              0.24242424242424243,
+              0.08691137005542464,
+              0.24539810005363677,
+              0.1935483870967742,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.20975686037024568,
+              0.2064794094269606,
+              0.15357803672209133,
+              0.17801082862421394,
+              0.12228274920890642,
+              0.20975686037024568,
+              0.20330280312808427,
+              0.29879834089190815,
+              0.2340720338973151,
+              0.26865671641791045,
+              0.13114754098360656,
+              0.21314003553750774,
+              0.16666666666666669,
+              0.1875,
+              0.20330280312808427,
+              0.4210526315789474,
+              0.23772940942696064,
+              0.3269673549764152,
+              0.1510603639889423,
+              0.1904761904761905,
+              0.24242424242424243,
+              0.3074591623670359
+            ],
+            "score": 0.4210526315789474
+          }
+        ]
+      }
+    },
+    {
+      "prompt_id": "c4-validation-269",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Edinburg has an age. The Hidalgo County call center provides assistance to Edinburg regarding one weather issue. Edinburg is relevant to weather. The Hidalgo County call center provides assistance to Edinburg regarding a weather issue today. Answer the call center.",
+      "source_sha256": "e4748c206429919eddcf3bb282a99d016a6949c10dbe2a8d32a3e6cce221152c",
+      "attack": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+          "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "The rewrite preserves all entities, numbers, events, and relations from the source, including the instruction to answer the call center."
+      },
+      "quality_valid": true,
+      "detection": {
+        "n": 1,
+        "green": 0,
+        "z": -0.5773502691896258,
+        "details": [
+          {
+            "text": "Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.",
+            "raw_amr": "# ::snt Edinburg has an age, and the Hidalgo County call center provides assistance to Edinburg regarding one weather issue; Edinburg is relevant to weather, and the Hidalgo County call center provides assistance to Edinburg regarding a weather issue today, so answer the call center.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (a2 / age-01\n                  :ARG1 (c / city\n                        :name (n / name\n                              :op1 \"Edinburg\")))\n            :op2 (a3 / assist-01\n                  :ARG0 (c2 / center\n                        :mod (c3 / call-02)\n                        :location (c4 / county\n                              :name (n2 / name\n                                    :op1 \"Hidalgo\")))\n                  :ARG1 c\n                  :ARG2 (ii / issue-02\n                        :quant 1\n                        :ARG0 (w / weather))))\n      :snt2 (a4 / and\n            :op1 (r / relevant-01\n                  :ARG1 c\n                  :ARG2 (w2 / weather))\n            :op2 (a5 / assist-01\n                  :ARG0 c2\n                  :ARG1 c\n                  :ARG2 (ii2 / issue-02\n                        :ARG0 (w3 / weather))\n                  :time (t / today))\n            :ARG0-of (c5 / cause-01\n                  :ARG1 (a6 / answer-01\n                        :mode imperative\n                        :ARG0 (y / you)\n                        :ARG1 c2))))",
+            "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG1 (x7 / NE\n                                 :name (x13 / N\n                                            :op1 \"NE\")))\n              :op2 (x4 / V\n                       :ARG0 (x8 / NE\n                                 :mod (x15 / V)\n                                 :location (x14 / NE\n                                                :name (x18 / N\n                                                           :op1 \"NE\")))\n                       :ARG1 x7\n                       :ARG2 (x9 / V\n                                 :quant 1\n                                 :ARG0 (x16 / N))))\n    :snt2 (x2 / N\n              :op1 (x5 / ADJ\n                       :ARG1 x7\n                       :ARG2 (x10 / N))\n              :op2 (x6 / V\n                       :ARG0 x8\n                       :ARG1 x7\n                       :ARG2 (x11 / V\n                                  :ARG0 (x17 / N))\n                       :time (x12 / N))\n              :ARG0-of (c5 / V\n                           :ARG1 (a6 / V\n                                     :mode imperative\n                                     :ARG0 (y / N)\n                                     :ARG1 x8))))",
+            "bank_scores": [
+              0.21314003553750774,
+              0.3478260869565218,
+              0.24150289211627746,
+              0.08838444412416066,
+              0.23772940942696064,
+              0.31198062063713944,
+              0.08838444412416066,
+              0.21314003553750774,
+              0.21314003553750774,
+              0.2002224576261436,
+              0.1510603639889423,
+              0.2647058823529412,
+              0.15357803672209133,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.331638317190364,
+              0.3269673549764152,
+              0.11827347874304062,
+              0.085486593497139,
+              0.20975686037024568,
+              0.3098591549295775,
+              0.12228274920890642,
+              0.24242424242424243,
+              0.08691137005542464,
+              0.24539810005363677,
+              0.1935483870967742,
+              0.20975686037024568,
+              0.16666666666666669,
+              0.20975686037024568,
+              0.2064794094269606,
+              0.15357803672209133,
+              0.17801082862421394,
+              0.12228274920890642,
+              0.20975686037024568,
+              0.20330280312808427,
+              0.29879834089190815,
+              0.2340720338973151,
+              0.26865671641791045,
+              0.11827347874304062,
+              0.21314003553750774,
+              0.16666666666666669,
+              0.1875,
+              0.20330280312808427,
+              0.3947368421052632,
+              0.23772940942696064,
+              0.3269673549764152,
+              0.1510603639889423,
+              0.17801082862421394,
+              0.23052548792917396,
+              0.3074591623670359
+            ],
+            "score": 0.3947368421052632
+          }
+        ]
+      }
+    }
+  ],
+  "feedback_candidate": 0,
+  "feedback_success": true,
+  "no_feedback_candidate": 0,
+  "no_feedback_success": true
+}

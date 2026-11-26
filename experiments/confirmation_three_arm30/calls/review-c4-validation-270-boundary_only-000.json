@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-270-boundary_only",
+  "ordinal": 0,
+  "request_sha256": "80ef8380ceb83f0852acf3d31f5846250cd87dfafea89ccd3ac7f5d28651ea05",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nSeymour VFW Post. Seymour VFW Post means something. Seymour VFW Post means something. Hold a special event. Hold a special event about Seymour VFW Post for the VFW.\n\nCANDIDATE 0:\nSeymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n\nCANDIDATE 1:\nSeymour VFW Post means something, and Seymour VFW Post means something, so hold a special event and hold a special event about Seymour VFW Post for the VFW.\n\nCANDIDATE 2:\nSeymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW.\n\nCANDIDATE 3:\nSeymour VFW Post means something, and Seymour VFW Post means something, so hold a special event, and hold a special event about Seymour VFW Post for the VFW."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:16:45.373459+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "63dee712-6cad-4be7-850a-91fdc4b07bd9",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 286,
+      "completion_tokens": 226,
+      "total_tokens": 512,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 286
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Preserves all repeated statements, entities, and the event instruction; only adds connective punctuation and 'so' without changing meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3579850420001094
+}

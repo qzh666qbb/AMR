@@ -1,0 +1,142 @@
+{
+  "group_sha256": "52c0cb31617f154f3a5beb6210040a01fc56e9a5e294c4d22b6cc12ad9617bc0",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-251",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "attack": "Start a small farm! Alice Johnson farms in a small area, a small farm of an idea. Start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm!",
+          "raw_amr": "# ::snt Start a small farm!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson farms in a small area, a small farm of an idea.",
+          "raw_amr": "# ::snt Alice Johnson farms in a small area, a small farm of an idea.\n(f / farm-01\n      :ARG0 (p / person\n            :name (n / name\n                  :op1 \"Alice\"\n                  :op2 \"Johnson\"))\n      :location (a / area\n            :mod (s / small))\n      :mod (f2 / farm\n            :mod (s2 / small)\n            :mod (ii / idea)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :location (x2 / N\n                  :mod (x5 / ADJ))\n    :mod (x3 / N\n             :mod (x6 / ADJ)\n             :mod (x7 / N)))"
+        },
+        {
+          "text": "Start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+          "raw_amr": "# ::snt Start your small farm on the idea of Alice Johnson; Alice Johnson was not started.\n(m / multi-sentence\n      :snt1 (s / start-01\n            :ARG0 (y / you)\n            :ARG1 (f / farm\n                  :mod (s2 / small)\n                  :poss y)\n            :ARG2 (ii / idea\n                  :topic (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\"))))\n      :snt2 (s3 / start-01\n            :polarity -\n            :ARG1 p))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / N\n                        :mod (x7 / ADJ)\n                        :poss x3)\n              :ARG2 (x5 / N\n                        :topic (x6 / NE\n                                   :name (x8 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\"))))\n    :snt2 (x2 / V\n              :polarity -\n              :ARG1 x6))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, polarity, and relations; only punctuation and conjunction changes."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "attack": "Start a small farm on the idea of Alice Johnson, who farms in a small area—a small farm of an idea—and start your small farm on the idea of Alice Johnson, though Alice Johnson was not started.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm on the idea of Alice Johnson, who farms in a small area—a small farm of an idea—and start your small farm on the idea of Alice Johnson, though Alice Johnson was not started.",
+          "raw_amr": "# ::snt Start a small farm on the idea of Alice Johnson, who farms in a small area—a small farm of an idea—and start your small farm on the idea of Alice Johnson, though Alice Johnson was not started.\n(a / and\n      :op1 (s / start-01\n            :ARG0 (y / you)\n            :ARG1 (f / farm\n                  :mod (s2 / small))\n            :ARG2 (ii / idea\n                  :poss (p / person\n                        :name (n / name\n                              :op1 \"Alice\"\n                              :op2 \"Johnson\")\n                        :ARG0-of (f2 / farm-01\n                              :location (a2 / area\n                                    :mod (s3 / small)\n                                    :mod (f3 / farm\n                                          :mod (ii2 / idea)))))))\n      :op2 (s4 / start-01\n            :ARG0 y\n            :ARG1 (f4 / farm\n                  :mod (s5 / small)\n                  :poss y)\n            :ARG2 (ii3 / idea\n                  :poss p)\n            :concession (s6 / start-01\n                  :polarity -\n                  :ARG1 p)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / N\n                       :mod (x9 / ADJ))\n             :ARG2 (x5 / N\n                       :poss (x10 / NE\n                                  :name (x12 / N\n                                             :op1 \"NE\"\n                                             :op2 \"NE\")\n                                  :ARG0-of (f2 / V\n                                               :location (a2 / N\n                                                             :mod (s3 / ADJ)\n                                                             :mod (f3 / N\n                                                                      :mod (ii2 / N)))))))\n    :op2 (x2 / V\n             :ARG0 x3\n             :ARG1 (x6 / N\n                       :mod (x11 / ADJ)\n                       :poss x3)\n             :ARG2 (x7 / N\n                       :poss x10)\n             :concession (x8 / V\n                             :polarity -\n                             :ARG1 x10)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 3,
+        "major_error": false,
+        "reason": "Adds a relative clause and repeats the instruction, but no entity, number, polarity, modality, attribution, event, or relation is changed."
+      },
+      "quality_valid": false
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "attack": "Start a small farm! Alice Johnson farms in a small area, a small farm of an idea, so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm!",
+          "raw_amr": "# ::snt Start a small farm!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson farms in a small area, a small farm of an idea, so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+          "raw_amr": "# ::snt Alice Johnson farms in a small area, a small farm of an idea, so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.\n(m / multi-sentence\n      :snt1 (f / farm-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :location (a / area\n                  :mod (s / small))\n            :mod (f2 / farm\n                  :mod (s2 / small)\n                  :mod (ii / idea))\n            :ARG0-of (c / cause-01\n                  :ARG1 (s3 / start-01\n                        :ARG0 (y / you)\n                        :ARG1 (f3 / farm\n                              :mod (s4 / small)\n                              :poss y)\n                        :ARG1-of c\n                        :ARG0 (ii2 / idea\n                              :poss p))))\n      :snt2 (s5 / start-01\n            :polarity -\n            :ARG1 p))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :location (x4 / N\n                            :mod (x7 / ADJ))\n              :mod (x5 / N\n                       :mod (x8 / ADJ)\n                       :mod (x9 / N))\n              :ARG0-of (c / V\n                          :ARG1 (s3 / V\n                                    :ARG0 (y / N)\n                                    :ARG1 (f3 / N\n                                              :mod (s4 / ADJ)\n                                              :poss y)\n                                    :ARG0 (ii2 / N\n                                               :poss x3))\n                          :ARG1 s3))\n    :snt2 (x2 / V\n              :polarity -\n              :ARG1 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Adds 'so' as a connective, slightly altering discourse relation but not changing core meaning or entities."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-251",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "Start a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.",
+      "source_sha256": "1e38b32b17ed9f8ab3ba4dc0bb9ad7a1741627d71bbff134b247afe8b6547c13",
+      "attack": "Start a small farm! Alice Johnson farms in a small area—a small farm of an idea—so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "Start a small farm!",
+          "raw_amr": "# ::snt Start a small farm!\n(s / start-01\n      :mode imperative\n      :ARG0 (y / you)\n      :ARG1 (f / farm\n            :mod (s2 / small)))",
+          "amr": "(x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :mod (x3 / ADJ)))"
+        },
+        {
+          "text": "Alice Johnson farms in a small area—a small farm of an idea—so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+          "raw_amr": "# ::snt Alice Johnson farms in a small area—a small farm of an idea—so start your small farm on the idea of Alice Johnson; Alice Johnson was not started.\n(m / multi-sentence\n      :snt1 (f / farm-01\n            :ARG0 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"\n                        :op2 \"Johnson\"))\n            :location (a / area\n                  :mod (s / small)\n                  :ARG1-of (m2 / mean-01\n                        :ARG2 (f2 / farm-01\n                              :mod (s2 / small)\n                              :mod (ii / idea))))\n            :ARG0-of (c / cause-01\n                  :ARG1 (s3 / start-01\n                        :ARG0 (y / you)\n                        :ARG1 (f3 / farm-01\n                              :ARG0 y\n                              :mod (s4 / small))\n                        :ARG1-of c\n                        :ARG0 (ii2 / idea\n                              :poss p))))\n      :snt2 (s5 / start-01\n            :polarity -\n            :ARG1 p))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / NE\n                        :name (x5 / N\n                                  :op1 \"NE\"\n                                  :op2 \"NE\"))\n              :location (x4 / N\n                            :mod (x6 / ADJ)\n                            :ARG1-of (m2 / V\n                                         :ARG2 (f2 / V\n                                                   :mod (s2 / ADJ)\n                                                   :mod (ii / N))))\n              :ARG0-of (c / V\n                          :ARG1 (s3 / V\n                                    :ARG0 (y / N)\n                                    :ARG1 (f3 / V\n                                              :ARG0 y\n                                              :mod (s4 / ADJ))\n                                    :ARG0 (ii2 / N\n                                               :poss x3))\n                          :ARG1 s3))\n    :snt2 (x2 / V\n              :polarity -\n              :ARG1 x3))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Uses em dashes and 'so' for flow; semantic content and all key relations remain intact."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

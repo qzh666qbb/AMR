@@ -1,0 +1,44 @@
+{
+  "call_id": "baseline-wm-000-s6-a00",
+  "request_sha256": "e7e0c397f1fc1c33c5bfd64b7aaffe1a6f8f0f6bc0f09fba00804eb7bf725b13",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"V\" for a verb or event. Realize it as the main predicate.\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n        - \"ADJ\" for an adjective or state.\n        - \"NUM\" for a number or quantity.\n        - \"LOC\" for a location.\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Preserve the AMR graph structure: realize every listed role (such as :ARG0, :ARG1, :ARG2, :name, and :op1) and do not add extra clauses.\n        - Do not introduce semantic roles that are absent from the AMR. In particular, if the root has no :ARG0, do not invent an agent; use a natural agentless passive or another construction whose parser omits :ARG0.\n        - For a verbal root, use canonical active English: realize :ARG0 as the standalone grammatical subject, :ARG1 as the direct object/theme, and :ARG2 as a secondary complement.\n        - Never turn an :ARG0 named entity into a possessive modifier. For example, use \"IBM Corporation launched a server\", not \"IBM Corporation's server launched something\".\n        - Quoted :op1, :op2, and :op3 values under :name indicate the required number of words in that entity's name.\n        - Use the context only to choose topical words and entities. Do not summarize or copy all facts from the context.\n        - Prefer the shortest natural sentence that realizes the complete AMR structure.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence.\n\n        AMR:\n        (x0 / V\n    :ARG1 (x1 / V\n              :ARG1 (x4 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"))\n              :ARG3 (x5 / NE\n                        :name (x7 / N\n                                  :op1 \"NE\")))\n    :ARG2 (x2 / X)\n    :time (x3 / ADJ))\n\n        Context: Major Los Angeles-area landmarks – including the pylons at LAX, City Hall and the Capitol Records building – will be “turning blue” this week to raise awareness of prostate cancer. The Capitol Records building, a Los Angeles landmark, will glow blue this week to highlight prostate cancer awareness, coinciding with similar efforts at other major city landmarks. A second Los Angeles landmark, the pylons at LAX, will also glow blue this week to raise awareness of prostate cancer. The Capitol Records building will glow blue this week to promote awareness of prostate cancer, while the LAX pylons will shine blue in solidarity. This week, the Capitol Records building will glow blue to highlight awareness of prostate cancer, coinciding with similar efforts at other major city landmarks. This week, the Capitol Records building will glow blue to raise awareness of prostate cancer at a downtown ceremony. Illuminate the City Hall blue tonight.\n\n        Please output only that one sentence.\n\nAdditional frozen constraints for this experiment:\n- Realize every role and replace every placeholder with ordinary English.\n- Emit no AMR notation, labels, explanations, quotation wrapper, or list.\n- Add one new fact that is consistent with the running context.\n- Do not restate a fact already present in the running context.\n- Return exactly one complete sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 120,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T18:42:37.661995+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "202cfe67-8ad7-4d66-9f6e-e50c9298b688",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 988,
+      "completion_tokens": 14,
+      "total_tokens": 1002,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 348
+    },
+    "content": "This week, illuminating City Hall blue honors survivors during the awareness campaign.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.6775768749999997
+}

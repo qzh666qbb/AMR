@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-260-plain_paraphrase-2",
+  "ordinal": 0,
+  "request_sha256": "78e41c0541b5f81fa115c22a7c4f7d87f894b07423859aba552448aafed43f7c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T07:57:13.394079+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "d836e61a-d262-447d-ab5f-eb13694095f6",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 96,
+      "completion_tokens": 33,
+      "total_tokens": 129,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 96
+    },
+    "content": "Protect the blue parakeet. Jake protects a certain place. A protector protects a certain thing. Jake protects a certain place. Jake protects a certain thing.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0359424999999902
+}

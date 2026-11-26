@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "experiment_id": "swan_count_neutral_final1",
+  "status": "unconfirmed_pre_execution",
+  "primary_family": ["H1", "H2", "H3"],
+  "familywise_alpha": 0.05,
+  "multiplicity": "Holm",
+  "claims": [
+    {
+      "id": "H1",
+      "statement": "减少一个检测单元时的配对TPR下降",
+      "primary_endpoint": "results.json#/hypotheses/H1",
+      "comparison": ["C0", "C1"],
+      "test": "one_sided_exact_mcnemar",
+      "missing_endpoint_action": "unconfirmed"
+    },
+    {
+      "id": "H2",
+      "statement": "正常长度、双人盲质量合格且N守恒时的SWAN检测下降",
+      "primary_endpoint": "results.json#/hypotheses/H2",
+      "comparison": ["C0", "C2"],
+      "test": "one_sided_exact_mcnemar",
+      "minimum_point_effect": 0.10,
+      "requires": ["Gate_A", "Gate_B", "Gate_C", "Gate_D", "independent_FPR", "N_equality"],
+      "missing_endpoint_action": "unconfirmed"
+    },
+    {
+      "id": "H3",
+      "statement": "已知原始跨度与编辑记录的oracle恢复方向",
+      "primary_endpoint": "results.json#/hypotheses/H3",
+      "comparison": ["C4", "C2"],
+      "test": "one_sided_exact_mcnemar",
+      "limitation": "Exact restored inputs may use the C0 cache; not deployable defense evidence",
+      "missing_endpoint_action": "unconfirmed"
+    },
+    {
+      "id": "M1",
+      "statement": "真实候选模板图匹配变化参与检测下降",
+      "primary_endpoint": "results.json#/mechanism_C3_minus_C2",
+      "requires": ["H2_passed", "C3_comparison", "real_parser_candidate_graphs"],
+      "missing_endpoint_action": "exploratory_only",
+      "excluded_evidence": ["synthetic_composition_graph"]
+    }
+  ],
+  "excluded_claims": [
+    "attack_on_AMR_semantics",
+    "whole_graph_normalization_as_unique_or_main_cause",
+    "parser_unnecessary_for_real_text_effect",
+    "cross_watermark_specificity",
+    "superiority_to_strong_paraphrasing",
+    "deployable_segmentation_independent_defense"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "calibration_policy": {
+    "alpha": 0.01,
+    "extend_with_short_calibration_only": true,
+    "original_artifact_immutable": true,
+    "preserve_existing_length_bucket_statistics": true,
+    "test_used_for_fitting": false
+  },
+  "claim_limits": [
+    "Reused 30 positives are retrospective development evidence.",
+    "Lexical preservation does not certify semantics or grammatical quality.",
+    "Five variants per document are correlated; report document denominators.",
+    "Natural human Null does not match the SWAN generator or template distribution.",
+    "No certificate, normal-length cohort, or independent quality claim."
+  ],
+  "dependencies": {
+    "experiments/swan_count_neutral_final1/sealed/calibration_sources.json": "4274031baa8f5591c854b2f5da51b0800c1fdd4bd12744fe0b794942ad8b95a9",
+    "experiments/swan_count_neutral_final1/sealed/test_sources.json": "a51500c15a48818406693b364e241132714544fd894852587734f06c2ca9a877",
+    "experiments/swan_elastic_formal_null1/INPUT_MANIFEST.json": "59e430ed2b71235f78cbffde242d8e855710a404b84243e4268183d73fb986ce",
+    "experiments/swan_elastic_formal_null1/RUNTIME_MANIFEST.json": "d36b0029f5186c2293d9aa1c76249853d8f57ab40f9c8097f169fe1b11d66963",
+    "experiments/swan_elastic_formal_null1/inputs/calibration_windows.jsonl": "9987263442459fa2803afc70b34c8e8e5b204433579445f4786ac6c901befa49",
+    "experiments/swan_elastic_formal_null1/results/CALIBRATION.json": "a739d390819e65b22fd153ad363490076f08a4e1181fe40b348e9ed8665f7c7d",
+    "experiments/swan_elastic_formal_null1/results/RESULT.json": "341344a27cf49ea493c9b7087f2710655db601d4a742316ae767603db507b60b",
+    "experiments/swan_elastic_formal_null1/results/calibration_rows.jsonl": "1e952a3d497540322729a7291b2e8dbd571c2b6bbd1e733c13f5f236dd27da02",
+    "experiments/swan_elastic_positive_attack1/INPUT_MANIFEST.json": "753f282116dd0821de6b1a477afcb83b4506d2a7c8d4e86f4c76ad3fbec8aa2e",
+    "experiments/swan_elastic_positive_attack1/inputs/evaluation_rows.jsonl": "544c2251c0beeb8096ec01595e07d58509c500abd720b76bae0eec90f196e134",
+    "experiments/swan_elastic_positive_attack1/results/evaluation_rows.jsonl": "5bb685f26ad02d898c1c2e31afa282bbdcc1fedc5bb2cdc133d827e7eb880ab7"
+  },
+  "gates": {
+    "engineering_fpr_one_sided_upper": 0.02,
+    "failed_gate_action": "record failure, no tuning or replacement in this run",
+    "minimum_fixed_attack_conditional_survival": 0.8,
+    "strict_fpr_one_sided_upper": 0.01
+  },
+  "identity_overlap_counts": {
+    "allocation_id": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    },
+    "locator": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    },
+    "normalized_source_sha256": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    },
+    "source_text_sha256": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    },
+    "url_sha256": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    },
+    "window_sha256": {
+      "between_short_cohorts": 0,
+      "with_original_formal_cohorts": 0
+    }
+  },
+  "outputs": {
+    "calibration": {
+      "bytes": 842291,
+      "path": "experiments/swan_elastic_length_boundary_audited2/inputs/calibration_windows.jsonl",
+      "rows": 1000,
+      "sha256": "754aae94f4210a681f3caa62449248a497595fc62af3ad024674367c1ed0e2ae"
+    },
+    "independent_test": {
+      "bytes": 843328,
+      "path": "experiments/swan_elastic_length_boundary_audited2/inputs/independent_test_windows.jsonl",
+      "rows": 1000,
+      "sha256": "978028bba9a9b31806556156e2d4c3ce706c9fa30102cd96f30ec41199006e2d"
+    },
+    "stress": {
+      "bytes": 4708492,
+      "path": "experiments/swan_elastic_length_boundary_audited2/inputs/stress_rows.jsonl",
+      "rows": 5214,
+      "sha256": "6570ae7b5c91542eead1b4873143ddc1ebf2ac5bae5711416bc351e61fda1d77"
+    }
+  },
+  "parser_recovery_policy": {
+    "all_attempted_beams_logged_by_span": true,
+    "missing_or_unbound_evidence": "stop",
+    "old_long_calibration_upstream_audit_unavailable": true,
+    "original_outputs_and_beam_choice_preserved": true,
+    "selected_beam_error_action": "retain_all_rows_but_engineering_no_go",
+    "version": "amrlib-recovery-audit:v1"
+  },
+  "positive_text_overlap": 0,
+  "selection": {
+    "detector_or_parser_selection": false,
+    "historical_allocations_reused": true,
+    "independence_scope": "declared original formal cohorts and positive input",
+    "length_strata": [
+      [
+        17,
+        24
+      ],
+      [
+        25,
+        32
+      ],
+      [
+        33,
+        40
+      ],
+      [
+        41,
+        48
+      ]
+    ],
+    "minimum_hard_units": 2,
+    "one_window_per_source": true,
+    "order": "allocation ordinal, ascending strata, first complete hard prefix",
+    "per_stratum": 250
+  },
+  "status": "frozen_before_parser_execution",
+  "variants": [
+    "semicolon_all",
+    "semicolon_pairs",
+    "comma_all",
+    "newline_all",
+    "space_all"
+  ],
+  "version": "swan-elastic-length-boundary:v1"
+}

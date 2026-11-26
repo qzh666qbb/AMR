@@ -1,0 +1,10157 @@
+{
+  "at": "2026-10-26T06:17:48.397987+00:00",
+  "authorization": "User requested integration into paper two and reevaluation",
+  "bootstrap_draws": 10000,
+  "candidate_count": 65536,
+  "cpu_budget_seconds": 3600,
+  "dependencies": {
+    "en-core-web-sm": "3.8.0",
+    "numpy": "2.0.2",
+    "penman": "1.3.1",
+    "spacy": "3.8.2",
+    "torch": "2.4.1"
+  },
+  "epochs": 40,
+  "feature_sha256": {
+    "d12-positive-clean": "9755c049905e8c1d903abe55a4a0f0d85ff991245b19e4cb099c300e38d2a28c",
+    "d12-positive-merge": "8287fb7dfc94c320edf49fa014cb85d414d3b7afffdc6c29d76f6a93acb770a3",
+    "d12-positive-paraphrase": "97c7b2de73d6a2187b67ad108c6b666f1244ac8de0f2f978bcdfd6f07217bc8b",
+    "d12-positive-split": "7e8a09a1fb06c0e70f7ace339830f207249a19b79c13e115aa4bd0a950bfd239",
+    "d12-unwatermarked-clean": "649bb2dbef71dc39e366416bc1e142b60424f4b2dee54196df0362c17f61805d",
+    "d12-unwatermarked-paraphrase": "f99ce9ca2181daa44c8b07a1449bcc8eb2f788bc00c4b37ae9c400fa80b02bd3",
+    "d13-positive-clean": "5fe1eca4b8c6961077e2201df0cd3c3045852e46d2a5f792f55b38444cd4f19c",
+    "d13-positive-merge": "f1126b55090c4adb3647074665ec9917f201607fc41e6bbd51e3545d04bc3707",
+    "d13-positive-paraphrase": "37220a083a4a7d6f444fa0faccf101b77e74a1e6a2ebacc934a1c0d9430e0f78",
+    "d13-positive-split": "8750b8161f0fb33ce44a569047f1bd61f336770447869fb3a85866010b564ab7",
+    "d13-unwatermarked-clean": "487bd88b463194a07465601ce715aa56d5ecc0b41b8da993a5842870f0425646",
+    "d13-unwatermarked-paraphrase": "487bd88b463194a07465601ce715aa56d5ecc0b41b8da993a5842870f0425646",
+    "d14-positive-clean": "cdc57c38cf042ded74bbbdba023149c6a6f1e1f87ec639a813f514ebbf0cc6b6",
+    "d14-positive-merge": "b4f474daa529d1bfd42a153d374960f060a6783613c11c01c137c29b37e1b7c1",
+    "d14-positive-paraphrase": "54d866834616f037deb3feef2329a92b35df17ae2b94b84696aa9fdcae56e431",
+    "d14-positive-split": "ae3427c7ddac64312ff1855ff2f31f69f63dc8418076e17c71a2ff90cb3a642e",
+    "d14-unwatermarked-clean": "3c14458fd7f7c5a89666113a6c20c1494839767d1ddc53738bbba02e5ded58f8",
+    "d14-unwatermarked-paraphrase": "871c49ec7065ed42848a4b7ad03f07e2602aec0fd8350965c35db755ff62538f",
+    "d15-positive-clean": "a5cf8265a97d13ce899c1d9481b3b87f5dac18c0567c41263e601512cda4eb20",
+    "d15-positive-merge": "bcc1f91bd65c9b20d3606626198e205f1d9b51125bb62b4b97b0a066447813db",
+    "d15-positive-paraphrase": "e96793d37920caf6cb3197a04a80474a00f4b2037424f39143f874263a896956",
+    "d15-positive-split": "27628180bdd2d366c668555ff4b1bafab9780b631181fe422b809b21c2eb9635",
+    "d15-unwatermarked-clean": "384cb8e760bf03d18ca9729278c718446c13abe79ad8fb60277ca35e347ab3e7",
+    "d15-unwatermarked-paraphrase": "e02c216657587d937c924165958ae8376c24a8dba10d2257fedad8f2a82585eb",
+    "d16-positive-clean": "14472e866b726382fa2352d5ddf20825105608dcb755e73469e415b9844f0423",
+    "d16-positive-merge": "c86baa749af0f457dd8d6f30fde447460bef360f3ec4f03f54d2f75d7606de70",
+    "d16-positive-paraphrase": "c34d9644c84008fb19750ab42639e22aad9523d7ded58e76bbd04b19be0ee2f1",
+    "d16-positive-split": "b33fa076e9ec300ed039733ba782531b6e6de5a99fdbb859af9dea7c31535ec3",
+    "d16-unwatermarked-clean": "9c46675d6d956002a2a7f244a73fcc2716984eda036c6bf203a44979cdcf71f1",
+    "d16-unwatermarked-paraphrase": "8800c2a46e0dc3217eb1001f045073d3bee5c7d6d99f7bacb18f785036c76708",
+    "d17-positive-clean": "a6b82e7fac55b3f7647047866fa5d7ee6013786c17478630b617cabb0c6d62e9",
+    "d17-positive-merge": "ed8007e23c0aaf734d0a0dfdb9a9521424b836905568be06bc110ac15d136e9a",
+    "d17-positive-paraphrase": "896e9c0a58cc1c4116a02e5e3e7a8b07479bec4e4779e53f14488c44e80b4db7",
+    "d17-positive-split": "48dfb972f3c6d861ea6547a5944f05f915f68144dfa11d252494ffe8075e374d",
+    "d17-unwatermarked-clean": "005388f6662188e73fbe41feed13b630b3e49c83c75fcf4a922047dd0ed9e4d5",
+    "d17-unwatermarked-paraphrase": "bcbccb826292df275864af4d7ff9a70fa3db4c2a3ac558bd4c0ba5143ab3b8d5",
+    "d18-positive-clean": "de7b1cd09cecb3a7d7666531f18bad62866a129a9d3506551eb9eb05e2aded16",
+    "d18-positive-merge": "1c2cf816e26c49b91c9da663f7297e9d49e8fbaedb6d8ba45b6b785f887d5fc2",
+    "d18-positive-paraphrase": "c6377d035aa150ea2a01760bcf19a29755d8f1beb4c93c1f6b1e2bd78ff78379",
+    "d18-positive-split": "27a4128ebb607c8ed4091756c6fca74e6070f00e65e2b2f068e97dc5f45404fc",
+    "d18-unwatermarked-clean": "71d3f71071c7b6e4c996a209a2dd0fe998b46ffa9c691a37f28c15c6db54538a",
+    "d18-unwatermarked-paraphrase": "7b75d2020ac1d7f2cabaff2a3553fc988f572ad98175034913e1a581b3efdc43",
+    "d19-positive-clean": "3e7f0e5c72bfe8c9be6c07bf03cda1620deb4a660cdf32c3b6e22150973d7f31",
+    "d19-positive-merge": "3743bcc87a68fcc75f6edb0425f75f18b8ed5a69742327108ecf0628516f7786",
+    "d19-positive-paraphrase": "293c152fd6e277c88cc505898b3418f40575c27639946ad355df56b58bdfd66c",
+    "d19-positive-split": "84354b7ee7e5bf41d79107aa8ee515801ac35bb89a472846db5629b618067754",
+    "d19-unwatermarked-clean": "e186980537c3b41894b4d554440d9316df812de2c1d2acd346b26a9e32f727bb",
+    "d19-unwatermarked-paraphrase": "cdf6e98a5e2bdb83c14fc7997b62733967aab9bcb8aa6e84fa73d5aa0e857508",
+    "d20-positive-clean": "2ead676ca537476d9194d9614c473c07fec7a097728959d580da13a3ee0946a7",
+    "d20-positive-merge": "1fb4b3136b430a2fdc105bf4d85e67ff385461e1ed0681ea576c54b8034b7daf",
+    "d20-positive-paraphrase": "5dc947e1c1757e8bdfade706cd32d0344733e7291eef259c85e0b2baecfcf7d4",
+    "d20-positive-split": "cc73bf1e667edfc2e5e734377d470d54060216df6069758dc144a5466a68e0c2",
+    "d20-unwatermarked-clean": "6d72cdf4aeb5a876dc13ee8764432ece8c93dbcb92dcd61951cd9387b6d9b0b9",
+    "d20-unwatermarked-paraphrase": "851bb623d5870d7ec1a8994932416ea12748fad745a732e474ce2b7c79395127",
+    "d21-positive-clean": "487664eaf0414b9ebf4e3e1e61690fd35b135479161f8d5c9745c0cf3a4ca918",
+    "d21-positive-merge": "bca6322dd24b877b9e5fb0cbbec3e6b4ecf010222d1ae1252eed0703312e4d2c",
+    "d21-positive-paraphrase": "487664eaf0414b9ebf4e3e1e61690fd35b135479161f8d5c9745c0cf3a4ca918",
+    "d21-positive-split": "c18c21dfd02b2f417238ff55477ff5e6e7c6a53679fe9974b8a0659b873c4d00",
+    "d21-unwatermarked-clean": "df863b0ff047d020732f0816204628dfb58ab0b6661db2c0039fae92622f6b7f",
+    "d21-unwatermarked-paraphrase": "d4c0fd0ab9e6233af1dbd0746c18bb08d57cd942559debaf1562ab851b159971",
+    "d22-positive-clean": "46c8e8c1677b713c8dd4c5d548d5b96bb4603b64f72d0a493876416152fb3a47",
+    "d22-positive-merge": "272a47af3cb11ca0368673909dbff372ebf96f8c9bc583b216eacdcec6440341",
+    "d22-positive-paraphrase": "2b2bd9ca3b64ae0205343aa5784eacfbcbe0985909bc882e541a230c0f704310",
+    "d22-positive-split": "364ba3f5ffa27afaa3b393f8fc1316a7f1bcb9182abbbfb963efb6e6c37046a5",
+    "d22-unwatermarked-clean": "487bd88b463194a07465601ce715aa56d5ecc0b41b8da993a5842870f0425646",
+    "d22-unwatermarked-paraphrase": "487bd88b463194a07465601ce715aa56d5ecc0b41b8da993a5842870f0425646",
+    "d23-positive-clean": "39108da1d431ca814e64f583352cc301e238fe6f724cd891daf6ee33f82ab56e",
+    "d23-positive-merge": "da108a69909e510dd9a34cf95334065cbdc25923ba4fb8ff9dfb8c39e1eed411",
+    "d23-positive-paraphrase": "fc89909bd1012749236f5d6aa9982a7ee798767439fe394cc60d344f8aace654",
+    "d23-positive-split": "0935502f7824c7bf8aeda0d5809bee80d179a6bb6db6be2d5682fd98877af59a",
+    "d23-unwatermarked-clean": "fbdee474967c284c5efd04d6e326925078cd5b40b0ac1465010ec77dd8a9f99a",
+    "d23-unwatermarked-paraphrase": "8b43d45383a6f721a3ba4d7160c9b2665d75edf755be7c09ad1b7a0a7a451c6f"
+  },
+  "groups": [
+    [
+      0,
+      5,
+      10,
+      13,
+      19,
+      20
+    ],
+    [
+      1,
+      4,
+      6,
+      15,
+      18,
+      23
+    ],
+    [
+      3,
+      7,
+      8,
+      9,
+      16,
+      21
+    ],
+    [
+      2,
+      11,
+      12,
+      14,
+      17,
+      22
+    ]
+  ],
+  "human_gold_available": false,
+  "legacy_selection": {
+    "C": {
+      "temperature": 0.1,
+      "threshold": 0.55
+    },
+    "E1": {
+      "temperature": 0.1,
+      "threshold": 0.25
+    },
+    "R_star": "W",
+    "W": {
+      "temperature": 0.05,
+      "threshold": 0.4
+    }
+  },
+  "lr": 0.01,
+  "manifest": {
+    "d12-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 19,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            2,
+            7
+          ]
+        },
+        {
+          "anchor_span": [
+            12,
+            19
+          ]
+        },
+        {
+          "anchor_span": [
+            66,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            100,
+            104
+          ]
+        },
+        {
+          "anchor_span": [
+            118,
+            122
+          ]
+        },
+        {
+          "anchor_span": [
+            175,
+            179
+          ]
+        },
+        {
+          "anchor_span": [
+            206,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            254,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            276
+          ]
+        },
+        {
+          "anchor_span": [
+            318,
+            322
+          ]
+        },
+        {
+          "anchor_span": [
+            337,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            374,
+            378
+          ]
+        },
+        {
+          "anchor_span": [
+            401,
+            406
+          ]
+        },
+        {
+          "anchor_span": [
+            451,
+            455
+          ]
+        },
+        {
+          "anchor_span": [
+            480,
+            484
+          ]
+        },
+        {
+          "anchor_span": [
+            511,
+            518
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            587,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            624,
+            630
+          ]
+        }
+      ]
+    },
+    "d12-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 19,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            2,
+            7
+          ]
+        },
+        {
+          "anchor_span": [
+            12,
+            19
+          ]
+        },
+        {
+          "anchor_span": [
+            66,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            100,
+            104
+          ]
+        },
+        {
+          "anchor_span": [
+            118,
+            122
+          ]
+        },
+        {
+          "anchor_span": [
+            175,
+            179
+          ]
+        },
+        {
+          "anchor_span": [
+            206,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            254,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            276
+          ]
+        },
+        {
+          "anchor_span": [
+            318,
+            322
+          ]
+        },
+        {
+          "anchor_span": [
+            337,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            374,
+            378
+          ]
+        },
+        {
+          "anchor_span": [
+            401,
+            406
+          ]
+        },
+        {
+          "anchor_span": [
+            451,
+            455
+          ]
+        },
+        {
+          "anchor_span": [
+            480,
+            484
+          ]
+        },
+        {
+          "anchor_span": [
+            511,
+            518
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            587,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            624,
+            630
+          ]
+        }
+      ]
+    },
+    "d12-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            20,
+            24
+          ]
+        },
+        {
+          "anchor_span": [
+            71,
+            75
+          ]
+        },
+        {
+          "anchor_span": [
+            105,
+            109
+          ]
+        },
+        {
+          "anchor_span": [
+            123,
+            127
+          ]
+        },
+        {
+          "anchor_span": [
+            180,
+            184
+          ]
+        },
+        {
+          "anchor_span": [
+            211,
+            217
+          ]
+        },
+        {
+          "anchor_span": [
+            259,
+            263
+          ]
+        },
+        {
+          "anchor_span": [
+            277,
+            281
+          ]
+        },
+        {
+          "anchor_span": [
+            323,
+            327
+          ]
+        },
+        {
+          "anchor_span": [
+            350,
+            355
+          ]
+        },
+        {
+          "anchor_span": [
+            381,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            418,
+            422
+          ]
+        },
+        {
+          "anchor_span": [
+            456,
+            460
+          ]
+        },
+        {
+          "anchor_span": [
+            485,
+            489
+          ]
+        },
+        {
+          "anchor_span": [
+            516,
+            523
+          ]
+        },
+        {
+          "anchor_span": [
+            550,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            592,
+            596
+          ]
+        },
+        {
+          "anchor_span": [
+            629,
+            635
+          ]
+        }
+      ]
+    },
+    "d12-positive-split": {
+      "arm": "positive",
+      "candidate_count": 19,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            2,
+            7
+          ]
+        },
+        {
+          "anchor_span": [
+            12,
+            19
+          ]
+        },
+        {
+          "anchor_span": [
+            67,
+            71
+          ]
+        },
+        {
+          "anchor_span": [
+            101,
+            105
+          ]
+        },
+        {
+          "anchor_span": [
+            119,
+            123
+          ]
+        },
+        {
+          "anchor_span": [
+            177,
+            181
+          ]
+        },
+        {
+          "anchor_span": [
+            208,
+            214
+          ]
+        },
+        {
+          "anchor_span": [
+            257,
+            261
+          ]
+        },
+        {
+          "anchor_span": [
+            275,
+            279
+          ]
+        },
+        {
+          "anchor_span": [
+            322,
+            326
+          ]
+        },
+        {
+          "anchor_span": [
+            341,
+            345
+          ]
+        },
+        {
+          "anchor_span": [
+            379,
+            383
+          ]
+        },
+        {
+          "anchor_span": [
+            406,
+            411
+          ]
+        },
+        {
+          "anchor_span": [
+            456,
+            460
+          ]
+        },
+        {
+          "anchor_span": [
+            486,
+            490
+          ]
+        },
+        {
+          "anchor_span": [
+            517,
+            524
+          ]
+        },
+        {
+          "anchor_span": [
+            551,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            594,
+            598
+          ]
+        },
+        {
+          "anchor_span": [
+            631,
+            637
+          ]
+        }
+      ]
+    },
+    "d12-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 22,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            2,
+            7
+          ]
+        },
+        {
+          "anchor_span": [
+            13,
+            20
+          ]
+        },
+        {
+          "anchor_span": [
+            73,
+            79
+          ]
+        },
+        {
+          "anchor_span": [
+            83,
+            89
+          ]
+        },
+        {
+          "anchor_span": [
+            123,
+            127
+          ]
+        },
+        {
+          "anchor_span": [
+            144,
+            148
+          ]
+        },
+        {
+          "anchor_span": [
+            172,
+            176
+          ]
+        },
+        {
+          "anchor_span": [
+            219,
+            226
+          ]
+        },
+        {
+          "anchor_span": [
+            267,
+            272
+          ]
+        },
+        {
+          "anchor_span": [
+            297,
+            304
+          ]
+        },
+        {
+          "anchor_span": [
+            400,
+            403
+          ]
+        },
+        {
+          "anchor_span": [
+            413,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            543,
+            547
+          ]
+        },
+        {
+          "anchor_span": [
+            638,
+            641
+          ]
+        },
+        {
+          "anchor_span": [
+            661,
+            666
+          ]
+        },
+        {
+          "anchor_span": [
+            721,
+            725
+          ]
+        },
+        {
+          "anchor_span": [
+            746,
+            751
+          ]
+        },
+        {
+          "anchor_span": [
+            787,
+            791
+          ]
+        },
+        {
+          "anchor_span": [
+            813,
+            817
+          ]
+        },
+        {
+          "anchor_span": [
+            919,
+            923
+          ]
+        },
+        {
+          "anchor_span": [
+            997,
+            1001
+          ]
+        },
+        {
+          "anchor_span": [
+            1002,
+            1009
+          ]
+        }
+      ]
+    },
+    "d12-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 22,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 12,
+      "observations": [
+        {
+          "anchor_span": [
+            33,
+            38
+          ]
+        },
+        {
+          "anchor_span": [
+            44,
+            51
+          ]
+        },
+        {
+          "anchor_span": [
+            73,
+            79
+          ]
+        },
+        {
+          "anchor_span": [
+            83,
+            89
+          ]
+        },
+        {
+          "anchor_span": [
+            123,
+            127
+          ]
+        },
+        {
+          "anchor_span": [
+            144,
+            148
+          ]
+        },
+        {
+          "anchor_span": [
+            172,
+            176
+          ]
+        },
+        {
+          "anchor_span": [
+            219,
+            226
+          ]
+        },
+        {
+          "anchor_span": [
+            267,
+            272
+          ]
+        },
+        {
+          "anchor_span": [
+            297,
+            304
+          ]
+        },
+        {
+          "anchor_span": [
+            400,
+            403
+          ]
+        },
+        {
+          "anchor_span": [
+            413,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            543,
+            547
+          ]
+        },
+        {
+          "anchor_span": [
+            638,
+            641
+          ]
+        },
+        {
+          "anchor_span": [
+            661,
+            666
+          ]
+        },
+        {
+          "anchor_span": [
+            721,
+            725
+          ]
+        },
+        {
+          "anchor_span": [
+            746,
+            751
+          ]
+        },
+        {
+          "anchor_span": [
+            787,
+            791
+          ]
+        },
+        {
+          "anchor_span": [
+            813,
+            817
+          ]
+        },
+        {
+          "anchor_span": [
+            919,
+            923
+          ]
+        },
+        {
+          "anchor_span": [
+            997,
+            1001
+          ]
+        },
+        {
+          "anchor_span": [
+            1002,
+            1009
+          ]
+        }
+      ]
+    },
+    "d13-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 13,
+      "observations": [
+        {
+          "anchor_span": [
+            27,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            36,
+            42
+          ]
+        },
+        {
+          "anchor_span": [
+            90,
+            93
+          ]
+        },
+        {
+          "anchor_span": [
+            126,
+            130
+          ]
+        },
+        {
+          "anchor_span": [
+            164,
+            172
+          ]
+        },
+        {
+          "anchor_span": [
+            237,
+            240
+          ]
+        },
+        {
+          "anchor_span": [
+            250,
+            254
+          ]
+        },
+        {
+          "anchor_span": [
+            269,
+            273
+          ]
+        },
+        {
+          "anchor_span": [
+            301,
+            307
+          ]
+        },
+        {
+          "anchor_span": [
+            327,
+            331
+          ]
+        },
+        {
+          "anchor_span": [
+            386,
+            389
+          ]
+        },
+        {
+          "anchor_span": [
+            417,
+            425
+          ]
+        },
+        {
+          "anchor_span": [
+            483,
+            487
+          ]
+        },
+        {
+          "anchor_span": [
+            549,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            567,
+            573
+          ]
+        },
+        {
+          "anchor_span": [
+            631,
+            637
+          ]
+        },
+        {
+          "anchor_span": [
+            663,
+            668
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            694
+          ]
+        }
+      ]
+    },
+    "d13-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 13,
+      "observations": [
+        {
+          "anchor_span": [
+            27,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            36,
+            42
+          ]
+        },
+        {
+          "anchor_span": [
+            90,
+            93
+          ]
+        },
+        {
+          "anchor_span": [
+            126,
+            130
+          ]
+        },
+        {
+          "anchor_span": [
+            164,
+            172
+          ]
+        },
+        {
+          "anchor_span": [
+            237,
+            240
+          ]
+        },
+        {
+          "anchor_span": [
+            250,
+            254
+          ]
+        },
+        {
+          "anchor_span": [
+            269,
+            273
+          ]
+        },
+        {
+          "anchor_span": [
+            301,
+            307
+          ]
+        },
+        {
+          "anchor_span": [
+            327,
+            331
+          ]
+        },
+        {
+          "anchor_span": [
+            386,
+            389
+          ]
+        },
+        {
+          "anchor_span": [
+            417,
+            425
+          ]
+        },
+        {
+          "anchor_span": [
+            483,
+            487
+          ]
+        },
+        {
+          "anchor_span": [
+            549,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            567,
+            573
+          ]
+        },
+        {
+          "anchor_span": [
+            631,
+            637
+          ]
+        },
+        {
+          "anchor_span": [
+            663,
+            668
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            694
+          ]
+        }
+      ]
+    },
+    "d13-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 13,
+      "observations": [
+        {
+          "anchor_span": [
+            9,
+            13
+          ]
+        },
+        {
+          "anchor_span": [
+            18,
+            24
+          ]
+        },
+        {
+          "anchor_span": [
+            144,
+            148
+          ]
+        },
+        {
+          "anchor_span": [
+            163,
+            171
+          ]
+        },
+        {
+          "anchor_span": [
+            236,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            249,
+            253
+          ]
+        },
+        {
+          "anchor_span": [
+            268,
+            272
+          ]
+        },
+        {
+          "anchor_span": [
+            300,
+            306
+          ]
+        },
+        {
+          "anchor_span": [
+            326,
+            330
+          ]
+        },
+        {
+          "anchor_span": [
+            385,
+            388
+          ]
+        },
+        {
+          "anchor_span": [
+            416,
+            424
+          ]
+        },
+        {
+          "anchor_span": [
+            482,
+            486
+          ]
+        },
+        {
+          "anchor_span": [
+            548,
+            551
+          ]
+        },
+        {
+          "anchor_span": [
+            566,
+            572
+          ]
+        },
+        {
+          "anchor_span": [
+            630,
+            636
+          ]
+        },
+        {
+          "anchor_span": [
+            662,
+            667
+          ]
+        },
+        {
+          "anchor_span": [
+            687,
+            693
+          ]
+        }
+      ]
+    },
+    "d13-positive-split": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 13,
+      "observations": [
+        {
+          "anchor_span": [
+            27,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            36,
+            42
+          ]
+        },
+        {
+          "anchor_span": [
+            127,
+            131
+          ]
+        },
+        {
+          "anchor_span": [
+            165,
+            173
+          ]
+        },
+        {
+          "anchor_span": [
+            239,
+            242
+          ]
+        },
+        {
+          "anchor_span": [
+            253,
+            257
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            276
+          ]
+        },
+        {
+          "anchor_span": [
+            304,
+            310
+          ]
+        },
+        {
+          "anchor_span": [
+            331,
+            335
+          ]
+        },
+        {
+          "anchor_span": [
+            390,
+            393
+          ]
+        },
+        {
+          "anchor_span": [
+            422,
+            430
+          ]
+        },
+        {
+          "anchor_span": [
+            488,
+            492
+          ]
+        },
+        {
+          "anchor_span": [
+            555,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            573,
+            579
+          ]
+        },
+        {
+          "anchor_span": [
+            638,
+            644
+          ]
+        },
+        {
+          "anchor_span": [
+            670,
+            675
+          ]
+        },
+        {
+          "anchor_span": [
+            696,
+            702
+          ]
+        }
+      ]
+    },
+    "d13-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 0,
+      "candidate_status": "budget_abstain",
+      "condition": "clean",
+      "doc_id": 13,
+      "observations": []
+    },
+    "d13-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 0,
+      "candidate_status": "budget_abstain",
+      "condition": "paraphrase",
+      "doc_id": 13,
+      "observations": []
+    },
+    "d14-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            69
+          ]
+        },
+        {
+          "anchor_span": [
+            94,
+            99
+          ]
+        },
+        {
+          "anchor_span": [
+            125,
+            129
+          ]
+        },
+        {
+          "anchor_span": [
+            178,
+            185
+          ]
+        },
+        {
+          "anchor_span": [
+            207,
+            210
+          ]
+        },
+        {
+          "anchor_span": [
+            231,
+            236
+          ]
+        },
+        {
+          "anchor_span": [
+            312,
+            316
+          ]
+        },
+        {
+          "anchor_span": [
+            366,
+            373
+          ]
+        },
+        {
+          "anchor_span": [
+            398,
+            406
+          ]
+        },
+        {
+          "anchor_span": [
+            469,
+            472
+          ]
+        },
+        {
+          "anchor_span": [
+            482,
+            487
+          ]
+        },
+        {
+          "anchor_span": [
+            562,
+            565
+          ]
+        },
+        {
+          "anchor_span": [
+            613,
+            619
+          ]
+        },
+        {
+          "anchor_span": [
+            694,
+            700
+          ]
+        },
+        {
+          "anchor_span": [
+            720,
+            727
+          ]
+        },
+        {
+          "anchor_span": [
+            761,
+            766
+          ]
+        }
+      ]
+    },
+    "d14-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            69
+          ]
+        },
+        {
+          "anchor_span": [
+            94,
+            99
+          ]
+        },
+        {
+          "anchor_span": [
+            125,
+            129
+          ]
+        },
+        {
+          "anchor_span": [
+            178,
+            185
+          ]
+        },
+        {
+          "anchor_span": [
+            207,
+            210
+          ]
+        },
+        {
+          "anchor_span": [
+            231,
+            236
+          ]
+        },
+        {
+          "anchor_span": [
+            312,
+            316
+          ]
+        },
+        {
+          "anchor_span": [
+            366,
+            373
+          ]
+        },
+        {
+          "anchor_span": [
+            398,
+            406
+          ]
+        },
+        {
+          "anchor_span": [
+            469,
+            472
+          ]
+        },
+        {
+          "anchor_span": [
+            482,
+            487
+          ]
+        },
+        {
+          "anchor_span": [
+            562,
+            565
+          ]
+        },
+        {
+          "anchor_span": [
+            613,
+            619
+          ]
+        },
+        {
+          "anchor_span": [
+            694,
+            700
+          ]
+        },
+        {
+          "anchor_span": [
+            720,
+            727
+          ]
+        },
+        {
+          "anchor_span": [
+            761,
+            766
+          ]
+        }
+      ]
+    },
+    "d14-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            13
+          ]
+        },
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            69,
+            76
+          ]
+        },
+        {
+          "anchor_span": [
+            101,
+            108
+          ]
+        },
+        {
+          "anchor_span": [
+            133,
+            137
+          ]
+        },
+        {
+          "anchor_span": [
+            176,
+            179
+          ]
+        },
+        {
+          "anchor_span": [
+            223,
+            226
+          ]
+        },
+        {
+          "anchor_span": [
+            247,
+            251
+          ]
+        },
+        {
+          "anchor_span": [
+            324,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            382
+          ]
+        },
+        {
+          "anchor_span": [
+            405,
+            411
+          ]
+        },
+        {
+          "anchor_span": [
+            486,
+            489
+          ]
+        },
+        {
+          "anchor_span": [
+            499,
+            504
+          ]
+        },
+        {
+          "anchor_span": [
+            582,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            633,
+            639
+          ]
+        },
+        {
+          "anchor_span": [
+            744,
+            751
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            790
+          ]
+        }
+      ]
+    },
+    "d14-positive-split": {
+      "arm": "positive",
+      "candidate_count": 16,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            66,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            95,
+            100
+          ]
+        },
+        {
+          "anchor_span": [
+            126,
+            130
+          ]
+        },
+        {
+          "anchor_span": [
+            180,
+            187
+          ]
+        },
+        {
+          "anchor_span": [
+            209,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            233,
+            238
+          ]
+        },
+        {
+          "anchor_span": [
+            370,
+            377
+          ]
+        },
+        {
+          "anchor_span": [
+            402,
+            410
+          ]
+        },
+        {
+          "anchor_span": [
+            474,
+            477
+          ]
+        },
+        {
+          "anchor_span": [
+            487,
+            492
+          ]
+        },
+        {
+          "anchor_span": [
+            568,
+            571
+          ]
+        },
+        {
+          "anchor_span": [
+            620,
+            626
+          ]
+        },
+        {
+          "anchor_span": [
+            701,
+            707
+          ]
+        },
+        {
+          "anchor_span": [
+            727,
+            734
+          ]
+        },
+        {
+          "anchor_span": [
+            769,
+            774
+          ]
+        }
+      ]
+    },
+    "d14-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            70,
+            75
+          ]
+        },
+        {
+          "anchor_span": [
+            130,
+            137
+          ]
+        },
+        {
+          "anchor_span": [
+            165,
+            171
+          ]
+        },
+        {
+          "anchor_span": [
+            198,
+            203
+          ]
+        },
+        {
+          "anchor_span": [
+            236,
+            243
+          ]
+        },
+        {
+          "anchor_span": [
+            263,
+            270
+          ]
+        },
+        {
+          "anchor_span": [
+            279,
+            282
+          ]
+        },
+        {
+          "anchor_span": [
+            303,
+            308
+          ]
+        },
+        {
+          "anchor_span": [
+            322,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            364,
+            367
+          ]
+        },
+        {
+          "anchor_span": [
+            414,
+            420
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            457
+          ]
+        },
+        {
+          "anchor_span": [
+            539,
+            543
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            596
+          ]
+        },
+        {
+          "anchor_span": [
+            628,
+            633
+          ]
+        },
+        {
+          "anchor_span": [
+            678,
+            688
+          ]
+        },
+        {
+          "anchor_span": [
+            719,
+            722
+          ]
+        },
+        {
+          "anchor_span": [
+            743,
+            746
+          ]
+        },
+        {
+          "anchor_span": [
+            760,
+            767
+          ]
+        },
+        {
+          "anchor_span": [
+            807,
+            811
+          ]
+        },
+        {
+          "anchor_span": [
+            819,
+            824
+          ]
+        },
+        {
+          "anchor_span": [
+            876,
+            881
+          ]
+        },
+        {
+          "anchor_span": [
+            921,
+            926
+          ]
+        },
+        {
+          "anchor_span": [
+            963,
+            969
+          ]
+        },
+        {
+          "anchor_span": [
+            975,
+            981
+          ]
+        },
+        {
+          "anchor_span": [
+            1005,
+            1010
+          ]
+        },
+        {
+          "anchor_span": [
+            1041,
+            1050
+          ]
+        },
+        {
+          "anchor_span": [
+            1071,
+            1076
+          ]
+        },
+        {
+          "anchor_span": [
+            1130,
+            1134
+          ]
+        },
+        {
+          "anchor_span": [
+            1153,
+            1162
+          ]
+        }
+      ]
+    },
+    "d14-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 14,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            70,
+            75
+          ]
+        },
+        {
+          "anchor_span": [
+            130,
+            137
+          ]
+        },
+        {
+          "anchor_span": [
+            165,
+            171
+          ]
+        },
+        {
+          "anchor_span": [
+            198,
+            203
+          ]
+        },
+        {
+          "anchor_span": [
+            236,
+            243
+          ]
+        },
+        {
+          "anchor_span": [
+            263,
+            270
+          ]
+        },
+        {
+          "anchor_span": [
+            279,
+            282
+          ]
+        },
+        {
+          "anchor_span": [
+            303,
+            308
+          ]
+        },
+        {
+          "anchor_span": [
+            322,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            364,
+            367
+          ]
+        },
+        {
+          "anchor_span": [
+            414,
+            420
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            457
+          ]
+        },
+        {
+          "anchor_span": [
+            539,
+            543
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            596
+          ]
+        },
+        {
+          "anchor_span": [
+            628,
+            633
+          ]
+        },
+        {
+          "anchor_span": [
+            678,
+            688
+          ]
+        },
+        {
+          "anchor_span": [
+            717,
+            721
+          ]
+        },
+        {
+          "anchor_span": [
+            731,
+            734
+          ]
+        },
+        {
+          "anchor_span": [
+            755,
+            758
+          ]
+        },
+        {
+          "anchor_span": [
+            772,
+            779
+          ]
+        },
+        {
+          "anchor_span": [
+            817,
+            822
+          ]
+        },
+        {
+          "anchor_span": [
+            874,
+            879
+          ]
+        },
+        {
+          "anchor_span": [
+            919,
+            924
+          ]
+        },
+        {
+          "anchor_span": [
+            961,
+            967
+          ]
+        },
+        {
+          "anchor_span": [
+            973,
+            979
+          ]
+        },
+        {
+          "anchor_span": [
+            1003,
+            1008
+          ]
+        },
+        {
+          "anchor_span": [
+            1039,
+            1048
+          ]
+        },
+        {
+          "anchor_span": [
+            1069,
+            1074
+          ]
+        },
+        {
+          "anchor_span": [
+            1128,
+            1132
+          ]
+        },
+        {
+          "anchor_span": [
+            1151,
+            1160
+          ]
+        }
+      ]
+    },
+    "d15-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 16,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            22
+          ]
+        },
+        {
+          "anchor_span": [
+            69,
+            77
+          ]
+        },
+        {
+          "anchor_span": [
+            82,
+            90
+          ]
+        },
+        {
+          "anchor_span": [
+            129,
+            135
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            143
+          ]
+        },
+        {
+          "anchor_span": [
+            184,
+            190
+          ]
+        },
+        {
+          "anchor_span": [
+            216,
+            222
+          ]
+        },
+        {
+          "anchor_span": [
+            283,
+            289
+          ]
+        },
+        {
+          "anchor_span": [
+            313,
+            317
+          ]
+        },
+        {
+          "anchor_span": [
+            353,
+            355
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            415,
+            420
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            522,
+            527
+          ]
+        },
+        {
+          "anchor_span": [
+            588,
+            593
+          ]
+        },
+        {
+          "anchor_span": [
+            676,
+            681
+          ]
+        }
+      ]
+    },
+    "d15-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 16,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            22
+          ]
+        },
+        {
+          "anchor_span": [
+            69,
+            77
+          ]
+        },
+        {
+          "anchor_span": [
+            82,
+            90
+          ]
+        },
+        {
+          "anchor_span": [
+            129,
+            135
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            143
+          ]
+        },
+        {
+          "anchor_span": [
+            184,
+            190
+          ]
+        },
+        {
+          "anchor_span": [
+            216,
+            222
+          ]
+        },
+        {
+          "anchor_span": [
+            283,
+            289
+          ]
+        },
+        {
+          "anchor_span": [
+            313,
+            317
+          ]
+        },
+        {
+          "anchor_span": [
+            353,
+            355
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            415,
+            420
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            522,
+            527
+          ]
+        },
+        {
+          "anchor_span": [
+            588,
+            593
+          ]
+        },
+        {
+          "anchor_span": [
+            676,
+            681
+          ]
+        }
+      ]
+    },
+    "d15-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 16,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            22
+          ]
+        },
+        {
+          "anchor_span": [
+            69,
+            77
+          ]
+        },
+        {
+          "anchor_span": [
+            82,
+            90
+          ]
+        },
+        {
+          "anchor_span": [
+            129,
+            135
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            143
+          ]
+        },
+        {
+          "anchor_span": [
+            184,
+            190
+          ]
+        },
+        {
+          "anchor_span": [
+            216,
+            222
+          ]
+        },
+        {
+          "anchor_span": [
+            283,
+            289
+          ]
+        },
+        {
+          "anchor_span": [
+            313,
+            317
+          ]
+        },
+        {
+          "anchor_span": [
+            353,
+            355
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            415,
+            420
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            522,
+            527
+          ]
+        },
+        {
+          "anchor_span": [
+            588,
+            593
+          ]
+        },
+        {
+          "anchor_span": [
+            676,
+            681
+          ]
+        }
+      ]
+    },
+    "d15-positive-split": {
+      "arm": "positive",
+      "candidate_count": 16,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            22
+          ]
+        },
+        {
+          "anchor_span": [
+            70,
+            78
+          ]
+        },
+        {
+          "anchor_span": [
+            83,
+            91
+          ]
+        },
+        {
+          "anchor_span": [
+            130,
+            136
+          ]
+        },
+        {
+          "anchor_span": [
+            137,
+            144
+          ]
+        },
+        {
+          "anchor_span": [
+            186,
+            192
+          ]
+        },
+        {
+          "anchor_span": [
+            218,
+            224
+          ]
+        },
+        {
+          "anchor_span": [
+            286,
+            292
+          ]
+        },
+        {
+          "anchor_span": [
+            316,
+            320
+          ]
+        },
+        {
+          "anchor_span": [
+            357,
+            359
+          ]
+        },
+        {
+          "anchor_span": [
+            382,
+            389
+          ]
+        },
+        {
+          "anchor_span": [
+            419,
+            424
+          ]
+        },
+        {
+          "anchor_span": [
+            467,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            527,
+            532
+          ]
+        },
+        {
+          "anchor_span": [
+            594,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            683,
+            688
+          ]
+        }
+      ]
+    },
+    "d15-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            6,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            19,
+            23
+          ]
+        },
+        {
+          "anchor_span": [
+            89,
+            93
+          ]
+        },
+        {
+          "anchor_span": [
+            112,
+            117
+          ]
+        },
+        {
+          "anchor_span": [
+            122,
+            129
+          ]
+        },
+        {
+          "anchor_span": [
+            165,
+            172
+          ]
+        },
+        {
+          "anchor_span": [
+            202,
+            208
+          ]
+        },
+        {
+          "anchor_span": [
+            261,
+            264
+          ]
+        },
+        {
+          "anchor_span": [
+            281,
+            286
+          ]
+        },
+        {
+          "anchor_span": [
+            359,
+            367
+          ]
+        },
+        {
+          "anchor_span": [
+            401,
+            405
+          ]
+        },
+        {
+          "anchor_span": [
+            425,
+            428
+          ]
+        },
+        {
+          "anchor_span": [
+            491,
+            494
+          ]
+        },
+        {
+          "anchor_span": [
+            532,
+            535
+          ]
+        },
+        {
+          "anchor_span": [
+            552,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            563,
+            569
+          ]
+        },
+        {
+          "anchor_span": [
+            604,
+            611
+          ]
+        },
+        {
+          "anchor_span": [
+            651,
+            656
+          ]
+        },
+        {
+          "anchor_span": [
+            692,
+            695
+          ]
+        },
+        {
+          "anchor_span": [
+            712,
+            718
+          ]
+        },
+        {
+          "anchor_span": [
+            723,
+            729
+          ]
+        },
+        {
+          "anchor_span": [
+            755,
+            758
+          ]
+        },
+        {
+          "anchor_span": [
+            775,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            807,
+            810
+          ]
+        },
+        {
+          "anchor_span": [
+            827,
+            833
+          ]
+        },
+        {
+          "anchor_span": [
+            838,
+            844
+          ]
+        },
+        {
+          "anchor_span": [
+            870,
+            873
+          ]
+        },
+        {
+          "anchor_span": [
+            890,
+            897
+          ]
+        },
+        {
+          "anchor_span": [
+            922,
+            925
+          ]
+        },
+        {
+          "anchor_span": [
+            942,
+            948
+          ]
+        },
+        {
+          "anchor_span": [
+            953,
+            959
+          ]
+        }
+      ]
+    },
+    "d15-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 15,
+      "observations": [
+        {
+          "anchor_span": [
+            6,
+            12
+          ]
+        },
+        {
+          "anchor_span": [
+            17,
+            21
+          ]
+        },
+        {
+          "anchor_span": [
+            87,
+            91
+          ]
+        },
+        {
+          "anchor_span": [
+            121,
+            126
+          ]
+        },
+        {
+          "anchor_span": [
+            131,
+            138
+          ]
+        },
+        {
+          "anchor_span": [
+            174,
+            181
+          ]
+        },
+        {
+          "anchor_span": [
+            211,
+            217
+          ]
+        },
+        {
+          "anchor_span": [
+            285,
+            293
+          ]
+        },
+        {
+          "anchor_span": [
+            351,
+            354
+          ]
+        },
+        {
+          "anchor_span": [
+            371,
+            376
+          ]
+        },
+        {
+          "anchor_span": [
+            408,
+            412
+          ]
+        },
+        {
+          "anchor_span": [
+            432,
+            435
+          ]
+        },
+        {
+          "anchor_span": [
+            494,
+            501
+          ]
+        },
+        {
+          "anchor_span": [
+            541,
+            544
+          ]
+        },
+        {
+          "anchor_span": [
+            582,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            602,
+            608
+          ]
+        },
+        {
+          "anchor_span": [
+            613,
+            619
+          ]
+        },
+        {
+          "anchor_span": [
+            658,
+            663
+          ]
+        },
+        {
+          "anchor_span": [
+            699,
+            702
+          ]
+        },
+        {
+          "anchor_span": [
+            719,
+            725
+          ]
+        },
+        {
+          "anchor_span": [
+            730,
+            736
+          ]
+        },
+        {
+          "anchor_span": [
+            762,
+            765
+          ]
+        },
+        {
+          "anchor_span": [
+            782,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            814,
+            817
+          ]
+        },
+        {
+          "anchor_span": [
+            834,
+            840
+          ]
+        },
+        {
+          "anchor_span": [
+            845,
+            851
+          ]
+        },
+        {
+          "anchor_span": [
+            877,
+            880
+          ]
+        },
+        {
+          "anchor_span": [
+            897,
+            904
+          ]
+        },
+        {
+          "anchor_span": [
+            929,
+            932
+          ]
+        },
+        {
+          "anchor_span": [
+            949,
+            955
+          ]
+        },
+        {
+          "anchor_span": [
+            960,
+            966
+          ]
+        }
+      ]
+    },
+    "d16-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            23,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            66,
+            71
+          ]
+        },
+        {
+          "anchor_span": [
+            117,
+            120
+          ]
+        },
+        {
+          "anchor_span": [
+            176,
+            179
+          ]
+        },
+        {
+          "anchor_span": [
+            207,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            242,
+            246
+          ]
+        },
+        {
+          "anchor_span": [
+            294,
+            299
+          ]
+        },
+        {
+          "anchor_span": [
+            467,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            513,
+            516
+          ]
+        },
+        {
+          "anchor_span": [
+            538,
+            544
+          ]
+        },
+        {
+          "anchor_span": [
+            553,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            596,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            621,
+            627
+          ]
+        },
+        {
+          "anchor_span": [
+            660,
+            663
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            692
+          ]
+        },
+        {
+          "anchor_span": [
+            718,
+            725
+          ]
+        },
+        {
+          "anchor_span": [
+            745,
+            749
+          ]
+        },
+        {
+          "anchor_span": [
+            770,
+            778
+          ]
+        }
+      ]
+    },
+    "d16-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            23,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            66,
+            71
+          ]
+        },
+        {
+          "anchor_span": [
+            117,
+            120
+          ]
+        },
+        {
+          "anchor_span": [
+            176,
+            179
+          ]
+        },
+        {
+          "anchor_span": [
+            207,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            242,
+            246
+          ]
+        },
+        {
+          "anchor_span": [
+            294,
+            299
+          ]
+        },
+        {
+          "anchor_span": [
+            467,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            513,
+            516
+          ]
+        },
+        {
+          "anchor_span": [
+            538,
+            544
+          ]
+        },
+        {
+          "anchor_span": [
+            553,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            596,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            621,
+            627
+          ]
+        },
+        {
+          "anchor_span": [
+            660,
+            663
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            692
+          ]
+        },
+        {
+          "anchor_span": [
+            718,
+            725
+          ]
+        },
+        {
+          "anchor_span": [
+            745,
+            749
+          ]
+        },
+        {
+          "anchor_span": [
+            770,
+            778
+          ]
+        }
+      ]
+    },
+    "d16-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            19,
+            22
+          ]
+        },
+        {
+          "anchor_span": [
+            46,
+            49
+          ]
+        },
+        {
+          "anchor_span": [
+            88,
+            93
+          ]
+        },
+        {
+          "anchor_span": [
+            169,
+            172
+          ]
+        },
+        {
+          "anchor_span": [
+            205,
+            210
+          ]
+        },
+        {
+          "anchor_span": [
+            239,
+            243
+          ]
+        },
+        {
+          "anchor_span": [
+            290,
+            295
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            508,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            533,
+            539
+          ]
+        },
+        {
+          "anchor_span": [
+            548,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            591,
+            594
+          ]
+        },
+        {
+          "anchor_span": [
+            616,
+            622
+          ]
+        },
+        {
+          "anchor_span": [
+            654,
+            657
+          ]
+        },
+        {
+          "anchor_span": [
+            681,
+            685
+          ]
+        },
+        {
+          "anchor_span": [
+            711,
+            718
+          ]
+        },
+        {
+          "anchor_span": [
+            738,
+            742
+          ]
+        },
+        {
+          "anchor_span": [
+            763,
+            771
+          ]
+        }
+      ]
+    },
+    "d16-positive-split": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            23,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            67,
+            72
+          ]
+        },
+        {
+          "anchor_span": [
+            118,
+            121
+          ]
+        },
+        {
+          "anchor_span": [
+            178,
+            181
+          ]
+        },
+        {
+          "anchor_span": [
+            209,
+            214
+          ]
+        },
+        {
+          "anchor_span": [
+            244,
+            248
+          ]
+        },
+        {
+          "anchor_span": [
+            297,
+            302
+          ]
+        },
+        {
+          "anchor_span": [
+            399,
+            402
+          ]
+        },
+        {
+          "anchor_span": [
+            471,
+            478
+          ]
+        },
+        {
+          "anchor_span": [
+            518,
+            521
+          ]
+        },
+        {
+          "anchor_span": [
+            543,
+            549
+          ]
+        },
+        {
+          "anchor_span": [
+            558,
+            562
+          ]
+        },
+        {
+          "anchor_span": [
+            602,
+            605
+          ]
+        },
+        {
+          "anchor_span": [
+            627,
+            633
+          ]
+        },
+        {
+          "anchor_span": [
+            666,
+            669
+          ]
+        },
+        {
+          "anchor_span": [
+            695,
+            699
+          ]
+        },
+        {
+          "anchor_span": [
+            725,
+            732
+          ]
+        },
+        {
+          "anchor_span": [
+            752,
+            756
+          ]
+        }
+      ]
+    },
+    "d16-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            90,
+            95
+          ]
+        },
+        {
+          "anchor_span": [
+            162,
+            167
+          ]
+        },
+        {
+          "anchor_span": [
+            198,
+            202
+          ]
+        },
+        {
+          "anchor_span": [
+            302,
+            306
+          ]
+        },
+        {
+          "anchor_span": [
+            352,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            358,
+            364
+          ]
+        },
+        {
+          "anchor_span": [
+            380,
+            384
+          ]
+        },
+        {
+          "anchor_span": [
+            425,
+            428
+          ]
+        },
+        {
+          "anchor_span": [
+            456,
+            461
+          ]
+        },
+        {
+          "anchor_span": [
+            482,
+            486
+          ]
+        },
+        {
+          "anchor_span": [
+            508,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            538,
+            541
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            595
+          ]
+        },
+        {
+          "anchor_span": [
+            643,
+            646
+          ]
+        },
+        {
+          "anchor_span": [
+            667,
+            674
+          ]
+        },
+        {
+          "anchor_span": [
+            749,
+            754
+          ]
+        },
+        {
+          "anchor_span": [
+            813,
+            820
+          ]
+        },
+        {
+          "anchor_span": [
+            840,
+            843
+          ]
+        },
+        {
+          "anchor_span": [
+            864,
+            868
+          ]
+        },
+        {
+          "anchor_span": [
+            909,
+            914
+          ]
+        }
+      ]
+    },
+    "d16-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 21,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 16,
+      "observations": [
+        {
+          "anchor_span": [
+            128,
+            133
+          ]
+        },
+        {
+          "anchor_span": [
+            181,
+            186
+          ]
+        },
+        {
+          "anchor_span": [
+            217,
+            221
+          ]
+        },
+        {
+          "anchor_span": [
+            266,
+            272
+          ]
+        },
+        {
+          "anchor_span": [
+            319,
+            323
+          ]
+        },
+        {
+          "anchor_span": [
+            369,
+            374
+          ]
+        },
+        {
+          "anchor_span": [
+            375,
+            381
+          ]
+        },
+        {
+          "anchor_span": [
+            397,
+            401
+          ]
+        },
+        {
+          "anchor_span": [
+            442,
+            445
+          ]
+        },
+        {
+          "anchor_span": [
+            473,
+            478
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            508
+          ]
+        },
+        {
+          "anchor_span": [
+            530,
+            533
+          ]
+        },
+        {
+          "anchor_span": [
+            560,
+            563
+          ]
+        },
+        {
+          "anchor_span": [
+            612,
+            617
+          ]
+        },
+        {
+          "anchor_span": [
+            665,
+            668
+          ]
+        },
+        {
+          "anchor_span": [
+            689,
+            696
+          ]
+        },
+        {
+          "anchor_span": [
+            776,
+            781
+          ]
+        },
+        {
+          "anchor_span": [
+            840,
+            847
+          ]
+        },
+        {
+          "anchor_span": [
+            867,
+            870
+          ]
+        },
+        {
+          "anchor_span": [
+            891,
+            895
+          ]
+        },
+        {
+          "anchor_span": [
+            936,
+            941
+          ]
+        }
+      ]
+    },
+    "d17-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            20,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            97,
+            100
+          ]
+        },
+        {
+          "anchor_span": [
+            108,
+            112
+          ]
+        },
+        {
+          "anchor_span": [
+            202,
+            209
+          ]
+        },
+        {
+          "anchor_span": [
+            214,
+            218
+          ]
+        },
+        {
+          "anchor_span": [
+            232,
+            236
+          ]
+        },
+        {
+          "anchor_span": [
+            275,
+            281
+          ]
+        },
+        {
+          "anchor_span": [
+            324,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            458,
+            465
+          ]
+        },
+        {
+          "anchor_span": [
+            470,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            509,
+            513
+          ]
+        },
+        {
+          "anchor_span": [
+            542,
+            546
+          ]
+        },
+        {
+          "anchor_span": [
+            552,
+            559
+          ]
+        },
+        {
+          "anchor_span": [
+            595,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            622,
+            626
+          ]
+        },
+        {
+          "anchor_span": [
+            636,
+            640
+          ]
+        }
+      ]
+    },
+    "d17-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 17,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            20,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            97,
+            100
+          ]
+        },
+        {
+          "anchor_span": [
+            108,
+            112
+          ]
+        },
+        {
+          "anchor_span": [
+            202,
+            209
+          ]
+        },
+        {
+          "anchor_span": [
+            214,
+            218
+          ]
+        },
+        {
+          "anchor_span": [
+            232,
+            236
+          ]
+        },
+        {
+          "anchor_span": [
+            275,
+            281
+          ]
+        },
+        {
+          "anchor_span": [
+            324,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            458,
+            465
+          ]
+        },
+        {
+          "anchor_span": [
+            470,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            509,
+            513
+          ]
+        },
+        {
+          "anchor_span": [
+            542,
+            546
+          ]
+        },
+        {
+          "anchor_span": [
+            552,
+            559
+          ]
+        },
+        {
+          "anchor_span": [
+            595,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            622,
+            626
+          ]
+        },
+        {
+          "anchor_span": [
+            636,
+            640
+          ]
+        }
+      ]
+    },
+    "d17-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 18,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            20,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            133,
+            136
+          ]
+        },
+        {
+          "anchor_span": [
+            144,
+            148
+          ]
+        },
+        {
+          "anchor_span": [
+            172,
+            180
+          ]
+        },
+        {
+          "anchor_span": [
+            185,
+            189
+          ]
+        },
+        {
+          "anchor_span": [
+            207,
+            214
+          ]
+        },
+        {
+          "anchor_span": [
+            229,
+            233
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            278
+          ]
+        },
+        {
+          "anchor_span": [
+            321,
+            325
+          ]
+        },
+        {
+          "anchor_span": [
+            484,
+            491
+          ]
+        },
+        {
+          "anchor_span": [
+            496,
+            500
+          ]
+        },
+        {
+          "anchor_span": [
+            507,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            540,
+            544
+          ]
+        },
+        {
+          "anchor_span": [
+            550,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            593,
+            597
+          ]
+        },
+        {
+          "anchor_span": [
+            620,
+            624
+          ]
+        },
+        {
+          "anchor_span": [
+            634,
+            638
+          ]
+        }
+      ]
+    },
+    "d17-positive-split": {
+      "arm": "positive",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            20,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            31,
+            35
+          ]
+        },
+        {
+          "anchor_span": [
+            98,
+            101
+          ]
+        },
+        {
+          "anchor_span": [
+            110,
+            114
+          ]
+        },
+        {
+          "anchor_span": [
+            182,
+            186
+          ]
+        },
+        {
+          "anchor_span": [
+            205,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            217,
+            221
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            279,
+            285
+          ]
+        },
+        {
+          "anchor_span": [
+            328,
+            332
+          ]
+        },
+        {
+          "anchor_span": [
+            338,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            435,
+            438
+          ]
+        },
+        {
+          "anchor_span": [
+            464,
+            471
+          ]
+        },
+        {
+          "anchor_span": [
+            476,
+            480
+          ]
+        },
+        {
+          "anchor_span": [
+            515,
+            519
+          ]
+        },
+        {
+          "anchor_span": [
+            549,
+            553
+          ]
+        },
+        {
+          "anchor_span": [
+            559,
+            566
+          ]
+        },
+        {
+          "anchor_span": [
+            602,
+            606
+          ]
+        },
+        {
+          "anchor_span": [
+            629,
+            633
+          ]
+        },
+        {
+          "anchor_span": [
+            644,
+            648
+          ]
+        }
+      ]
+    },
+    "d17-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            15
+          ]
+        },
+        {
+          "anchor_span": [
+            19,
+            25
+          ]
+        },
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            88,
+            94
+          ]
+        },
+        {
+          "anchor_span": [
+            143,
+            147
+          ]
+        },
+        {
+          "anchor_span": [
+            161,
+            164
+          ]
+        },
+        {
+          "anchor_span": [
+            194,
+            203
+          ]
+        },
+        {
+          "anchor_span": [
+            249,
+            252
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            277
+          ]
+        },
+        {
+          "anchor_span": [
+            306,
+            309
+          ]
+        },
+        {
+          "anchor_span": [
+            335,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            376,
+            380
+          ]
+        },
+        {
+          "anchor_span": [
+            418,
+            423
+          ]
+        },
+        {
+          "anchor_span": [
+            509,
+            513
+          ]
+        },
+        {
+          "anchor_span": [
+            539,
+            543
+          ]
+        },
+        {
+          "anchor_span": [
+            570,
+            575
+          ]
+        },
+        {
+          "anchor_span": [
+            635,
+            639
+          ]
+        },
+        {
+          "anchor_span": [
+            667,
+            671
+          ]
+        },
+        {
+          "anchor_span": [
+            740,
+            745
+          ]
+        },
+        {
+          "anchor_span": [
+            797,
+            804
+          ]
+        },
+        {
+          "anchor_span": [
+            862,
+            865
+          ]
+        },
+        {
+          "anchor_span": [
+            874,
+            878
+          ]
+        },
+        {
+          "anchor_span": [
+            905,
+            908
+          ]
+        }
+      ]
+    },
+    "d17-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 17,
+      "observations": [
+        {
+          "anchor_span": [
+            23,
+            29
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            69
+          ]
+        },
+        {
+          "anchor_span": [
+            73,
+            79
+          ]
+        },
+        {
+          "anchor_span": [
+            84,
+            88
+          ]
+        },
+        {
+          "anchor_span": [
+            144,
+            148
+          ]
+        },
+        {
+          "anchor_span": [
+            162,
+            165
+          ]
+        },
+        {
+          "anchor_span": [
+            195,
+            204
+          ]
+        },
+        {
+          "anchor_span": [
+            249,
+            252
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            277
+          ]
+        },
+        {
+          "anchor_span": [
+            311,
+            314
+          ]
+        },
+        {
+          "anchor_span": [
+            340,
+            346
+          ]
+        },
+        {
+          "anchor_span": [
+            381,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            428,
+            433
+          ]
+        },
+        {
+          "anchor_span": [
+            524,
+            528
+          ]
+        },
+        {
+          "anchor_span": [
+            554,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            585,
+            590
+          ]
+        },
+        {
+          "anchor_span": [
+            650,
+            654
+          ]
+        },
+        {
+          "anchor_span": [
+            682,
+            686
+          ]
+        },
+        {
+          "anchor_span": [
+            755,
+            760
+          ]
+        },
+        {
+          "anchor_span": [
+            817,
+            824
+          ]
+        },
+        {
+          "anchor_span": [
+            882,
+            885
+          ]
+        },
+        {
+          "anchor_span": [
+            894,
+            898
+          ]
+        },
+        {
+          "anchor_span": [
+            930,
+            933
+          ]
+        }
+      ]
+    },
+    "d18-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 28,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            22,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            75,
+            80
+          ]
+        },
+        {
+          "anchor_span": [
+            106,
+            110
+          ]
+        },
+        {
+          "anchor_span": [
+            139,
+            143
+          ]
+        },
+        {
+          "anchor_span": [
+            203,
+            206
+          ]
+        },
+        {
+          "anchor_span": [
+            227,
+            234
+          ]
+        },
+        {
+          "anchor_span": [
+            274,
+            278
+          ]
+        },
+        {
+          "anchor_span": [
+            305,
+            308
+          ]
+        },
+        {
+          "anchor_span": [
+            313,
+            320
+          ]
+        },
+        {
+          "anchor_span": [
+            355,
+            364
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            382
+          ]
+        },
+        {
+          "anchor_span": [
+            404,
+            408
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            459
+          ]
+        },
+        {
+          "anchor_span": [
+            464,
+            471
+          ]
+        },
+        {
+          "anchor_span": [
+            488,
+            491
+          ]
+        },
+        {
+          "anchor_span": [
+            533,
+            541
+          ]
+        },
+        {
+          "anchor_span": [
+            552,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            617,
+            621
+          ]
+        },
+        {
+          "anchor_span": [
+            653,
+            657
+          ]
+        },
+        {
+          "anchor_span": [
+            681,
+            688
+          ]
+        },
+        {
+          "anchor_span": [
+            710,
+            714
+          ]
+        },
+        {
+          "anchor_span": [
+            747,
+            755
+          ]
+        },
+        {
+          "anchor_span": [
+            766,
+            772
+          ]
+        },
+        {
+          "anchor_span": [
+            816,
+            819
+          ]
+        },
+        {
+          "anchor_span": [
+            840,
+            845
+          ]
+        },
+        {
+          "anchor_span": [
+            872,
+            879
+          ]
+        },
+        {
+          "anchor_span": [
+            897,
+            900
+          ]
+        },
+        {
+          "anchor_span": [
+            935,
+            941
+          ]
+        }
+      ]
+    },
+    "d18-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 28,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            22,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            75,
+            80
+          ]
+        },
+        {
+          "anchor_span": [
+            106,
+            110
+          ]
+        },
+        {
+          "anchor_span": [
+            139,
+            143
+          ]
+        },
+        {
+          "anchor_span": [
+            203,
+            206
+          ]
+        },
+        {
+          "anchor_span": [
+            227,
+            234
+          ]
+        },
+        {
+          "anchor_span": [
+            274,
+            278
+          ]
+        },
+        {
+          "anchor_span": [
+            305,
+            308
+          ]
+        },
+        {
+          "anchor_span": [
+            313,
+            320
+          ]
+        },
+        {
+          "anchor_span": [
+            355,
+            364
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            382
+          ]
+        },
+        {
+          "anchor_span": [
+            404,
+            408
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            459
+          ]
+        },
+        {
+          "anchor_span": [
+            464,
+            471
+          ]
+        },
+        {
+          "anchor_span": [
+            488,
+            491
+          ]
+        },
+        {
+          "anchor_span": [
+            533,
+            541
+          ]
+        },
+        {
+          "anchor_span": [
+            552,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            617,
+            621
+          ]
+        },
+        {
+          "anchor_span": [
+            653,
+            657
+          ]
+        },
+        {
+          "anchor_span": [
+            681,
+            688
+          ]
+        },
+        {
+          "anchor_span": [
+            710,
+            714
+          ]
+        },
+        {
+          "anchor_span": [
+            747,
+            755
+          ]
+        },
+        {
+          "anchor_span": [
+            766,
+            772
+          ]
+        },
+        {
+          "anchor_span": [
+            816,
+            819
+          ]
+        },
+        {
+          "anchor_span": [
+            840,
+            845
+          ]
+        },
+        {
+          "anchor_span": [
+            872,
+            879
+          ]
+        },
+        {
+          "anchor_span": [
+            897,
+            900
+          ]
+        },
+        {
+          "anchor_span": [
+            935,
+            941
+          ]
+        }
+      ]
+    },
+    "d18-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 28,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            33,
+            37
+          ]
+        },
+        {
+          "anchor_span": [
+            83,
+            88
+          ]
+        },
+        {
+          "anchor_span": [
+            114,
+            118
+          ]
+        },
+        {
+          "anchor_span": [
+            148,
+            152
+          ]
+        },
+        {
+          "anchor_span": [
+            214,
+            217
+          ]
+        },
+        {
+          "anchor_span": [
+            246,
+            253
+          ]
+        },
+        {
+          "anchor_span": [
+            285,
+            289
+          ]
+        },
+        {
+          "anchor_span": [
+            311,
+            314
+          ]
+        },
+        {
+          "anchor_span": [
+            319,
+            326
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            370
+          ]
+        },
+        {
+          "anchor_span": [
+            392,
+            397
+          ]
+        },
+        {
+          "anchor_span": [
+            419,
+            423
+          ]
+        },
+        {
+          "anchor_span": [
+            467,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            479,
+            486
+          ]
+        },
+        {
+          "anchor_span": [
+            503,
+            506
+          ]
+        },
+        {
+          "anchor_span": [
+            543,
+            551
+          ]
+        },
+        {
+          "anchor_span": [
+            562,
+            568
+          ]
+        },
+        {
+          "anchor_span": [
+            627,
+            631
+          ]
+        },
+        {
+          "anchor_span": [
+            663,
+            667
+          ]
+        },
+        {
+          "anchor_span": [
+            691,
+            698
+          ]
+        },
+        {
+          "anchor_span": [
+            720,
+            724
+          ]
+        },
+        {
+          "anchor_span": [
+            757,
+            765
+          ]
+        },
+        {
+          "anchor_span": [
+            776,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            826,
+            829
+          ]
+        },
+        {
+          "anchor_span": [
+            850,
+            855
+          ]
+        },
+        {
+          "anchor_span": [
+            882,
+            889
+          ]
+        },
+        {
+          "anchor_span": [
+            907,
+            910
+          ]
+        },
+        {
+          "anchor_span": [
+            945,
+            951
+          ]
+        }
+      ]
+    },
+    "d18-positive-split": {
+      "arm": "positive",
+      "candidate_count": 28,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            22,
+            26
+          ]
+        },
+        {
+          "anchor_span": [
+            76,
+            81
+          ]
+        },
+        {
+          "anchor_span": [
+            107,
+            111
+          ]
+        },
+        {
+          "anchor_span": [
+            140,
+            144
+          ]
+        },
+        {
+          "anchor_span": [
+            205,
+            208
+          ]
+        },
+        {
+          "anchor_span": [
+            229,
+            236
+          ]
+        },
+        {
+          "anchor_span": [
+            276,
+            280
+          ]
+        },
+        {
+          "anchor_span": [
+            295,
+            298
+          ]
+        },
+        {
+          "anchor_span": [
+            308,
+            311
+          ]
+        },
+        {
+          "anchor_span": [
+            316,
+            323
+          ]
+        },
+        {
+          "anchor_span": [
+            358,
+            367
+          ]
+        },
+        {
+          "anchor_span": [
+            381,
+            385
+          ]
+        },
+        {
+          "anchor_span": [
+            407,
+            411
+          ]
+        },
+        {
+          "anchor_span": [
+            456,
+            463
+          ]
+        },
+        {
+          "anchor_span": [
+            468,
+            475
+          ]
+        },
+        {
+          "anchor_span": [
+            492,
+            495
+          ]
+        },
+        {
+          "anchor_span": [
+            537,
+            545
+          ]
+        },
+        {
+          "anchor_span": [
+            557,
+            563
+          ]
+        },
+        {
+          "anchor_span": [
+            622,
+            626
+          ]
+        },
+        {
+          "anchor_span": [
+            659,
+            663
+          ]
+        },
+        {
+          "anchor_span": [
+            687,
+            694
+          ]
+        },
+        {
+          "anchor_span": [
+            716,
+            720
+          ]
+        },
+        {
+          "anchor_span": [
+            753,
+            761
+          ]
+        },
+        {
+          "anchor_span": [
+            773,
+            779
+          ]
+        },
+        {
+          "anchor_span": [
+            823,
+            826
+          ]
+        },
+        {
+          "anchor_span": [
+            847,
+            852
+          ]
+        },
+        {
+          "anchor_span": [
+            905,
+            908
+          ]
+        },
+        {
+          "anchor_span": [
+            943,
+            949
+          ]
+        }
+      ]
+    },
+    "d18-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 25,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            32
+          ]
+        },
+        {
+          "anchor_span": [
+            70,
+            74
+          ]
+        },
+        {
+          "anchor_span": [
+            104,
+            111
+          ]
+        },
+        {
+          "anchor_span": [
+            112,
+            120
+          ]
+        },
+        {
+          "anchor_span": [
+            148,
+            153
+          ]
+        },
+        {
+          "anchor_span": [
+            166,
+            171
+          ]
+        },
+        {
+          "anchor_span": [
+            177,
+            183
+          ]
+        },
+        {
+          "anchor_span": [
+            215,
+            222
+          ]
+        },
+        {
+          "anchor_span": [
+            270,
+            274
+          ]
+        },
+        {
+          "anchor_span": [
+            338,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            352,
+            356
+          ]
+        },
+        {
+          "anchor_span": [
+            420,
+            424
+          ]
+        },
+        {
+          "anchor_span": [
+            442,
+            445
+          ]
+        },
+        {
+          "anchor_span": [
+            484,
+            488
+          ]
+        },
+        {
+          "anchor_span": [
+            508,
+            516
+          ]
+        },
+        {
+          "anchor_span": [
+            560,
+            565
+          ]
+        },
+        {
+          "anchor_span": [
+            592,
+            596
+          ]
+        },
+        {
+          "anchor_span": [
+            625,
+            630
+          ]
+        },
+        {
+          "anchor_span": [
+            665,
+            672
+          ]
+        },
+        {
+          "anchor_span": [
+            710,
+            714
+          ]
+        },
+        {
+          "anchor_span": [
+            781,
+            786
+          ]
+        },
+        {
+          "anchor_span": [
+            813,
+            818
+          ]
+        },
+        {
+          "anchor_span": [
+            866,
+            871
+          ]
+        },
+        {
+          "anchor_span": [
+            896,
+            901
+          ]
+        },
+        {
+          "anchor_span": [
+            928,
+            933
+          ]
+        }
+      ]
+    },
+    "d18-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 25,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 18,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            71,
+            75
+          ]
+        },
+        {
+          "anchor_span": [
+            105,
+            110
+          ]
+        },
+        {
+          "anchor_span": [
+            111,
+            119
+          ]
+        },
+        {
+          "anchor_span": [
+            147,
+            152
+          ]
+        },
+        {
+          "anchor_span": [
+            165,
+            170
+          ]
+        },
+        {
+          "anchor_span": [
+            176,
+            182
+          ]
+        },
+        {
+          "anchor_span": [
+            214,
+            221
+          ]
+        },
+        {
+          "anchor_span": [
+            269,
+            273
+          ]
+        },
+        {
+          "anchor_span": [
+            337,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            351,
+            355
+          ]
+        },
+        {
+          "anchor_span": [
+            419,
+            423
+          ]
+        },
+        {
+          "anchor_span": [
+            441,
+            444
+          ]
+        },
+        {
+          "anchor_span": [
+            483,
+            487
+          ]
+        },
+        {
+          "anchor_span": [
+            507,
+            515
+          ]
+        },
+        {
+          "anchor_span": [
+            559,
+            564
+          ]
+        },
+        {
+          "anchor_span": [
+            591,
+            595
+          ]
+        },
+        {
+          "anchor_span": [
+            624,
+            629
+          ]
+        },
+        {
+          "anchor_span": [
+            664,
+            671
+          ]
+        },
+        {
+          "anchor_span": [
+            709,
+            713
+          ]
+        },
+        {
+          "anchor_span": [
+            780,
+            785
+          ]
+        },
+        {
+          "anchor_span": [
+            812,
+            817
+          ]
+        },
+        {
+          "anchor_span": [
+            865,
+            870
+          ]
+        },
+        {
+          "anchor_span": [
+            895,
+            900
+          ]
+        },
+        {
+          "anchor_span": [
+            927,
+            932
+          ]
+        }
+      ]
+    },
+    "d19-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            52,
+            56
+          ]
+        },
+        {
+          "anchor_span": [
+            61,
+            72
+          ]
+        },
+        {
+          "anchor_span": [
+            121,
+            124
+          ]
+        },
+        {
+          "anchor_span": [
+            142,
+            146
+          ]
+        },
+        {
+          "anchor_span": [
+            151,
+            162
+          ]
+        },
+        {
+          "anchor_span": [
+            252,
+            263
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            342,
+            353
+          ]
+        },
+        {
+          "anchor_span": [
+            374,
+            382
+          ]
+        },
+        {
+          "anchor_span": [
+            383,
+            390
+          ]
+        },
+        {
+          "anchor_span": [
+            420,
+            424
+          ]
+        },
+        {
+          "anchor_span": [
+            429,
+            440
+          ]
+        },
+        {
+          "anchor_span": [
+            531,
+            534
+          ]
+        },
+        {
+          "anchor_span": [
+            548,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            557,
+            568
+          ]
+        },
+        {
+          "anchor_span": [
+            619,
+            629
+          ]
+        },
+        {
+          "anchor_span": [
+            630,
+            634
+          ]
+        },
+        {
+          "anchor_span": [
+            708,
+            713
+          ]
+        },
+        {
+          "anchor_span": [
+            741,
+            745
+          ]
+        }
+      ]
+    },
+    "d19-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            52,
+            56
+          ]
+        },
+        {
+          "anchor_span": [
+            61,
+            72
+          ]
+        },
+        {
+          "anchor_span": [
+            121,
+            124
+          ]
+        },
+        {
+          "anchor_span": [
+            142,
+            146
+          ]
+        },
+        {
+          "anchor_span": [
+            151,
+            162
+          ]
+        },
+        {
+          "anchor_span": [
+            252,
+            263
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            342,
+            353
+          ]
+        },
+        {
+          "anchor_span": [
+            374,
+            382
+          ]
+        },
+        {
+          "anchor_span": [
+            383,
+            390
+          ]
+        },
+        {
+          "anchor_span": [
+            420,
+            424
+          ]
+        },
+        {
+          "anchor_span": [
+            429,
+            440
+          ]
+        },
+        {
+          "anchor_span": [
+            531,
+            534
+          ]
+        },
+        {
+          "anchor_span": [
+            548,
+            552
+          ]
+        },
+        {
+          "anchor_span": [
+            557,
+            568
+          ]
+        },
+        {
+          "anchor_span": [
+            619,
+            629
+          ]
+        },
+        {
+          "anchor_span": [
+            630,
+            634
+          ]
+        },
+        {
+          "anchor_span": [
+            708,
+            713
+          ]
+        },
+        {
+          "anchor_span": [
+            741,
+            745
+          ]
+        }
+      ]
+    },
+    "d19-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 22,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            52,
+            56
+          ]
+        },
+        {
+          "anchor_span": [
+            61,
+            72
+          ]
+        },
+        {
+          "anchor_span": [
+            117,
+            122
+          ]
+        },
+        {
+          "anchor_span": [
+            140,
+            144
+          ]
+        },
+        {
+          "anchor_span": [
+            149,
+            160
+          ]
+        },
+        {
+          "anchor_span": [
+            208,
+            211
+          ]
+        },
+        {
+          "anchor_span": [
+            261,
+            267
+          ]
+        },
+        {
+          "anchor_span": [
+            272,
+            283
+          ]
+        },
+        {
+          "anchor_span": [
+            341,
+            349
+          ]
+        },
+        {
+          "anchor_span": [
+            350,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            362,
+            373
+          ]
+        },
+        {
+          "anchor_span": [
+            415,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            470,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            479,
+            490
+          ]
+        },
+        {
+          "anchor_span": [
+            556,
+            559
+          ]
+        },
+        {
+          "anchor_span": [
+            573,
+            577
+          ]
+        },
+        {
+          "anchor_span": [
+            582,
+            593
+          ]
+        },
+        {
+          "anchor_span": [
+            644,
+            654
+          ]
+        },
+        {
+          "anchor_span": [
+            655,
+            659
+          ]
+        },
+        {
+          "anchor_span": [
+            733,
+            738
+          ]
+        },
+        {
+          "anchor_span": [
+            765,
+            769
+          ]
+        }
+      ]
+    },
+    "d19-positive-split": {
+      "arm": "positive",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            31
+          ]
+        },
+        {
+          "anchor_span": [
+            53,
+            57
+          ]
+        },
+        {
+          "anchor_span": [
+            62,
+            73
+          ]
+        },
+        {
+          "anchor_span": [
+            122,
+            125
+          ]
+        },
+        {
+          "anchor_span": [
+            143,
+            147
+          ]
+        },
+        {
+          "anchor_span": [
+            153,
+            164
+          ]
+        },
+        {
+          "anchor_span": [
+            255,
+            266
+          ]
+        },
+        {
+          "anchor_span": [
+            328,
+            331
+          ]
+        },
+        {
+          "anchor_span": [
+            346,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            386
+          ]
+        },
+        {
+          "anchor_span": [
+            387,
+            394
+          ]
+        },
+        {
+          "anchor_span": [
+            424,
+            428
+          ]
+        },
+        {
+          "anchor_span": [
+            433,
+            444
+          ]
+        },
+        {
+          "anchor_span": [
+            536,
+            539
+          ]
+        },
+        {
+          "anchor_span": [
+            554,
+            558
+          ]
+        },
+        {
+          "anchor_span": [
+            563,
+            574
+          ]
+        },
+        {
+          "anchor_span": [
+            625,
+            635
+          ]
+        },
+        {
+          "anchor_span": [
+            636,
+            640
+          ]
+        },
+        {
+          "anchor_span": [
+            715,
+            720
+          ]
+        },
+        {
+          "anchor_span": [
+            748,
+            752
+          ]
+        }
+      ]
+    },
+    "d19-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            23
+          ]
+        },
+        {
+          "anchor_span": [
+            28,
+            39
+          ]
+        },
+        {
+          "anchor_span": [
+            71,
+            76
+          ]
+        },
+        {
+          "anchor_span": [
+            138,
+            145
+          ]
+        },
+        {
+          "anchor_span": [
+            185,
+            191
+          ]
+        },
+        {
+          "anchor_span": [
+            234,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            260,
+            264
+          ]
+        },
+        {
+          "anchor_span": [
+            321,
+            327
+          ]
+        },
+        {
+          "anchor_span": [
+            332,
+            337
+          ]
+        },
+        {
+          "anchor_span": [
+            356,
+            361
+          ]
+        },
+        {
+          "anchor_span": [
+            417,
+            425
+          ]
+        },
+        {
+          "anchor_span": [
+            442,
+            445
+          ]
+        },
+        {
+          "anchor_span": [
+            496,
+            500
+          ]
+        },
+        {
+          "anchor_span": [
+            525,
+            530
+          ]
+        },
+        {
+          "anchor_span": [
+            565,
+            571
+          ]
+        },
+        {
+          "anchor_span": [
+            617,
+            621
+          ]
+        },
+        {
+          "anchor_span": [
+            656,
+            661
+          ]
+        },
+        {
+          "anchor_span": [
+            695,
+            699
+          ]
+        },
+        {
+          "anchor_span": [
+            713,
+            718
+          ]
+        },
+        {
+          "anchor_span": [
+            765,
+            769
+          ]
+        },
+        {
+          "anchor_span": [
+            819,
+            824
+          ]
+        },
+        {
+          "anchor_span": [
+            861,
+            864
+          ]
+        },
+        {
+          "anchor_span": [
+            876,
+            882
+          ]
+        },
+        {
+          "anchor_span": [
+            888,
+            895
+          ]
+        },
+        {
+          "anchor_span": [
+            931,
+            934
+          ]
+        },
+        {
+          "anchor_span": [
+            969,
+            974
+          ]
+        },
+        {
+          "anchor_span": [
+            1033,
+            1036
+          ]
+        },
+        {
+          "anchor_span": [
+            1037,
+            1041
+          ]
+        },
+        {
+          "anchor_span": [
+            1086,
+            1090
+          ]
+        },
+        {
+          "anchor_span": [
+            1137,
+            1142
+          ]
+        },
+        {
+          "anchor_span": [
+            1180,
+            1183
+          ]
+        }
+      ]
+    },
+    "d19-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 19,
+      "observations": [
+        {
+          "anchor_span": [
+            17,
+            21
+          ]
+        },
+        {
+          "anchor_span": [
+            26,
+            37
+          ]
+        },
+        {
+          "anchor_span": [
+            69,
+            74
+          ]
+        },
+        {
+          "anchor_span": [
+            138,
+            145
+          ]
+        },
+        {
+          "anchor_span": [
+            185,
+            191
+          ]
+        },
+        {
+          "anchor_span": [
+            234,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            260,
+            264
+          ]
+        },
+        {
+          "anchor_span": [
+            321,
+            327
+          ]
+        },
+        {
+          "anchor_span": [
+            335,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            359,
+            364
+          ]
+        },
+        {
+          "anchor_span": [
+            420,
+            428
+          ]
+        },
+        {
+          "anchor_span": [
+            445,
+            448
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            510
+          ]
+        },
+        {
+          "anchor_span": [
+            532,
+            537
+          ]
+        },
+        {
+          "anchor_span": [
+            576,
+            582
+          ]
+        },
+        {
+          "anchor_span": [
+            604,
+            611
+          ]
+        },
+        {
+          "anchor_span": [
+            671,
+            676
+          ]
+        },
+        {
+          "anchor_span": [
+            710,
+            714
+          ]
+        },
+        {
+          "anchor_span": [
+            728,
+            733
+          ]
+        },
+        {
+          "anchor_span": [
+            780,
+            785
+          ]
+        },
+        {
+          "anchor_span": [
+            836,
+            841
+          ]
+        },
+        {
+          "anchor_span": [
+            878,
+            881
+          ]
+        },
+        {
+          "anchor_span": [
+            893,
+            899
+          ]
+        },
+        {
+          "anchor_span": [
+            905,
+            912
+          ]
+        },
+        {
+          "anchor_span": [
+            948,
+            951
+          ]
+        },
+        {
+          "anchor_span": [
+            986,
+            991
+          ]
+        },
+        {
+          "anchor_span": [
+            1050,
+            1053
+          ]
+        },
+        {
+          "anchor_span": [
+            1054,
+            1058
+          ]
+        },
+        {
+          "anchor_span": [
+            1103,
+            1107
+          ]
+        },
+        {
+          "anchor_span": [
+            1159,
+            1164
+          ]
+        },
+        {
+          "anchor_span": [
+            1202,
+            1205
+          ]
+        }
+      ]
+    },
+    "d20-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            32
+          ]
+        },
+        {
+          "anchor_span": [
+            39,
+            43
+          ]
+        },
+        {
+          "anchor_span": [
+            58,
+            67
+          ]
+        },
+        {
+          "anchor_span": [
+            115,
+            118
+          ]
+        },
+        {
+          "anchor_span": [
+            128,
+            134
+          ]
+        },
+        {
+          "anchor_span": [
+            141,
+            145
+          ]
+        },
+        {
+          "anchor_span": [
+            160,
+            164
+          ]
+        },
+        {
+          "anchor_span": [
+            220,
+            226
+          ]
+        },
+        {
+          "anchor_span": [
+            233,
+            237
+          ]
+        },
+        {
+          "anchor_span": [
+            252,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            322,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            336,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            355,
+            361
+          ]
+        },
+        {
+          "anchor_span": [
+            432,
+            436
+          ]
+        },
+        {
+          "anchor_span": [
+            469,
+            479
+          ]
+        },
+        {
+          "anchor_span": [
+            494,
+            498
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            554,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            578,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            594
+          ]
+        },
+        {
+          "anchor_span": [
+            618,
+            627
+          ]
+        },
+        {
+          "anchor_span": [
+            687,
+            691
+          ]
+        },
+        {
+          "anchor_span": [
+            696,
+            700
+          ]
+        },
+        {
+          "anchor_span": [
+            778,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            795,
+            799
+          ]
+        },
+        {
+          "anchor_span": [
+            805,
+            811
+          ]
+        }
+      ]
+    },
+    "d20-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            32
+          ]
+        },
+        {
+          "anchor_span": [
+            39,
+            43
+          ]
+        },
+        {
+          "anchor_span": [
+            58,
+            67
+          ]
+        },
+        {
+          "anchor_span": [
+            115,
+            118
+          ]
+        },
+        {
+          "anchor_span": [
+            128,
+            134
+          ]
+        },
+        {
+          "anchor_span": [
+            141,
+            145
+          ]
+        },
+        {
+          "anchor_span": [
+            160,
+            164
+          ]
+        },
+        {
+          "anchor_span": [
+            220,
+            226
+          ]
+        },
+        {
+          "anchor_span": [
+            233,
+            237
+          ]
+        },
+        {
+          "anchor_span": [
+            252,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            322,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            336,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            355,
+            361
+          ]
+        },
+        {
+          "anchor_span": [
+            432,
+            436
+          ]
+        },
+        {
+          "anchor_span": [
+            469,
+            479
+          ]
+        },
+        {
+          "anchor_span": [
+            494,
+            498
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            554,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            578,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            594
+          ]
+        },
+        {
+          "anchor_span": [
+            618,
+            627
+          ]
+        },
+        {
+          "anchor_span": [
+            687,
+            691
+          ]
+        },
+        {
+          "anchor_span": [
+            696,
+            700
+          ]
+        },
+        {
+          "anchor_span": [
+            778,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            795,
+            799
+          ]
+        },
+        {
+          "anchor_span": [
+            805,
+            811
+          ]
+        }
+      ]
+    },
+    "d20-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 25,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            35
+          ]
+        },
+        {
+          "anchor_span": [
+            42,
+            46
+          ]
+        },
+        {
+          "anchor_span": [
+            61,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            120,
+            123
+          ]
+        },
+        {
+          "anchor_span": [
+            148,
+            152
+          ]
+        },
+        {
+          "anchor_span": [
+            167,
+            171
+          ]
+        },
+        {
+          "anchor_span": [
+            229,
+            235
+          ]
+        },
+        {
+          "anchor_span": [
+            242,
+            246
+          ]
+        },
+        {
+          "anchor_span": [
+            261,
+            267
+          ]
+        },
+        {
+          "anchor_span": [
+            310,
+            317
+          ]
+        },
+        {
+          "anchor_span": [
+            324,
+            328
+          ]
+        },
+        {
+          "anchor_span": [
+            343,
+            351
+          ]
+        },
+        {
+          "anchor_span": [
+            422,
+            426
+          ]
+        },
+        {
+          "anchor_span": [
+            459,
+            464
+          ]
+        },
+        {
+          "anchor_span": [
+            479,
+            483
+          ]
+        },
+        {
+          "anchor_span": [
+            489,
+            496
+          ]
+        },
+        {
+          "anchor_span": [
+            541,
+            544
+          ]
+        },
+        {
+          "anchor_span": [
+            565,
+            572
+          ]
+        },
+        {
+          "anchor_span": [
+            589,
+            593
+          ]
+        },
+        {
+          "anchor_span": [
+            608,
+            617
+          ]
+        },
+        {
+          "anchor_span": [
+            677,
+            681
+          ]
+        },
+        {
+          "anchor_span": [
+            686,
+            690
+          ]
+        },
+        {
+          "anchor_span": [
+            768,
+            772
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            795,
+            801
+          ]
+        }
+      ]
+    },
+    "d20-positive-split": {
+      "arm": "positive",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            28,
+            32
+          ]
+        },
+        {
+          "anchor_span": [
+            39,
+            43
+          ]
+        },
+        {
+          "anchor_span": [
+            59,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            116,
+            119
+          ]
+        },
+        {
+          "anchor_span": [
+            129,
+            135
+          ]
+        },
+        {
+          "anchor_span": [
+            142,
+            146
+          ]
+        },
+        {
+          "anchor_span": [
+            162,
+            166
+          ]
+        },
+        {
+          "anchor_span": [
+            222,
+            228
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            255,
+            261
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            332
+          ]
+        },
+        {
+          "anchor_span": [
+            339,
+            343
+          ]
+        },
+        {
+          "anchor_span": [
+            359,
+            365
+          ]
+        },
+        {
+          "anchor_span": [
+            436,
+            440
+          ]
+        },
+        {
+          "anchor_span": [
+            473,
+            483
+          ]
+        },
+        {
+          "anchor_span": [
+            499,
+            503
+          ]
+        },
+        {
+          "anchor_span": [
+            509,
+            516
+          ]
+        },
+        {
+          "anchor_span": [
+            559,
+            562
+          ]
+        },
+        {
+          "anchor_span": [
+            583,
+            590
+          ]
+        },
+        {
+          "anchor_span": [
+            595,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            624,
+            633
+          ]
+        },
+        {
+          "anchor_span": [
+            693,
+            697
+          ]
+        },
+        {
+          "anchor_span": [
+            702,
+            706
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            802,
+            806
+          ]
+        },
+        {
+          "anchor_span": [
+            813,
+            819
+          ]
+        }
+      ]
+    },
+    "d20-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            137,
+            141
+          ]
+        },
+        {
+          "anchor_span": [
+            155,
+            163
+          ]
+        },
+        {
+          "anchor_span": [
+            172,
+            175
+          ]
+        },
+        {
+          "anchor_span": [
+            236,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            258,
+            263
+          ]
+        },
+        {
+          "anchor_span": [
+            285,
+            288
+          ]
+        },
+        {
+          "anchor_span": [
+            359,
+            365
+          ]
+        },
+        {
+          "anchor_span": [
+            391,
+            394
+          ]
+        },
+        {
+          "anchor_span": [
+            512,
+            520
+          ]
+        },
+        {
+          "anchor_span": [
+            559,
+            566
+          ]
+        },
+        {
+          "anchor_span": [
+            618,
+            621
+          ]
+        },
+        {
+          "anchor_span": [
+            674,
+            679
+          ]
+        },
+        {
+          "anchor_span": [
+            738,
+            742
+          ]
+        },
+        {
+          "anchor_span": [
+            769,
+            776
+          ]
+        },
+        {
+          "anchor_span": [
+            824,
+            829
+          ]
+        },
+        {
+          "anchor_span": [
+            905,
+            910
+          ]
+        },
+        {
+          "anchor_span": [
+            952,
+            958
+          ]
+        },
+        {
+          "anchor_span": [
+            998,
+            1005
+          ]
+        }
+      ]
+    },
+    "d20-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 20,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 20,
+      "observations": [
+        {
+          "anchor_span": [
+            30,
+            34
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            70
+          ]
+        },
+        {
+          "anchor_span": [
+            137,
+            141
+          ]
+        },
+        {
+          "anchor_span": [
+            155,
+            163
+          ]
+        },
+        {
+          "anchor_span": [
+            179,
+            182
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            238
+          ]
+        },
+        {
+          "anchor_span": [
+            257,
+            262
+          ]
+        },
+        {
+          "anchor_span": [
+            284,
+            287
+          ]
+        },
+        {
+          "anchor_span": [
+            358,
+            364
+          ]
+        },
+        {
+          "anchor_span": [
+            390,
+            393
+          ]
+        },
+        {
+          "anchor_span": [
+            511,
+            519
+          ]
+        },
+        {
+          "anchor_span": [
+            558,
+            565
+          ]
+        },
+        {
+          "anchor_span": [
+            617,
+            620
+          ]
+        },
+        {
+          "anchor_span": [
+            673,
+            678
+          ]
+        },
+        {
+          "anchor_span": [
+            737,
+            741
+          ]
+        },
+        {
+          "anchor_span": [
+            768,
+            775
+          ]
+        },
+        {
+          "anchor_span": [
+            823,
+            828
+          ]
+        },
+        {
+          "anchor_span": [
+            904,
+            909
+          ]
+        },
+        {
+          "anchor_span": [
+            951,
+            957
+          ]
+        },
+        {
+          "anchor_span": [
+            997,
+            1004
+          ]
+        }
+      ]
+    },
+    "d21-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            91,
+            96
+          ]
+        },
+        {
+          "anchor_span": [
+            102,
+            109
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            140
+          ]
+        },
+        {
+          "anchor_span": [
+            163,
+            166
+          ]
+        },
+        {
+          "anchor_span": [
+            171,
+            175
+          ]
+        },
+        {
+          "anchor_span": [
+            221,
+            225
+          ]
+        },
+        {
+          "anchor_span": [
+            244,
+            249
+          ]
+        },
+        {
+          "anchor_span": [
+            253,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            296,
+            304
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            334,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            370
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            414
+          ]
+        },
+        {
+          "anchor_span": [
+            450,
+            453
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            508
+          ]
+        },
+        {
+          "anchor_span": [
+            566,
+            570
+          ]
+        },
+        {
+          "anchor_span": [
+            579,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            611,
+            618
+          ]
+        },
+        {
+          "anchor_span": [
+            654,
+            658
+          ]
+        },
+        {
+          "anchor_span": [
+            684,
+            688
+          ]
+        }
+      ]
+    },
+    "d21-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            91,
+            96
+          ]
+        },
+        {
+          "anchor_span": [
+            102,
+            109
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            140
+          ]
+        },
+        {
+          "anchor_span": [
+            163,
+            166
+          ]
+        },
+        {
+          "anchor_span": [
+            171,
+            175
+          ]
+        },
+        {
+          "anchor_span": [
+            221,
+            225
+          ]
+        },
+        {
+          "anchor_span": [
+            244,
+            249
+          ]
+        },
+        {
+          "anchor_span": [
+            253,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            296,
+            304
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            334,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            370
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            414
+          ]
+        },
+        {
+          "anchor_span": [
+            450,
+            453
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            508
+          ]
+        },
+        {
+          "anchor_span": [
+            566,
+            570
+          ]
+        },
+        {
+          "anchor_span": [
+            579,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            611,
+            618
+          ]
+        },
+        {
+          "anchor_span": [
+            654,
+            658
+          ]
+        },
+        {
+          "anchor_span": [
+            684,
+            688
+          ]
+        }
+      ]
+    },
+    "d21-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            91,
+            96
+          ]
+        },
+        {
+          "anchor_span": [
+            102,
+            109
+          ]
+        },
+        {
+          "anchor_span": [
+            136,
+            140
+          ]
+        },
+        {
+          "anchor_span": [
+            163,
+            166
+          ]
+        },
+        {
+          "anchor_span": [
+            171,
+            175
+          ]
+        },
+        {
+          "anchor_span": [
+            221,
+            225
+          ]
+        },
+        {
+          "anchor_span": [
+            244,
+            249
+          ]
+        },
+        {
+          "anchor_span": [
+            253,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            296,
+            304
+          ]
+        },
+        {
+          "anchor_span": [
+            325,
+            329
+          ]
+        },
+        {
+          "anchor_span": [
+            334,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            370
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            414
+          ]
+        },
+        {
+          "anchor_span": [
+            450,
+            453
+          ]
+        },
+        {
+          "anchor_span": [
+            462,
+            469
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            508
+          ]
+        },
+        {
+          "anchor_span": [
+            566,
+            570
+          ]
+        },
+        {
+          "anchor_span": [
+            579,
+            585
+          ]
+        },
+        {
+          "anchor_span": [
+            611,
+            618
+          ]
+        },
+        {
+          "anchor_span": [
+            654,
+            658
+          ]
+        },
+        {
+          "anchor_span": [
+            684,
+            688
+          ]
+        }
+      ]
+    },
+    "d21-positive-split": {
+      "arm": "positive",
+      "candidate_count": 23,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            10,
+            14
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            69
+          ]
+        },
+        {
+          "anchor_span": [
+            92,
+            97
+          ]
+        },
+        {
+          "anchor_span": [
+            103,
+            110
+          ]
+        },
+        {
+          "anchor_span": [
+            137,
+            141
+          ]
+        },
+        {
+          "anchor_span": [
+            164,
+            167
+          ]
+        },
+        {
+          "anchor_span": [
+            173,
+            177
+          ]
+        },
+        {
+          "anchor_span": [
+            223,
+            227
+          ]
+        },
+        {
+          "anchor_span": [
+            247,
+            252
+          ]
+        },
+        {
+          "anchor_span": [
+            256,
+            261
+          ]
+        },
+        {
+          "anchor_span": [
+            299,
+            307
+          ]
+        },
+        {
+          "anchor_span": [
+            328,
+            332
+          ]
+        },
+        {
+          "anchor_span": [
+            338,
+            344
+          ]
+        },
+        {
+          "anchor_span": [
+            365,
+            374
+          ]
+        },
+        {
+          "anchor_span": [
+            414,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            455,
+            458
+          ]
+        },
+        {
+          "anchor_span": [
+            467,
+            474
+          ]
+        },
+        {
+          "anchor_span": [
+            509,
+            513
+          ]
+        },
+        {
+          "anchor_span": [
+            572,
+            576
+          ]
+        },
+        {
+          "anchor_span": [
+            585,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            618,
+            625
+          ]
+        },
+        {
+          "anchor_span": [
+            661,
+            665
+          ]
+        },
+        {
+          "anchor_span": [
+            692,
+            696
+          ]
+        }
+      ]
+    },
+    "d21-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            9,
+            13
+          ]
+        },
+        {
+          "anchor_span": [
+            84,
+            89
+          ]
+        },
+        {
+          "anchor_span": [
+            117,
+            122
+          ]
+        },
+        {
+          "anchor_span": [
+            158,
+            162
+          ]
+        },
+        {
+          "anchor_span": [
+            180,
+            184
+          ]
+        },
+        {
+          "anchor_span": [
+            214,
+            222
+          ]
+        },
+        {
+          "anchor_span": [
+            275,
+            280
+          ]
+        },
+        {
+          "anchor_span": [
+            337,
+            341
+          ]
+        },
+        {
+          "anchor_span": [
+            388,
+            392
+          ]
+        },
+        {
+          "anchor_span": [
+            447,
+            450
+          ]
+        },
+        {
+          "anchor_span": [
+            476,
+            481
+          ]
+        },
+        {
+          "anchor_span": [
+            537,
+            541
+          ]
+        },
+        {
+          "anchor_span": [
+            580,
+            582
+          ]
+        },
+        {
+          "anchor_span": [
+            617,
+            622
+          ]
+        },
+        {
+          "anchor_span": [
+            662,
+            667
+          ]
+        },
+        {
+          "anchor_span": [
+            672,
+            678
+          ]
+        },
+        {
+          "anchor_span": [
+            701,
+            705
+          ]
+        },
+        {
+          "anchor_span": [
+            715,
+            719
+          ]
+        },
+        {
+          "anchor_span": [
+            730,
+            735
+          ]
+        },
+        {
+          "anchor_span": [
+            778,
+            781
+          ]
+        },
+        {
+          "anchor_span": [
+            829,
+            831
+          ]
+        },
+        {
+          "anchor_span": [
+            839,
+            843
+          ]
+        },
+        {
+          "anchor_span": [
+            865,
+            872
+          ]
+        },
+        {
+          "anchor_span": [
+            884,
+            889
+          ]
+        },
+        {
+          "anchor_span": [
+            894,
+            900
+          ]
+        },
+        {
+          "anchor_span": [
+            947,
+            951
+          ]
+        }
+      ]
+    },
+    "d21-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 21,
+      "observations": [
+        {
+          "anchor_span": [
+            12,
+            17
+          ]
+        },
+        {
+          "anchor_span": [
+            45,
+            50
+          ]
+        },
+        {
+          "anchor_span": [
+            80,
+            84
+          ]
+        },
+        {
+          "anchor_span": [
+            157,
+            161
+          ]
+        },
+        {
+          "anchor_span": [
+            179,
+            183
+          ]
+        },
+        {
+          "anchor_span": [
+            213,
+            221
+          ]
+        },
+        {
+          "anchor_span": [
+            268,
+            273
+          ]
+        },
+        {
+          "anchor_span": [
+            336,
+            340
+          ]
+        },
+        {
+          "anchor_span": [
+            387,
+            391
+          ]
+        },
+        {
+          "anchor_span": [
+            446,
+            449
+          ]
+        },
+        {
+          "anchor_span": [
+            475,
+            480
+          ]
+        },
+        {
+          "anchor_span": [
+            536,
+            540
+          ]
+        },
+        {
+          "anchor_span": [
+            579,
+            581
+          ]
+        },
+        {
+          "anchor_span": [
+            616,
+            621
+          ]
+        },
+        {
+          "anchor_span": [
+            661,
+            666
+          ]
+        },
+        {
+          "anchor_span": [
+            671,
+            677
+          ]
+        },
+        {
+          "anchor_span": [
+            700,
+            704
+          ]
+        },
+        {
+          "anchor_span": [
+            714,
+            718
+          ]
+        },
+        {
+          "anchor_span": [
+            729,
+            734
+          ]
+        },
+        {
+          "anchor_span": [
+            777,
+            780
+          ]
+        },
+        {
+          "anchor_span": [
+            828,
+            830
+          ]
+        },
+        {
+          "anchor_span": [
+            838,
+            842
+          ]
+        },
+        {
+          "anchor_span": [
+            864,
+            871
+          ]
+        },
+        {
+          "anchor_span": [
+            883,
+            888
+          ]
+        },
+        {
+          "anchor_span": [
+            893,
+            899
+          ]
+        },
+        {
+          "anchor_span": [
+            946,
+            950
+          ]
+        }
+      ]
+    },
+    "d22-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 27,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 22,
+      "observations": [
+        {
+          "anchor_span": [
+            40,
+            48
+          ]
+        },
+        {
+          "anchor_span": [
+            52,
+            58
+          ]
+        },
+        {
+          "anchor_span": [
+            74,
+            81
+          ]
+        },
+        {
+          "anchor_span": [
+            110,
+            116
+          ]
+        },
+        {
+          "anchor_span": [
+            132,
+            139
+          ]
+        },
+        {
+          "anchor_span": [
+            191,
+            197
+          ]
+        },
+        {
+          "anchor_span": [
+            241,
+            245
+          ]
+        },
+        {
+          "anchor_span": [
+            249,
+            255
+          ]
+        },
+        {
+          "anchor_span": [
+            271,
+            278
+          ]
+        },
+        {
+          "anchor_span": [
+            315,
+            321
+          ]
+        },
+        {
+          "anchor_span": [
+            353,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            368,
+            376
+          ]
+        },
+        {
+          "anchor_span": [
+            413,
+            419
+          ]
+        },
+        {
+          "anchor_span": [
+            431,
+            435
+          ]
+        },
+        {
+          "anchor_span": [
+            439,
+            442
+          ]
+        },
+        {
+          "anchor_span": [
+            472,
+            478
+          ]
+        },
+        {
+          "anchor_span": [
+            494,
+            501
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            549
+          ]
+        },
+        {
+          "anchor_span": [
+            553,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            562,
+            570
+          ]
+        },
+        {
+          "anchor_span": [
+            640,
+            646
+          ]
+        },
+        {
+          "anchor_span": [
+            655,
+            659
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            696
+          ]
+        },
+        {
+          "anchor_span": [
+            724,
+            729
+          ]
+        },
+        {
+          "anchor_span": [
+            778,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            818,
+            826
+          ]
+        },
+        {
+          "anchor_span": [
+            842,
+            848
+          ]
+        }
+      ]
+    },
+    "d22-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 27,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 22,
+      "observations": [
+        {
+          "anchor_span": [
+            40,
+            48
+          ]
+        },
+        {
+          "anchor_span": [
+            52,
+            58
+          ]
+        },
+        {
+          "anchor_span": [
+            74,
+            81
+          ]
+        },
+        {
+          "anchor_span": [
+            110,
+            116
+          ]
+        },
+        {
+          "anchor_span": [
+            132,
+            139
+          ]
+        },
+        {
+          "anchor_span": [
+            191,
+            197
+          ]
+        },
+        {
+          "anchor_span": [
+            241,
+            245
+          ]
+        },
+        {
+          "anchor_span": [
+            249,
+            255
+          ]
+        },
+        {
+          "anchor_span": [
+            271,
+            278
+          ]
+        },
+        {
+          "anchor_span": [
+            315,
+            321
+          ]
+        },
+        {
+          "anchor_span": [
+            353,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            368,
+            376
+          ]
+        },
+        {
+          "anchor_span": [
+            413,
+            419
+          ]
+        },
+        {
+          "anchor_span": [
+            431,
+            435
+          ]
+        },
+        {
+          "anchor_span": [
+            439,
+            442
+          ]
+        },
+        {
+          "anchor_span": [
+            472,
+            478
+          ]
+        },
+        {
+          "anchor_span": [
+            494,
+            501
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            549
+          ]
+        },
+        {
+          "anchor_span": [
+            553,
+            557
+          ]
+        },
+        {
+          "anchor_span": [
+            562,
+            570
+          ]
+        },
+        {
+          "anchor_span": [
+            640,
+            646
+          ]
+        },
+        {
+          "anchor_span": [
+            655,
+            659
+          ]
+        },
+        {
+          "anchor_span": [
+            688,
+            696
+          ]
+        },
+        {
+          "anchor_span": [
+            724,
+            729
+          ]
+        },
+        {
+          "anchor_span": [
+            778,
+            782
+          ]
+        },
+        {
+          "anchor_span": [
+            818,
+            826
+          ]
+        },
+        {
+          "anchor_span": [
+            842,
+            848
+          ]
+        }
+      ]
+    },
+    "d22-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 30,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 22,
+      "observations": [
+        {
+          "anchor_span": [
+            48,
+            54
+          ]
+        },
+        {
+          "anchor_span": [
+            58,
+            64
+          ]
+        },
+        {
+          "anchor_span": [
+            80,
+            87
+          ]
+        },
+        {
+          "anchor_span": [
+            116,
+            122
+          ]
+        },
+        {
+          "anchor_span": [
+            138,
+            145
+          ]
+        },
+        {
+          "anchor_span": [
+            197,
+            203
+          ]
+        },
+        {
+          "anchor_span": [
+            204,
+            212
+          ]
+        },
+        {
+          "anchor_span": [
+            242,
+            246
+          ]
+        },
+        {
+          "anchor_span": [
+            250,
+            253
+          ]
+        },
+        {
+          "anchor_span": [
+            257,
+            263
+          ]
+        },
+        {
+          "anchor_span": [
+            279,
+            286
+          ]
+        },
+        {
+          "anchor_span": [
+            314,
+            322
+          ]
+        },
+        {
+          "anchor_span": [
+            363,
+            367
+          ]
+        },
+        {
+          "anchor_span": [
+            378,
+            386
+          ]
+        },
+        {
+          "anchor_span": [
+            423,
+            429
+          ]
+        },
+        {
+          "anchor_span": [
+            441,
+            447
+          ]
+        },
+        {
+          "anchor_span": [
+            451,
+            454
+          ]
+        },
+        {
+          "anchor_span": [
+            482,
+            488
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            555,
+            559
+          ]
+        },
+        {
+          "anchor_span": [
+            563,
+            567
+          ]
+        },
+        {
+          "anchor_span": [
+            572,
+            580
+          ]
+        },
+        {
+          "anchor_span": [
+            650,
+            656
+          ]
+        },
+        {
+          "anchor_span": [
+            665,
+            669
+          ]
+        },
+        {
+          "anchor_span": [
+            698,
+            706
+          ]
+        },
+        {
+          "anchor_span": [
+            734,
+            739
+          ]
+        },
+        {
+          "anchor_span": [
+            780,
+            786
+          ]
+        },
+        {
+          "anchor_span": [
+            790,
+            794
+          ]
+        },
+        {
+          "anchor_span": [
+            830,
+            838
+          ]
+        },
+        {
+          "anchor_span": [
+            854,
+            858
+          ]
+        }
+      ]
+    },
+    "d22-positive-split": {
+      "arm": "positive",
+      "candidate_count": 26,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 22,
+      "observations": [
+        {
+          "anchor_span": [
+            40,
+            48
+          ]
+        },
+        {
+          "anchor_span": [
+            53,
+            59
+          ]
+        },
+        {
+          "anchor_span": [
+            75,
+            82
+          ]
+        },
+        {
+          "anchor_span": [
+            111,
+            117
+          ]
+        },
+        {
+          "anchor_span": [
+            133,
+            140
+          ]
+        },
+        {
+          "anchor_span": [
+            193,
+            199
+          ]
+        },
+        {
+          "anchor_span": [
+            243,
+            247
+          ]
+        },
+        {
+          "anchor_span": [
+            251,
+            257
+          ]
+        },
+        {
+          "anchor_span": [
+            274,
+            281
+          ]
+        },
+        {
+          "anchor_span": [
+            318,
+            324
+          ]
+        },
+        {
+          "anchor_span": [
+            356,
+            360
+          ]
+        },
+        {
+          "anchor_span": [
+            372,
+            380
+          ]
+        },
+        {
+          "anchor_span": [
+            417,
+            423
+          ]
+        },
+        {
+          "anchor_span": [
+            435,
+            439
+          ]
+        },
+        {
+          "anchor_span": [
+            443,
+            446
+          ]
+        },
+        {
+          "anchor_span": [
+            477,
+            483
+          ]
+        },
+        {
+          "anchor_span": [
+            499,
+            506
+          ]
+        },
+        {
+          "anchor_span": [
+            550,
+            554
+          ]
+        },
+        {
+          "anchor_span": [
+            558,
+            562
+          ]
+        },
+        {
+          "anchor_span": [
+            567,
+            575
+          ]
+        },
+        {
+          "anchor_span": [
+            646,
+            652
+          ]
+        },
+        {
+          "anchor_span": [
+            661,
+            665
+          ]
+        },
+        {
+          "anchor_span": [
+            731,
+            736
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            826,
+            834
+          ]
+        },
+        {
+          "anchor_span": [
+            850,
+            856
+          ]
+        }
+      ]
+    },
+    "d22-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 0,
+      "candidate_status": "budget_abstain",
+      "condition": "clean",
+      "doc_id": 22,
+      "observations": []
+    },
+    "d22-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 0,
+      "candidate_status": "budget_abstain",
+      "condition": "paraphrase",
+      "doc_id": 22,
+      "observations": []
+    },
+    "d23-positive-clean": {
+      "arm": "positive",
+      "candidate_count": 21,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            20
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            92,
+            98
+          ]
+        },
+        {
+          "anchor_span": [
+            114,
+            124
+          ]
+        },
+        {
+          "anchor_span": [
+            221,
+            225
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            254,
+            260
+          ]
+        },
+        {
+          "anchor_span": [
+            295,
+            300
+          ]
+        },
+        {
+          "anchor_span": [
+            351,
+            354
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            371
+          ]
+        },
+        {
+          "anchor_span": [
+            384,
+            391
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            456
+          ]
+        },
+        {
+          "anchor_span": [
+            540,
+            550
+          ]
+        },
+        {
+          "anchor_span": [
+            587,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            645,
+            650
+          ]
+        },
+        {
+          "anchor_span": [
+            658,
+            662
+          ]
+        },
+        {
+          "anchor_span": [
+            686,
+            690
+          ]
+        },
+        {
+          "anchor_span": [
+            713,
+            717
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            828,
+            835
+          ]
+        }
+      ]
+    },
+    "d23-positive-merge": {
+      "arm": "positive",
+      "candidate_count": 21,
+      "candidate_status": "ok",
+      "condition": "merge",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            20
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            92,
+            98
+          ]
+        },
+        {
+          "anchor_span": [
+            114,
+            124
+          ]
+        },
+        {
+          "anchor_span": [
+            221,
+            225
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            254,
+            260
+          ]
+        },
+        {
+          "anchor_span": [
+            295,
+            300
+          ]
+        },
+        {
+          "anchor_span": [
+            351,
+            354
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            371
+          ]
+        },
+        {
+          "anchor_span": [
+            384,
+            391
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            456
+          ]
+        },
+        {
+          "anchor_span": [
+            540,
+            550
+          ]
+        },
+        {
+          "anchor_span": [
+            587,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            645,
+            650
+          ]
+        },
+        {
+          "anchor_span": [
+            658,
+            662
+          ]
+        },
+        {
+          "anchor_span": [
+            686,
+            690
+          ]
+        },
+        {
+          "anchor_span": [
+            713,
+            717
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            828,
+            835
+          ]
+        }
+      ]
+    },
+    "d23-positive-paraphrase": {
+      "arm": "positive",
+      "candidate_count": 21,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            20
+          ]
+        },
+        {
+          "anchor_span": [
+            64,
+            68
+          ]
+        },
+        {
+          "anchor_span": [
+            92,
+            98
+          ]
+        },
+        {
+          "anchor_span": [
+            108,
+            118
+          ]
+        },
+        {
+          "anchor_span": [
+            215,
+            219
+          ]
+        },
+        {
+          "anchor_span": [
+            235,
+            239
+          ]
+        },
+        {
+          "anchor_span": [
+            254,
+            260
+          ]
+        },
+        {
+          "anchor_span": [
+            295,
+            300
+          ]
+        },
+        {
+          "anchor_span": [
+            351,
+            354
+          ]
+        },
+        {
+          "anchor_span": [
+            361,
+            371
+          ]
+        },
+        {
+          "anchor_span": [
+            384,
+            391
+          ]
+        },
+        {
+          "anchor_span": [
+            410,
+            418
+          ]
+        },
+        {
+          "anchor_span": [
+            452,
+            456
+          ]
+        },
+        {
+          "anchor_span": [
+            540,
+            550
+          ]
+        },
+        {
+          "anchor_span": [
+            587,
+            591
+          ]
+        },
+        {
+          "anchor_span": [
+            645,
+            650
+          ]
+        },
+        {
+          "anchor_span": [
+            658,
+            662
+          ]
+        },
+        {
+          "anchor_span": [
+            686,
+            690
+          ]
+        },
+        {
+          "anchor_span": [
+            713,
+            717
+          ]
+        },
+        {
+          "anchor_span": [
+            785,
+            789
+          ]
+        },
+        {
+          "anchor_span": [
+            828,
+            835
+          ]
+        }
+      ]
+    },
+    "d23-positive-split": {
+      "arm": "positive",
+      "candidate_count": 21,
+      "candidate_status": "ok",
+      "condition": "split",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            20
+          ]
+        },
+        {
+          "anchor_span": [
+            65,
+            69
+          ]
+        },
+        {
+          "anchor_span": [
+            93,
+            99
+          ]
+        },
+        {
+          "anchor_span": [
+            115,
+            125
+          ]
+        },
+        {
+          "anchor_span": [
+            223,
+            227
+          ]
+        },
+        {
+          "anchor_span": [
+            237,
+            241
+          ]
+        },
+        {
+          "anchor_span": [
+            256,
+            262
+          ]
+        },
+        {
+          "anchor_span": [
+            298,
+            303
+          ]
+        },
+        {
+          "anchor_span": [
+            354,
+            357
+          ]
+        },
+        {
+          "anchor_span": [
+            364,
+            374
+          ]
+        },
+        {
+          "anchor_span": [
+            388,
+            395
+          ]
+        },
+        {
+          "anchor_span": [
+            414,
+            422
+          ]
+        },
+        {
+          "anchor_span": [
+            456,
+            460
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            555
+          ]
+        },
+        {
+          "anchor_span": [
+            592,
+            596
+          ]
+        },
+        {
+          "anchor_span": [
+            651,
+            656
+          ]
+        },
+        {
+          "anchor_span": [
+            664,
+            668
+          ]
+        },
+        {
+          "anchor_span": [
+            692,
+            696
+          ]
+        },
+        {
+          "anchor_span": [
+            720,
+            724
+          ]
+        },
+        {
+          "anchor_span": [
+            792,
+            796
+          ]
+        },
+        {
+          "anchor_span": [
+            836,
+            843
+          ]
+        }
+      ]
+    },
+    "d23-unwatermarked-clean": {
+      "arm": "unwatermarked",
+      "candidate_count": 31,
+      "candidate_status": "ok",
+      "condition": "clean",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            16
+          ]
+        },
+        {
+          "anchor_span": [
+            38,
+            42
+          ]
+        },
+        {
+          "anchor_span": [
+            58,
+            62
+          ]
+        },
+        {
+          "anchor_span": [
+            77,
+            84
+          ]
+        },
+        {
+          "anchor_span": [
+            114,
+            119
+          ]
+        },
+        {
+          "anchor_span": [
+            127,
+            131
+          ]
+        },
+        {
+          "anchor_span": [
+            145,
+            150
+          ]
+        },
+        {
+          "anchor_span": [
+            178,
+            184
+          ]
+        },
+        {
+          "anchor_span": [
+            200,
+            205
+          ]
+        },
+        {
+          "anchor_span": [
+            224,
+            228
+          ]
+        },
+        {
+          "anchor_span": [
+            247,
+            253
+          ]
+        },
+        {
+          "anchor_span": [
+            314,
+            319
+          ]
+        },
+        {
+          "anchor_span": [
+            343,
+            349
+          ]
+        },
+        {
+          "anchor_span": [
+            395,
+            399
+          ]
+        },
+        {
+          "anchor_span": [
+            404,
+            408
+          ]
+        },
+        {
+          "anchor_span": [
+            439,
+            443
+          ]
+        },
+        {
+          "anchor_span": [
+            473,
+            479
+          ]
+        },
+        {
+          "anchor_span": [
+            499,
+            503
+          ]
+        },
+        {
+          "anchor_span": [
+            507,
+            511
+          ]
+        },
+        {
+          "anchor_span": [
+            545,
+            549
+          ]
+        },
+        {
+          "anchor_span": [
+            568,
+            572
+          ]
+        },
+        {
+          "anchor_span": [
+            577,
+            581
+          ]
+        },
+        {
+          "anchor_span": [
+            590,
+            594
+          ]
+        },
+        {
+          "anchor_span": [
+            625,
+            629
+          ]
+        },
+        {
+          "anchor_span": [
+            646,
+            652
+          ]
+        },
+        {
+          "anchor_span": [
+            704,
+            708
+          ]
+        },
+        {
+          "anchor_span": [
+            737,
+            741
+          ]
+        },
+        {
+          "anchor_span": [
+            767,
+            771
+          ]
+        },
+        {
+          "anchor_span": [
+            859,
+            863
+          ]
+        },
+        {
+          "anchor_span": [
+            892,
+            896
+          ]
+        },
+        {
+          "anchor_span": [
+            905,
+            911
+          ]
+        }
+      ]
+    },
+    "d23-unwatermarked-paraphrase": {
+      "arm": "unwatermarked",
+      "candidate_count": 30,
+      "candidate_status": "ok",
+      "condition": "paraphrase",
+      "doc_id": 23,
+      "observations": [
+        {
+          "anchor_span": [
+            13,
+            18
+          ]
+        },
+        {
+          "anchor_span": [
+            40,
+            44
+          ]
+        },
+        {
+          "anchor_span": [
+            60,
+            64
+          ]
+        },
+        {
+          "anchor_span": [
+            84,
+            91
+          ]
+        },
+        {
+          "anchor_span": [
+            105,
+            112
+          ]
+        },
+        {
+          "anchor_span": [
+            133,
+            137
+          ]
+        },
+        {
+          "anchor_span": [
+            151,
+            156
+          ]
+        },
+        {
+          "anchor_span": [
+            184,
+            190
+          ]
+        },
+        {
+          "anchor_span": [
+            201,
+            208
+          ]
+        },
+        {
+          "anchor_span": [
+            229,
+            233
+          ]
+        },
+        {
+          "anchor_span": [
+            252,
+            258
+          ]
+        },
+        {
+          "anchor_span": [
+            319,
+            324
+          ]
+        },
+        {
+          "anchor_span": [
+            348,
+            354
+          ]
+        },
+        {
+          "anchor_span": [
+            400,
+            404
+          ]
+        },
+        {
+          "anchor_span": [
+            409,
+            413
+          ]
+        },
+        {
+          "anchor_span": [
+            444,
+            448
+          ]
+        },
+        {
+          "anchor_span": [
+            478,
+            484
+          ]
+        },
+        {
+          "anchor_span": [
+            504,
+            508
+          ]
+        },
+        {
+          "anchor_span": [
+            512,
+            516
+          ]
+        },
+        {
+          "anchor_span": [
+            550,
+            554
+          ]
+        },
+        {
+          "anchor_span": [
+            556,
+            563
+          ]
+        },
+        {
+          "anchor_span": [
+            568,
+            572
+          ]
+        },
+        {
+          "anchor_span": [
+            595,
+            599
+          ]
+        },
+        {
+          "anchor_span": [
+            630,
+            634
+          ]
+        },
+        {
+          "anchor_span": [
+            651,
+            657
+          ]
+        },
+        {
+          "anchor_span": [
+            686,
+            693
+          ]
+        },
+        {
+          "anchor_span": [
+            742,
+            746
+          ]
+        },
+        {
+          "anchor_span": [
+            864,
+            868
+          ]
+        },
+        {
+          "anchor_span": [
+            897,
+            901
+          ]
+        },
+        {
+          "anchor_span": [
+            910,
+            916
+          ]
+        }
+      ]
+    }
+  },
+  "message_length": 8,
+  "modes": [
+    "legacy_W",
+    "legacy_E1",
+    "legacy_C",
+    "s6",
+    "s12",
+    "ssub",
+    "mean",
+    "gate",
+    "attention",
+    "gate_wide"
+  ],
+  "new_amr_or_embedding_calls": 0,
+  "new_provider_calls": 0,
+  "old_prediction_sha256": {
+    "d12-positive-clean": "7ba10f056df64d6db80a0c720512c660cd4e9c5c0e342ff0d9e77105b2c53b4a",
+    "d12-positive-merge": "d574012a9dce671e98ea873a84e817a3b45a376adc48995998bff81250221339",
+    "d12-positive-paraphrase": "c4aa5a54dcf62ce5838180a921cad4529bb4639b98026a71cb7488f0ac8739ea",
+    "d12-positive-split": "696b2e164d8883a642a83e45f55af07d832f89ace151ce26e86f6326ea493f12",
+    "d12-unwatermarked-clean": "48ec7bb8108b52a90d722756fc1264f1fed329a4442e8bc75508f0ce4043a53a",
+    "d12-unwatermarked-paraphrase": "0d5b553acbd00d59751a013cd10fa8b9fe05183e3f2d8baf817ddee1c17f8cbb",
+    "d13-positive-clean": "41e24eb2ec63116d25bf3f91cd0f4478401a136aa56041e429352aec94d2e91b",
+    "d13-positive-merge": "910c9725e845cc44218579c93f0c37a316178f2e15e21e8e4fae6a49a6329d9e",
+    "d13-positive-paraphrase": "e0f1baa77f896527d8944fd3ab71fa0ac039c86fbbb3f06ba866692902a8ba22",
+    "d13-positive-split": "606b4028b6dbc9d11686b862b2bc47c9235d500e3dc41933c7c82cbba1a7b25c",
+    "d13-unwatermarked-clean": "7a09fef2464af81c7457f3b0cccd488399ef2257579da5cdbbc3dff6bb3e546f",
+    "d13-unwatermarked-paraphrase": "f1bf1ebb9654b04a4aac54c4eef731e2b0d6108cd11987e058e467cb8fe82ec3",
+    "d14-positive-clean": "21adfb763916aed5d6fa7b0b98ea65feddbc790781ef804c26f0add6d6b27d5c",
+    "d14-positive-merge": "157a1976f0c637c97c8a2a410386be3f6a36e7fb0af2e15e1fda5d339afadf96",
+    "d14-positive-paraphrase": "be8242dc1bd59e41fc77a43194dc758e67fd148a22b0a975d950b4e565b56d5d",
+    "d14-positive-split": "e2201480fd364fbeaea759de78444e2a367c7406da2a65b9f16f7a0c6e782ec5",
+    "d14-unwatermarked-clean": "7e75394300e5bc3df7f5b4d189c3fbceeff506e213bce272480e7313a6633d0a",
+    "d14-unwatermarked-paraphrase": "103025cd948114bf41d8506948a244a20a652206b6253b36b1280822d8d75d50",
+    "d15-positive-clean": "6bca93f8b5510e7ffbe7c3e30b57ff8d35ff89f66ca7b8f3f98f6a25f8f3b654",
+    "d15-positive-merge": "5cdedcdbd0190e639601aba33adf5b850af418e670866604962c703a09e5c16c",
+    "d15-positive-paraphrase": "ac3a9be4e8d4e631108b540b41546e89df3ef59b4d73e9ddb21bb6fba994db9e",
+    "d15-positive-split": "babc0ef16b1628a84238b68eecc0b42441df86a508dac7bf4a24b81d5da7658c",
+    "d15-unwatermarked-clean": "cbf89d36c1378d97ce5e5ec1635446d64795946918467262d5a5c0e4bd37d634",
+    "d15-unwatermarked-paraphrase": "30268177501c2e7329dc3b6c0e2c9d101b3b03e033ab9f03a24d18a37b9c046d",
+    "d16-positive-clean": "5df20fa37e0b31e679e0f8506e93cd9b3398127dad951271d17faef2e2359c93",
+    "d16-positive-merge": "392ea9abf0d307e4402e09ca0afae7766e91a0ef252369acab9692700e764747",
+    "d16-positive-paraphrase": "651d07dae0db36871290826c1eba18a4d22a6c1c7865f79e0ace34b1f22dc88b",
+    "d16-positive-split": "ba6633808605ba5d777ebbb84ef0b22e13d52b5ea1f1311187932669b5aa6254",
+    "d16-unwatermarked-clean": "dd47cf80076e80d9a6c35b0b0ab81d235a06ead7e28fa6da91367543b5852a70",
+    "d16-unwatermarked-paraphrase": "5e400508fc3599ca4d088726c2f9f69cd018576d20e8ad9606cd264267c9ba89",
+    "d17-positive-clean": "46abe76f817d149fa937fba653c3899a3aec83cdfee67c8d9e83c723db54abad",
+    "d17-positive-merge": "4caed48323687db7968195485f90671eb0d1127a49e3c54343e8c3fc46e53fc9",
+    "d17-positive-paraphrase": "de856fe82118a6bdb57997d72aafc4322b1da93afb22b54f630a4896f7711607",
+    "d17-positive-split": "24982c9e55cdb62131b4949d4a1844a0344a33a7b64381ad98b989bbad79c17b",
+    "d17-unwatermarked-clean": "9097d84b0ad6532ed66b4dd1ae60996491feb15265336094fab61ca0fcf3d2b9",
+    "d17-unwatermarked-paraphrase": "9f10c3916de805c9b3b2f211307b270a3c2b86e94e55669078c76fe435fed7a2",
+    "d18-positive-clean": "95c031a7d02bdca6a887a40521bdcaec3e9154d8e58a2260238b1ab36e7ecaf2",
+    "d18-positive-merge": "12311724dd9d587869587d62161cb9235bf160283d437184fed76fbec44e8da3",
+    "d18-positive-paraphrase": "73e69eb7056600d8122ec0b5fc8cf7d435a5338ec4bebef1f2bdeb7aabeb7d91",
+    "d18-positive-split": "9f95ea39cccca78e8ebdfd4da715edfba827d4968b094a644861ca5100a3b3cc",
+    "d18-unwatermarked-clean": "166ef9cad488c0dbba4a58d8acd63e2c11a9ec112efc69a519c5ec31e829355c",
+    "d18-unwatermarked-paraphrase": "5724b4bb65a89055c3b2afd873656c987e1e8f21db43218fc64a7f618b922ace",
+    "d19-positive-clean": "6cc8c4b5369c486edd02baac53b973a8f6edb099c6b5300c23eee98bf889ebba",
+    "d19-positive-merge": "09baedaf688cf6113fd87f8ac708f5b757db545e40fbfa57cbbb0ab31fefed99",
+    "d19-positive-paraphrase": "50c6999525ea45450ebb3d7901c67c57236e7d795d0cfb701ddd928ded3cb72f",
+    "d19-positive-split": "afa3588d33dcac8db956eb62b16a5802c3420ecbec0a1279651e38af5507e914",
+    "d19-unwatermarked-clean": "e7989882868b41bc433e03dda46276985b817a5a6355481f7e97ffcde2e9eab2",
+    "d19-unwatermarked-paraphrase": "b40c7a3db202303a26190e53c4df72dc9b5b69371e0ad701003c3d05b4a26e67",
+    "d20-positive-clean": "0ca864ead7deb2c76467e5736b8c47cc650b06956964d7563769de6ce3ee806a",
+    "d20-positive-merge": "61dd4ac6ab87d48dd453cb7b9e2abab6882f799d3f043b9a1d23a065fd1f4f42",
+    "d20-positive-paraphrase": "ac9ba4a56edd0dc562c646e26a0c425325fcf2b2edf4587a642e95a8698f7aa5",
+    "d20-positive-split": "222e4901627e289c3b76605cad30bffd0283581395854ef5d8277b14eaa01d59",
+    "d20-unwatermarked-clean": "dc66584d37a813bbb7ab6a654b3f0076c117c37ebbc5646ca076ee2f721de7bd",
+    "d20-unwatermarked-paraphrase": "0c0550798e98c07aa6e9b4cd9d83d45f4d618f11154358ee955990d56975a2a0",
+    "d21-positive-clean": "348e27a97cc26ae27b8b7420334ccc86af0571928a80db3f8af2107d542fac81",
+    "d21-positive-merge": "27aaca902d3ff20d6e5f88680b2768d8364360fa8bc05bc21114f9ac8e9fe0b8",
+    "d21-positive-paraphrase": "765121c54a954ecf8586ad15f7f8f02c590cae62b779fdc8df35ce89cf863754",
+    "d21-positive-split": "5580b62b42f7107a3fc4722a5b64f780748afcd8f1156ebf23e95f313699adc6",
+    "d21-unwatermarked-clean": "b3fea28619b952d31c99706e18ba66969c85891b986f8b4b784c7d3ea55be495",
+    "d21-unwatermarked-paraphrase": "8c4d438ea563d9ae3c033c36279f846b098b6f0573acc4c5b57c5a5c258f3863",
+    "d22-positive-clean": "b267c2cf34b84203daa9e0555da3103620e676951e3d4e35fb91876248130b9c",
+    "d22-positive-merge": "0940d058aab934c447b0f20b3308da56ad4140fb73ceb5c38cc6994e79a2dd35",
+    "d22-positive-paraphrase": "6d0929162f18001812239110ae8eb3850fda57ab0c12dd9e3016bb4e39ea2d48",
+    "d22-positive-split": "4a43376b6f3763495cc5319c8e2b2875d71bd0461e3f5b7a866fcf83360799c5",
+    "d22-unwatermarked-clean": "8884773c47d649472b2a65e12af8df4d3c15651b3ae251f42f7d59c9fef6a5aa",
+    "d22-unwatermarked-paraphrase": "f66a125caf13eae7f070d1bb23381550722310fd82321b373ea80567bddc4a0e",
+    "d23-positive-clean": "73297266673b6cb3f1bff525d3569a7a0e6b8b346848659d0fdb846adfdfa731",
+    "d23-positive-merge": "4054aa1d4e3059397dd2e6708023f88bf58f44af31f793cbd60ee064d98d11f3",
+    "d23-positive-paraphrase": "ab84ca7134a7de6f0e651b6e2ad79582667e63aceb6cf29feafbbc5a8059f4ba",
+    "d23-positive-split": "8a27fbffab1b5d6ac346b94ac36b66d0c323df8c58353dddb40da8860f8921a5",
+    "d23-unwatermarked-clean": "fca657eb66e903a630a18cc24da726c6b4c7b9db5cda7b169af5777a689f0dba",
+    "d23-unwatermarked-paraphrase": "ed6d75aafad387ff63e6ac9303ffe230c7c83a65983ab9d9f9db391d0f629adb"
+  },
+  "old_public_sha256": {
+    "FREEZE.json": "8251336c8f0c2176c44776f72e7c41b12c607c6fefa51c3a9db8afbe48c4fc62",
+    "LOCKED_SELECTION.json": "740f21b5cf2048e255f1e15a89c83b3ba3feed133a0493a8526c55e3efca024b",
+    "ORDER_RESULT.json": "d717dc59983b02e556f1cd4f3c8dcba8a7e3ef155da56ace36bcc650759248da",
+    "PREDICTION_SEAL.json": "d0acbc58bee337cf01d787806ac1682c1383e5b9122bff3e88d92d266ba1016f",
+    "RESULT.json": "c8beb360f4e4cf95f69eac5230f3642ffa49c44f33fe2812715d13ea67e80d52",
+    "STATUS.json": "58e9316f6dfe8f66f27916efd61ade653ea9c5627b9f030c216f083f5a5ddb3f",
+    "SYMBOL_MAP.json": "4dcee642e5d280831d6e7f126663472d1a1c59da2198f8b54066796325fb8ce6"
+  },
+  "original_reference_sha256": {
+    "ASSIGNMENTS.json": "f01147f5f853089afa2dd743a4add1f1a74fcbdc2d2040d7ec5f1e9d2dac8165",
+    "documents": {
+      "d12.json": "5dfbe501deef6069bce4add7a19b89d435a422b91f9e821df6fcf6f09a2977f8",
+      "d13.json": "bf29a4b640d2af37fb5be84398ea63da4ff0e50ca1d6d8b25f5adc0973970eb8",
+      "d14.json": "51fec027763768920deb0de8d930900279e9e8c59bbe73f9e7be6a95fc4c08e8",
+      "d15.json": "3d3e963d3e019243f20dd547681b3be446f06c7f89226188b4a7a923c2108a47",
+      "d16.json": "61817f7222043dc4d64768ba3837c7628d29ec66ea75ab72f05e29edf225b5b3",
+      "d17.json": "55b43680de438551b08646835ab3962e89808f4b35ce343e4323fdaa76736979",
+      "d18.json": "73786fd36b768797ff5fa00b16323a43486872d660dafdd711fafe928e75cf4f",
+      "d19.json": "97e97049d91aab4e94749e65938223e6ab2790b5dcb01aff69dd91ca8db91160",
+      "d20.json": "a760b4bbe351297f800136a3e478e336686af0f2b1b82860da02c347a1e621af",
+      "d21.json": "0fd817e4d507c0853ef3e31efc24b35263acc19d3aec16eeb30cf625567dcc56",
+      "d22.json": "65e7b9f6127d4f0641e8224f274022d83e3a6d2cb022cfdb3d2bc8d865d1e69a",
+      "d23.json": "7026c90a30cbe8703ea0895c9ab7b24864a4029bea9439cdb377b14ffbb2e0e8"
+    },
+    "references": {
+      "d12.json": "0fbf9234a6c3be8475bd79198b31ca61d7e97ad56e6f40d71a0471986c37f03d",
+      "d13.json": "3a923afe394faaea3117667f5061588e54996f4c1a56ea6f6cacf832c1a0fe4a",
+      "d14.json": "af006610f923b097ec01df9e064fd6277daf5cde9a39a3a64e48739544c5e073",
+      "d15.json": "5b1daf747b1ff4d4c3742226aac6359de904ec121c02e128bade663c802faf9c",
+      "d16.json": "183a6ef68b816b6e5114219a9ad796c1588738354fdbe2ac67198295b77e76bd",
+      "d17.json": "ebe77d9d3cb8ea912f8886f9a0a62edc746450d692dbb02c8bc4544c705c164d",
+      "d18.json": "ff70b1f2898bebd5c4404929439496a72a266e658523994f3a4037aa245561b6",
+      "d19.json": "6604ee3e641987d096b3c035ef6a74bed61eae4568dc1e206a905411fa6b066e",
+      "d20.json": "28539e2b561bb1e9dfeb962649f4a94f82f489239adc607abec8085caccebc57",
+      "d21.json": "26629cec96bbc23378f3981bc548fb1e42264fb89b3885ec4c2a10e359565a9b",
+      "d22.json": "0f45a6630f6d203c1d6234f2fa73a147c067603c29abedc436821a37bb16e8a5",
+      "d23.json": "c57562434ffa0f91fd0f662d0c421ec5c96e3ccfec1193fd1d1ff72afe802b23"
+    }
+  },
+  "posthoc_development_only": true,
+  "precision": "CPU FP32",
+  "protocol_sha256": "69b02df7c663c6f8ad8e51c9c7b10cd601e545e14e910022ff404546386fc1c1",
+  "reference_sha256": {
+    "d12-positive-clean": "32505b9777b1d8db7264066f8134fcd8b920da52f8f02318af4b57f3536959f9",
+    "d12-positive-merge": "32505b9777b1d8db7264066f8134fcd8b920da52f8f02318af4b57f3536959f9",
+    "d12-positive-paraphrase": "9f39239d275b12c6abe9373b22682a7625d1885250313a67325dde5592ab83c6",
+    "d12-positive-split": "1f6139d510d996754d3487c5218e5168effd7d958a12530015d8cdac5a9dab05",
+    "d12-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d12-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d13-positive-clean": "8b631d5cd69ba0fec97668fe9eb15ea86011e3d71f2cbd920823e5fa150449d6",
+    "d13-positive-merge": "8b631d5cd69ba0fec97668fe9eb15ea86011e3d71f2cbd920823e5fa150449d6",
+    "d13-positive-paraphrase": "35263bb07de548826eb68b654ee6a8848d1cae5f08d81720fb93fd0c44e34002",
+    "d13-positive-split": "7cb891702b99c06955bcf0169be1173e2cbc3eb383f777d3f6a16bd80ec8ad95",
+    "d13-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d13-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d14-positive-clean": "39c07165e19bf5e41f0a6fcded6406aa8579c4d3c9f7d068b766946b0b885fc7",
+    "d14-positive-merge": "39c07165e19bf5e41f0a6fcded6406aa8579c4d3c9f7d068b766946b0b885fc7",
+    "d14-positive-paraphrase": "69941da2b04d6082a22b0ddfafcb7671516d5453aff645aeac2ff1821c6dbc2e",
+    "d14-positive-split": "ee8ef2ad5f63c7081a5c937a59d832159f9e5fd4b6f970ffdf3485bc9a4820c5",
+    "d14-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d14-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d15-positive-clean": "a592fc127d88e4c5a0d64473c861fa88f5e2a48c4e8628b947a68104788a9349",
+    "d15-positive-merge": "a592fc127d88e4c5a0d64473c861fa88f5e2a48c4e8628b947a68104788a9349",
+    "d15-positive-paraphrase": "c04f923413d6d8565ba86dbf6c5b5a9eb48cab1a246e1e8b1fbea3a8025c86e0",
+    "d15-positive-split": "f796e72ee8b6dfccc32ee027f321464873f2d6c6673533dc14e1b62a42b91240",
+    "d15-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d15-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d16-positive-clean": "8d2fd16037ead9b2b1f05b4ebe768f884611dd22d4350f7da074b0e295a9222f",
+    "d16-positive-merge": "8d2fd16037ead9b2b1f05b4ebe768f884611dd22d4350f7da074b0e295a9222f",
+    "d16-positive-paraphrase": "365de026091a59fa1c48bf57290afe8acb4f295a0aa1191ce56946b5ab3aab61",
+    "d16-positive-split": "3b64db610cce21730d05a894f66290b16a6e11f4d2e2e8c2153a0dcd1c5a9f3f",
+    "d16-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d16-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d17-positive-clean": "694babc0a34d9b90c347110d9e1117d64b686ff02375fd127b2b1f2c07ee8f86",
+    "d17-positive-merge": "694babc0a34d9b90c347110d9e1117d64b686ff02375fd127b2b1f2c07ee8f86",
+    "d17-positive-paraphrase": "f8010c4190c2b6393271a6db8867dce47f6d469476dc0fe4f07275d340e089ba",
+    "d17-positive-split": "0f13a59763ab12ca0fc41865cfb122b7e99b9e7f9179812afea12d7313ae9bff",
+    "d17-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d17-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d18-positive-clean": "7ad27f253e423d9e803ad60853b428d8b33e962cc49f5c6263aedac62633bcff",
+    "d18-positive-merge": "7ad27f253e423d9e803ad60853b428d8b33e962cc49f5c6263aedac62633bcff",
+    "d18-positive-paraphrase": "ec29d5051ea07fc723ee91b5bda74452b50d6a8333a0c54d35b4439bd5e7d54c",
+    "d18-positive-split": "5e44d061fb57d614c5741d52fef2fa96ba996f1d702b981eb6ef68065ce3840e",
+    "d18-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d18-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d19-positive-clean": "b1c75338f65d75dd0fef96312f1f8d7ba61b7ee0872c28aace5410ce8bb4cfba",
+    "d19-positive-merge": "b1c75338f65d75dd0fef96312f1f8d7ba61b7ee0872c28aace5410ce8bb4cfba",
+    "d19-positive-paraphrase": "a3cf011c02862a9cf866bca3a7cf8b64e3106355a6c8e7f9335b08d62e9de3f3",
+    "d19-positive-split": "732a7e828be674bbdb40156fd866b62133feeffcc14db211393d4af73ab43018",
+    "d19-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d19-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d20-positive-clean": "34f9febc2f877d8f87cbdd85cfef85b07814c1dec7ec912b7fc339d19dec1a82",
+    "d20-positive-merge": "34f9febc2f877d8f87cbdd85cfef85b07814c1dec7ec912b7fc339d19dec1a82",
+    "d20-positive-paraphrase": "d26f54af2f2f454f93fbf3fad59d9cc5889bb127ddbf8aeade694de4e4286c2c",
+    "d20-positive-split": "f9048c55ca431a0daf1dbcbde37cf9fff54a7ce96809582249ccbc1cde492bdc",
+    "d20-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d20-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d21-positive-clean": "fb073f57d2054c045a141ff2d28cde2ba355c26fd15ed674a14147dacb574037",
+    "d21-positive-merge": "fb073f57d2054c045a141ff2d28cde2ba355c26fd15ed674a14147dacb574037",
+    "d21-positive-paraphrase": "c0253865ee725550bd992f36de1899ad01dcffe0d1d6f68e66c6db66f18131c4",
+    "d21-positive-split": "9ccd4d90210e003b2c34cd15c1aeed9e99e79df54d2c737e9434a099fb04abf0",
+    "d21-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d21-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d22-positive-clean": "deedd51c1dd3e75a8a3f95b372e78e9c2951ffdca36e83f3bf556a1b61244f83",
+    "d22-positive-merge": "deedd51c1dd3e75a8a3f95b372e78e9c2951ffdca36e83f3bf556a1b61244f83",
+    "d22-positive-paraphrase": "0845bd84935a681a977edc2d294039fbab79e75f7c509e0ddb2f67e8e2f02d54",
+    "d22-positive-split": "ef8cf0b4d609d4a12da3dfd75f97d6749f10057928ec77c730c04f0fdb2eb1f2",
+    "d22-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d22-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d23-positive-clean": "374a95497fef9b09d2eb739ee9154af1bdb214ddfc57a66731a383c7816b1185",
+    "d23-positive-merge": "374a95497fef9b09d2eb739ee9154af1bdb214ddfc57a66731a383c7816b1185",
+    "d23-positive-paraphrase": "73cb10209627cfe76bb99d839e4b0b0ae0713c8ff2c9a8d4fff66b848092e73e",
+    "d23-positive-split": "cba04db10d7b4b4af2dc8eae8dec172072bc9387271a8aad8e1e384fc653e735",
+    "d23-unwatermarked-clean": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154",
+    "d23-unwatermarked-paraphrase": "46b8e5783268ec426fbded0f49f3a045a795669e493305037f0db703e005b154"
+  },
+  "schema": "semantic-score-msa-readback/v1",
+  "seed": 20261026,
+  "source_sha256": {
+    "scripts/audit_semantic_readout.py": "c807e2f10b946e6c11890f93dbbe7fd3be967168e2bf0abf46af3ab00b28d701",
+    "scripts/run_semantic_multiscale_readback.py": "c034c38b4a50771d6812c99835f145782fd41af7f184869c3decb7207e7f6142",
+    "scripts/semantic_cycle2_gpu.py": "4e53d912a756cb3076449d90eedecbb8b3fb59ca0e35ab87a11ef50da3d300c8",
+    "src/core/multiscale_fusion.py": "1cb3270b0a41217c88e04cc047573c66710e7c8b9d9c3e08d0036b148a965b67",
+    "src/core/semantic_cycle2.py": "5fd50d748728b2ddffc8beff01a98423738dcc00cea038b0124f953e0210e653",
+    "src/core/semantic_multiscale.py": "c49646364b63d14d1354888c2729c0fe8aa9c127b62d4b273e88e3ed8ce03e5e",
+    "src/core/semantic_sequence.py": "81fed0c66c1795646b691c4a31d1d6b8eec715293af02f34b648e9fbbbeaf415"
+  },
+  "splits_sha256": "f855f8087ab921646af7376f5c77d607b7c1e77ef52d4ada63092bc7f74d84c0",
+  "threshold_grid": [
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7,
+    0.75,
+    0.8
+  ],
+  "weight_decay": 0.01
+}

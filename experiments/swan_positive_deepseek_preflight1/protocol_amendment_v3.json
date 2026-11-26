@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "created_at": "2026-09-17T07:42:42.157032+00:00",
+  "status": "frozen_local_nltk_binding",
+  "base_manifest_sha256": "349a5177b2de986e1f5b576dc0f6c3bb169ba291be3befd0c221254b9a63b9d1",
+  "base_budget_estimate_sha256": "3e1d24e3e8dd8bb3b31ac13c1cae501ced761ca7c8d66e4ae2817012de8b28a7",
+  "v2_amendment_sha256": "14a3e45f13a4c422082850fe9d6151f3917517553e07035f655ce61211582f0c",
+  "v2_authorization_sha256": "c593f8b738ea10b46bc3eeec0deabedec68b8caa15244ac81e713424ee759af3",
+  "v2_runner_sha256": "fc6d294744e4084ecf2fa6db3da126875620ea12cb3dee202b9c1280c6e8efbc",
+  "v3_runner_sha256": "55f4db124f18620143348cd9711561b044f43af43dafe89b01feda6c7e883d03",
+  "observed_blocker": "Official amr_utils.py unconditionally calls nltk.download for propbank and punkt_tab during import, causing an external connection despite both frozen resources being present.",
+  "binding": {
+    "propbank": {
+      "path": ".nltk_data/corpora/propbank.zip",
+      "sha256": "320eee3cd06a15b5daac578d494ae109dc2414d9ea941bf9cc514796b6b1547a"
+    },
+    "punkt_tab": {
+      "path": ".nltk_data/tokenizers/punkt_tab/english/ortho_context.tab",
+      "sha256": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c"
+    }
+  },
+  "behavior": "During official module import only, return True for the two verified local resources and reject every other download name.",
+  "unchanged": "Model request, source identities, templates, seeds, thresholds, retry limits, parser, S2Match, budget and decision gate.",
+  "prior_paid_calls": {
+    "model_probe": 1,
+    "generation": 0
+  }
+}

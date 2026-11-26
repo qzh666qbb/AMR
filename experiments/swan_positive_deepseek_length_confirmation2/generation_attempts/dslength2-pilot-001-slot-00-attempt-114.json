@@ -1,0 +1,49 @@
+{
+  "allocation_id": "dslength2-pilot-001",
+  "slot": 0,
+  "attempt": 114,
+  "call_id": "dslength2-pilot-001-slot-00-attempt-114",
+  "template_index": 35,
+  "template": "(x0 / N\n    :ARG1 (x1 / N\n              :mod (x5 / X))\n    :ARG2 (x2 / ADJ\n              :ARG1 x1)\n    :ARG3 (x3 / N)\n    :ARG5 (x4 / N\n              :part-of (c / NE\n                          :name (n2 / N\n                                    :op1 \"NE\"))))",
+  "template_sha256": "7dbe3150b9bd154adb65322a28c9917f2fac6555700cb4ce75c6c69ea6c8a687",
+  "user_prompt_sha256": "c23f22db9518d0e4b04b28f82e4d33d6178d5aca1715e5d43e870f63c3364733",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "194196349feb9323a5f9c3ac5395ad2b5d9bae579eada729086cea669112eb8d",
+  "candidate": "The incident happened at about 2:30 a.m. involving a device whose malfunction affected a nearby object in France.",
+  "candidate_sha256": "a1eaf8540d6e98ca8e9031d8213bd80491cfcc07e37fc00e5a244a0df4482e12",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 24,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "6d86de4d-0829-4d40-af01-ea7b760c32cc",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(ii / incident\n      :time (a / about\n            :op1 (d / date-entity\n                  :time \"2:30\"))\n      :ARG2-of (ii2 / involve-01\n            :ARG1 (d2 / device\n                  :ARG0-of (m / malfunction-01\n                        :ARG0-of (a2 / affect-01\n                              :ARG1 (o / object\n                                    :location (n / nearby)\n                                    :location (c / country\n                                          :name (n2 / name\n                                                :op1 \"France\"))))))))",
+  "raw_amr_sha256": "37b8ae1f7163346af154e9fcd501b84c1964c21afa00e3b1b7b3aa9478cf7039",
+  "candidate_gate": {
+    "word_count": 20,
+    "word_range_pass": false,
+    "sentence_units": 1,
+    "single_sentence_pass": true,
+    "terminal_punctuation_pass": true,
+    "candidate_gate_pass": false
+  },
+  "candidate_template_amr": "(x0 / N\n    :time (x1 / N\n              :op1 (x2 / NUM\n                       :time \"NE\"))\n    :ARG2-of (ii2 / V\n                  :ARG1 (d2 / N\n                            :ARG0-of (m / N\n                                        :ARG0-of (a2 / V\n                                                     :ARG1 (o / V\n                                                              :location (n / N)\n                                                              :location (c / NE\n                                                                           :name (n2 / N\n                                                                                     :op1 \"NE\"))))))))",
+  "candidate_template_amr_sha256": "7d406322c60feee9742c814efa0fde4b195167f61bd02ebbe637bc59fd031ce0",
+  "score_seed": null,
+  "threshold": 0.75,
+  "score": 0.0,
+  "accepted": false,
+  "s2match_evaluated": false,
+  "candidate_gate_rejection": "length_or_sentence_structure"
+}

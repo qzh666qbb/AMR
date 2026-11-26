@@ -1,0 +1,132 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 0,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "4911ce127cc40bfc9e0b17800ef6be0589ff16635081fe4b60fdc1aaa654a609",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    11,
+    23,
+    25,
+    34,
+    16,
+    17,
+    46,
+    21,
+    34,
+    3
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0001-slot-00-attempt-25",
+  "template_index": 34,
+  "template_sha256": "ac4e5456c2179cc5c261efa79c23250b463aabcdb3f8bd1a87732a65ae99e29c",
+  "user_prompt_sha256": "ebefde3aea2cef768b11842d63ffb09f215c31bdf45fe23cd4a9c4a433b2046b",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The IARC stated that red meat refers to unprocessed mammalian muscle meat, including beef, veal, pork, lamb, mutton, horse, or goat meat.",
+  "candidate_sha256": "05fc3151564748188370320e8dc6fbfd41eb9fba60fe9dbffde21606c6c34069",
+  "call_sha256": "9c1285a30decd50bf1797feee0c124b05c9c2641b1273e12f03b7c58ee809d12",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 843,
+    "completion_tokens": 34,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 203
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "0180a082-f45b-47c8-bf90-4b05bf879c7f",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 22,
+    "anchor_content_lemma_overlap": [
+      "beef",
+      "goat",
+      "horse",
+      "iarc",
+      "include",
+      "lamb",
+      "meat",
+      "muscle",
+      "mutton",
+      "pork",
+      "refer",
+      "veal"
+    ],
+    "prior_token_jaccard": [],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "consume",
+        "cook",
+        "example",
+        "goat",
+        "horse",
+        "iarc",
+        "include",
+        "lamb",
+        "meat",
+        "mince",
+        "muscle",
+        "mutton",
+        "pork",
+        "refer",
+        "report",
+        "say",
+        "veal"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "beef",
+        "goat",
+        "horse",
+        "iarc",
+        "include",
+        "lamb",
+        "meat",
+        "muscle",
+        "mutton",
+        "pork",
+        "refer",
+        "state",
+        "veal"
+      ]
+    }
+  },
+  "raw_amr": "(s / state-01\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"IARC\"))\n      :ARG1 (r / refer-01\n            :ARG1 (m / meat\n                  :ARG1-of (r2 / red-02))\n            :ARG2 (m2 / meat\n                  :consist-of (m3 / muscle\n                        :part-of (m4 / mammal))\n                  :ARG1-of (p / process-01\n                        :polarity -)\n                  :ARG2-of (ii / include-01\n                        :ARG1 (o2 / or\n                              :op1 (b / beef)\n                              :op2 (v / veal)\n                              :op3 (p2 / pork)\n                              :op4 (l / lamb)\n                              :op5 (m5 / mutton)\n                              :op6 (h / horse)\n                              :op7 (m6 / meat\n                                    :source (g / goat)))))))",
+  "raw_amr_sha256": "6335b6b09f8177242aa1c430fd3b92db081fdc0bc169f54077c7991b170b3964",
+  "normalized_amr": "(x0 / state-01\n    :ARG0 (x1 / organization\n              :name (x3 / name\n                        :op1 \"IARC\"))\n    :ARG1 (x2 / refer-01\n              :ARG1 (x4 / meat\n                        :ARG1-of (r2 / red-02))\n              :ARG2 (x5 / meat\n                        :consist-of (m3 / muscle\n                                        :part-of (m4 / mammal))\n                        :ARG1-of (p / process-01\n                                    :polarity -)\n                        :ARG2-of (ii / include-01\n                                     :ARG1 (o2 / or\n                                               :op1 (b / beef)\n                                               :op2 (v / veal)\n                                               :op3 (p2 / pork)\n                                               :op4 (l / lamb)\n                                               :op5 (m5 / mutton)\n                                               :op6 (h / horse)\n                                               :op7 (m6 / meat\n                                                        :source (g / goat)))))))",
+  "normalized_amr_sha256": "5a3a276afb62e6277b0942cc3492cf70b1fe9e3591312cf2e79df910e9e135dd",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG1-of (r2 / ADJ))\n              :ARG2 (x5 / N\n                        :consist-of (m3 / N\n                                        :part-of (m4 / ADJ))\n                        :ARG1-of (p / V\n                                    :polarity -)\n                        :ARG2-of (ii / V\n                                     :ARG1 (o2 / N\n                                               :op1 (b / N)\n                                               :op2 (v / N)\n                                               :op3 (p2 / N)\n                                               :op4 (l / NE)\n                                               :op5 (m5 / NE)\n                                               :op6 (h / N)\n                                               :op7 (m6 / N\n                                                        :source (g / NE)))))))",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x4 / N\n                        :ARG1-of (r2 / ADJ))\n              :ARG2 (x5 / N\n                        :consist-of (m3 / N\n                                        :part-of (m4 / ADJ))\n                        :ARG1-of (p / V\n                                    :polarity -)\n                        :ARG2-of (ii / V\n                                     :ARG1 (o2 / N\n                                               :op1 (b / N)\n                                               :op2 (v / N)\n                                               :op3 (p2 / N)\n                                               :op4 (l / NE)\n                                               :op5 (m5 / NE)\n                                               :op6 (h / N)\n                                               :op7 (m6 / N\n                                                        :source (g / NE)))))))",
+  "candidate_template_amr_sha256": "f9fb84a762e4b9ca9fc342641de2592366884cd994a2cc8f053cd73fd5983975",
+  "score_seed": 1458018445,
+  "threshold": 0.75,
+  "score": 0.24471633709861998,
+  "accepted": false
+}

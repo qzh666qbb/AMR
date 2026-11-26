@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-295-swan_grounded",
+  "ordinal": 0,
+  "request_sha256": "488053d504db3ba7a8b41191e317b67415d9b8c1fcaea8f81f7c11f56060a515",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\nHaitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. Haitian earthquake survivors take a break and play soccer at a park that is now a refugee camp in Haiti's capital. More than a week after a 7.0-magnitude earthquake flattened many parts of Haiti's capital and killed tens of thousands, Port-au-Prince seemed to spring back to life Wednesday as traffic lights functioned, aid trucks left the airport, and Haitian police took a more active role directing traffic. More than a week after the earthquake, traffic lights were functioning and chaotic traffic clogged many streets, while aid trucks, some guarded by blue-helmeted United Nations peacekeepers, were seen leaving the airport. Five days after a 7.0-magnitude earthquake killed tens of thousands and flattened much of Port-au-Prince, the Haitian capital showed signs of renewed life Wednesday as functioning traffic lights, aid trucks leaving the airport, and police directing traffic returned to streets where electrical power remained out in most places."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T03:21:45.858426+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "170bd375-b5c5-4d86-942f-babb52b9e789",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 335,
+      "completion_tokens": 107,
+      "total_tokens": 442,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 335
+    },
+    "content": "{\"fluency\": 4, \"coherence\": 3, \"nonredundancy\": 2, \"severe_problem\": false, \"reason\": \"The prose is generally fluent and readable, but it is highly redundant: the first sentence is repeated verbatim, and the subsequent sentences repeatedly restate the same facts about the earthquake, traffic lights, aid trucks, and police. Coherence is moderate because the passage is interpretable but lacks progression, circling the same information rather than developing a connected narrative.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5839987499998642
+}

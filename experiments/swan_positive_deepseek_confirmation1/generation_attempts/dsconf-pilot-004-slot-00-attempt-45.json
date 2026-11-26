@@ -1,0 +1,39 @@
+{
+  "allocation_id": "dsconf-pilot-004",
+  "slot": 0,
+  "attempt": 45,
+  "call_id": "dsconf-pilot-004-slot-00-attempt-45",
+  "template_index": 7,
+  "template": "(x0 / V\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"))\n    :ARG2 (x2 / X))",
+  "template_sha256": "950decb8ea77cb662e2369085673e80698c1d4963e4cfc666bc3ea330b14bac2",
+  "user_prompt_sha256": "90b904f4dc44a7c9e1f895525dad5be3cb4ae0ea98c39140065f8cac3bfec9a0",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "fc8fdb9f5916244e4f6aa2bcd457827204f9297a3e9515f85a058dfb15279e4b",
+  "candidate": "The Supreme Court will consider striking down the mandatory fees that unions representing millions of teachers and other public employees require.",
+  "candidate_sha256": "9a6210745e78668907709c2ab02a3efced35cd074c67c895212fa30c79287e1e",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 22,
+    "total_tokens": 469,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 191
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "48ba2c31-46ae-4f79-9bb5-ef04aeddcfb0",
+    "model": "deepseek-flash"
+  },
+  "raw_amr": "(c / consider-02\n      :ARG0 (g / government-organization\n            :name (n / name\n                  :op1 \"Supreme\"\n                  :op2 \"Court\"))\n      :ARG1 (s / strike-down-08\n            :ARG0 g\n            :ARG1 (f / fee\n                  :ARG1-of (m / mandate-01)\n                  :ARG1-of (r / require-01\n                        :ARG0 (u / union\n                              :ARG0-of (r2 / represent-01\n                                    :ARG1 (a / and\n                                          :op1 (p / person\n                                                :ARG0-of (t / teach-01)\n                                                :quant (m2 / multiple\n                                                      :op1 1000000))\n                                          :op2 (p2 / person\n                                                :ARG1-of (e / employ-01\n                                                      :ARG0 (p3 / public)\n                                                      :mod (o / other))))))))))",
+  "raw_amr_sha256": "a9246a012252763c5f344e6c53c30b98dfbe817dc702652d56afc5a010dba7ae",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / N\n              :ARG0 x1\n              :ARG1 (x4 / N\n                        :ARG1-of (m / V)\n                        :ARG1-of (r / V\n                                    :ARG0 (u / N\n                                             :ARG0-of (r2 / V\n                                                          :ARG1 (a / N\n                                                                   :op1 (p / N\n                                                                           :ARG0-of (t / V)\n                                                                           :quant (m2 / N\n                                                                                      :op1 1000000))\n                                                                   :op2 (p2 / N\n                                                                            :ARG1-of (e / V\n                                                                                        :ARG0 (p3 / N)\n                                                                                        :mod (o / ADJ))))))))))",
+  "candidate_template_amr_sha256": "b074baddd78e607dbb16f9e54e7c23bf2089f745344091b91f3497bf509811db",
+  "score_seed": 3191987601,
+  "threshold": 0.75,
+  "score": 0.2811634511345847,
+  "accepted": false
+}

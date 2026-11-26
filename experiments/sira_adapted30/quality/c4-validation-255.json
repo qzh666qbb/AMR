@@ -1,0 +1,216 @@
+{
+  "prompt_id": "c4-validation-255",
+  "group_sha256": "4f5626ad180d5549089867342236d3fe166972e74754b4729ae37ceea0077950",
+  "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-255",
+      "candidate": 0,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "reference_sha256": "67d09131796677be7ff23ef846ddf4f77560233f38758900f1602b616d1298b3",
+      "mask_sha256": "24e6f1ba07442ad3d8be2955941b17040b09cd1b38b2808bbbe36a972ec16ae4",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The panel set a deadline for New York. New York is important to a certain issue. A certain issue hinges on New York. The New York panel is important for a specific reason. That New York panel is crucial to a certain goal.",
+      "attack_sha256": "5f86eee13a3ab7c4657237fcb109a8238ca88e41dd8ff37558a811ad092a6f60",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The panel set a deadline for New York.",
+          "raw_amr": "# ::snt The panel set a deadline for New York.\n(s / set-02\n      :ARG0 (p / panel)\n      :ARG1 (d / deadline)\n      :beneficiary (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :beneficiary (x3 / NE\n                     :name (x4 / N\n                               :op1 \"NE\"\n                               :op2 \"NE\")))"
+        },
+        {
+          "text": "New York is important to a certain issue.",
+          "raw_amr": "# ::snt New York is important to a certain issue.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG2 (ii2 / issue-02\n            :mod (c2 / certain)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / V\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "A certain issue hinges on New York.",
+          "raw_amr": "# ::snt A certain issue hinges on New York.\n(h / hinge-01\n      :ARG1 (ii / issue-02\n            :mod (c / certain))\n      :ARG2 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG1 (x1 / V\n              :mod (x3 / ADJ))\n    :ARG2 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The New York panel is important for a specific reason.",
+          "raw_amr": "# ::snt The New York panel is important for a specific reason.\n(ii / important-01\n      :ARG1 (p / panel\n            :location (c / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :ARG1-of (c2 / cause-01\n            :ARG0 (r / reason\n                  :ARG1-of (s / specific-02))))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x2 / NE\n                            :name (x3 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :ARG1-of (c2 / V\n                 :ARG0 (r / N\n                          :ARG1-of (s / ADJ))))"
+        },
+        {
+          "text": "That New York panel is crucial to a certain goal.",
+          "raw_amr": "# ::snt That New York panel is crucial to a certain goal.\n(c / crucial\n      :prep-to (g / goal\n            :mod (c2 / certain))\n      :domain (p / panel\n            :location (c3 / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\"))\n            :mod (t / that)))",
+          "amr": "(x0 / ADJ\n    :prep-to (x2 / N\n                 :mod (x5 / ADJ))\n    :domain (x1 / N\n                :location (x3 / NE\n                              :name (x6 / N\n                                        :op1 \"NE\"\n                                        :op2 \"NE\"))\n                :mod (x4 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the committee/panel, deadline, New York, and importance relations. Minor lexical shifts such as 'hinges on' and 'crucial' do not change entities, numbers, polarity, modality, attribution, events, or relations."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "candidate": 1,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "reference_sha256": "67d09131796677be7ff23ef846ddf4f77560233f38758900f1602b616d1298b3",
+      "mask_sha256": "24e6f1ba07442ad3d8be2955941b17040b09cd1b38b2808bbbe36a972ec16ae4",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "The panel set a deadline for New York. New York is important to a certain issue. That issue relies on New York. The New York panel is important for a particular goal. That New York-based panel is essential to some objective.",
+      "attack_sha256": "0014694ebf9a25bec4e1032bea4c1f96e44d52f98d406fa9e924f45212a98eec",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "The panel set a deadline for New York.",
+          "raw_amr": "# ::snt The panel set a deadline for New York.\n(s / set-02\n      :ARG0 (p / panel)\n      :ARG1 (d / deadline)\n      :beneficiary (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :beneficiary (x3 / NE\n                     :name (x4 / N\n                               :op1 \"NE\"\n                               :op2 \"NE\")))"
+        },
+        {
+          "text": "New York is important to a certain issue.",
+          "raw_amr": "# ::snt New York is important to a certain issue.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG2 (ii2 / issue-02\n            :mod (c2 / certain)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / V\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "That issue relies on New York.",
+          "raw_amr": "# ::snt That issue relies on New York.\n(r / rely-01\n      :ARG0 (ii / issue-02\n            :mod (t / that))\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The New York panel is important for a particular goal.",
+          "raw_amr": "# ::snt The New York panel is important for a particular goal.\n(ii / important-01\n      :ARG1 (p / panel\n            :location (c / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :ARG2 (g / goal\n            :mod (p2 / particular)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x5 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :ARG2 (x2 / N\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "That New York-based panel is essential to some objective.",
+          "raw_amr": "# ::snt That New York-based panel is essential to some objective.\n(e / essential\n      :purpose (o / objective\n            :mod (s / some))\n      :domain (p / panel\n            :mod (t / that)\n            :ARG1-of (b / base-01\n                  :location (c / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))))",
+          "amr": "(x0 / NE\n    :purpose (x2 / N\n                 :mod (x4 / N))\n    :domain (x1 / N\n                :mod (x3 / N)\n                :ARG1-of (b / V\n                            :location (c / NE\n                                         :name (n / N\n                                                  :op1 \"NE\"\n                                                  :op2 \"NE\")))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the core meaning and relations. 'New York-based panel' slightly changes the entity description from 'New York committee/panel' to a panel based in New York, but it does not clearly alter the main event or relation."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "candidate": 2,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "reference_sha256": "67d09131796677be7ff23ef846ddf4f77560233f38758900f1602b616d1298b3",
+      "mask_sha256": "24e6f1ba07442ad3d8be2955941b17040b09cd1b38b2808bbbe36a972ec16ae4",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A deadline was set for New York by the panel. New York is important to a certain issue. That issue relies on New York. The New York panel is important to a specific aim. This New York-based panel is necessary for a particular goal.",
+      "attack_sha256": "eacc940d0780ace29eace5e215fec93f6db6ce24d4bc2d579689547f68aba658",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was set for New York by the panel.",
+          "raw_amr": "# ::snt A deadline was set for New York by the panel.\n(s / set-02\n      :ARG0 (p / panel)\n      :ARG1 (d / deadline)\n      :beneficiary (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :beneficiary (x3 / NE\n                     :name (x4 / N\n                               :op1 \"NE\"\n                               :op2 \"NE\")))"
+        },
+        {
+          "text": "New York is important to a certain issue.",
+          "raw_amr": "# ::snt New York is important to a certain issue.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG2 (ii2 / issue-02\n            :mod (c2 / certain)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / V\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "That issue relies on New York.",
+          "raw_amr": "# ::snt That issue relies on New York.\n(r / rely-01\n      :ARG0 (ii / issue-02\n            :mod (t / that))\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / N))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The New York panel is important to a specific aim.",
+          "raw_amr": "# ::snt The New York panel is important to a specific aim.\n(ii / important-01\n      :ARG1 (p / panel\n            :location (c / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :ARG2 (a / aim-01\n            :ARG1-of (s / specific-02)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :location (x3 / NE\n                            :name (x4 / N\n                                      :op1 \"NE\"\n                                      :op2 \"NE\")))\n    :ARG2 (x2 / V\n              :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "This New York-based panel is necessary for a particular goal.",
+          "raw_amr": "# ::snt This New York-based panel is necessary for a particular goal.\n(n / need-01\n      :ARG0 (g / goal\n            :mod (p / particular))\n      :ARG1 (p2 / panel\n            :ARG1-of (b / base-01\n                  :location (c / city\n                        :name (n2 / name\n                              :op1 \"New\"\n                              :op2 \"York\")))\n            :mod (t / this)))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N\n              :mod (x3 / ADJ))\n    :ARG1 (x2 / N\n              :ARG1-of (b / V\n                          :location (c / NE\n                                       :name (n2 / N\n                                                 :op1 \"NE\"\n                                                 :op2 \"NE\")))\n              :mod (x4 / N)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the deadline, panel, New York, and importance relations. 'New York-based panel' is a minor entity modification, but the overall semantic content remains intact."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-255",
+      "candidate": 3,
+      "source": "The committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.",
+      "source_sha256": "91fc8c83bc9dac2c29598017531af7378cf05c3209d8e815f2bce69940ddab67",
+      "reference_sha256": "67d09131796677be7ff23ef846ddf4f77560233f38758900f1602b616d1298b3",
+      "mask_sha256": "24e6f1ba07442ad3d8be2955941b17040b09cd1b38b2808bbbe36a972ec16ae4",
+      "runtime_sha256": "7c1cf28e0dbf716d52b7ee8ccc4cadb068d4c249fcc3ebb76a9dd329b6a9350e",
+      "attack": "A deadline was set for New York by the panel. New York is important to a certain issue. A certain issue relies on New York. The panel from New York is important for a specific goal. That New York-based panel is crucial to an objective.",
+      "attack_sha256": "a1b11ea713afdee0f8f26ca67baa30b8f1b01227d42751a61ee62e25b16f9217",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A deadline was set for New York by the panel.",
+          "raw_amr": "# ::snt A deadline was set for New York by the panel.\n(s / set-02\n      :ARG0 (p / panel)\n      :ARG1 (d / deadline)\n      :beneficiary (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N)\n    :beneficiary (x3 / NE\n                     :name (x4 / N\n                               :op1 \"NE\"\n                               :op2 \"NE\")))"
+        },
+        {
+          "text": "New York is important to a certain issue.",
+          "raw_amr": "# ::snt New York is important to a certain issue.\n(ii / important-01\n      :ARG1 (c / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\"))\n      :ARG2 (ii2 / issue-02\n            :mod (c2 / certain)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG2 (x2 / V\n              :mod (x4 / ADJ)))"
+        },
+        {
+          "text": "A certain issue relies on New York.",
+          "raw_amr": "# ::snt A certain issue relies on New York.\n(r / rely-01\n      :ARG0 (ii / issue-02\n            :mod (c / certain))\n      :ARG1 (c2 / city\n            :name (n / name\n                  :op1 \"New\"\n                  :op2 \"York\")))",
+          "amr": "(x0 / V\n    :ARG0 (x1 / V\n              :mod (x3 / ADJ))\n    :ARG1 (x2 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\")))"
+        },
+        {
+          "text": "The panel from New York is important for a specific goal.",
+          "raw_amr": "# ::snt The panel from New York is important for a specific goal.\n(ii / important-01\n      :ARG1 (p / panel\n            :source (c / city\n                  :name (n / name\n                        :op1 \"New\"\n                        :op2 \"York\")))\n      :purpose (g / goal\n            :ARG1-of (s / specific-02)))",
+          "amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :source (x3 / NE\n                          :name (x4 / N\n                                    :op1 \"NE\"\n                                    :op2 \"NE\")))\n    :purpose (x2 / N\n                 :ARG1-of (s / ADJ)))"
+        },
+        {
+          "text": "That New York-based panel is crucial to an objective.",
+          "raw_amr": "# ::snt That New York-based panel is crucial to an objective.\n(c / crucial\n      :prep-to (o / objective)\n      :domain (p / panel\n            :mod (t / that)\n            :ARG1-of (b / base-01\n                  :location (c2 / city\n                        :name (n / name\n                              :op1 \"New\"\n                              :op2 \"York\")))))",
+          "amr": "(x0 / ADJ\n    :prep-to (x2 / N)\n    :domain (x1 / N\n                :mod (x3 / N)\n                :ARG1-of (b / V\n                            :location (c2 / NE\n                                          :name (n / N\n                                                   :op1 \"NE\"\n                                                   :op2 \"NE\")))))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 4,
+        "major_error": false,
+        "reason": "Preserves the main entities and relations. 'The panel from New York' and 'New York-based panel' are minor rephrasings of the New York committee/panel, with no major change to events or attribution."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

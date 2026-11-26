@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:18.188703+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"I found the folding chess table at a garage sale, but does anyone know what kind of wood its top is made from?\"}, {\"slot\": 1, \"text\": \"Please tell Nolan FairbrookM what kind of wood this tabletop is made from.\"}, {\"slot\": 2, \"text\": \"Priya FairbrookM is asking Felix what kind of wood this tabletop is made from.\"}, {\"slot\": 3, \"text\": \"Please tell Felix what kind of wood this tabletop is made from.\"}, {\"slot\": 4, \"text\": \"Can you tell me what kind of wood its top is made from, since the grain looks unusually tight?\"}, {\"slot\": 5, \"text\": \"Is Owen FairbrookM able to tell whether the tabletop is made from that unusually tight-grained wood?\"}, {\"slot\": 6, \"text\": \"Can Iris FairbrookM confirm what kind of wood the tabletop is made from?\"}, {\"slot\": 7, \"text\": \"Nolan, when did you first notice the unusually tight grain on the tabletop?\"}]\nPARAPHRASE\nAt a garage sale, I came across a folding chess table, but does anyone know what kind of wood its top is made from? Please tell Nolan FairbrookM what kind of wood this tabletop is made from. Priya FairbrookM is asking Felix what kind of wood this tabletop is made from; please tell Felix what kind of wood this tabletop is made from. Since the grain looks unusually tight, can you tell me what kind of wood its top is made from? Is Owen FairbrookM able to tell whether the tabletop is made from that unusually tight-grained wood? Can Iris FairbrookM confirm what kind of wood the tabletop is made from? Nolan, when did you first notice the unusually tight grain on the tabletop?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "e8d4ec419764fd540cbe172f3e4fa8f460e7cc3102b5c49583db74e34b0cbfdc"
+}

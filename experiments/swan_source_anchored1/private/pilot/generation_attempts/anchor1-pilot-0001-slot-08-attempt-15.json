@@ -1,0 +1,104 @@
+{
+  "allocation_id": "anchor1-pilot-0001",
+  "slot": 8,
+  "source_sha256": "ea9f803cce5f009576ac5e0ced39a3a7618f950b31f2876a42fe27430fe8fb35",
+  "context_sha256": "e82430a5c525aa11f476bf8e0244e753dabe7d1220d4affd09c62d7db1bbbf91",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    35,
+    1,
+    17,
+    9,
+    22,
+    30,
+    1,
+    25,
+    43,
+    21
+  ],
+  "attempt": 15,
+  "call_id": "anchor1-pilot-0001-slot-08-attempt-15",
+  "template_index": 30,
+  "template_sha256": "5fad54c2433e824406a4b77b67f54859fae5ea1d54aa6c4fc3c5d478172191ec",
+  "user_prompt_sha256": "d5f1b6d8ad9b5e910a9085f64d3d649d4be9e5c9110e39c1e78968b3a8398e88",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "Consuming smaller quantities of red meat is better than consuming larger quantities, although less is not ideal.",
+  "candidate_sha256": "05a108d692f7e0eb9c5f7cf549bd6a1e86297e5bc8990044e8bd4a99969a39a3",
+  "call_sha256": "4fa44ef4cc6cb052d6254eb8b6fcefc0e84c05e378cfe1309d493f1810180667",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 813,
+    "completion_tokens": 20,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 301
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "e6717819-d277-4491-ad28-d3fed5df7b2b",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "quantity"
+    ],
+    "prior_token_jaccard": [
+      0.07407407407407407,
+      0.06666666666666667,
+      0.19047619047619047,
+      0.0,
+      0.10714285714285714,
+      0.08695652173913043,
+      0.07142857142857142,
+      0.08695652173913043
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "matter",
+        "quantity"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "consume",
+        "meat",
+        "quantity"
+      ]
+    }
+  },
+  "raw_amr": "(h / have-concession-91\n      :ARG1 (h2 / have-degree-91\n            :ARG1 (c / consume-01\n                  :ARG1 (m / meat\n                        :ARG1-of (r / red-02)\n                        :quant (q / quantity\n                              :ARG1-of (h3 / have-quant-91\n                                    :ARG3 (l / less)))))\n            :ARG2 (g / good-02\n                  :ARG1 c)\n            :ARG3 (m2 / more)\n            :ARG4 (c2 / consume-01\n                  :ARG1 m\n                  :quant (q2 / quantity\n                        :ARG1-of (h4 / have-quant-91\n                              :ARG3 m2))))\n      :ARG2 (ii / ideal\n            :polarity -\n            :domain c))",
+  "raw_amr_sha256": "538a2d945169dfea56022afe583eea055162e48a72d95ec365ac00fb3f2d7bce",
+  "normalized_amr": "(x0 / have-concession-91\n    :ARG1 (x1 / have-degree-91\n              :ARG1 (x3 / consume-01\n                        :ARG1 (x7 / meat\n                                  :ARG1-of (r / red-02)\n                                  :quant (x9 / quantity\n                                             :ARG1-of (h3 / have-quant-91\n                                                          :ARG3 (l / less)))))\n              :ARG2 (x4 / good-02\n                        :ARG1 x3)\n              :ARG3 (x5 / more)\n              :ARG4 (x6 / consume-01\n                        :ARG1 x7\n                        :quant (x8 / quantity\n                                   :ARG1-of (h4 / have-quant-91\n                                                :ARG3 x5))))\n    :ARG2 (x2 / ideal\n              :polarity -\n              :domain x3))",
+  "normalized_amr_sha256": "c0f3cd1cff38148cc8de9ef38a6f13f85b9d5d94a340f6c787e53a47bb57709b",
+  "candidate_template_before_final_normalization": "(x0 / N\n    :ARG1 (x1 / N\n              :ARG1 (x3 / V\n                        :ARG1 (x7 / N\n                                  :ARG1-of (r / ADJ)\n                                  :quant (x9 / N\n                                             :ARG1-of (h3 / N\n                                                          :ARG3 (l / N)))))\n              :ARG2 (x4 / ADJ\n                        :ARG1 x3)\n              :ARG3 (x5 / N)\n              :ARG4 (x6 / V\n                        :ARG1 x7\n                        :quant (x8 / N\n                                   :ARG1-of (h4 / N\n                                                :ARG3 x5))))\n    :ARG2 (x2 / ADJ\n              :polarity -\n              :domain x3))",
+  "candidate_template_amr": "(x0 / N\n    :ARG1 (x1 / N\n              :ARG1 (x3 / V\n                        :ARG1 (x7 / N\n                                  :ARG1-of (r / ADJ)\n                                  :quant (x9 / N\n                                             :ARG1-of (h3 / N\n                                                          :ARG3 (l / N)))))\n              :ARG2 (x4 / ADJ\n                        :ARG1 x3)\n              :ARG3 (x5 / N)\n              :ARG4 (x6 / V\n                        :ARG1 x7\n                        :quant (x8 / N\n                                   :ARG1-of (h4 / N\n                                                :ARG3 x5))))\n    :ARG2 (x2 / ADJ\n              :polarity -\n              :domain x3))",
+  "candidate_template_amr_sha256": "a3979d2711cbe1dceab29143fe5f941c27dcd3a545379efa9886eab096793918",
+  "score_seed": 2011094257,
+  "threshold": 0.75,
+  "score": 0.08036705508313698,
+  "accepted": false
+}

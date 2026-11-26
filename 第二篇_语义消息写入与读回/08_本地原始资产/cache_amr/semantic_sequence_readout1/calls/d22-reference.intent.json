@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:33.929161+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"When exactly is Hazel FairbrookW Linden planning to attach the lazy Susan bearing to the brush holder?\"}, {\"slot\": 1, \"text\": \"Please attach the lazy Susan bearing to the brush holder before Hazel FairbrookW Linden starts painting.\"}, {\"slot\": 2, \"text\": \"With what kind of glue does Iris plan to secure the lazy Susan bearing to the brush holder before painting begins?\"}, {\"slot\": 3, \"text\": \"Does Nolan FairbrookW plan to show Priya the rotating holder before the paint brushes are loaded?\"}, {\"slot\": 4, \"text\": \"Does Iris plan to use a particular kind of glue to secure the lazy Susan bearing to the brush holder?\"}, {\"slot\": 5, \"text\": \"Does Felix FairbrookW plan to give the rotating brush holder to Hazel FairbrookW Linden before any paint brushes are loaded?\"}, {\"slot\": 6, \"text\": \"Please show Hazel FairbrookW Linden the rotating brush holder before anyone loads the paint brushes.\"}, {\"slot\": 7, \"text\": \"Does Owen FairbrookW plan to show Iris FairbrookW where the finished rotating holder will be stored?\"}]\nPARAPHRASE\nAt what exact time does Hazel FairbrookW Linden intend to attach the lazy Susan bearing to the brush holder? Please attach the lazy Susan bearing to the brush holder before Hazel FairbrookW Linden begins painting. What type of glue does Iris plan to use to secure the lazy Susan bearing to the brush holder before painting starts? Is Nolan FairbrookW planning to show Priya the rotating holder before the paint brushes are loaded? Does Iris intend to use a specific kind of glue to secure the lazy Susan bearing to the brush holder? Does Felix FairbrookW plan to give the rotating brush holder to Hazel FairbrookW Linden before any paint brushes are loaded? Please show Hazel FairbrookW Linden the rotating brush holder before anyone loads the paint brushes. Does Owen FairbrookW intend to show Iris FairbrookW where the finished rotating holder will be kept?",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "1a99cec9a8ac95ce593014684e453d915eba2e03dc183198aaf0bfb1d4f5e07e"
+}

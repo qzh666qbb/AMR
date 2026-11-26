@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-251-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "81b208676617ff22fe078241f82f3776f3b388762bbb80655f3f1c24eac7eaec",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nStart a small farm! Alice Johnson farms in a small area. A small farm of an idea. Start your small farm on the idea of Alice Johnson. Alice Johnson was not started.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:11:18.170276+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "f35c518c-6b75-49b7-83ce-a66e38fc6359",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 37,
+      "total_tokens": 169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+    },
+    "content": "Start a small farm! Alice Johnson farms in a small area, a small farm of an idea. Start your small farm on the idea of Alice Johnson; Alice Johnson was not started.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.7311972500000081
+}

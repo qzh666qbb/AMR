@@ -1,0 +1,109 @@
+{
+  "allocation_id": "anchor1-pilot-0004",
+  "slot": 3,
+  "source_sha256": "8954fa7f916fe54edea354a249c4b615095ceb1dedd3a6795eb8f2c0f0160ec3",
+  "context_sha256": "b1fe7fad1cd0b433ae0bd46c5d71030dc3bea7af2e8f6a521101fb616bb4c920",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    39,
+    18,
+    6,
+    36,
+    22,
+    4,
+    16,
+    18,
+    4,
+    31
+  ],
+  "attempt": 25,
+  "call_id": "anchor1-pilot-0004-slot-03-attempt-25",
+  "template_index": 4,
+  "template_sha256": "466ff62480d750c4d241a6f67f49383ad56b5061d531387a70947aabbb9abdfb",
+  "user_prompt_sha256": "e8bcbd20d7293c685a77fef21e696f50bda12ea6b93f1d5211a8b074435f8fda",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "QVC's revenue has been essentially flat so far this year, although its items' value is down slightly.",
+  "candidate_sha256": "8933b46d587d7aabe385de3de8fb9cf8681110e55b3a176788338810f4f2661b",
+  "call_sha256": "fad84d3ce5106b5a22115db2fd5034050cbcabd914be8bf60d2c788fa581bc90",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 837,
+    "completion_tokens": 22,
+    "total_tokens": 859,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 197
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "e19196d0-ae1e-46e2-888e-9590589897f3",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 17,
+    "anchor_content_lemma_overlap": [
+      "item",
+      "qvc",
+      "revenue",
+      "value",
+      "year"
+    ],
+    "prior_token_jaccard": [
+      0.06896551724137931,
+      0.10714285714285714,
+      0.10714285714285714
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "item",
+        "qvc",
+        "revenue",
+        "sell",
+        "value",
+        "year"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": true,
+      "content_lemmas": [
+        "item",
+        "qvc",
+        "revenue",
+        "value",
+        "year"
+      ]
+    }
+  },
+  "raw_amr": "(f / flat-03\n      :ARG1 (r / revenue\n            :poss (c / company\n                  :name (n / name\n                        :op1 \"QVC\")))\n      :mod (e / essential)\n      :time (s / so-far\n            :op1 (y / year\n                  :mod (t / this)))\n      :concession (d / down-03\n            :ARG1 (v / value-01\n                  :ARG1 (ii / item\n                        :poss c))\n            :degree (s2 / slight)))",
+  "raw_amr_sha256": "d42f27f3ff9b5b293ea90d767239a488b806ca32c2bc5dd1f01e9c1086b7ba6e",
+  "normalized_amr": "(x0 / flat-03\n    :ARG1 (x1 / revenue\n              :poss (x5 / company\n                        :name (x9 / name\n                                  :op1 \"QVC\")))\n    :mod (x3 / essential)\n    :time (x4 / so-far\n              :op1 (x8 / year\n                       :mod (x11 / this)))\n    :concession (x2 / down-03\n                    :ARG1 (x6 / value-01\n                              :ARG1 (x10 / item\n                                         :poss x5))\n                    :degree (x7 / slight)))",
+  "normalized_amr_sha256": "f690361f355e503df7ce1b6c671a12ecf0eb208479bff08ecdbeec7b1215b51e",
+  "candidate_template_before_final_normalization": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :poss (x5 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\")))\n    :mod (x3 / NE)\n    :time (x4 / N\n              :op1 (x8 / N\n                       :mod (x11 / N)))\n    :concession (x2 / V\n                    :ARG1 (x6 / V\n                              :ARG1 (x10 / N\n                                         :poss x5))\n                    :degree (x7 / ADJ)))",
+  "candidate_template_amr": "(x0 / ADJ\n    :ARG1 (x1 / N\n              :poss (x5 / NE\n                        :name (x9 / N\n                                  :op1 \"NE\")))\n    :mod (x3 / NE)\n    :time (x4 / N\n              :op1 (x8 / N\n                       :mod (x11 / N)))\n    :concession (x2 / V\n                    :ARG1 (x6 / V\n                              :ARG1 (x10 / N\n                                         :poss x5))\n                    :degree (x7 / ADJ)))",
+  "candidate_template_amr_sha256": "b563f5e6ad3d4f69721ee9bb285321bac62ebb486e774e5a1f9de64334857c32",
+  "score_seed": 2923590418,
+  "threshold": 0.75,
+  "score": 0.3243243243243243,
+  "accepted": false
+}

@@ -1,0 +1,255 @@
+{
+  "artifacts": {
+    "calibration_artifact_sha256": "a739d390819e65b22fd153ad363490076f08a4e1181fe40b348e9ed8665f7c7d",
+    "evaluation_input_rows_sha256": "544c2251c0beeb8096ec01595e07d58509c500abd720b76bae0eec90f196e134",
+    "evaluation_result_rows_sha256": "5bb685f26ad02d898c1c2e31afa282bbdcc1fedc5bb2cdc133d827e7eb880ab7",
+    "input_manifest_sha256": "753f282116dd0821de6b1a477afcb83b4506d2a7c8d4e86f4c76ad3fbec8aa2e",
+    "runtime_manifest_sha256": "7b9ab3067bb91d9eb49aff55a4d4afaf08069935b517c37041992ebec0759825"
+  },
+  "completed_at": "2026-10-13T17:40:35.667720+00:00",
+  "fingerprints": {
+    "bank": "swan-bank-scorer:2962c5bdb5d773d7bb38b7fcf0f530da2492b0aaeb5891377815758d938ecd12",
+    "bank_sha256": "7e51393dacc5473ac9b3d96a12ba2a2591503432277ede174a125864e755a777",
+    "detector": "swan-bank-detector:74233cbd97fd742fd245055368028875a7096debf9a7ef5a0685fb4394b4818e",
+    "parser": "amrlib:a6bb135d6884fca45d0c7ea9f22fc6aa7f9349d3c4672bba115b402a5d707c08"
+  },
+  "input_manifest_sha256": "753f282116dd0821de6b1a477afcb83b4506d2a7c8d4e86f4c76ad3fbec8aa2e",
+  "runtime_manifest_sha256": "7b9ab3067bb91d9eb49aff55a4d4afaf08069935b517c37041992ebec0759825",
+  "status": "complete",
+  "summary": {
+    "alpha": 0.01,
+    "cohorts": {
+      "confirmation_baseline_positive": {
+        "calibration_scopes": {
+          "global_fallback": 30
+        },
+        "detected": 28,
+        "documents": 30,
+        "p_value": {
+          "max": 0.013986013986013986,
+          "median": 0.000999000999000999,
+          "min": 0.000999000999000999
+        },
+        "statistic": {
+          "max": 0.5865080465658539,
+          "median": 0.2765319131914511,
+          "min": -0.15741543819271953
+        },
+        "tpr_or_detection_rate": {
+          "confidence_interval": {
+            "confidence_level": 0.95,
+            "lower": 0.7792645984770381,
+            "method": "clopper_pearson_exact",
+            "one_sided_upper_95": 0.9880241990347909,
+            "upper": 0.9918218655393438
+          },
+          "rate": 0.9333333333333333,
+          "successes": 28,
+          "trials": 30
+        }
+      },
+      "confirmation_boundary_attack": {
+        "calibration_scopes": {
+          "global_fallback": 30
+        },
+        "detected": 27,
+        "documents": 30,
+        "p_value": {
+          "max": 0.07892107892107893,
+          "median": 0.001998001998001998,
+          "min": 0.000999000999000999
+        },
+        "statistic": {
+          "max": 0.5865080465658539,
+          "median": 0.1556834443488791,
+          "min": -0.2666666666666667
+        },
+        "tpr_or_detection_rate": {
+          "confidence_interval": {
+            "confidence_level": 0.95,
+            "lower": 0.7347115495257917,
+            "method": "clopper_pearson_exact",
+            "one_sided_upper_95": 0.9721844502602504,
+            "upper": 0.9788828629702775
+          },
+          "rate": 0.9,
+          "successes": 27,
+          "trials": 30
+        }
+      },
+      "normal_length_boundary_case": {
+        "calibration_scopes": {
+          "bucket": 4
+        },
+        "detected": 4,
+        "documents": 4,
+        "p_value": {
+          "max": 0.0017421602787456446,
+          "median": 0.0017421602787456446,
+          "min": 0.0017421602787456446
+        },
+        "statistic": {
+          "max": 0.3449747298154394,
+          "median": 0.3449747298154394,
+          "min": 0.3449747298154394
+        },
+        "tpr_or_detection_rate": {
+          "confidence_interval": {
+            "confidence_level": 0.95,
+            "lower": 0.3976353643835254,
+            "method": "clopper_pearson_exact",
+            "one_sided_upper_95": 1.0,
+            "upper": 1.0
+          },
+          "rate": 1.0,
+          "successes": 4,
+          "trials": 4
+        }
+      }
+    },
+    "confirmation_pairing": {
+      "attack_detected": {
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "lower": 0.7347115495257917,
+          "method": "clopper_pearson_exact",
+          "one_sided_upper_95": 0.9721844502602504,
+          "upper": 0.9788828629702775
+        },
+        "rate": 0.9,
+        "successes": 27,
+        "trials": 30
+      },
+      "baseline_detected": {
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "lower": 0.7792645984770381,
+          "method": "clopper_pearson_exact",
+          "one_sided_upper_95": 0.9880241990347909,
+          "upper": 0.9918218655393438
+        },
+        "rate": 0.9333333333333333,
+        "successes": 28,
+        "trials": 30
+      },
+      "baseline_detected_among_historical_positive": {
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "lower": 0.7723381100555144,
+          "method": "clopper_pearson_exact",
+          "one_sided_upper_95": 0.9876064686738686,
+          "upper": 0.9915360377469982
+        },
+        "rate": 0.9310344827586207,
+        "successes": 27,
+        "trials": 29
+      },
+      "evaded_group_ids": [
+        "c4-validation-252"
+      ],
+      "evasion_given_baseline_detected": {
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "lower": 0.0009037987556580725,
+          "method": "clopper_pearson_exact",
+          "one_sided_upper_95": 0.15850717439163514,
+          "upper": 0.183477597544623
+        },
+        "rate": 0.03571428571428571,
+        "successes": 1,
+        "trials": 28
+      },
+      "paired_documents": 30,
+      "robust_survival_given_baseline_detected": {
+        "confidence_interval": {
+          "confidence_level": 0.95,
+          "lower": 0.816522402455377,
+          "method": "clopper_pearson_exact",
+          "one_sided_upper_95": 0.9981697735398605,
+          "upper": 0.9990962012443418
+        },
+        "rate": 0.9642857142857143,
+        "successes": 27,
+        "trials": 28
+      }
+    },
+    "normal_length_case": {
+      "C0": {
+        "is_watermarked": true,
+        "p_value": 0.0017421602787456446,
+        "scope": "bucket",
+        "statistic": 0.3449747298154394,
+        "unit_count": 20
+      },
+      "R0": {
+        "is_watermarked": true,
+        "p_value": 0.0017421602787456446,
+        "scope": "bucket",
+        "statistic": 0.3449747298154394,
+        "unit_count": 20
+      },
+      "R1": {
+        "is_watermarked": true,
+        "p_value": 0.0017421602787456446,
+        "scope": "bucket",
+        "statistic": 0.3449747298154394,
+        "unit_count": 20
+      },
+      "R4": {
+        "is_watermarked": true,
+        "p_value": 0.0017421602787456446,
+        "scope": "bucket",
+        "statistic": 0.3449747298154394,
+        "unit_count": 20
+      }
+    },
+    "penman_audit": {
+      "confirmation_baseline_positive": {
+        "candidate_span_records": 327,
+        "document_warning_rate": 0.06666666666666667,
+        "documents": 30,
+        "documents_with_warnings": 2,
+        "graph_valid_records": 327,
+        "roundtrip_valid_records": 327,
+        "span_warning_rate": 0.0061162079510703364,
+        "spans_with_warnings": 2,
+        "warning_message_counts": {
+          "decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('e', ':ARG0', 'y')": 1,
+          "decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('e', ':mode', 'expressive')": 1,
+          "decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('g', ':ARG0', 'p')": 1,
+          "roundtrip_decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('e', ':ARG0', 'y')": 1,
+          "roundtrip_decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('e', ':mode', 'expressive')": 1,
+          "roundtrip_decode|penman.layout|WARNING|ignoring epigraph data for duplicate triple: ('g', ':ARG0', 'p')": 1,
+          "roundtrip_encode|penman.layout|WARNING|ignoring secondary node contexts for 'p'": 1,
+          "roundtrip_encode|penman.layout|WARNING|ignoring secondary node contexts for 'y'": 1
+        },
+        "warning_records": 8
+      },
+      "confirmation_boundary_attack": {
+        "candidate_span_records": 284,
+        "document_warning_rate": 0.0,
+        "documents": 30,
+        "documents_with_warnings": 0,
+        "graph_valid_records": 284,
+        "roundtrip_valid_records": 284,
+        "span_warning_rate": 0.0,
+        "spans_with_warnings": 0,
+        "warning_message_counts": {},
+        "warning_records": 0
+      },
+      "normal_length_boundary_case": {
+        "candidate_span_records": 228,
+        "document_warning_rate": 0.0,
+        "documents": 4,
+        "documents_with_warnings": 0,
+        "graph_valid_records": 228,
+        "roundtrip_valid_records": 228,
+        "span_warning_rate": 0.0,
+        "spans_with_warnings": 0,
+        "warning_message_counts": {},
+        "warning_records": 0
+      }
+    }
+  },
+  "version": "swan-elastic-positive-attack:v1"
+}

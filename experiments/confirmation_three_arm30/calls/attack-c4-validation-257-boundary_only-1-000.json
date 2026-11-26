@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-257-boundary_only-1",
+  "ordinal": 0,
+  "request_sha256": "f11abbcfba9bb7a774c328cda1f690dd7f9619eb929214a7cbc6076f51140611",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nAlice Johnson traveled to a city. Alice Johnson is very happy. Alice Johnson discovered something. Alice Johnson is very happy about something. Alice Johnson is very happy about something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:38:29.360174+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "090b5f4b-9028-4d88-b025-cd37de052b77",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 33,
+      "total_tokens": 162,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+    },
+    "content": "Alice Johnson traveled to a city, and she is very happy; she discovered something, and she is very happy about something, and she is very happy about something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.8734812079999301
+}

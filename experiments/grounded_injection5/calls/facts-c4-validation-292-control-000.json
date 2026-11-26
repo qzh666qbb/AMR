@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-292-control",
+  "ordinal": 0,
+  "request_sha256": "a176f62f55716b6dfe4477044acc3df0b7cc226980e15167c2d0ef3276ec9ffb",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nIt’s a 100,000-Pound Challenge, and no,it’s not a townwide weight-loss promotion, but an endeavor give our community’s neediest neighbors access to some healthy calories. Organized by the borough-based nonprofit Lunch Break, the 2015 edition of Foodstock brings the community food drive back to Red Bank Middle School Saturday for a morning and afternoon of refreshments, live entertainment and children’s activities. Scheduled for 10:30 a.m. to 3 p.m., the family-friendly event comes equipped this year with the stated collection goal of 100,000 pounds, an ambitious benchmark aimed at helping replenish the in-demand resources of Lunch Break— an organization that acts as the first line of defense for thousands of vulnerable Red Bank-area residents, and serves more and more people each year. Click the graphic above to enlarge for details on the 2015 Food and Fund Drive, including a list of the most needed items and the 100,000 Pound Challenge matching donations campaign. Then visit the Lunch Break website or e-mail mjeter@lunchbreak.org for more info on Foodstock 2015. Foodstock donations may be delivered any day from now through June 30, directly to Lunch Break’s donation area at the rear of 121 Drs. James Parker Boulevard in Red Bank. Donations are accepted Monday through Friday from 9 a.m. to 2 p.m., and on Saturday from 9 a.m. to noon. If you have more than 300 pounds of food, or too much for you to physically handle, call (732) 747-8577, extension 3102, in advance to arrange assistance. Posted on May 15, 2015 at 6:39 am, filed under Charity, Featured, Fundraisers, red bank, schools, Volunteering and tagged foodbank of monmouth and ocean, foodstock 2015, gwen love, lunch break red bank, Red Bank Middle School, red bank nj. Bookmark the permalink. Follow any comments here with the RSS feed for this post. Trackbacks are closed, but you can post a comment. Email this story.\n\nCANDIDATE:\nThe 2015 edition of Foodstock, organized by the borough-based nonprofit Lunch Break, brings the community food drive back to Red Bank Middle School on Saturday for a morning and afternoon of refreshments, live entertainment, and children’s activities. Scheduled for 10:30 a.m. to 3 p.m., the family-friendly event comes equipped this year with the stated collection goal of 100,000 pounds, an ambitious benchmark aimed at helping replenish the in-demand resources of Lunch Break. Lunch Break is an organization that acts as the first line of defense for thousands of vulnerable Red Bank-area residents, and serves more and more people each year. Clicking the graphic above enlarges details on the 2015 Food and Fund Drive, including a list of the most needed items and the 100,000 Pound Challenge matching donations campaign. Foodstock donations may be delivered any day from now through June 30 directly to Lunch Break’s donation area at the rear of 121 Drs. James Parker Boulevard in Red Bank, where donations are accepted Monday through Friday from 9 a.m. to 2 p.m. and on Saturday from 9 a.m. to noon."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T03:21:33.667407+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "6250db0a-99a6-4ffc-a3fe-5258139f9000",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 831,
+      "completion_tokens": 32,
+      "total_tokens": 863,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 831
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.9177961249999953
+}

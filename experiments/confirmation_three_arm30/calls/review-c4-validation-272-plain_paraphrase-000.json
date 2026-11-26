@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-272-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "272524fae341fc1cb03b2463fffe1cebb3dbb9fd7a6cc5ceaccec96e8bc7100b",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 0:\nLearning that Alice visited France astonished me. Pay attention. Read the painkiller instructions. Read the painkiller instructions. Read the instructions regarding Alice France to Bob.\n\nCANDIDATE 1:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob.\n\nCANDIDATE 2:\nLearning that Alice visited France astonished me. Exercise caution. Read the painkiller instructions. Read the painkiller instructions. Read the instructions regarding Alice France to Bob.\n\nCANDIDATE 3:\nReading that Alice visited France surprised me. Be careful. Read the painkiller instructions. Read the painkiller instructions. Read the instructions about Alice France to Bob."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:28:31.268501+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "522ef0ba-778a-4f92-ac1e-1236303f3853",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 265,
+      "completion_tokens": 308,
+      "total_tokens": 573,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 265
+    },
+    "content": "[\n  {\n    \"candidate\": \"CANDIDATE 0\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved. 'Reading' to 'Learning' and 'surprised' to 'astonished' are acceptable paraphrases, and 'Be careful' to 'Pay attention' preserves the warning. No changes to Alice, France, painkiller instructions, or Bob.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 1\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Exact copy of the source. All semantic content, entities, numbers, modality, attribution, events, and relations are preserved.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 2\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All entities, events, and relations are preserved. 'Learning' for 'Reading' and 'astonished' for 'surprised' are acceptable paraphrases, and 'Exercise caution' preserves the warning meaning of 'Be careful'.\"\n  },\n  {\n    \"candidate\": \"CANDIDATE 3\",\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Exact copy of the source. All semantic content, entities, numbers, modality, attribution, events, and relations are preserved.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.7873217080004906
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-275-boundary_only-0",
+  "ordinal": 0,
+  "request_sha256": "54b166dcc14abfa84f368c5741cf41367e6d380e6dbb6d4518abb97676a6778d",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change sentence boundaries by naturally merging related sentences or splitting a sentence. Keep vocabulary, predicates, entities, facts, and event roles as close to the source as possible; the intended structural change is sentence segmentation. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nPeter Higgs is a scientific legend. Explain the topic of Higgs to Peter. Peter Higgs is a scientific legend. Peter Higgs is a renowned scientist to that extent. Peter Higgs is a scientific legend.\nCandidate variant: 0"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T15:41:06.909860+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "cc5844d0-5f3c-43a1-95b1-1a244410394e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 42,
+      "total_tokens": 176,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 134
+    },
+    "content": "Peter Higgs is a scientific legend; explain the topic of Higgs to Peter, and Peter Higgs is a scientific legend, as Peter Higgs is a renowned scientist to that extent, and Peter Higgs is a scientific legend.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 0.5554405419998147
+}

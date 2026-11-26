@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-09-22",
+  "purpose": "Zero-download scale and determinism audit for the canonical text adapter feeding exact pairwise resegmentation certificates at the frozen 100/200/300-atom threat-set scale.",
+  "decision": {
+    "model_free_adapter_scale_gate": "pass",
+    "official_detector_resource_gate": "not_tested",
+    "wp2_current_host": "no_go",
+    "wp2_authorized": false,
+    "overall_certified_resegmentation_project": "conditional_go"
+  },
+  "frozen_configuration": {
+    "systems": [
+      "semstamp",
+      "simmark"
+    ],
+    "atom_counts": [
+      100,
+      200,
+      300
+    ],
+    "original_unit_atoms": 20,
+    "min_unit_atoms": 5,
+    "max_unit_atoms": 35,
+    "radii": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "allowed_boundaries": "all internal atom gaps",
+    "scorer": "deterministic SHA256-based adjacent rendered-text pair function",
+    "pair_precompute_gate_seconds": 5.0,
+    "dp_gate_seconds": 10.0
+  },
+  "results": {
+    "main_configurations": 6,
+    "certificate_runs": 24,
+    "direct_p0_checks": 6,
+    "rendered_witness_checks": 24,
+    "maximum_witness_error": 0.0,
+    "determinism_repeats_at_300_atoms": 2,
+    "determinism_stable_output_match": true,
+    "pair_score_counts_per_system": {
+      "100": 58621,
+      "200": 154721,
+      "300": 250821
+    },
+    "threat_set_sizes_by_radius": {
+      "100": [
+        1,
+        121,
+        5527,
+        94239
+      ],
+      "200": [
+        1,
+        271,
+        37527,
+        3001649
+      ],
+      "300": [
+        1,
+        421,
+        98077,
+        14606509
+      ]
+    },
+    "maximum_300_pair_precompute_seconds": 0.8424982920000001,
+    "maximum_300_dp_seconds": 0.8613579170000012,
+    "pair_precompute_gate_passed": true,
+    "dp_gate_passed": true,
+    "determinism_gate_passed": true
+  },
+  "verification": {
+    "audit_command": "python3 scripts/audit_certified_resegmentation_wp2_adapter_scale.py --output experiments/certified_resegmentation_wp2_adapter_scale1/audit_results.json",
+    "audit_status": "pass",
+    "additive_unit_tests": "12/12 pass",
+    "pairwise_unit_tests": "13/13 pass",
+    "calibration_unit_tests": "10/10 pass",
+    "adapter_unit_tests": "13/13 pass",
+    "total_unit_tests": "48/48 pass",
+    "py_compile": "pass",
+    "json_invariant_check": "pass"
+  },
+  "interpretation_limits": [
+    "Synthetic SHA256 pair-score timing does not estimate embedding or detector runtime.",
+    "No official SemStamp or SimMark score was computed.",
+    "No Arrow schema, row count, duplicate, overlap, or eligibility claim was tested.",
+    "No real FPR, TPR, certificate non-vacuity, GPU, VRAM, or cross-device claim is supported.",
+    "The existing payload, license, dependency-lock, Linux CUDA, and detector authorization gates remain closed."
+  ],
+  "execution_attestation": {
+    "provider_api_calls": 0,
+    "watermark_generation_calls": 0,
+    "watermark_detector_calls": 0,
+    "llm_judge_calls": 0,
+    "amr_parser_calls": 0,
+    "s2match_calls": 0,
+    "model_payload_downloads": 0,
+    "dataset_payload_downloads": 0,
+    "external_gpu_jobs": 0,
+    "network_access": 0
+  },
+  "reference_artifacts": {
+    "experiments/certified_resegmentation_wp2_readiness1/PROTOCOL.md": "9e3017c1d6645452d232d191ec95e3b127c1ba7d31d1082a7793d9347b08d2ec",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/PROTOCOL.md": "c20c805788f63445daf0918b053269f47155d98422140e4085379eef9c1e5f8d",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/CONCLUSION.md": "cd65ea54b3d7fbeefcd5eef9f5cee47e24ceb06cc6983d6e839ad7cc7e45298b",
+    "experiments/certified_resegmentation_wp2_adapter_preflight1/evidence_manifest.json": "4e48bf2341a4b54df8e156b744cd65051b33c662ad6212c7c00d831fcf4c82b5"
+  },
+  "output_artifacts": {
+    "scripts/certified_resegmentation.py": "770cbf45e6e200fe3ee6d10de39a534dfb71900955e951cd9be9c1c288c3fef0",
+    "scripts/certified_resegmentation_wp2_adapter.py": "a3fb4b068dd576fc38842362b5f3560fc35fbce83668adea4ff1ae581e772d8d",
+    "scripts/audit_certified_resegmentation_wp2_adapter_scale.py": "e8ef670b9df7d7a6ddf293923b367ddd625fc7878d3beb4c62f7cb617a5578d6",
+    "scripts/test_certified_resegmentation.py": "fd9b9ab5ce72c1dd5626704d9d25410b7708c375925515f50b54600e2c79c7c0",
+    "scripts/test_certified_resegmentation_pairwise.py": "c9e4f1a61db6137559b60720dcf0d08bf0454dd8d31729f74659395c8a63383f",
+    "scripts/test_certified_resegmentation_calibration.py": "6348fadd866db19d9c7ea4d59734d055d950e8a71f50ba3d25a27d87909f869b",
+    "scripts/test_certified_resegmentation_wp2_adapter.py": "fcea52d6fae7b0a9cc4b1fd51be05364fb7a04602c4955f22ae63fb3190693fa",
+    "experiments/certified_resegmentation_wp2_adapter_scale1/PROTOCOL.md": "28f77a743218eea2df362f8628298c40efc521a036b83714ad948bf02b478402",
+    "experiments/certified_resegmentation_wp2_adapter_scale1/CONCLUSION.md": "2bf01627b16736d13df0b7fd3100ca47ee8c92a2c12f80732c93e81f3a6b537b",
+    "experiments/certified_resegmentation_wp2_adapter_scale1/audit_results.json": "5fd234e1007551e5b73d7f70dcdaba637f8bfd352bb3cbf57845512312d2b2ae",
+    "\u4efb\u52a1\u6e05\u5355.md": "f90443094e1843c59d9cb9968bd16bb9cdb7fcc81b73f50546ef43770a28b43b"
+  }
+}

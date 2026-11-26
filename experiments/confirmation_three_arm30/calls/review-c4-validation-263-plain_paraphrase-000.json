@@ -1,0 +1,40 @@
+{
+  "scope": "review-c4-validation-263-plain_paraphrase",
+  "ordinal": 0,
+  "request_sha256": "faf27b6a49dde875b3d5c11f56c28713414305ed4141639ad7c46847da53cd95",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nGreg Abbott refused something. Greg Abbott refused something. Greg Abbott. The refusal of Greg Abbott was a refusal to Greg Abbott. Greg Abbott refused something.\n\nCANDIDATE 0:\nGreg Abbott declined something. Greg Abbott declined something. Greg Abbott. The declination of Greg Abbott was a declination to Greg Abbott. Greg Abbott declined something.\n\nCANDIDATE 1:\nGreg Abbott declined something. Greg Abbott declined something. Greg Abbott. The refusal by Greg Abbott was a refusal to Greg Abbott. Greg Abbott declined something.\n\nCANDIDATE 2:\nGreg Abbott declined something. Greg Abbott declined something. Greg Abbott. The declination of Greg Abbott was a declination to Greg Abbott. Greg Abbott declined something.\n\nCANDIDATE 3:\nGreg Abbott declined something. Greg Abbott declined something. Greg Abbott. The refusal by Greg Abbott was a refusal to Greg Abbott. Greg Abbott declined something."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-13T14:26:27.701870+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "640d5b77-2b96-4abb-8c0f-d54432659b92",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 249,
+      "completion_tokens": 311,
+      "total_tokens": 560,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 249
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"All instances of 'refused' are consistently replaced with the synonym 'declined' and 'refusal' with 'declination'; entities, numbers, polarity, modality, attribution, events, and relations are preserved.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Mostly synonymous rewording, but the phrase 'refusal of Greg Abbott' is changed to 'refusal by Greg Abbott,' slightly altering the attribution/relation from possessive to agentive; no entity, number, polarity, or event change.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"Identical to candidate 0: consistent synonym substitution of 'refused' to 'declined' and 'refusal' to 'declination' with all entities, polarity, modality, attribution, events, and relations preserved.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 4,\n    \"major_error\": false,\n    \"reason\": \"Same as candidate 1: synonymous rewording with 'refusal of' changed to 'refusal by,' a minor attribution/relation shift but no major error involving entities, numbers, polarity, modality, events, or relations.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 2.161864457999968
+}

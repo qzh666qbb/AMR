@@ -1,0 +1,50 @@
+{
+  "allocation_id": "final1-pilot-0006",
+  "slot": 2,
+  "attempt": 38,
+  "call_id": "final1-pilot-0006-slot-02-attempt-38",
+  "template_index": 33,
+  "template": "(x0 / N\n    :topic (x2 / NE\n               :name (x3 / N\n                         :op1 \"NE\"\n                         :op2 \"NE\"))\n    :mod (x1 / X))",
+  "template_sha256": "6ac6912616a57b05d3542f17fdf05d45e8157b15e5d51cb6e2d6ee68f6089ca1",
+  "user_prompt_sha256": "00743da56dd8f0722a70ae20099007fa38f40b408ebb82b6241886b557e1d2f2",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "call_sha256": "75ff6ffd0f5eff397d7d0a6ed8a00d604d2cacafe4399bd4c4a1a0691744a64f",
+  "candidate": "Before you start cooking, you have to vote, Alice, about the topic of a named entity with a two-part name.",
+  "candidate_sha256": "2919582d99ab6cf6cd472763c0937a17b99867d91d31c007f07ad9df2393ef2e",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 25,
+    "total_tokens": 461,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 180
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "0aae7378-b2d6-401e-a048-12f09e764ae4",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "raw_amr": "(s / say-01\n      :ARG0 (ii / i)\n      :ARG1 (o / obligate-01\n            :ARG1 (p / person\n                  :name (n / name\n                        :op1 \"Alice\"))\n            :ARG2 (v / vote-01\n                  :ARG0 p\n                  :ARG1 (t / topic\n                        :topic (e / entity\n                              :ARG1-of (n2 / name-01)\n                              :ARG0-of (h / have-03\n                                    :ARG1 (n3 / name\n                                          :quant 2)))))\n            :time (b / before\n                  :op1 (s2 / start-01\n                        :ARG0 p\n                        :ARG1 (c / cook-01\n                              :ARG0 p))))\n      :ARG2 p)",
+  "raw_amr_sha256": "e4112156d7a1212d043c6d9c1b3d72b95810d7fb70106bd81c7250c56f6c80ca",
+  "normalized_amrs": [
+    "(x0 / say-01\n    :ARG0 (x1 / i)\n    :ARG1 (x2 / obligate-01\n              :ARG1 (x3 / person\n                        :name (x6 / name\n                                  :op1 \"Alice\"))\n              :ARG2 (x4 / vote-01\n                        :ARG0 x3\n                        :ARG1 (x7 / topic\n                                  :topic (x9 / entity\n                                             :ARG1-of (n2 / name-01)\n                                             :ARG0-of (h / have-03\n                                                         :ARG1 (n3 / name\n                                                                   :quant 2)))))\n              :time (x5 / before\n                        :op1 (x8 / start-01\n                                 :ARG0 x3\n                                 :ARG1 (x10 / cook-01\n                                            :ARG0 x3))))\n    :ARG2 x3)",
+    "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x3 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"))\n              :ARG2 (x4 / V\n                        :ARG0 x3\n                        :ARG1 (x7 / N\n                                  :topic (x9 / N\n                                             :ARG1-of (n2 / V)\n                                             :ARG0-of (h / V\n                                                         :ARG1 (n3 / N\n                                                                   :quant 2)))))\n              :time (x5 / N\n                        :op1 (x8 / V\n                                 :ARG0 x3\n                                 :ARG1 (x10 / V\n                                            :ARG0 x3))))\n    :ARG2 x3)"
+  ],
+  "normalized_amr_sha256": [
+    "e733bcee29330ebbbcc5b97168b055e50ff41f984a7539a17b8e6cc6cc394829",
+    "3305897c3ff7a31580aa05d04819eaade338b31061b6d48e9a4ef07c0379ee6e"
+  ],
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x3 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"))\n              :ARG2 (x4 / V\n                        :ARG0 x3\n                        :ARG1 (x7 / N\n                                  :topic (x9 / N\n                                             :ARG1-of (n2 / V)\n                                             :ARG0-of (h / V\n                                                         :ARG1 (n3 / N\n                                                                   :quant 2)))))\n              :time (x5 / N\n                        :op1 (x8 / V\n                                 :ARG0 x3\n                                 :ARG1 (x10 / V\n                                            :ARG0 x3))))\n    :ARG2 x3)",
+  "candidate_template_before_final_normalization_sha256": "3305897c3ff7a31580aa05d04819eaade338b31061b6d48e9a4ef07c0379ee6e",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / V\n              :ARG1 (x3 / NE\n                        :name (x6 / N\n                                  :op1 \"NE\"))\n              :ARG2 (x4 / V\n                        :ARG0 x3\n                        :ARG1 (x7 / N\n                                  :topic (x9 / N\n                                             :ARG1-of (n2 / V)\n                                             :ARG0-of (h / V\n                                                         :ARG1 (n3 / N\n                                                                   :quant 2)))))\n              :time (x5 / N\n                        :op1 (x8 / V\n                                 :ARG0 x3\n                                 :ARG1 (x10 / V\n                                            :ARG0 x3))))\n    :ARG2 x3)",
+  "candidate_template_amr_sha256": "3305897c3ff7a31580aa05d04819eaade338b31061b6d48e9a4ef07c0379ee6e",
+  "score_seed": 2020476383,
+  "threshold": 0.75,
+  "score": 0.25487914098466996,
+  "accepted": false
+}

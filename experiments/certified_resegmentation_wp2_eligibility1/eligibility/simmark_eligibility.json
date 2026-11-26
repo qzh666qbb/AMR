@@ -1,0 +1,86 @@
+{
+  "audit_mode": "score_blind_full_p0_length_eligibility",
+  "cohorts": {
+    "certificate_calibration": {
+      "eligible": 113,
+      "excluded": 287,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 246,
+        "unit_below_5_atoms": 123
+      },
+      "selected": 400
+    },
+    "detector_fit": {
+      "eligible": 63,
+      "excluded": 137,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 121,
+        "unit_below_5_atoms": 47
+      },
+      "selected": 200
+    },
+    "independent_test": {
+      "eligible": 96,
+      "excluded": 304,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 255,
+        "unit_below_5_atoms": 158
+      },
+      "selected": 400
+    },
+    "positive": {
+      "eligible": 129,
+      "excluded": 871,
+      "exclusion_code_counts": {
+        "unit_above_35_atoms": 174,
+        "unit_below_5_atoms": 832
+      },
+      "selected": 1000
+    }
+  },
+  "contains_raw_text": false,
+  "created_on": "2026-09-22",
+  "data_revision": "8b91c97cc1d8cc4a219917cdff628ae750f8dd5a",
+  "environment": {
+    "nltk": "3.9.1",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12"
+  },
+  "execution_attestation": {
+    "model_loads": 0,
+    "provider_api_calls": 0,
+    "watermark_detector_calls": 0,
+    "watermark_generation_calls": 0
+  },
+  "gates": {
+    "certificate_calibration_eligible_ge_399": false,
+    "detector_fit_eligible_ge_200": false,
+    "independent_test_eligible_ge_400": false,
+    "positive_eligible_ge_200": false
+  },
+  "identity_attrition": {
+    "null_duplicate_count": 0,
+    "null_input_count": 1000,
+    "null_unique_count": 1000,
+    "positive_input_count": 1000,
+    "positive_overlap_count": 0,
+    "positive_retained_count": 1000
+  },
+  "parameters": {
+    "atom_pattern": "\\S+",
+    "max_unit_atoms": 35,
+    "min_unit_atoms": 5,
+    "min_unit_count": 2,
+    "null_split": "20%/40%/remainder",
+    "replacement_after_attrition": false
+  },
+  "row_manifest": {
+    "contains_raw_text": false,
+    "path": "artifacts/eligibility/simmark_eligibility_rows.jsonl",
+    "rows": 2000,
+    "sha256": "65960232e780ec8cf59c5a41976d034c905846a55353c4f5ec81d8b96af76418"
+  },
+  "schema_version": 1,
+  "status": "stop",
+  "system_id": "simmark"
+}

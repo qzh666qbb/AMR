@@ -1,0 +1,28 @@
+{
+  "schema": "model-assisted-explicit-support-review/v2",
+  "reviewer": "GPT-6 assistant; single model, rule-assisted expansion",
+  "human_review": false,
+  "independent_humans": 0,
+  "directly_reviewed_units": "456 distinct event descriptions and source texts",
+  "pairwise_expansion": "deterministic evidence-pattern application to all frozen pairs",
+  "not_individual_manual_pairwise_review": true,
+  "true_means": "all represented relations explicitly supported under the written rule",
+  "false_means": "unsupported relation or required relation absent from candidate",
+  "null_means": "unresolved interpretation; never silently coerced in primary labels",
+  "candidate_scope": "row context disambiguates; it does not supply missing predicates or roles",
+  "modality": "textual proposition mention, including directives; not truth in the world",
+  "name_policy": "full names required unless an explicit rule documents a safe variant",
+  "selection_analysis": {
+    "complete_boolean_rows": "frozen oracle, separately labeled A2_assisted",
+    "incomplete_rows": "no completed A2; maximum matching cardinality bounds only",
+    "explicit_only_diagnostic": "optional null=false selection, A2_assisted_explicit_only; not a score bound",
+    "score_access_order": "seal labels first, then access frozen scores"
+  },
+  "no_formal_FPR_TPR": true,
+  "no_independent_semantic_truth_claim": true,
+  "source_review_sha256": "963136cbc4ac1904adeea91a1ae2856ae0ae10b4d29153e03ba167bb69c4a91c",
+  "freeze_sha256": "3bf00933100034b0f7f846e46ec8980c1fa589b4de0fbd33853d4443acf9b07b",
+  "prediction_seal_sha256": "1ae8f99eb36dd3a89ea84e0ed578d322d6dab1d1e7f6d435edda41ef43ba5f01",
+  "blind_inputs_sha256": "9034be4203aa17f6c5f9a7b3be33f9c0e6112f69b65db3a008c429d797d9eb7a",
+  "patterns_normalization": "lowercase and whitespace collapse only; preserve punctuation"
+}

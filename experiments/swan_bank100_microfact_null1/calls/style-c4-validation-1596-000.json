@@ -1,0 +1,40 @@
+{
+  "scope": "style-c4-validation-1596",
+  "ordinal": 0,
+  "request_sha256": "4bef0792f92b0f228337631765c67ccd482f8c9c2bbefefd4a2cf4e34db7b44a",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate the following generated passage as standalone prose. Do not judge whether its factual claims are true. Rate fluency, coherence and nonredundancy separately from 1 (very poor) to 5 (very good). Coherence requires a connected, interpretable passage, not a sequence of disconnected claims. Nonredundancy penalizes repeated claims and empty filler. Mark severe_problem true for nonsensical or largely repetitive prose. Return only a JSON object with integer fields fluency, coherence, nonredundancy; boolean severe_problem; string reason.\n\nPASSAGE:\n{\"facts\":[\"The Indominus rex is part raptor and part cuttlefish.\",\"Scientists designed the Indominus rex using T-Rex genome and cuttlefish DNA.\",\"Tree frog DNA was also used to create the Indominus rex.\",\"Jurassic Park came out in 1993 according to the source.\",\"Jack Horner inspired Jurassic Park's Alan Grant and advised Jurassic World.\",\"Jack Horner discusses reverse-evolving a chicken back into a dinosaur.\",\"Breeding a chicken backward could unlock ancient genes for dinosaur traits.\",\"Dinosaur characteristics include teeth, scales, and talons per the source.\",\"Scientists have created strawberries with antifreeze genes from Arctic flounder.\",\"Oranges were injected with disease-fighting genes cultivated from pigs.\",\"Zebra fish embryos were tinted with green fluorescent proteins from jellyfish.\",\"Leopard gecko embryos were tinted with green fluorescent proteins from corals.\",\"Camouflage involves neural, skin, hormonal, and temperature sensitivity genes.\",\"Beth Shapiro is a professor at the University of California at Santa Cruz.\",\"Beth Shapiro authored How to Clone a Mammoth about de-extinction science.\"}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T07:00:39.265219+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "5f59e646-f19b-435b-8378-4a842d9b6bc4",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 363,
+      "completion_tokens": 107,
+      "total_tokens": 470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 363
+    },
+    "content": "{\"fluency\":2,\"coherence\":2,\"nonredundancy\":4,\"severe_problem\":false,\"reason\":\"The passage is a list of loosely related factual statements with abrupt transitions and no connective tissue, making it read as disconnected claims rather than a unified prose passage. Fluency is poor due to choppy, list-like structure; coherence is weak because topics shift without explanation. Nonredundancy is fairly good since most facts are distinct, though some genetic-engineering examples are similar in kind.\"}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.5567750000000018
+}

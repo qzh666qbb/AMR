@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T17:01:27.291390+00:00",
+  "body": {
+    "frequency_penalty": 0,
+    "max_tokens": 1600,
+    "messages": [
+      {
+        "content": "Return only a JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "For each source slot, locate the corresponding MAIN EVENT predicate in the paraphrased account. Use only text meaning. Return {\"events\": [{\"slot\": 0, \"phrase\": \"exact unique substring from paraphrase containing that predicate\", \"predicate\": \"exact verb token within phrase\", \"status\": \"located\"}]}. List every slot 0..7 once. If absent, ambiguous, or changed use status \"unknown\", phrase and predicate empty. A phrase must occur exactly once. Do not invent a predicate for a missing event.\nSOURCE\n[{\"slot\": 0, \"text\": \"Could Iris FairbrookS tell me whether the removable puppet backdrop should slide into the wooden frame or hang from hooks?\"}, {\"slot\": 1, \"text\": \"Would the hooks bear the full weight of the jointed rods and cloth, or should I ask Bramblewick about a sliding channel instead?\"}, {\"slot\": 2, \"text\": \"Does Priya FairbrookS know whether Felix has already cut the sliding channel to the length Bramblewick specified?\"}, {\"slot\": 3, \"text\": \"Does anyone know which adhesive would hold the cloth tabs to the wooden frame without marking the painted surface?\"}, {\"slot\": 4, \"text\": \"Please ask Hazel whether the jointed rods should be anchored before we attach the cloth tabs to the wooden frame.\"}, {\"slot\": 5, \"text\": \"Would Owen FairbrookS know which hook-and-loop strip will hold the cloth tabs without pulling the paint?\"}, {\"slot\": 6, \"text\": \"Does Iris know when the jointed rods should be anchored before we attach the cloth tabs to the wooden frame?\"}, {\"slot\": 7, \"text\": \"Please ask Nolan FairbrookS to check with the crew whether the sliding channel has been cut to Bramblewick's length before we attach the cloth tabs.\"}]\nPARAPHRASE\nMight Iris FairbrookS be able to tell me if the removable puppet backdrop ought to slide into the wooden frame or hang from hooks? Should the hooks take the full weight of the jointed rods and cloth, or ought I to ask Bramblewick instead about a sliding channel? Does Priya FairbrookS know if Felix has already cut the sliding channel to the length Bramblewick specified? Is there anyone who knows which adhesive would hold the cloth tabs to the wooden frame without marking the painted surface? Please ask Hazel if the jointed rods should be anchored before we attach the cloth tabs to the wooden frame. Might Owen FairbrookS know which hook-and-loop strip will hold the cloth tabs without pulling the paint? Does Iris know when the jointed rods should be anchored before we attach the cloth tabs to the wooden frame? Please ask Nolan FairbrookS to check with the crew whether the sliding channel has been cut to Bramblewick's length before we attach the cloth tabs.",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-flash",
+    "n": 1,
+    "presence_penalty": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.9,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 1
+  },
+  "request_sha256": "41ff81c4ab7ed6f80556dfa183ef9c52135ec5e546b485b4d3d6797e9761c481"
+}

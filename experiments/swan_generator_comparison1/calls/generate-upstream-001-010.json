@@ -1,0 +1,45 @@
+{
+  "scope": "generate-upstream-001",
+  "ordinal": 10,
+  "request_sha256": "61e767f64bd4f6fefd2a6b8ce26926430363adb1bb07a1e13340c09610e68051",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Follow the user's instructions to produce exactly one sentence.\nDo not provide any explanations of your reasoning."
+      },
+      {
+        "role": "user",
+        "content": "AMR (Abstract Meaning Representation) is a graph-based representation of a sentence's meaning.\n        Each node is a concept and edges represent semantic roles or relationships.\n\n        Below are some examples of template AMRs and corresponding sentences:\n        \nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: definition of velocity\n\nTemplate AMR:\n(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / X))\nPossible sentence: what does potato mean\n\nTemplate AMR:\n(x0 / V\n    :ARG2 (x1 / X)\n    :topic (x3 / V\n               :ARG1 (x4 / N))\n    :mod (x2 / N))\nPossible sentence: what are some updates about the stock market\n\n\n        In the provided AMR, there are placeholders:\n        - \"NE\" for named entities (e.g., \"Alice\", \"France\", \"Google\").\n        - \"N\" for generic nouns (e.g., \"a device\", \"an object\").\n        - \"X\" for unspecified concepts (e.g., \"something\", \"an idea\").\n\n        Instructions:\n\n        - Do not write \"NE\", \"N\", or \"X\" literally. Instead, replace them with appropriate English words to form a natural, meaningful sentence.\n        - Ensure the generated sentence aligns with both the AMR structure and the given context.\n        - Do not produce multiple sentences or lists.\n        - Produce exactly one coherent sentence \n\n        AMR:\n        (x0 / V\n    :mode imperative\n    :ARG0 (x1 / N)\n    :ARG1 (x2 / N\n              :topic (x4 / NE\n                         :name (x5 / N\n                                   :op1 \"NE\"\n                                   :op2 \"NE\")))\n    :ARG2 (x3 / NE))\n\n        Context: WEST DES MOINES, Iowa -- A family-run business in West Des Moines is celebrating a big anniversary Saturday. A family-run business in West Des Moines is celebrating one big anniversary Saturday.\n\n        Please output only that one sentence."
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 120,
+    "thinking": {
+      "type": "disabled"
+    },
+    "top_p": 0.9
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T02:22:33.083712+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "45bd79fe-b58c-4a45-9720-ae3c820c5082",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 484,
+      "completion_tokens": 26,
+      "total_tokens": 510,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 228
+    },
+    "content": "Celebrate your family-run business in West Des Moines on Saturday with a topic about a named entity such as \"John Smith\".",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.1918875829999962
+}

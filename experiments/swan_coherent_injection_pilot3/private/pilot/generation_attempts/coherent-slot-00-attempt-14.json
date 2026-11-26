@@ -1,0 +1,79 @@
+{
+  "manifest_sha256": "7aceef002d25ceed71e0d0db842576b74073c32fc05ccbb59263fc043a58591f",
+  "slot": 0,
+  "attempt": 14,
+  "call_id": "coherent-slot-00-attempt-14",
+  "context": "Write the next sentence of a cohesive chronological workflow summary.\nFIXED TOPIC: The United Nations released a Boston housing policy report. Analyst Maria Lopez and editor David Chen process it into a concise chronological briefing.\nPREFERRED REALIZATION 1/10: Initially, the United Nations released a Boston housing report.\nRECENT ACCEPTED SENTENCES:\n(none)\nThe target AMR is mandatory. Use the preferred realization exactly if it is compatible with that graph; otherwise make the smallest necessary change. Keep the discourse link, use 3 to 18 words, and output exactly one complete sentence.",
+  "context_sha256": "2c082aa5c5c26209d6cdaa65cdc9557563d3cca71b3c215cf8bb3e9a42140bb8",
+  "prior_selected_sha256": [],
+  "slot_purpose": "Use this preferred realization: Initially, the United Nations released a Boston housing report.",
+  "template_index": 47,
+  "template": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x3 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / X))",
+  "template_sha256": "5f062e18925de2f82f294d644f4a9248e62aebbf8a96e75eef4f710052bd715f",
+  "user_prompt_sha256": "acc5ede972902f8c6a48e7a11fc0b306a9acc091f8a858e260db2292dcf62c30",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "call_sha256": "888d53a7a920040243bb7fbd569e1592f4f57bf9cb9595168c079b548d3087a3",
+  "candidate": "Initially, the United Nations released a Boston housing report.",
+  "candidate_sha256": "c5af183601d3594097ee10dc849f0e95bac7ca6098fd65979781c6d824ba96d8",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 11,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bf40ba59-a722-40fd-b5c9-493c1187771a",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "nonempty": true,
+    "one_punkt_unit": true,
+    "no_amr_or_placeholder_leak": true,
+    "terminal_punctuation": true,
+    "word_count_3_18": true,
+    "theme_vocabulary_overlap": true,
+    "prior_token_jaccard_at_most_point8": true,
+    "not_historical_strict_acceptance": true,
+    "pass": true,
+    "word_count": 9,
+    "theme_overlap": [
+      "boston",
+      "housing",
+      "initially",
+      "nations",
+      "released",
+      "report",
+      "united"
+    ],
+    "prior_token_jaccard": []
+  },
+  "score_computed": true,
+  "selected": false,
+  "candidate_diagnostics": {
+    "logged_warnings": [],
+    "python_warnings": [],
+    "stderr": ""
+  },
+  "parser_or_scorer_error_type": null,
+  "parser_or_scorer_error_message": null,
+  "raw_amr": "(r / release-01\n      :ARG0 (o / organization\n            :name (n / name\n                  :op1 \"United\"\n                  :op2 \"Nations\"))\n      :ARG1 (r2 / report-01\n            :ARG1 (h / house-01)\n            :location (c / city\n                  :name (n2 / name\n                        :op1 \"Boston\")))\n      :time (ii / initial))",
+  "raw_amr_sha256": "fe08db601f0e25bc1bea9dd5790201ee0c5062b79e7cc9ec54f337abe6dcee73",
+  "normalized_amr": "(x0 / release-01\n    :ARG0 (x1 / organization\n              :name (x4 / name\n                        :op1 \"United\"\n                        :op2 \"Nations\"))\n    :ARG1 (x2 / report-01\n              :ARG1 (x5 / house-01)\n              :location (x6 / city\n                            :name (x7 / name\n                                      :op1 \"Boston\")))\n    :time (x3 / initial))",
+  "normalized_amr_sha256": "62aef2ca9d33197288876bc7011a1b1a5f2d50ec6e813697464993b14b7da589",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x5 / V)\n              :location (x6 / NE\n                            :name (x7 / N\n                                      :op1 \"NE\")))\n    :time (x3 / ADJ))",
+  "candidate_template_before_final_normalization_sha256": "ca803ca3e11a99e280f9679524d5ed01f4a7f341a5fcf3457d047814e546a629",
+  "candidate_template_amr": "(x0 / V\n    :ARG0 (x1 / NE\n              :name (x4 / N\n                        :op1 \"NE\"\n                        :op2 \"NE\"))\n    :ARG1 (x2 / V\n              :ARG1 (x5 / V)\n              :location (x6 / NE\n                            :name (x7 / N\n                                      :op1 \"NE\")))\n    :time (x3 / ADJ))",
+  "candidate_template_amr_sha256": "ca803ca3e11a99e280f9679524d5ed01f4a7f341a5fcf3457d047814e546a629",
+  "score_seed": 3981627438,
+  "threshold": 0.75,
+  "score": 0.6206896551724138,
+  "official_score_accepted": false,
+  "status": "score_rejected"
+}

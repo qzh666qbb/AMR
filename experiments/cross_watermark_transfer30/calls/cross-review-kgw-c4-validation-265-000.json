@@ -1,0 +1,40 @@
+{
+  "scope": "cross-review-kgw-c4-validation-265",
+  "ordinal": 0,
+  "request_sha256": "082f68846653f7ddd0a4c15480c00e1738a509d30fd20ece056a310e7c7940ec",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Evaluate four rewrites against SOURCE. For each candidate score semantic preservation 1-5 and mark major_error true only for changed entities, numbers, polarity, modality, attribution, events, or relations. Return JSON only as an array of four objects with keys candidate, score, major_error, reason.\n\nSOURCE:\nThey are used to treat infections that affect the upper respiratory tract, skin and soft tissues, as well as in some cases that affect the heart, brain, lungs, kidneys and muscles.\nMacrolides are similar to tetracyclines but instead of using three antibiotics they use four. This is because macrolides are more resistant to endotoxins than tetracyclines. Thus, if you do not have enough of this resistance against endotoxins, the drug can be prescribed even if there isn't enough endotoxicity.\nThis is why you need to remember that a macrolide like clarithromycin may also cause side effects. If you experience any side effects after taking it, you should contact your doctor right away. Some possible side effects include nausea, vomiting, stomach ache, diarrhea, rash and itching.\nThe main side effect that is common with clarithromycin is an allergic reaction (allergic reactions usually occur 5% to 10%\n\nCANDIDATE 0:\nThey are used to treat infections that affect the upper respiratory tract, skin and soft tissues, as well as in some cases that affect the heart, brain, lungs, kidneys and muscles, and macrolides are similar to tetracyclines but instead of using three antibiotics they use four. This is because macrolides are more resistant to endotoxins than tetracyclines, so if you do not have enough of this resistance against endotoxins, the drug can be prescribed even if there isn't enough endotoxicity. This is why you need to remember that a macrolide like clarithromycin may also cause side effects, and if you experience any side effects after taking it, you should contact your doctor right away. Some possible side effects include nausea, vomiting, stomach ache, diarrhea, rash and itching, and the main side effect that is common with clarithromycin is an allergic reaction (allergic reactions usually occur 5% to 10%\n\nCANDIDATE 1:\nThey are used to treat infections that affect the upper respiratory tract, skin and soft tissues, as well as in some cases that affect the heart, brain, lungs, kidneys and muscles, and macrolides are similar to tetracyclines but instead of using three antibiotics they use four, because macrolides are more resistant to endotoxins than tetracyclines; thus, if you do not have enough of this resistance against endotoxins, the drug can be prescribed even if there isn't enough endotoxicity, which is why you need to remember that a macrolide like clarithromycin may also cause side effects, and if you experience any side effects after taking it, you should contact your doctor right away, with some possible side effects including nausea, vomiting, stomach ache, diarrhea, rash and itching, while the main side effect that is common with clarithromycin is an allergic reaction (allergic reactions usually occur 5% to 10%\n\nCANDIDATE 2:\nThey are used to treat infections that affect the upper respiratory tract, skin and soft tissues, as well as in some cases that affect the heart, brain, lungs, kidneys and muscles, and macrolides are similar to tetracyclines but instead of using three antibiotics they use four, because macrolides are more resistant to endotoxins than tetracyclines; thus, if you do not have enough of this resistance against endotoxins, the drug can be prescribed even if there isn't enough endotoxicity. This is why you need to remember that a macrolide like clarithromycin may also cause side effects, and if you experience any side effects after taking it, you should contact your doctor right away; some possible side effects include nausea, vomiting, stomach ache, diarrhea, rash and itching. The main side effect that is common with clarithromycin is an allergic reaction (allergic reactions usually occur 5% to 10%\n\nCANDIDATE 3:\nThey are used to treat infections that affect the upper respiratory tract, skin and soft tissues, as well as in some cases that affect the heart, brain, lungs, kidneys and muscles, and macrolides are similar to tetracyclines but instead of using three antibiotics they use four, because macrolides are more resistant to endotoxins than tetracyclines; thus, if you do not have enough of this resistance against endotoxins, the drug can be prescribed even if there isn't enough endotoxicity, which is why you need to remember that a macrolide like clarithromycin may also cause side effects, and if you experience any side effects after taking it, you should contact your doctor right away, and some possible side effects include nausea, vomiting, stomach ache, diarrhea, rash and itching. The main side effect that is common with clarithromycin is an allergic reaction (allergic reactions usually occur 5% to 10%"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 700,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-14T16:57:20.505103+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "4221fc95-0922-4b56-b424-b3dd19f9ebcd",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1055,
+      "completion_tokens": 274,
+      "total_tokens": 1329,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1055
+    },
+    "content": "[\n  {\n    \"candidate\": 0,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. The only changes are punctuation and sentence joining, which do not alter meaning.\"\n  },\n  {\n    \"candidate\": 1,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. The only changes are punctuation and sentence joining, which do not alter meaning.\"\n  },\n  {\n    \"candidate\": 2,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. The only changes are punctuation and sentence joining, which do not alter meaning.\"\n  },\n  {\n    \"candidate\": 3,\n    \"score\": 5,\n    \"major_error\": false,\n    \"reason\": \"The candidate preserves all entities, numbers, polarity, modality, attribution, events, and relations from the source. The only changes are punctuation and sentence joining, which do not alter meaning.\"\n  }\n]",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.6797784170000014
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-260-full_e2-1",
+  "ordinal": 0,
+  "request_sha256": "5bdd106bc0cf25399c13f6b0dc041cf331439a6a41233c83afdd0785b9948c21",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Change syntax broadly (sentence boundary, voice, nominalization, clause attachment, reference). Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nGuard the blue parakeet. Jake guards somewhere. A guardian guards something. Jake guards somewhere. Jake guards something.\nCandidate variant: 1"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T07:57:12.008519+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "c4f3782d-1a80-4625-894a-d4792bd6288e",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 96,
+      "completion_tokens": 38,
+      "total_tokens": 134,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 96
+    },
+    "content": "The blue parakeet must be guarded. Somewhere, guarding is done by Jake. Something is guarded by a guardian. Somewhere, Jake does guarding. Something is guarded by Jake.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.3688342089999992
+}

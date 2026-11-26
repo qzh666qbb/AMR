@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-14T07:01:11Z",
+  "scope": "execution_completion_and_experiment_result",
+  "status": "complete",
+  "stage": "complete",
+  "local_readiness": {
+    "p0_decision": "Go",
+    "p0_precheck_sha256": "b6af759d0822ad9c0271692881228a7506c8c92d0e6fe608cc07a02a1049182a",
+    "swan_tests": {
+      "passed": 50,
+      "failed": 0
+    },
+    "calibration_rows": 1000,
+    "development_rows": 210,
+    "calibration_start_index": 0,
+    "v2_partial_reused": false,
+    "prepare_replay_identical": true
+  },
+  "remote_readiness": {
+    "ssh": "connected",
+    "python": "3.10.12",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "disk_free_kib": 21280240,
+    "v2_supervisor": "EXITED",
+    "v3_supervisor_registered": true,
+    "v3_supervisor": "EXITED",
+    "v3_results_absent_before_start": true,
+    "v3_cache_absent_before_start": true
+  },
+  "execution": {
+    "remote_sync_completed": true,
+    "remote_tests_completed": true,
+    "remote_tests_run": 50,
+    "remote_tests_passed": 49,
+    "remote_tests_skipped": 1,
+    "remote_tests_failed": 0,
+    "remote_sha_verification_completed": true,
+    "p1b_started": true,
+    "first_heartbeat": {
+      "stage": "calibration",
+      "completed": 0,
+      "total": 1000
+    },
+    "latest_synchronized_heartbeat": {
+      "stage": "complete",
+      "completed": 1210,
+      "total": 1210,
+      "sha256": "4a154ce9f50f731d9ff344884028631a2f5cb1f4620c05e4de6ecf700bc264ec"
+    },
+    "remote_runtime_manifest_sha256": "01c526d7e14a6595287b17ebff697ae3b00b393911a44efa27385065d3c69949",
+    "failure_present": false,
+    "result": {
+      "decision": "No-Go",
+      "sha256": "7e623f7b937ba4baf0d2b2bca82121974602f53053350573d0077f4ecc50d53c",
+      "baseline_detection": "20/30",
+      "all_five_conditional_survival": "18/20",
+      "selected_invalid_edges": 0,
+      "rows_retained": 1210
+    },
+    "remote_audit": {
+      "status": "pass",
+      "new_model_calls": 0,
+      "sha256": "789eee5bd43d081bbb3e66fc36c322e09580efc2fe2393249d74b8cc41353e17"
+    },
+    "local_audit": {
+      "status": "pass",
+      "new_model_calls": 0,
+      "result_sha256": "7e623f7b937ba4baf0d2b2bca82121974602f53053350573d0077f4ecc50d53c"
+    },
+    "first_160_rows": {
+      "abstain_rows": 0,
+      "invalid_candidate_edges": 2,
+      "selected_invalid_edges": 0
+    },
+    "original_failure_row_152": {
+      "window_sha256": "3524fdce199e9a3fdb3bcdd77d97f706773ecc05311843d3fcea0c28ab948a82",
+      "span_records": 27,
+      "graph_valid_records": 26,
+      "invalid_edge_count": 1,
+      "invalid_edge_reasons": {
+        "graph_invalid": 1,
+        "roundtrip_invalid": 1
+      },
+      "selected_invalid_edges": 0,
+      "status": "ok"
+    }
+  }
+}

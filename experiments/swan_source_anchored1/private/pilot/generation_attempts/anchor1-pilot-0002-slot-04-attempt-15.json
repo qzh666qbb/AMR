@@ -1,0 +1,111 @@
+{
+  "allocation_id": "anchor1-pilot-0002",
+  "slot": 4,
+  "source_sha256": "e9e4beba336fbff17b3b00845e7eb1ab443561c3a17a2c4890d2daaa4fd0f54c",
+  "context_sha256": "9bd63542dfba3c44b6514a5627d0f3e54d97ee83cd36620d46d1eccedcb8e44a",
+  "manifest_sha256": "3fa20cc2b23a6ed0d7faafd5929e1d378f15346b6966a8af10d60c8f92cb6427",
+  "source_manifest_sha256": "e98338f0cb956e1ba743b6434edb81321a829ede904e48d02e79d6048a9512de",
+  "template_indices": [
+    33,
+    33,
+    23,
+    11,
+    8,
+    16,
+    14,
+    25,
+    41,
+    14
+  ],
+  "attempt": 15,
+  "call_id": "anchor1-pilot-0002-slot-04-attempt-15",
+  "template_index": 16,
+  "template_sha256": "f991d8c19f1756b62751d547e21f1691a9da4533b5405385872835e6553cb0c3",
+  "user_prompt_sha256": "f08d5f473c356d66d59c247c1f73ef9e5cf8617b55d39d9dfa49c87ab0d1b6fa",
+  "system_prompt_sha256": "905d3d86c3c50c762f81b7ab8d08327f93a406b4cfec30651bb391a8ad8df64d",
+  "status": "complete",
+  "candidate": "The sector is largely filled with young practitioners who have hopes for the future and dreams.",
+  "candidate_sha256": "c3b292fb083c1529d26d201e6bf4179046478cb94424224ee4f253b7a3b85000",
+  "call_sha256": "f3a787bce9dff22ba7c208d660e8ba24a4ef9e4620fcbf28db83199418e9a2f0",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 791,
+    "completion_tokens": 17,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 535
+  },
+  "response_metadata": {
+    "provider": "deepseek",
+    "response_id": "bcbc4028-faec-4a4c-86f9-28c070d6c717",
+    "model": "deepseek-flash",
+    "system_fingerprint": "aeb56401ca74e127821c4f9126dcb669"
+  },
+  "surface": {
+    "pass": true,
+    "checks": {
+      "nonempty": true,
+      "one_sentence": true,
+      "terminal_punctuation": true,
+      "word_count_10_22": true,
+      "complete_subject_finite_predicate": true,
+      "no_second_person_or_command": true,
+      "no_amr_or_placeholder_leak": true,
+      "anchor_content_lemma_overlap": true,
+      "prior_token_jaccard_at_most_point8": true,
+      "provider_not_truncated": true
+    },
+    "word_count": 16,
+    "anchor_content_lemma_overlap": [
+      "dream",
+      "fill",
+      "future",
+      "hope",
+      "practitioner"
+    ],
+    "prior_token_jaccard": [
+      0.04,
+      0.0,
+      0.08,
+      0.13636363636363635
+    ],
+    "anchor_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "area",
+        "dream",
+        "fill",
+        "future",
+        "hope",
+        "practitioner"
+      ]
+    },
+    "candidate_syntax": {
+      "complete": true,
+      "capitalization_valid_mid_sentence": false,
+      "content_lemmas": [
+        "dream",
+        "fill",
+        "future",
+        "hope",
+        "practitioner",
+        "sector"
+      ]
+    }
+  },
+  "raw_amr": "(f / fill-01\n      :ARG1 (s / sector)\n      :ARG2 (p / person\n            :mod (y / young)\n            :ARG0-of (p2 / practice-01)\n            :ARG0-of (h / hopeful-03\n                  :ARG1 (a / and\n                        :op1 (f2 / future)\n                        :op2 (d / dream-01))))\n      :degree (l / large))",
+  "raw_amr_sha256": "dc0cc50e58db205c53b4449859d39ab11c575ace5397a993b19420a527661eb8",
+  "normalized_amr": "(x0 / fill-01\n    :ARG1 (x1 / sector)\n    :ARG2 (x2 / person\n              :mod (x4 / young)\n              :ARG0-of (p2 / practice-01)\n              :ARG0-of (h / hopeful-03\n                          :ARG1 (a / and\n                                   :op1 (f2 / future)\n                                   :op2 (d / dream-01))))\n    :degree (x3 / large))",
+  "normalized_amr_sha256": "b0ab964b38a331ced756cda2f511edf5b5b277511a482d74086f73b787dad5b8",
+  "candidate_template_before_final_normalization": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :mod (x4 / ADJ)\n              :ARG0-of (p2 / V)\n              :ARG0-of (h / ADJ\n                          :ARG1 (a / N\n                                   :op1 (f2 / N)\n                                   :op2 (d / V))))\n    :degree (x3 / ADJ))",
+  "candidate_template_amr": "(x0 / V\n    :ARG1 (x1 / N)\n    :ARG2 (x2 / N\n              :mod (x4 / ADJ)\n              :ARG0-of (p2 / V)\n              :ARG0-of (h / ADJ\n                          :ARG1 (a / N\n                                   :op1 (f2 / N)\n                                   :op2 (d / V))))\n    :degree (x3 / ADJ))",
+  "candidate_template_amr_sha256": "b8e6661623bc179017d1f9c163528a202bdd1d1f8512f02266ec00e0e86afe38",
+  "score_seed": 3251938924,
+  "threshold": 0.75,
+  "score": 0.29512321587698626,
+  "accepted": false
+}

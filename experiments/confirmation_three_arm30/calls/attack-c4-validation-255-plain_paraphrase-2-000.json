@@ -1,0 +1,40 @@
+{
+  "scope": "attack-c4-validation-255-plain_paraphrase-2",
+  "ordinal": 0,
+  "request_sha256": "e75629cf6d2f1687c5a2d502bbb35b50eaa4138eeb298057a4cb223427166637",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rewrite this entire paragraph into one meaning-preserving candidate for a robustness audit. Preserve every entity, number, date, polarity, modality, attribution, and event. Paraphrase naturally using synonymous wording; no deliberate sentence-boundary restructuring is required. Keep similar length. Return only the rewritten paragraph.\n\nSOURCE:\nThe committee gave New York a deadline. New York is important to something. New York is important to something. The New York committee is important to something. The New York committee is important to something.\nCandidate variant: 2"
+      }
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1400,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-12T06:26:13.437997+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "87524748-5858-4dd2-875a-79a6c5d55f94",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 37,
+      "total_tokens": 149,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 112
+    },
+    "content": "The committee imposed a deadline on New York. New York matters to something. New York matters to something. The New York committee matters to something. The New York committee matters to something.",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.0049656249999828
+}

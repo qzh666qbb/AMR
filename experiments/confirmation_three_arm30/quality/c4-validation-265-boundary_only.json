@@ -1,0 +1,122 @@
+{
+  "group_sha256": "692a5dfa3d009b370ebe7222d4427c43b1e900de7419b37910fdc2a3d12165cc",
+  "rows": [
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "boundary_only",
+      "candidate": 0,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "A person uses an object, Clarithromycin macrolide antibiotic; Clarithromycin treats an infection immediately, and Clarithromycin is a macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A person uses an object, Clarithromycin macrolide antibiotic; Clarithromycin treats an infection immediately, and Clarithromycin is a macrolide antibiotic.",
+          "raw_amr": "# ::snt A person uses an object, Clarithromycin macrolide antibiotic; Clarithromycin treats an infection immediately, and Clarithromycin is a macrolide antibiotic.\n(m / multi-sentence\n      :snt1 (u / use-01\n            :ARG0 (p / person)\n            :ARG1 (a / antibiotic\n                  :name (n / name\n                        :op1 \"Clarithromycin\")\n                  :mod (m2 / macrolide)))\n      :snt2 (a2 / and\n            :op1 (t / treat-03\n                  :ARG0 (a3 / antibiotic\n                        :name (n2 / name\n                              :op1 \"Clarithromycin\")\n                        :mod (m3 / macrolide))\n                  :ARG2 (ii / infect-01)\n                  :time (ii2 / immediate))\n            :op2 (a4 / antibiotic\n                  :mod (m4 / macrolide)\n                  :domain a3)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / NE\n                        :name (x8 / N\n                                  :op1 \"NE\")\n                        :mod (x7 / NE)))\n    :snt2 (x2 / N\n              :op1 (x5 / V\n                       :ARG0 (x9 / NE\n                                 :name (x14 / N\n                                            :op1 \"NE\")\n                                 :mod (x13 / NE))\n                       :ARG2 (x10 / V)\n                       :time (x11 / ADJ))\n              :op2 (x6 / ADJ\n                       :mod (x12 / NE)\n                       :domain x9)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 0,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; only adds the copula 'is' without changing meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "boundary_only",
+      "candidate": 1,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin is a macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin is a macrolide antibiotic.",
+          "raw_amr": "# ::snt A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin is a macrolide antibiotic.\n(m / multi-sentence\n      :snt1 (a / and\n            :op1 (u / use-01\n                  :ARG0 (p / person)\n                  :ARG1 (a2 / antibiotic\n                        :name (n / name\n                              :op1 \"Clarithromycin\")\n                        :mod (m2 / macrolide)))\n            :op2 (t / treat-03\n                  :ARG0 a2\n                  :ARG2 (ii / infect-01)\n                  :time (ii2 / immediate)))\n      :snt2 (a3 / antibiotic\n            :name (n2 / name\n                  :op1 \"Clarithromycin\")\n            :mod (m3 / macrolide)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / N\n              :op1 (x3 / V\n                       :ARG0 (x7 / N)\n                       :ARG1 (x8 / NE\n                                 :name (x12 / N\n                                            :op1 \"NE\")\n                                 :mod (x11 / NE)))\n              :op2 (x4 / V\n                       :ARG0 x8\n                       :ARG2 (x9 / V)\n                       :time (x10 / ADJ)))\n    :snt2 (x2 / NE\n              :name (x6 / N\n                        :op1 \"NE\")\n              :mod (x5 / NE)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 1,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; only adds the copula 'is' without changing meaning."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "boundary_only",
+      "candidate": 2,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "A person uses an object; Clarithromycin is a macrolide antibiotic, and Clarithromycin treats an infection immediately, while Clarithromycin is a macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A person uses an object; Clarithromycin is a macrolide antibiotic, and Clarithromycin treats an infection immediately, while Clarithromycin is a macrolide antibiotic.",
+          "raw_amr": "# ::snt A person uses an object; Clarithromycin is a macrolide antibiotic, and Clarithromycin treats an infection immediately, while Clarithromycin is a macrolide antibiotic.\n(m / multi-sentence\n      :snt1 (u / use-01\n            :ARG0 (p / person)\n            :ARG1 (o / object))\n      :snt2 (c / contrast-01\n            :ARG1 (a / and\n                  :op1 (a2 / antibiotic\n                        :mod (m2 / macrolide)\n                        :domain (p2 / product\n                              :name (n / name\n                                    :op1 \"Clarithromycin\")))\n                  :op2 (t / treat-03\n                        :ARG0 (p3 / product\n                              :name (n2 / name\n                                    :op1 \"Clarithromycin\"))\n                        :ARG2 (ii / infect-01)\n                        :time (ii2 / immediate)))\n            :ARG2 (a3 / antibiotic\n                  :mod m2\n                  :domain p2)))",
+          "amr": "(x0 / N\n    :snt1 (x1 / V\n              :ARG0 (x3 / N)\n              :ARG1 (x4 / V))\n    :snt2 (x2 / V\n              :ARG1 (x5 / N\n                        :op1 (x7 / ADJ\n                                 :mod (x10 / NE)\n                                 :domain (x9 / NE\n                                             :name (x14 / N\n                                                        :op1 \"NE\")))\n                        :op2 (x8 / V\n                                 :ARG0 (x11 / NE\n                                            :name (x15 / N\n                                                       :op1 \"NE\"))\n                                 :ARG2 (x12 / V)\n                                 :time (x13 / ADJ)))\n              :ARG2 (x6 / ADJ\n                        :mod x10\n                        :domain x9)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 2,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; only adds the copula 'is' and repeats the macrolide antibiotic statement as in the source."
+      },
+      "quality_valid": true
+    },
+    {
+      "prompt_id": "c4-validation-265",
+      "arm": "boundary_only",
+      "candidate": 3,
+      "source": "A person uses an object. Clarithromycin macrolide antibiotic. Clarithromycin treats an infection. Clarithromycin treats an infection immediately. Clarithromycin macrolide antibiotic.",
+      "source_sha256": "1b288e89cc4817139d6d18e9ebe9838718ad7735919fa9d59b9c08d2273046aa",
+      "attack": "A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin macrolide antibiotic.",
+      "finish_reason": "stop",
+      "details": [
+        {
+          "text": "A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin macrolide antibiotic.",
+          "raw_amr": "# ::snt A person uses an object, Clarithromycin macrolide antibiotic, and Clarithromycin treats an infection immediately; Clarithromycin macrolide antibiotic.\n(a / and\n      :op1 (u / use-01\n            :ARG0 (p / person)\n            :ARG1 (o / object\n                  :mod (a2 / antibiotic\n                        :name (n / name\n                              :op1 \"Clarithromycin\"\n                              :op2 \"Macrolide\"))))\n      :op2 (t / treat-03\n            :ARG0 (a3 / antibiotic\n                  :name (n2 / name\n                        :op1 \"Clarithromycin\"))\n            :ARG2 (ii / infect-01)\n            :time (ii2 / immediate)))",
+          "amr": "(x0 / N\n    :op1 (x1 / V\n             :ARG0 (x3 / N)\n             :ARG1 (x4 / V\n                       :mod (x8 / NE\n                                :name (x10 / N\n                                           :op1 \"NE\"\n                                           :op2 \"NE\"))))\n    :op2 (x2 / V\n             :ARG0 (x5 / NE\n                       :name (x9 / N\n                                 :op1 \"NE\"))\n             :ARG2 (x6 / V)\n             :time (x7 / ADJ)))"
+        }
+      ],
+      "surface": {
+        "length_ok": true,
+        "numbers_ok": true,
+        "negation_ok": true,
+        "amr_ok": true
+      },
+      "review": {
+        "candidate": 3,
+        "score": 5,
+        "major_error": false,
+        "reason": "Preserves all entities, events, and relations; keeps the source's final fragment unchanged."
+      },
+      "quality_valid": true
+    }
+  ],
+  "no_feedback_candidate": 0
+}

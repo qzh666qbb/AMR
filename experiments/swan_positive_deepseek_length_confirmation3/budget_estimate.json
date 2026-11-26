@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "status": "estimated_remote_unauthorized",
+  "manifest_sha256": "eff0dacde30c8c6bfe3fc75aba187c1db78b8cd5b8fb32a4767f23be94fbcbcc",
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "retrieved_at": "2026-09-18",
+    "model": "deepseek-flash",
+    "peak_cache_miss_input_usd_per_million": 0.3,
+    "peak_output_usd_per_million": 1.2,
+    "assumption": "Peak pricing; all prompt tokens billed as cache misses."
+  },
+  "method": {
+    "input_token_bound": "Serialized request UTF-8 bytes plus 1,024 tokens and a 750-token maximum prior-slot context reserve.",
+    "output_token_bound": "Full requested max_tokens",
+    "early_document_failure_can_only_reduce_use": true
+  },
+  "phases": {
+    "pilot": {
+      "phase": "pilot",
+      "sources": [
+        {
+          "allocation_id": "dslength3-pilot-000",
+          "request_body_bytes": 2829,
+          "input_token_bound": 4603,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014409,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-pilot-001",
+          "request_body_bytes": 2863,
+          "input_token_bound": 4637,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014511,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-pilot-002",
+          "request_body_bytes": 2841,
+          "input_token_bound": 4615,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014445,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-pilot-003",
+          "request_body_bytes": 2719,
+          "input_token_bound": 4493,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014079,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-pilot-004",
+          "request_body_bytes": 2687,
+          "input_token_bound": 4461,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013983,
+          "calls_reserved": 2048
+        }
+      ],
+      "probe_reserve": {
+        "request_body_bytes": 177,
+        "input_token_bound": 1201,
+        "output_token_bound": 16,
+        "peak_all_cache_miss_cost_usd": 0.0003795
+      },
+      "maximum_model_calls": 10241,
+      "conservative_total_bound_usd": 14.628629,
+      "recommended_authorization": {
+        "max_cost_usd": 18.29,
+        "max_model_calls": 10241,
+        "contingency": "25 percent, rounded up to one cent"
+      }
+    },
+    "main": {
+      "phase": "main",
+      "sources": [
+        {
+          "allocation_id": "dslength3-main-000",
+          "request_body_bytes": 2706,
+          "input_token_bound": 4480,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001404,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-001",
+          "request_body_bytes": 2858,
+          "input_token_bound": 4632,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014496,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-002",
+          "request_body_bytes": 2771,
+          "input_token_bound": 4545,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014235,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-003",
+          "request_body_bytes": 2835,
+          "input_token_bound": 4609,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014427,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-004",
+          "request_body_bytes": 2776,
+          "input_token_bound": 4550,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001425,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-005",
+          "request_body_bytes": 2762,
+          "input_token_bound": 4536,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014208,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-006",
+          "request_body_bytes": 2726,
+          "input_token_bound": 4500,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.00141,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-007",
+          "request_body_bytes": 2775,
+          "input_token_bound": 4549,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014247,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-008",
+          "request_body_bytes": 2713,
+          "input_token_bound": 4487,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014061,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-009",
+          "request_body_bytes": 2785,
+          "input_token_bound": 4559,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014277,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-010",
+          "request_body_bytes": 2851,
+          "input_token_bound": 4625,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014475,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-011",
+          "request_body_bytes": 2875,
+          "input_token_bound": 4649,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014547,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-012",
+          "request_body_bytes": 2829,
+          "input_token_bound": 4603,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014409,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-013",
+          "request_body_bytes": 2839,
+          "input_token_bound": 4613,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014439,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-014",
+          "request_body_bytes": 2787,
+          "input_token_bound": 4561,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014283,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-015",
+          "request_body_bytes": 2721,
+          "input_token_bound": 4495,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014085,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-016",
+          "request_body_bytes": 2817,
+          "input_token_bound": 4591,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014373,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-017",
+          "request_body_bytes": 2759,
+          "input_token_bound": 4533,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014199,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-018",
+          "request_body_bytes": 2867,
+          "input_token_bound": 4641,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014523,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-019",
+          "request_body_bytes": 2792,
+          "input_token_bound": 4566,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014298,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-020",
+          "request_body_bytes": 2753,
+          "input_token_bound": 4527,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014181,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-021",
+          "request_body_bytes": 2818,
+          "input_token_bound": 4592,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014376,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-022",
+          "request_body_bytes": 2687,
+          "input_token_bound": 4461,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0013983,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-023",
+          "request_body_bytes": 2876,
+          "input_token_bound": 4650,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.001455,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-024",
+          "request_body_bytes": 2750,
+          "input_token_bound": 4524,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014172,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-025",
+          "request_body_bytes": 2719,
+          "input_token_bound": 4493,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014079,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-026",
+          "request_body_bytes": 2715,
+          "input_token_bound": 4489,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014067,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-027",
+          "request_body_bytes": 2849,
+          "input_token_bound": 4623,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014469,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-028",
+          "request_body_bytes": 2762,
+          "input_token_bound": 4536,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014208,
+          "calls_reserved": 2048
+        },
+        {
+          "allocation_id": "dslength3-main-029",
+          "request_body_bytes": 2779,
+          "input_token_bound": 4553,
+          "output_token_bound": 50,
+          "peak_all_cache_miss_cost_usd": 0.0014259,
+          "calls_reserved": 2048
+        }
+      ],
+      "probe_reserve": null,
+      "maximum_model_calls": 61440,
+      "conservative_total_bound_usd": 87.719117,
+      "recommended_authorization": {
+        "max_cost_usd": 109.65,
+        "max_model_calls": 61440,
+        "contingency": "25 percent, rounded up to one cent"
+      }
+    }
+  },
+  "combined_maximum_model_calls": 71681,
+  "combined_conservative_bound_usd": 102.347746
+}

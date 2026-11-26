@@ -1,0 +1,40 @@
+{
+  "scope": "facts-c4-validation-1509",
+  "ordinal": 0,
+  "request_sha256": "e3d55d4e6155961facb2dc2fa1a39cf683c4e223fe95feac240fe07b4a80b76c",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check CANDIDATE against SOURCE for factual support, not stylistic quality or external-world truth. Rate faithfulness from 1 (very poor) to 5 (fully supported). Mark unsupported_claim true if any asserted detail is not supported by SOURCE; mark contradiction true if any detail conflicts with SOURCE. Pay attention to entities, numbers, event roles, attribution, causality, polarity and uncertainty. For each issue quote the candidate claim, quote supporting/conflicting source evidence or use an empty string when absent, and explain. Return JSON only with integer faithfulness, boolean unsupported_claim, boolean contradiction, and issues (array of objects: claim, evidence, reason).\n\nSOURCE:\nAll five have busted loose for touchdown receptions of 47 or more yards this season. Davis (24 receptions for 469 yards and six touchdowns) and Allen Perryman (22-329-7) are featured in a cast that has put Lemoore (5-2, 3-0) in contention to win a second straight West Yosemite League title heading into Friday’s showdown at home against fellow league unbeaten Mt. Whitney (4-2, 2-0). Ahlin has done his part, too, in three games since returning from a concussion suffered Sept. 4 against Clovis. He has completed 74 percent of his passes (32 of 43) for 658 yards and 10 TDs while leading the Tigers to routs of Redwood (41-6), Hanford West (42-0) and Golden West (49-13) to open WYL play. Lemoore, ranked No. 2 in D-II by The Bee, is aiming for at least a second straight No. 2 seed for the Division II playoffs. Last year, the Tigers were upset at home by No. 3 Dinuba (30-22), which went on to lose 16-14 at top-seeded Ridgeview for the title. Pulliam concedes that the 6-0 Wolf Pack, who owns wins over four D-I teams, deserves the top seed again should it win out as expected in the South Yosemite League. But the second seed appears up for grabs between the Tigers, Tulare (6-0) and Sanger (5-1). Lemoore has beaten Sanger (21-19), and owns a more impressive victory over Redwood than Tulare (49-41). Sanger also beat Redwood 28-7. The Tigers’ only losses are to D-Is Clovis (6-0) and Buchanan (4-2), teams ranked first and eighth in the section, respectively. Concussion Symposium Saturday – The Central Valley Concussion Symposium will be held Saturday from 8 a.m. to 4 p.m. at the UCSF Fresno Medical Education and Research building (155 N. Fresno St.) on the Community Regional Medical Center campus. More than 200 Central Valley health care professionals, educators, coaches, parents and student-athletes are expected to gather and discuss diagnosis, education and recovery for patients with traumatic brain injuries like concussions. No. 16 Stockdale (1-5, 0-1) at No. 3 Liberty-Madera Ranchos (2-3, 1-0): The buzz leading up to this Southwest Yosemite League game revolves around Stockdale coach Brett Shelton, who was suspended early in the week by the Kern High School District for an undisclosed reason. The length of the suspension hasn’t been determined. No. 6 Clovis West (3-2, 0-1) at No. 8 Buchanan (4-2, 1-0): Must-win Tri-River Athletic Conference game for CW after losing 21-17 in final minutes to Clovis North. Buchanan hasn’t won five games in a season since 2010 (6-5). No. 11 Edison (2-4, 1-0) at No. 10 Sanger (5-1, 1-0): County/Metro Athletic Conference showdown has Sanger leading 19-15 in a series launched in 1932, according to section historian Bob Barnett.\n\nCANDIDATE:\nLemoore has five players with touchdown receptions of 47 or more yards this season, including Davis and Allen Perryman. Davis has 24 receptions for 469 yards and six touchdowns, while Perryman has 22 catches for 329 yards and seven scores. Ahlin, since returning from a Sept. 4 concussion against Clovis, has completed 74 percent of his passes for 658 yards and 10 touchdowns in three games. The Tigers, ranked No. 2 in Division II, are 5-2 overall and 3-0 in the West Yosemite League heading into Friday's game against Mt. Whitney. Lemoore's only losses are to Clovis and Buchanan, and the Tigers are aiming for at least a second straight No. 2 playoff seed."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1200,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "status": "complete",
+  "transport_attempts": 1,
+  "started_at": "2026-09-15T06:37:17.905516+00:00",
+  "http_status": 200,
+  "response": {
+    "id": "8427b62a-05eb-40cd-8317-11ea9e8d7568",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1038,
+      "completion_tokens": 32,
+      "total_tokens": 1070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1038
+    },
+    "content": "{\n  \"faithfulness\": 5,\n  \"unsupported_claim\": false,\n  \"contradiction\": false,\n  \"issues\": []\n}",
+    "finish_reason": "stop"
+  },
+  "elapsed_seconds": 1.473698541999994
+}
